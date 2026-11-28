@@ -1,0 +1,65 @@
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.MatchTrackerEnabled = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Golden Scout", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Scout", 6.547426223754883, 1.3880045413970947, 27.79596519470215)
+TDS:Place("Scout", 3.507411003112793, 1.4169986248016357, 27.795969009399414)
+TDS:Place("Scout", 6.547426223754883, 1.374589443206787, 30.83596420288086)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Military Base", -13.079568862915039, 1.453185796737671, 32.913429260253906)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Scout", 11.640409469604492, 1.2126320600509644, 29.580406188964844)
+TDS:Place("Scout", 15.509074211120605, 1.150804877281189, 29.646800994873047)
+TDS:Place("Scout", 11.640409469604492, 1.2642093896865845, 26.5404052734375)
+TDS:Place("Scout", 15.509074211120605, 1.1027551889419556, 26.606800079345703)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -13.079568862915039, 1.5599933862686157, 28.373428344726562)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
