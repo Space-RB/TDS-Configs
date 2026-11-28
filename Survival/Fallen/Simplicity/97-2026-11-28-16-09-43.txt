@@ -1,0 +1,54 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Engineer", "Hacker", "EvolvedMechaBase", "EvolvedKingpin")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {"ExplodingEnemies", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Engineer", -11.956480026245117, 1.0000005960464478, -3.7022433280944824)
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -8.91648006439209, 1.0000007152557373, -3.7022433280944824)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Engineer", -12.68942642211914, 1.000000238418579, -0.7401642799377441)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -9.649449348449707, 0.9999831914901733, -0.7519286274909973)
+TDS:Place("Engineer", -12.68942642211914, 0.9999997019767761, 2.299835681915283)
+
+-- [ Wave 7 ] --
+TDS:Place("Engineer", -9.649449348449707, 0.9999997019767761, 2.288071393966675)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
