@@ -1,0 +1,80 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "EvolvedKingpin", "EvolvedJuggernaut", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Farm", 6.756755828857422, 1.8662147521972656, -28.973440170288086)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", 6.539284706115723, 1.5630587339401245, -24.808387756347656)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 11.30172348022461, 1.0000040531158447, -24.939790725708008)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 11.254676818847656, 1.5678768157958984, -29.40271759033203)
+TDS:Upgrade(4)
+TDS:Place("Farm", 6.09600830078125, 1.8662152290344238, -32.548980712890625)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", 11.834308624267578, 1.8662153482437134, -32.97605514526367)
+TDS:Upgrade(6)
+TDS:Place("Farm", 11.58800220489502, 1.000003457069397, -20.78457260131836)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(7)
+TDS:Place("Farm", 6.5350871086120605, 1.000003457069397, -21.268390655517578)
+TDS:Upgrade(8)
+TDS:Place("Farm", 15.869869232177734, 0.9999898672103882, -25.01634979248047)
+TDS:Upgrade(9)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 15.597505569458008, 1.0000033378601074, -20.07890510559082)
+TDS:Upgrade(10)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", 3.7447543144226074, 10.0264253616333, 10.685855865478516)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
