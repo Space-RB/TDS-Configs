@@ -1,0 +1,80 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Commander", "Accelerator", "Crook Boss", "Militant")
+TDS:Mode("Frost")
+TDS:GameInfo("Sacred Mountains", {})
+TDS:Ready()
+TDS:Place("Militant", -25.7040958404541, 0.39999887347221375, 2.197227954864502)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -14.503205299377441, 0.40000319480895996, -10.310927391052246)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -6.610678195953369, 0.40000587701797485, -15.819977760314941)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Militant", 18.48241424560547, -0.10497694462537766, 13.134265899658203)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -3.8349056243896484, 0.4000053107738495, -17.05961036682129)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Military Base", -2.1553714275360107, 0.40001386404037476, -33.997196197509766)
+
+-- [ Wave 8 ] --
+TDS:Place("Military Base", -5.479665756225586, 0.40000730752944946, -30.077972412109375)
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+TDS:Place("Militant", 13.724444389343262, -0.10497690737247467, 7.985671520233154)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("Military Base", -0.878587007522583, 0.4000103175640106, -29.64042854309082)
+
+-- [ Wave 13 ] --
+TDS:Place("Military Base", 4.220584869384766, 0.40000659227371216, -27.517822265625)
+TDS:Place("Militant", -9.64008617401123, 0.400006502866745, -15.566429138183594)
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
