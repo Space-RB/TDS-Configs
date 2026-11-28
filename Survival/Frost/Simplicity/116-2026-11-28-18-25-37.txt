@@ -1,0 +1,73 @@
+_G.AutoGatling = true
+_G.AutoNecro = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUIWallpaperTransparency = 100
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Gatling Gun", "Turret", "Engineer", "Farm")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Farm", 18.53440284729004, 0.999993085861206, -2.826185941696167)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 20.242094039916992, 0.9999632835388184, -5.971134185791016)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 5.882058143615723, 0.9999831914901733, -3.2312889099121094)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 22.731037139892578, 0.9999955296516418, -1.6823089122772217)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 20.468997955322266, 0.9999923706054688, 1.7648212909698486)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 2.8420581817626953, 0.9999831914901733, -3.2312889099121094)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Place("Military Base", 20.710399627685547, 0.9999988079071045, 7.235416412353516)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", -0.19794178009033203, 0.9999831914901733, -3.2312889099121094)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Military Base", 19.392452239990234, 0.9999982118606567, 11.57990837097168)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("Engineer", -3.2379417419433594, 0.9999914765357971, -3.2312889099121094)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Place("Military Base", 23.80322265625, 0.9999983906745911, 10.504410743713379)
+TDS:Upgrade(11)
+TDS:Place("Engineer", -1.8739904165267944, 0.9999831914901733, 2.239424705505371)
+
+-- [[ END OF STRATEGY ]]
