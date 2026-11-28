@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 58 recorded strategies available for this map**
+**📦 59 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -77,6 +77,7 @@ Select a strategy below and open its config file.
 | 56 | 2026-11-27 15:36 UTC | Easy | ExplodingEnemies, FlyingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Gatling Gun, Golden Soldier, Pursuit, None | [Open](56-2026-11-27-15-36-24.txt) |
 | 57 | 2026-11-27 17:31 UTC | Easy | — | Military Base, Militant, None | [Open](57-2026-11-27-17-31-01.txt) |
 | 58 | 2026-11-27 17:31 UTC | Easy | — | Golden Pyromancer, Militant, Military Base, None | [Open](58-2026-11-27-17-31-41.txt) |
+| 59 | 2026-11-28 23:42 UTC | Easy | — | Militant, None | [Open](59-2026-11-28-23-42-28.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
