@@ -1,0 +1,66 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Commander", "Accelerator", "Crook Boss", "Militant")
+TDS:Mode("Frost")
+TDS:GameInfo("Sacred Mountains", {})
+TDS:Ready()
+TDS:Place("Militant", -25.518821716308594, 0.39999887347221375, 1.3026237487792969)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -22.88274383544922, 0.39999887347221375, 7.31516170501709)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Militant", -4.7202887535095215, 0.40000632405281067, -16.934825897216797)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("Militant", -14.456290245056152, 0.40000319480895996, -10.795053482055664)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -20.042909622192383, 0.4000129699707031, -11.517559051513672)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", 3.0678088665008545, 0.4000110626220703, -13.188228607177734)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Place("Militant", 18.473514556884766, -0.10497646033763885, 12.916337966918945)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", -13.453695297241211, 0.4000069499015808, -13.664966583251953)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Place("Militant", 15.785506248474121, -0.10497318208217621, 11.496404647827148)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
