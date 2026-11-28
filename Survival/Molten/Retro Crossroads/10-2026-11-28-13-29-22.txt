@@ -1,0 +1,57 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Slime Trooper", "Ace Pilot", "Medic", "Military Base", "DJ Booth")
+TDS:Mode("Molten")
+TDS:GameInfo("Retro Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", -118.89225769042969, -44.53631591796875, 35.695777893066406)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Ace Pilot", -115.85194396972656, -44.53631591796875, 35.70127487182617)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Ace Pilot", -121.92774200439453, -44.53631591796875, 35.85548400878906)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Ace Pilot", -118.9993667602539, -44.53631591796875, 32.65768051147461)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Ace Pilot", -118.82591247558594, -44.53631591796875, 38.714508056640625)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Ace Pilot", -121.86024475097656, -44.53631591796875, 38.894744873046875)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("DJ Booth", -117.34603881835938, -44.53631591796875, 29.012319564819336)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
