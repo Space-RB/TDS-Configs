@@ -1,0 +1,353 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Golden Scout", "Turret")
+TDS:Mode("Trial")
+TDS:Place("Scout", -61.09259796142578, 30.36667251586914, -55.0596809387207)
+TDS:Place("Scout", -61.74434280395508, 30.369327545166016, -52.09036636352539)
+TDS:Place("Scout", -62.33563995361328, 30.86126708984375, -24.287975311279297)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Scout", -59.52704620361328, 30.86126708984375, -25.451332092285156)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+TDS:Place("Scout", -64.95806121826172, 30.86126708984375, -25.825668334960938)
+TDS:Upgrade(5)
+TDS:Place("Scout", -63.98997116088867, 30.376066207885742, -54.13945007324219)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+TDS:Place("Gatling Gun", -60.33515167236328, 30.361268997192383, -42.06005096435547)
+
+-- [ Wave 9 ] --
+TDS:Place("DJ Booth", -64.90020751953125, 30.381343841552734, -41.980499267578125)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:SetOption(8, "Track", "Green")
+TDS:Place("Scout", -64.06642150878906, 30.86126708984375, -28.731969833374023)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Place("Scout", -64.63924407958984, 30.37871551513672, -51.162391662597656)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Scout", -60.788238525390625, 30.365110397338867, -58.084407806396484)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Scout", -63.685611724853516, 30.3745059967041, -57.16417694091797)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Scout", -67.02916717529297, 30.86126708984375, -28.05099868774414)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Place("Scout", -58.352603912353516, 30.86126708984375, -28.25531005859375)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Scout", -59.96629333496094, 30.86126708984375, -30.8316650390625)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Scout", -62.563751220703125, 30.86126708984375, -32.3428955078125)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Scout", -65.56431579589844, 30.86126708984375, -31.854801177978516)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Scout", -68.40169525146484, 30.86126708984375, -30.763519287109375)
+TDS:Upgrade(18)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(18)
+TDS:Place("Scout", -61.750892639160156, 30.369943618774414, -49.05037307739258)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Scout", -64.63924407958984, 30.379310607910156, -48.12239074707031)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Turret", -61.75352096557617, 30.861268997192383, -38.344547271728516)
+TDS:Upgrade(21)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 19 ] --
+TDS:Place("Turret", -56.60267639160156, 30.361268997192383, -40.51401138305664)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(22)
+TDS:Place("Turret", -69.41223907470703, 30.384355545043945, -41.64099884033203)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedMechaBase", -97.52902221679688, 30.89027214050293, -33.083518981933594)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedMechaBase", -15.434870719909668, 30.361268997192383, -44.653099060058594)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(7)
+TDS:Place("EvolvedMechaBase", -21.369258880615234, 30.366716384887695, -37.83366775512695)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [ Wave 28 ] --
+TDS:Place("Scout", -66.85554504394531, 30.384815216064453, -55.99281692504883)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Scout", -67.08946990966797, 30.386154174804688, -52.961830139160156)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Scout", -67.42272186279297, 30.387805938720703, -49.94015121459961)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(7)
+TDS:Place("Scout", -67.42272186279297, 30.38840103149414, -46.900150299072266)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Scout", -70.42098236083984, 30.382566452026367, -49.3903923034668)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Scout", -70.11127471923828, 30.384323120117188, -52.62971496582031)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Scout", -58.69533920288086, 30.861265182495117, -22.52731704711914)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+
+-- [ Wave 30 ] --
+TDS:Place("Scout", -56.928260803222656, 30.86126708984375, -30.940982818603516)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Scout", -55.314571380615234, 30.86126708984375, -28.364627838134766)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Scout", -56.48719024658203, 30.86126708984375, -25.480873107910156)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(23)
+TDS:Upgrade(21)
+TDS:Upgrade(22)
+
+-- [ Wave 31 ] --
+TDS:Ability(26, "Shock Barrier", {pathDistance = 53.417608391087875, pathName = "1"})
+TDS:Upgrade(7)
+TDS:Ability(25, "Shock Barrier", {pathDistance = 87.43704862448114, pathName = "1"})
+
+-- [ Wave 32 ] --
+TDS:Upgrade(21)
+TDS:Ability(24, "Shock Barrier", {pathDistance = 31.66496381298456, pathName = "1"})
+TDS:Upgrade(22)
+TDS:Upgrade(23)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(24, 2)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(24, 2)
+TDS:Upgrade(24, 2)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(25)
+
+-- [ Wave 36 ] --
+TDS:Ability(24, "Shock Barrier", {pathDistance = 26.263884202524746, pathName = "1"})
+TDS:Ability(26, "Shock Barrier", {pathDistance = 30.05495880845328, pathName = "2"})
+TDS:Upgrade(26)
+TDS:Place("Scout", -53.002662658691406, 30.861268997192383, -35.614280700683594)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+
+-- [ Wave 37 ] --
+TDS:Place("Scout", -61.677310943603516, 30.861265182495117, -21.096540451049805)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("Scout", -71.29464721679688, 30.86126708984375, -32.1963005065918)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Place("Scout", -70.9383773803711, 30.86126708984375, -29.125335693359375)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Place("Scout", -68.95951080322266, 30.86126708984375, -25.702510833740234)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Place("Scout", -65.32349395751953, 30.861265182495117, -22.752620697021484)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Place("Scout", -58.81595993041992, 30.361268997192383, -48.258060455322266)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Place("Scout", -58.81595993041992, 30.36127281188965, -51.29806137084961)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Place("Scout", -58.15803146362305, 30.36127281188965, -54.26601028442383)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Place("Scout", -57.85367202758789, 30.36127281188965, -57.29073715209961)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+
+-- [ Wave 39 ] --
+TDS:Ability(24, "Shock Barrier", {pathDistance = 63.10179919617929, pathName = "1"})
+TDS:Ability(26, "Shock Barrier", {pathDistance = 64.00256474280833, pathName = "2"}, true)
+
+-- [ Wave 40 ] --
+TDS:Ability(25, "Shock Barrier", {pathDistance = 22.668431424039316, pathName = "1"}, true)
+TDS:Ability(24, "Shock Barrier", {pathDistance = 27.11722834678774, pathName = "2"}, true)
+TDS:SetOption(8, "Track", "Red")
+TDS:Ability(24, "Emergency Order", {pathDistance = 66.17243367579594, pathName = "2"})
+TDS:Ability(26, "Bliss of Finality")
+TDS:Ability(25, "Bliss of Finality")
+TDS:Ability(24, "Emergency Order", {pathDistance = 103.11814080670379, pathName = "1"}, true)
+
+-- [[ END OF STRATEGY ]]
