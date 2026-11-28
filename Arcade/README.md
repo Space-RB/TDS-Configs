@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Trials | 8 | [Open](Trials/README.md) |
+| Trials | 9 | [Open](Trials/README.md) |
 
 | false | 37 | [Open](false/README.md) |
 | Pizza Party | 7 | [Open](Pizza%20Party/README.md) |
