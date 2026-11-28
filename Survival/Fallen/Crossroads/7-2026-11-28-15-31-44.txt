@@ -1,0 +1,180 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMoonPuzzle = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.TimeScaleValue = 1
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, max_multi_targets = 4, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Engineer", "Gatling Gun", "EvolvedJuggernaut", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Crossroads", {})
+TDS:Place("Engineer", 5.641953945159912, 0.9999986290931702, 8.329462051391602)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", 2.4338128566741943, 0.9999966025352478, 20.563922882080078)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", 3.8499975204467773, 0.9999973773956299, 15.926437377929688)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:SetOption(3, "Track", "Green")
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Gatling Gun", -5.012422561645508, 0.999997615814209, 14.711138725280762)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 23 ] --
+TDS:Place("Military Base", 6.972452163696289, 0.9999966621398926, 20.402265548706055)
+TDS:Place("Military Base", 11.406621932983398, 0.9999967813491821, 19.427719116210938)
+TDS:Place("Military Base", 11.407888412475586, 0.9999975562095642, 14.88771915435791)
+TDS:Place("Military Base", 14.99695110321045, 0.9999979734420776, 12.154930114746094)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedJuggernaut", 7.36671781539917, 0.9999979734420776, 12.31613540649414)
+TDS:Place("Engineer", 8.677461624145508, 0.9999985694885254, 8.494675636291504)
+TDS:Place("Engineer", 10.9706449508667, 0.9999982714653015, 10.490399360656738)
+
+-- [ Wave 28 ] --
+TDS:Place("Engineer", 11.552400588989258, 0.9999987483024597, 7.506582736968994)
+TDS:Place("Engineer", 7.302786827087402, 0.9999990463256836, 5.783242702484131)
+TDS:Place("Engineer", 10.177725791931152, 0.9999991655349731, 4.795149803161621)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(14)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(9, 2)
+TDS:Upgrade(9, 2)
+TDS:Upgrade(9, 2)
+TDS:Upgrade(9, 2)
+
+-- [ Wave 39 ] --
+TDS:SetOption(3, "Track", "Red")
+
+-- [[ END OF STRATEGY ]]
