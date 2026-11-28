@@ -16,12 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
+| Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 27 | [Open](Simplicity/README.md) |
+| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 14 | [Open](Black%20Spot%20Exchange/README.md) |
-| Retro Crossroads | 9 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
