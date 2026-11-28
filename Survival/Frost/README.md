@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
+| Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 
 | Simplicity | 117 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
