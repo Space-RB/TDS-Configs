@@ -1,0 +1,81 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Militant", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -8.020565032958984, 0.9754726886749268, -31.964645385742188)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 9.9047269821167, 1.304391622543335, 22.648876190185547)
+TDS:Upgrade(2)
+TDS:Place("Militant", 10.153976440429688, 0.9121450185775757, 19.5421199798584)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 6.667095184326172, 1.3384408950805664, 22.580617904663086)
+TDS:Upgrade(4)
+TDS:Place("Militant", 3.4769883155822754, 1.3718104362487793, 22.54582405090332)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", 6.94654655456543, 1.0636863708496094, 19.582412719726562)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 3.737640380859375, 1.218764305114746, 19.5169734954834)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 16 ] --
+TDS:Place("Militant", 8.805511474609375, 0.4559110403060913, 16.475011825561523)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", 6.335996627807617, 0.3410678803920746, 14.147363662719727)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Place("Militant", 13.045239448547363, 1.1933234930038452, 22.896512985229492)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Place("Militant", 13.206119537353516, 1.0302026271820068, 19.858409881591797)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
