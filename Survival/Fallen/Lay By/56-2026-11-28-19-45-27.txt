@@ -1,0 +1,137 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Commander", "Accelerator", "Engineer", "Ace Pilot")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+TDS:Place("Engineer", 3.981395721435547, 242.99998474121094, 267.1101989746094)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 4.609706878662109, 242.99996948242188, 236)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Ace Pilot", -3.937066078186035, 242.99998474121094, 270.0595703125)
+
+-- [ Wave 5 ] --
+TDS:Place("Engineer", -4.282270908355713, 242.99998474121094, 267.0392761230469)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -3.9170875549316406, 242.99998474121094, 224.76658630371094)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Ace Pilot", 3.2393722534179688, 242.99998474121094, 213.44090270996094)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Military Base", 28.046890258789062, 239.59999084472656, 258.01861572265625)
+TDS:Place("Ace Pilot", 3.634296417236328, 243, 173.48089599609375)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", 23.51215362548828, 239.59999084472656, 258.2371520996094)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Military Base", 18.97323989868164, 239.59999084472656, 258.13787841796875)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("Military Base", 14.434076309204102, 239.5245361328125, 258.05072021484375)
+TDS:Upgrade(3)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+TDS:Place("Military Base", 28.0537166595459, 240.10548400878906, 253.47862243652344)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(12)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+TDS:Place("Ace Pilot", -4.543545722961426, 243.04197692871094, 221.79183959960938)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Place("Accelerator", 3.709988594055176, 243, 223.22821044921875)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(13)
+TDS:Place("Commander", 4.054671287536621, 243, 219.95631408691406)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 22 ] --
+TDS:Place("Accelerator", -3.697713851928711, 242.99996948242188, 235.5968017578125)
+TDS:Upgrade(16)
+TDS:Upgrade(14)
+
+-- [ Wave 23 ] --
+TDS:Place("Accelerator", 3.420745849609375, 243, 206.1826934814453)
+
+-- [[ END OF STRATEGY ]]
