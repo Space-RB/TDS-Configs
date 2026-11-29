@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Harbor | 1 | [Open](Harbor/README.md) |
+| Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 27 | [Open](Simplicity/README.md) |
@@ -41,12 +41,12 @@ Choose one of the categories below to continue.
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
-| Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
+| Harbor | 1 | [Open](Harbor/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
