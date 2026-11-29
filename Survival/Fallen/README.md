@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
+| Lay By | 56 | [Open](Lay%20By/README.md) |
 
 | Simplicity | 101 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
-| Lay By | 55 | [Open](Lay%20By/README.md) |
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
 | U-Turn | 11 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -30,6 +29,7 @@ Choose one of the categories below to continue.
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
+| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Space City | 3 | [Open](Space%20City/README.md) |
 | Summer Castle | 3 | [Open](Summer%20Castle/README.md) |
