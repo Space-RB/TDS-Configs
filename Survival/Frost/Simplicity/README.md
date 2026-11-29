@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 117 recorded strategies available for this map**
+**📦 118 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -136,6 +136,7 @@ Select a strategy below and open its config file.
 | 115 | 2026-11-28 16:49 UTC | Frost | — | Farm, Gatling Gun, EvolvedKingpin, EvolvedJuggernaut, Military Base | [Open](115-2026-11-28-16-49-39.txt) |
 | 116 | 2026-11-28 18:25 UTC | Frost | — | Military Base, Gatling Gun, Turret, Engineer, Farm | [Open](116-2026-11-28-18-25-37.txt) |
 | 117 | 2026-11-28 18:40 UTC | Frost | — | Military Base, Gatling Gun, Turret, Engineer, Farm | [Open](117-2026-11-28-18-40-58.txt) |
+| 118 | 2026-11-29 05:47 UTC | Frost | — | Trapper, EvolvedOperator, None | [Open](118-2026-11-29-05-47-47.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
