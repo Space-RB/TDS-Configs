@@ -1,0 +1,122 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedKingpin", "Farm", "Electroshocker", "EvolvedMechaBase")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -15.74917221069336, 1.4868929386138916, 34.40507888793945)
+TDS:Place("Farm", -15.665122985839844, 1.539818525314331, 30.866077423095703)
+TDS:Place("Farm", -15.639894485473633, 1.545793056488037, 27.326168060302734)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -16.00934410095215, 1.3040311336517334, 37.93550491333008)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -15.639877319335938, 1.5388610363006592, 23.786144256591797)
+TDS:Place("Farm", -12.532880783081055, 1.2730045318603516, 38.603240966796875)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -12.272716522216797, 1.3712055683135986, 35.07281494140625)
+TDS:Place("Farm", -12.164722442626953, 1.4606231451034546, 31.534461975097656)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 10.28878402709961, 1.261542558670044, 22.309995651245117)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -12.164722442626953, 1.5241349935531616, 27.994461059570312)
+TDS:Upgrade(10)
+TDS:Place("Farm", -12.048348426818848, 1.557064175605774, 24.456375122070312)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", 7.279253959655762, 1.333545207977295, 22.622989654541016)
+TDS:Upgrade(12)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", 4.239253997802734, 1.366851806640625, 22.622989654541016)
+TDS:Upgrade(13)
+TDS:Place("Electroshocker", 13.302077293395996, 1.1657205820083618, 22.712059020996094)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Place("Electroshocker", 5.759222030639648, 1.1786632537841797, 19.990365982055664)
+TDS:Upgrade(15)
+TDS:Place("Electroshocker", 8.782246589660645, 0.9836189150810242, 19.669551849365234)
+TDS:Upgrade(16)
+
+-- [ Wave 10 ] --
+TDS:Place("Electroshocker", 11.822206497192383, 0.9816100597381592, 19.685077667236328)
+TDS:Upgrade(17)
+TDS:Upgrade(11)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(14)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+
+-- [ Wave 15 ] --
+TDS:Place("Gatling Gun", 5.3445844650268555, 1.4027061462402344, 29.453102111816406)
+TDS:Place("EvolvedKingpin", 1.2214288711547852, 1.3832249641418457, 22.256481170654297)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedMechaBase", 14.743136405944824, 1.2413594722747803, 43.03928756713867)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [[ END OF STRATEGY ]]
