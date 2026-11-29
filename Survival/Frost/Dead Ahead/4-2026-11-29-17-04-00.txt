@@ -1,0 +1,53 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ranger", "Commander", "Hacker", "Militant", "Engineer")
+TDS:Mode("Frost")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -1.6620118618011475, 0.9499828815460205, 17.128135681152344)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", -4.007851600646973, 0.999994695186615, 15.194580078125)
+
+-- [ Wave 4 ] --
+TDS:Place("Commander", -4.509439945220947, 0.999993622303009, 18.192914962768555)
+TDS:Place("Militant", -2.163599967956543, 0.9999871253967285, 20.1264705657959)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -5.509702682495117, 1.0000050067901611, -30.489151000976562)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Hacker", 0.4146728515625, 1.020003318786621, -27.166542053222656)
+TDS:Upgrade(6)
+TDS:Place("Militant", -5.178493499755859, 0.9999878406524658, 26.644908905029297)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 0.8189907073974609, 1.0000048875808716, -30.179534912109375)
+TDS:Upgrade(8)
+TDS:Place("Militant", 0.996373176574707, 1.0000017881393433, -10.995416641235352)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
