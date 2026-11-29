@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 
 | 2 | 2026-11-09 20:33 UTC | Frost | — | Commander, Golden Scout, None | [Open](2-2026-11-09-20-33-58.txt) |
 | 3 | 2026-11-29 16:59 UTC | Frost | — | Ranger, Commander, Hacker, Militant, Engineer | [Open](3-2026-11-29-16-59-05.txt) |
+| 4 | 2026-11-29 17:04 UTC | Frost | — | Ranger, Commander, Hacker, Militant, Engineer | [Open](4-2026-11-29-17-04-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
