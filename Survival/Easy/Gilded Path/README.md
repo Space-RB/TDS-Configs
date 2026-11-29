@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 79 recorded strategies available for this map**
+**📦 80 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -98,6 +98,7 @@ Select a strategy below and open its config file.
 | 77 | 2026-11-28 01:32 UTC | Easy | Glass, Limitation | Shotgunner, Golden Soldier, None | [Open](77-2026-11-28-01-32-12.txt) |
 | 78 | 2026-11-28 23:37 UTC | Easy | — | Golden Soldier, Military Base, None | [Open](78-2026-11-28-23-37-39.txt) |
 | 79 | 2026-11-29 07:11 UTC | Easy | — | Golden Soldier, Shotgunner, Commander, DJ Booth, None | [Open](79-2026-11-29-07-11-18.txt) |
+| 80 | 2026-11-29 07:27 UTC | Easy | — | Golden Soldier, Shotgunner, Commander, DJ Booth, None | [Open](80-2026-11-29-07-27-45.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
