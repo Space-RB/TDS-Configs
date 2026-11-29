@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 669 recorded strategies available for this map**
+**📦 670 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -688,6 +688,7 @@ Select a strategy below and open its config file.
 | 667 | 2026-11-29 13:00 UTC | Hardcore | — | Hacker, EvolvedMechaBase, EvolvedJuggernaut, Gatling Gun, Farm | [Open](667-2026-11-29-13-00-07.txt) |
 | 668 | 2026-11-29 13:08 UTC | Hardcore | — | Military Base, DJ Booth, Gatling Gun, Firework Technician, Boomerang | [Open](668-2026-11-29-13-08-35.txt) |
 | 669 | 2026-11-29 13:33 UTC | Hardcore | — | Hacker, EvolvedMechaBase, EvolvedJuggernaut, Gatling Gun, Farm | [Open](669-2026-11-29-13-33-21.txt) |
+| 670 | 2026-11-29 13:48 UTC | Hardcore | — | Military Base, Boomerang, Crook Boss, Freezer, Farm | [Open](670-2026-11-29-13-48-57.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
