@@ -1,0 +1,125 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "DJ Booth", "Gatling Gun", "Firework Technician", "Boomerang")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Boomerang", -4.860490798950195, -0.09089814871549606, -5.296074867248535)
+TDS:Upgrade(7)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -7.253007411956787, 4.630422592163086, 19.124351501464844)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", -5.23427677154541, 1.4993847608566284, 27.785308837890625)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -0.6943092346191406, 1.4567348957061768, 27.768110275268555)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Place("Military Base", 3.845675468444824, 1.4137132167816162, 27.76811408996582)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Place("Military Base", -5.417297840118408, 1.509932518005371, 32.390220642089844)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 21 ] --
+TDS:Place("Military Base", -0.8772983551025391, 1.468983769416809, 32.38766098022461)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("DJ Booth", -1.6914806365966797, 1.4132819175720215, 22.5444393157959)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Place("Firework Technician", -5.731480598449707, 1.465587854385376, 22.5444393157959)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 32 ] --
+TDS:Place("Gatling Gun", -7.253007411956787, 4.630422592163086, 19.124351501464844)
+TDS:Place("Military Base", -5.23427677154541, 1.4993847608566284, 27.785308837890625)
+TDS:Place("Military Base", -0.6943092346191406, 1.4567348957061768, 27.768110275268555)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Place("Military Base", 3.845675468444824, 1.4137132167816162, 27.76811408996582)
+TDS:Place("Military Base", -5.417297840118408, 1.509932518005371, 32.390220642089844)
+TDS:Place("Military Base", -0.8772983551025391, 1.468983769416809, 32.38766098022461)
+TDS:Place("DJ Booth", -1.6914806365966797, 1.4132819175720215, 22.5444393157959)
+TDS:Place("Firework Technician", -5.731480598449707, 1.465587854385376, 22.5444393157959)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 34 ] --
+TDS:Place("Gatling Gun", -7.253007411956787, 4.630422592163086, 19.124351501464844)
+TDS:Place("Military Base", -5.23427677154541, 1.4993847608566284, 27.785308837890625)
+TDS:Place("Military Base", -0.6943092346191406, 1.4567348957061768, 27.768110275268555)
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+TDS:Place("Military Base", 3.845675468444824, 1.4137132167816162, 27.76811408996582)
+TDS:Place("Military Base", -5.417297840118408, 1.509932518005371, 32.390220642089844)
+TDS:Place("Military Base", -0.8772983551025391, 1.468983769416809, 32.38766098022461)
+TDS:Place("DJ Booth", -1.6914806365966797, 1.4132819175720215, 22.5444393157959)
+TDS:Place("Firework Technician", -5.731480598449707, 1.465587854385376, 22.5444393157959)
+
+-- [[ END OF STRATEGY ]]
