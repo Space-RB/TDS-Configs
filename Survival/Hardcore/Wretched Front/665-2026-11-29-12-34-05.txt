@@ -1,0 +1,128 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Militant", "Pyromancer", "Farm", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -10.794062614440918, 1.0317773818969727, -34.59960174560547)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Pyromancer", -10.37843132019043, 0.9694647789001465, -27.792604446411133)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Pyromancer", -11.153639793395996, 1.0000139474868774, -31.180078506469727)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 18.421781539916992, 0.5704745650291443, -1.8402376174926758)
+TDS:Upgrade(4)
+TDS:Place("Farm", 17.930267333984375, 0.7004983425140381, -6.234065055847168)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 13.129514694213867, 0.5576273202896118, -5.734811782836914)
+TDS:Place("Farm", 18.064207077026367, 0.4930596947669983, 2.5219011306762695)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", 10.987550735473633, 0.6143831610679626, 17.51792335510254)
+TDS:Upgrade(8)
+TDS:Place("Militant", 14.75731086730957, 0.7369357347488403, 17.570825576782227)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:Place("Militant", 17.750606536865234, 0.5726168751716614, 17.32063865661621)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 5.848372459411621, 1.3375182151794434, 22.34918785095215)
+TDS:Upgrade(11)
+TDS:Place("Militant", 2.840738296508789, 1.3678009510040283, 22.286739349365234)
+TDS:Upgrade(12)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", -0.3485300540924072, 1.3987654447555542, 22.38320541381836)
+TDS:Upgrade(13)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", 27.215871810913086, 0.5617666840553284, 5.043435096740723)
+TDS:Place("Military Base", 27.384429931640625, 0.4396202564239502, 9.759933471679688)
+TDS:Place("Military Base", 27.574214935302734, 0.5222808122634888, 14.963156700134277)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(14)
+TDS:Place("Military Base", 27.966495513916016, 0.617591142654419, 19.459224700927734)
+TDS:Place("Military Base", 28.3335018157959, 0.7423186302185059, 23.984365463256836)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(8)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
