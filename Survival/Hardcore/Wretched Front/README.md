@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 661 recorded strategies available for this map**
+**📦 662 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -680,6 +680,7 @@ Select a strategy below and open its config file.
 | 659 | 2026-11-29 07:44 UTC | Hardcore | — | Gatling Gun, Farm, EvolvedMechaBase, EvolvedKingpin, Electroshocker | [Open](659-2026-11-29-07-44-23.txt) |
 | 660 | 2026-11-29 08:23 UTC | Hardcore | — | EvolvedMechaBase, Electroshocker, Ace Pilot, Golden Minigunner, None | [Open](660-2026-11-29-08-23-53.txt) |
 | 661 | 2026-11-29 08:51 UTC | Hardcore | — | Boomerang, Farm, Crook Boss, None | [Open](661-2026-11-29-08-51-10.txt) |
+| 662 | 2026-11-29 09:02 UTC | Hardcore | — | Boomerang, Farm, Crook Boss, None | [Open](662-2026-11-29-09-02-09.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
