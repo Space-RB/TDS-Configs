@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Toyboard | 1 | [Open](Toyboard/README.md) |
+| Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Dead Ahead | 11 | [Open](Dead%20Ahead/README.md) |
@@ -26,7 +26,6 @@ Choose one of the categories below to continue.
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
-| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
@@ -42,6 +41,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
+| Toyboard | 1 | [Open](Toyboard/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
