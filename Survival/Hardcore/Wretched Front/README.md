@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 665 recorded strategies available for this map**
+**📦 666 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -684,6 +684,7 @@ Select a strategy below and open its config file.
 | 663 | 2026-11-29 10:08 UTC | Hardcore | — | Militant, Military Base, None | [Open](663-2026-11-29-10-08-08.txt) |
 | 664 | 2026-11-29 11:55 UTC | Hardcore | — | Military Base, Farm, Crook Boss, Freezer, Boomerang | [Open](664-2026-11-29-11-55-14.txt) |
 | 665 | 2026-11-29 12:34 UTC | Hardcore | — | Military Base, Militant, Pyromancer, Farm, None | [Open](665-2026-11-29-12-34-05.txt) |
+| 666 | 2026-11-29 12:51 UTC | Hardcore | — | Military Base, DJ Booth, Gatling Gun, Firework Technician, Boomerang | [Open](666-2026-11-29-12-51-50.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
