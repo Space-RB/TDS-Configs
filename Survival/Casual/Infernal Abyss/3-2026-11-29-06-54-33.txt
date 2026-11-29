@@ -1,0 +1,50 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "EvolvedKingpin", "Farm", "Elf Camp", "Engineer")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Elf Camp", -38.769691467285156, 1.4269869327545166, 22.033884048461914)
+TDS:Place("Elf Camp", -38.631465911865234, 1.426987648010254, 17.219425201416016)
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Elf Camp", -37.736968994140625, 1.426970362663269, 11.821281433105469)
+TDS:Place("Elf Camp", -32.918209075927734, 1.426970362663269, 15.293924331665039)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("EvolvedKingpin", -1.0202885866165161, 0.73150235414505, 9.8974609375)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
