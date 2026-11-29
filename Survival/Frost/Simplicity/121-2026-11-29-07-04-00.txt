@@ -1,0 +1,67 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Commander", "DJ Booth", "Trapper", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -18.071565628051758, 1.0000003576278687, -1.8448410034179688)
+TDS:Place("EvolvedOperator", -18.086334228515625, 0.9999834895133972, -4.467933177947998)
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -18.146413803100586, 0.9999834895133972, -7.007222652435303)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -17.872468948364258, 0.9999890923500061, -9.5324068069458)
+TDS:Place("EvolvedOperator", -15.40710163116455, 0.9999899864196777, -8.826895713806152)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", -20.521099090576172, 0.9999845027923584, -12.075553894042969)
+TDS:Place("EvolvedOperator", -17.981163024902344, 0.9999925494194031, -12.09352970123291)
+TDS:Place("EvolvedOperator", -20.78961181640625, 1.0000025033950806, -14.601322174072266)
+
+-- [ Wave 4 ] --
+TDS:Place("EvolvedOperator", -15.535357475280762, 0.9999937415122986, -11.408231735229492)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", -18.249610900878906, 0.9999926090240479, -14.601322174072266)
+TDS:Place("EvolvedOperator", -15.798690795898438, 0.9999968409538269, -13.934544563293457)
+TDS:Place("EvolvedOperator", -16.507627487182617, 0.9999991059303284, -16.449859619140625)
+
+-- [ Wave 6 ] --
+TDS:Place("EvolvedOperator", -14.056707382202148, 0.9999880790710449, -15.783082962036133)
+TDS:Place("EvolvedOperator", -12.867101669311523, 0.9999834895133972, -8.826895713806152)
+TDS:Place("EvolvedOperator", -12.995749473571777, 0.9999891519546509, -11.363636016845703)
+TDS:Place("EvolvedOperator", -12.422975540161133, 0.9999883770942688, -13.838212966918945)
+
+-- [ Wave 7 ] --
+TDS:Place("Commander", -10.099483489990234, 0.9999874830245972, -9.179583549499512)
+TDS:Upgrade(17)
+
+-- [ Wave 8 ] --
+TDS:Place("DJ Booth", -12.25301742553711, 1.0000005960464478, -3.3260793685913086)
+TDS:Upgrade(18)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
