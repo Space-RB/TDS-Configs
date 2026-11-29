@@ -1,0 +1,81 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Ranger", "Commander", "Rocketeer", "Assassin")
+TDS:Mode("Pizza Party")
+TDS:Ready()
+TDS:Place("Assassin", 7.5413618087768555, 1.0368709564208984, -24.825742721557617)
+TDS:Place("Assassin", 12.966164588928223, 1.0368709564208984, -19.059825897216797)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", 12.834270477294922, 1.0368709564208984, -24.177352905273438)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Assassin", 4.3654937744140625, 1.0368709564208984, -30.59855842590332)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Rocketeer", -0.634932279586792, 1.0368709564208984, -17.033523559570312)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("DJ Booth", -4.081356525421143, 1.0368709564208984, -14.545884132385254)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Rocketeer", 2.4050333499908447, 1.0368709564208984, -17.047950744628906)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Place("Rocketeer", -0.07239897549152374, 1.0368709564208984, -14.04602336883545)
+TDS:Place("Assassin", -9.93697452545166, 1.0368709564208984, 4.132190704345703)
+
+-- [[ END OF STRATEGY ]]
