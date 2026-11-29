@@ -1,0 +1,169 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.AutoGatlingSettings = {beta_raw_fire = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Mercenary Base", "EvolvedMechaBase", "Gatling Gun", "Assassin")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {"Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Assassin", -18.19489097595215, 1.0000003576278687, -1.8306050300598145)
+TDS:Place("Assassin", -18.422950744628906, 1.0000007152557373, -3.8578171730041504)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -18.422950744628906, 0.9999834895133972, -5.897817134857178)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Assassin", -11.960466384887695, 1.0000007152557373, -3.782773017883301)
+
+-- [ Wave 6 ] --
+TDS:Place("Assassin", -12.612492561340332, 1.0000003576278687, -1.8557415008544922)
+TDS:Place("Assassin", -9.920466423034668, 1.0000007152557373, -3.782773017883301)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("DJ Booth", -7.93889045715332, 1.000000238418579, -0.8829326629638672)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -7.93889045715332, 0.999999463558197, 3.65706729888916)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedMechaBase", -1.1224758625030518, 0.9999831914901733, 3.9742321968078613)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 25 ] --
+TDS:Place("EvolvedMechaBase", 5.195013999938965, 0.999983012676239, 10.440369606018066)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedMechaBase", 3.609623432159424, 0.9999831914901733, -3.750946044921875)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(10, 2)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(10, 2)
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(8)
+TDS:Place("Mercenary Base", -7.93889045715332, 0.9999987483024597, 7.9470672607421875)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(12)
+TDS:Place("Mercenary Base", -3.964179039001465, 0.9999831914901733, 10.140982627868652)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(13)
+TDS:Place("Mercenary Base", 5.972489356994629, 0.9999831914901733, 3.695028305053711)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
