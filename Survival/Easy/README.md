@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 3 | [Open](Crossroads/README.md) |
+| Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 80 | [Open](Gilded%20Path/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
+| Crossroads | 3 | [Open](Crossroads/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Summer Castle | 3 | [Open](Summer%20Castle/README.md) |
@@ -33,7 +34,6 @@ Choose one of the categories below to continue.
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Retro Crossroads | 2 | [Open](Retro%20Crossroads/README.md) |
-| Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
