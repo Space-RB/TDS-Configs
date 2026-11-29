@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 40 recorded strategies available for this map**
+**📦 41 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -58,6 +58,7 @@ Select a strategy below and open its config file.
 | 38 | 2026-11-25 03:52 UTC | Polluted Wasteland | — | Hacker, Trapper, Golden Pyromancer, None | [Open](38-2026-11-25-03-52-40.txt) |
 | 39 | 2026-11-29 06:47 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](39-2026-11-29-06-47-00.txt) |
 | 40 | 2026-11-29 06:58 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](40-2026-11-29-06-58-33.txt) |
+| 41 | 2026-11-29 07:05 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](41-2026-11-29-07-05-18.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
