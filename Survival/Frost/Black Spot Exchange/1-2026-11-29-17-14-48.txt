@@ -1,0 +1,57 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Boomerang", "Electroshocker", "DJ Booth", "Pyromancer")
+TDS:Mode("Frost")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+TDS:Place("Scout", -27.533802032470703, 2.000000476837158, -4.824963569641113)
+TDS:Place("Scout", 21.364707946777344, 2.000000476837158, -3.941221237182617)
+TDS:Place("Scout", 28.085227966308594, 2.000000476837158, -4.337464332580566)
+TDS:Place("Scout", -21.89385986328125, 2.000000476837158, -4.766633987426758)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Boomerang", -0.14369940757751465, 1.9991356134414673, 0.9228453636169434)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Scout", -4.950333118438721, 1.9991352558135986, 2.5856738090515137)
+TDS:Place("Scout", 5.137871265411377, 1.999135136604309, 3.4147543907165527)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Pyromancer", -0.19755952060222626, 1.9991350173950195, 3.962367534637451)
+TDS:Upgrade(8)
+TDS:Place("Scout", 5.645240783691406, 1.9991357326507568, 0.4173927307128906)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
