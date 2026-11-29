@@ -1,0 +1,181 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.AutoGatlingSettings = {gui_hidden = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Gatling Gun", "Trapper", "Accelerator", "Tesla")
+TDS:Mode("Badlands")
+TDS:Ready()
+TDS:Place("Trapper", -4.947258472442627, 1.0000022649765015, 6.92738151550293)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", 0.20882302522659302, 1.0000022649765015, 7.827678203582764)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", -6.666481018066406, 4.6000075340271, 5.234310150146484)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Place("DJ Booth", -4.889085292816162, 1.0000022649765015, 2.90944766998291)
+TDS:Upgrade(4)
+TDS:SetOption(4, "Track", "Green")
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Place("Tesla", -4.889085292816162, 0.9999865293502808, -1.6305522918701172)
+TDS:Upgrade(5)
+TDS:Place("Tesla", -8.458684921264648, 1.0000022649765015, 7.245541572570801)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(6)
+TDS:Place("Accelerator", 0.4951392412185669, 1.0000022649765015, 4.485830307006836)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:SetOption(4, "Track", "Red")
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(7)
+TDS:Place("Accelerator", 0.704407274723053, 1.0000022649765015, 0.9828252792358398)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 26 ] --
+TDS:Place("Accelerator", 0.8166024088859558, 1.0000022649765015, -2.55178165435791)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Accelerator", -4.716212749481201, 1.0000022649765015, 12.212031364440918)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(10)
+TDS:Place("Accelerator", -0.09180036187171936, 1.0000022649765015, 12.324560165405273)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Bear Traps")
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Bear Traps")
+TDS:Place("Trapper", -0.3295936584472656, 1.0000020265579224, -12.335733413696289)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:SetOption(12, "Trap", "Bear Traps")
+TDS:Place("Trapper", -21.505861282348633, 0.9999865293502808, -19.45026969909668)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:SetOption(13, "Trap", "Bear Traps")
+TDS:Place("Trapper", -26.99761962890625, 0.9999865293502808, -2.55126953125)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:SetOption(14, "Trap", "Bear Traps")
+TDS:Place("Trapper", 27.91655731201172, 1.0000030994415283, -19.218717575073242)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Trap", "Bear Traps")
+TDS:Place("Trapper", 30.235088348388672, 1.0000022649765015, -6.483539581298828)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:SetOption(16, "Trap", "Bear Traps")
+
+-- [ Wave 30 ] --
+TDS:WaitForWave(30)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+
+-- [[ END OF STRATEGY ]]
