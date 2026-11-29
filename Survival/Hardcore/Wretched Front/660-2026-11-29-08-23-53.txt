@@ -1,0 +1,79 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Electroshocker", "Ace Pilot", "Golden Minigunner", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", 2.4388599395751953, 0.3984523117542267, -14.088972091674805)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", 5.699601173400879, 0.48042991757392883, -13.774076461791992)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Ace Pilot", 0.489230215549469, 0.17803418636322021, -8.994894027709961)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:SetOption(3, "Flight Path", "Figure8")
+TDS:Ability(3, "Toggle Reverse")
+
+-- [ Wave 8 ] --
+TDS:SetOption(3, "Flight Path", "Default")
+TDS:SetOption(3, "Flight Path", "Figure8")
+TDS:SetOption(3, "Flight Path", "Figure8")
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:SetOption(3, "Flight Path", "Default")
+TDS:SetOption(3, "Flight Path", "Default")
+TDS:SetOption(3, "Flight Path", "Default")
+TDS:Place("Electroshocker", -0.3379943370819092, 0.33004769682884216, -15.326178550720215)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:SetOption(3, "Flight Path", "Figure8")
+TDS:Place("Electroshocker", 4.911374568939209, 0.6089606285095215, -16.732250213623047)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("Electroshocker", 1.613701581954956, 0.5784123539924622, -17.778108596801758)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("Minigunner", 4.2562689781188965, 0.2991359829902649, -7.1635284423828125)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedMechaBase", -0.2722654342651367, 1.4242020845413208, 20.342599868774414)
+
+-- [[ END OF STRATEGY ]]
