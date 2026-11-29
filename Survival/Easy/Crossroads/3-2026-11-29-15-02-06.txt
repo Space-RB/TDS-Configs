@@ -1,0 +1,64 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Ranger", "Commander", "Brawler", "Hacker")
+TDS:Mode("Easy")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+TDS:Place("Brawler", 2.9595680236816406, 1.0000007152557373, -3.0407257080078125)
+TDS:Place("Brawler", -2.9852046966552734, 1.0000081062316895, -3.0973987579345703)
+
+-- [ Wave 3 ] --
+TDS:Place("Hacker", 2.5742194652557373, 0.9999995231628418, 2.580232620239258)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Hacker", -2.552976608276367, 0.9999995231628418, 2.90438175201416)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("DJ Booth", 8.28364372253418, 0.9999990463256836, 5.751476287841797)
+TDS:Place("Commander", 4.2992658615112305, 0.9999991655349731, 5.0833940505981445)
+
+-- [ Wave 9 ] --
+TDS:Place("Brawler", 3.007387161254883, 0.9999967813491821, 19.750337600708008)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Ranger", 9.329604148864746, 5.099992275238037, -9.452699661254883)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Brawler", 13.85373306274414, 0.9999994039535522, 3.4440479278564453)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
