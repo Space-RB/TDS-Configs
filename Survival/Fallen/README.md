@@ -16,13 +16,14 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
+| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 
 | Simplicity | 101 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 55 | [Open](Lay%20By/README.md) |
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
 | U-Turn | 11 | [Open](U-Turn/README.md) |
+| Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
@@ -35,7 +36,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
-| Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
