@@ -1,0 +1,21 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Commander", "DJ Booth", "Trapper", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -7.165645599365234, 0.5, -21.917964935302734, true)
+TDS:Place("EvolvedOperator", -18.808813095092773, 1.1999938488006592, -8.687263488769531, true)
+
+-- [[ END OF STRATEGY ]]
