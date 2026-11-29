@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 80 | [Open](Gilded%20Path/README.md) |
+| Crossroads | 3 | [Open](Crossroads/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
+| Gilded Path | 80 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 59 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -27,7 +28,6 @@ Choose one of the categories below to continue.
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Summer Castle | 3 | [Open](Summer%20Castle/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
-| Crossroads | 2 | [Open](Crossroads/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
