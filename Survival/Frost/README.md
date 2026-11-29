@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 123 | [Open](Simplicity/README.md) |
+| Dead Ahead | 3 | [Open](Dead%20Ahead/README.md) |
 
+| Simplicity | 123 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 55 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
@@ -36,7 +37,6 @@ Choose one of the categories below to continue.
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
-| Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
