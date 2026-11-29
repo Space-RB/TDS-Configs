@@ -1,0 +1,126 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Ranger", "Commander", "Hacker", "Militant")
+TDS:Mode("Easy")
+TDS:GameInfo("Winter Stronghold", {})
+TDS:Ready()
+TDS:Place("Militant", 28.80331802368164, -0.9999935626983643, -0.4393730163574219)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -25.097797393798828, -0.9999935626983643, 29.366783142089844)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Hacker", -23.69287872314453, -0.9999935626983643, 34.77354049682617)
+
+-- [ Wave 5 ] --
+TDS:Place("Hacker", 25.368032455444336, -0.9999935626983643, -7.204523086547852)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", 27.280149459838867, -0.9999935626983643, -4.007045745849609)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -21.264965057373047, -0.9999935626983643, 36.66032409667969)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 22.96471405029297, -0.9999935626983643, -9.39547348022461)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Militant", -19.048381805419922, -0.9999935626983643, 38.74079513549805)
+TDS:Upgrade(8)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 25.89682388305664, -0.9999935626983643, -10.198179244995117)
+TDS:Upgrade(9)
+TDS:Place("Militant", -25.556726455688477, -0.9999935626983643, 32.371944427490234)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(9)
+TDS:Place("Ranger", -2.4390265941619873, 13.481539726257324, 8.362494468688965)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", -19.070283889770508, -0.1600114405155182, 34.5556640625)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 14 ] --
+TDS:Place("Commander", 24.53202247619629, -0.16000708937644958, -0.06021618843078613)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:Place("Ranger", -18.61768913269043, 9.185192108154297, 15.538658142089844)
+TDS:Upgrade(14)
+TDS:Upgrade(11)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(10)
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Place("Ranger", -8.382631301879883, 3.194535732269287, -3.1979243755340576)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(11)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
