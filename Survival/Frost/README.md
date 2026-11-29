@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
+| Simplicity | 118 | [Open](Simplicity/README.md) |
 
-| Simplicity | 117 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 55 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
@@ -40,6 +39,7 @@ Choose one of the categories below to continue.
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
+| Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
