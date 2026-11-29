@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 38 recorded strategies available for this map**
+**📦 39 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -56,6 +56,7 @@ Select a strategy below and open its config file.
 | 36 | 2026-11-22 12:39 UTC | Badlands | — | Engineer, Gatling Gun, EvolvedKingpin, DJ Booth, Assassin | [Open](36-2026-11-22-12-39-42.txt) |
 | 37 | 2026-11-25 01:22 UTC | Badlands | — | DJ Booth, Commander, Gatling Gun, Spotlight Tech, Assassin | [Open](37-2026-11-25-01-22-58.txt) |
 | 38 | 2026-11-25 03:52 UTC | Polluted Wasteland | — | Hacker, Trapper, Golden Pyromancer, None | [Open](38-2026-11-25-03-52-40.txt) |
+| 39 | 2026-11-29 06:47 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](39-2026-11-29-06-47-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
