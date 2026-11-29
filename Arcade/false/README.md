@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 41 recorded strategies available for this map**
+**📦 42 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -59,6 +59,7 @@ Select a strategy below and open its config file.
 | 39 | 2026-11-29 06:47 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](39-2026-11-29-06-47-00.txt) |
 | 40 | 2026-11-29 06:58 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](40-2026-11-29-06-58-33.txt) |
 | 41 | 2026-11-29 07:05 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Assassin | [Open](41-2026-11-29-07-05-18.txt) |
+| 42 | 2026-11-29 07:36 UTC | Pizza Party | — | DJ Booth, Ranger, Commander, Rocketeer, Militant | [Open](42-2026-11-29-07-36-56.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
