@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-11-27 13:17 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Gatling Gun, Star Cannon, Military Base, Trapper, Mercenary Base | [Open](6-2026-11-27-13-17-57.txt) |
 | 7 | 2026-11-27 13:32 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Gatling Gun, Star Cannon, Military Base, Trapper, Mercenary Base | [Open](7-2026-11-27-13-32-32.txt) |
 | 8 | 2026-11-27 13:56 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Gatling Gun, Star Cannon, Military Base, Trapper, Mercenary Base | [Open](8-2026-11-27-13-56-15.txt) |
+| 9 | 2026-11-29 14:51 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Gatling Gun, Military Base, Hacker, Medic, Trapper | [Open](9-2026-11-29-14-51-02.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
