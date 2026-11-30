@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
+| Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 
 | Wretched Front | 13 | [Open](Wretched%20Front/README.md) |
 | Unknown | 1 | [Open](Unknown/README.md) |
