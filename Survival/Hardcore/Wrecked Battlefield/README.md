@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 17 recorded strategies available for this map**
+**📦 18 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -36,6 +36,7 @@ Select a strategy below and open its config file.
 | 15 | 2026-11-28 02:25 UTC | Hardcore | — | Gatling Gun, DJ Booth, Military Base, Accelerator, Farm | [Open](15-2026-11-28-02-25-33.txt) |
 | 16 | 2026-11-28 08:38 UTC | Hardcore | — | Assassin, EvolvedJuggernaut, None | [Open](16-2026-11-28-08-38-28.txt) |
 | 17 | 2026-11-28 08:42 UTC | Hardcore | — | Assassin, EvolvedJuggernaut, None | [Open](17-2026-11-28-08-42-50.txt) |
+| 18 | 2026-11-30 19:03 UTC | Hardcore | — | Gatling Gun, Ranger, Golden Scout, Farm, Medic | [Open](18-2026-11-30-19-03-30.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
