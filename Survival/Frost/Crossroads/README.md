@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-10-28 16:46 UTC | Frost | — | Trapper, None | [Open](4-2026-10-28-16-46-49.txt) |
 | 5 | 2026-11-07 23:51 UTC | Frost | — | Engineer, Time Dilator, EvolvedOperator, Elf Camp, EvolvedKingpin | [Open](5-2026-11-07-23-51-09.txt) |
 | 6 | 2026-11-20 15:07 UTC | Frost | — | Gatling Gun, Golden Soldier, DJ Booth, Turret, Mercenary Base | [Open](6-2026-11-20-15-07-38.txt) |
+| 7 | 2026-11-30 17:59 UTC | Frost | — | Trapper, Gatling Gun, DJ Booth, EvolvedMechaBase, Military Base | [Open](7-2026-11-30-17-59-03.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
