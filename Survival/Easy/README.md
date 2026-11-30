@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
+| Lay By | 8 | [Open](Lay%20By/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 80 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 59 | [Open](Dead%20Ahead/README.md) |
-| Lay By | 7 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
@@ -33,6 +32,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
+| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Retro Crossroads | 2 | [Open](Retro%20Crossroads/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
