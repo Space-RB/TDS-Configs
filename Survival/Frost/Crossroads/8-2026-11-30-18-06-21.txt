@@ -1,0 +1,98 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.GUICardTransparency = 45
+_G.GUIClickSound = true
+_G.GUISectionTransparency = 40
+_G.GUISidebarTransparency = 30
+_G.GUIWallpaperId = "sit2.png"
+_G.GUIWindowTransparency = 25
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Crossroads", {})
+TDS:Place("Trapper", 2.6592607498168945, 0.9999995231628418, 2.533597946166992)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", 2.6592607498168945, 0.9999990463256836, 5.5735979080200195)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Military Base", -2.526453971862793, 0.9999995231628418, 2.5867319107055664)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Trapper", 5.699260711669922, 0.9999995231628418, 2.533597946166992)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", 5.358316421508789, 1.0000014305114746, -7.586475372314453)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+TDS:Place("DJ Booth", 6.598021030426025, 0.999998927116394, 6.472358226776123)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:SetOption(6, "Track", "Green")
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedMechaBase", -5.435116767883301, 0.9999985694885254, 8.688118934631348)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7, 2)
+TDS:Ability(7, "Shock Barrier", {pathDistance = 37.283884020020714, pathName = "1"})
+
+-- [ Wave 25 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(7, 2)
+TDS:Ability(7, "Shock Barrier", {pathDistance = 37.94117927470784, pathName = "1"})
+
+-- [ Wave 28 ] --
+TDS:Ability(7, "Shock Barrier", {pathDistance = 49.07580412283751, pathName = "1"}, true)
+TDS:Upgrade(5)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(5)
+TDS:WaitForWave(30)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+
+-- [[ END OF STRATEGY ]]
