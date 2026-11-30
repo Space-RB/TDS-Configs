@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
+| Black Spot Exchange | 15 | [Open](Black%20Spot%20Exchange/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 27 | [Open](Simplicity/README.md) |
 | Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
-| Black Spot Exchange | 14 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
@@ -32,6 +31,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
+| Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
