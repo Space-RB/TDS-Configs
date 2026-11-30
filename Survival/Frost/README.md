@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Black Spot Exchange | 2 | [Open](Black%20Spot%20Exchange/README.md) |
+| Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 
 | Simplicity | 123 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -36,6 +36,7 @@ Choose one of the categories below to continue.
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
+| Black Spot Exchange | 2 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
@@ -50,7 +51,6 @@ Choose one of the categories below to continue.
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
-| Sky Islands | 1 | [Open](Sky%20Islands/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Winter Stronghold | 1 | [Open](Winter%20Stronghold/README.md) |
 </div>
