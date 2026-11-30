@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 
 | 2 | 2026-11-07 09:36 UTC | Molten | — | Cowboy, Minigunner, Farm, DJ Booth, Military Base | [Open](2-2026-11-07-09-36-13.txt) |
 | 3 | 2026-11-29 09:50 UTC | Molten | — | Golden Cowboy, EvolvedKingpin, EvolvedJuggernaut, Commander, DJ Booth | [Open](3-2026-11-29-09-50-17.txt) |
+| 4 | 2026-11-30 22:20 UTC | Molten | — | Golden Cowboy, EvolvedKingpin, EvolvedJuggernaut, EvolvedMechaBase, DJ Booth | [Open](4-2026-11-30-22-20-15.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
