@@ -1,0 +1,61 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.GUICardTransparency = 45
+_G.GUIClickSound = true
+_G.GUISectionTransparency = 40
+_G.GUISidebarTransparency = 30
+_G.GUIWallpaperId = "sit2.png"
+_G.GUIWindowTransparency = 25
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 2.338561534881592, 0.9999995827674866, 2.3371849060058594)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", 2.5364439487457275, 0.9999991059303284, 5.346679210662842)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", 5.342989921569824, 0.9999995827674866, 2.5026984214782715)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Military Base", -2.543447494506836, 0.9999995231628418, 2.9277868270874023)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Military Base", -7.083447456359863, 0.9999995231628418, 2.9277868270874023)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Military Base", -4.813447952270508, 0.9999988675117493, 6.859542369842529)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", 8.310526847839355, 5.099992752075195, -10.196077346801758)
+
+-- [[ END OF STRATEGY ]]
