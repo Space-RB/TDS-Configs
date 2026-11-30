@@ -1,0 +1,53 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.StarCannonMin = 100
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, ignore_lead_mutation = false, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Gatling Gun", "Commander", "Farm", "Engineer")
+TDS:Mode("Voidcore")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Place("Farm", -8.429708480834961, 3.5999772548675537, -28.923114776611328)
+TDS:Place("Farm", -9.580638885498047, 3.5999670028686523, -25.575435638427734)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 12.481390953063965, 0.9999801516532898, -25.23054313659668)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", 1.7835984230041504, 3.6000006198883057, -3.9364840984344482)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -4.8915252685546875, 3.5999672412872314, -28.809749603271484)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -0.785477876663208, 3.6000003814697266, -2.3112316131591797)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -5.166430473327637, 0.9999898672103882, -39.07835388183594)
+
+-- [[ END OF STRATEGY ]]
