@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Black Spot Exchange | 15 | [Open](Black%20Spot%20Exchange/README.md) |
+| Black Spot Exchange | 16 | [Open](Black%20Spot%20Exchange/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 27 | [Open](Simplicity/README.md) |
