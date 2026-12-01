@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 6 | [Open](Lay%20By/README.md) |
+| Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 28 | [Open](Simplicity/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
+| Lay By | 6 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
@@ -43,7 +44,6 @@ Choose one of the categories below to continue.
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
-| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
