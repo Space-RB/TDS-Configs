@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 123 recorded strategies available for this map**
+**📦 124 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -142,6 +142,7 @@ Select a strategy below and open its config file.
 | 121 | 2026-11-29 07:04 UTC | Frost | — | EvolvedOperator, Commander, DJ Booth, Trapper, None | [Open](121-2026-11-29-07-04-00.txt) |
 | 122 | 2026-11-29 07:06 UTC | Frost | — | EvolvedOperator, Commander, DJ Booth, Trapper, None | [Open](122-2026-11-29-07-06-08.txt) |
 | 123 | 2026-11-29 07:14 UTC | Frost | — | EvolvedOperator, Commander, DJ Booth, Trapper, None | [Open](123-2026-11-29-07-14-07.txt) |
+| 124 | 2026-12-01 22:39 UTC | Frost | Committed, Glass, HiddenEnemies, Limitation | Golden Scout, Engineer, EvolvedJuggernaut, Hacker, DJ Booth | [Open](124-2026-12-01-22-39-45.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
