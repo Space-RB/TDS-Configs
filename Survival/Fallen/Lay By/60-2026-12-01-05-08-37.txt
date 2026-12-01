@@ -1,0 +1,167 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hacker", "EvolvedMechaBase", "Trapper", "Gatling Gun", "Commander")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", -3.043501377105713, 243.10003662109375, 220.73023986816406)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", 2.832592010498047, 242.99998474121094, 220.98284912109375)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Trapper", -3.0435009002685547, 242.99998474121094, 217.69024658203125)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Trapper", 2.9074974060058594, 243.00001525878906, 217.9702606201172)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Trapper", 5.509546279907227, 243, 219.5421905517578)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Trapper", -5.836341857910156, 242.99998474121094, 218.89093017578125)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", 3.1125082969665527, 243, 175.53529357910156)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("Commander", 6.619760513305664, 243, 175.05490112304688)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 26 ] --
+TDS:Place("Trapper", -5.732587814331055, 242.99998474121094, 219.10813903808594)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 27 ] --
+TDS:Place("Trapper", 5.642402648925781, 243, 219.8224334716797)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 29 ] --
+TDS:Place("Hacker", 4.192314147949219, 242.99998474121094, 226.70623779296875)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Hacker", -3.5779190063476562, 242.99998474121094, 225.54380798339844)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(12)
+TDS:Place("EvolvedMechaBase", 14.050854682922363, 243.0301971435547, 177.91244506835938)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("EvolvedMechaBase", 15.038145065307617, 243.2168426513672, 168.926513671875)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("EvolvedMechaBase", 6.029611110687256, 243, 168.36251831054688)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(11)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(13, 2)
+TDS:Upgrade(13, 2)
+TDS:Upgrade(13, 2)
+
+-- [ Wave 38 ] --
+TDS:Place("Trapper", -3.043501377105713, 243.10003662109375, 220.73023986816406)
+TDS:Place("Trapper", 2.832592010498047, 242.99998474121094, 220.98284912109375)
+TDS:Place("Trapper", -3.0435009002685547, 242.99998474121094, 217.69024658203125)
+TDS:Place("Trapper", 2.9074974060058594, 243.00001525878906, 217.9702606201172)
+TDS:Place("Gatling Gun", 3.1125082969665527, 243, 175.53529357910156)
+TDS:Place("Commander", 6.619760513305664, 243, 175.05490112304688)
+TDS:Place("Trapper", -5.732587814331055, 242.99998474121094, 219.10813903808594)
+TDS:Place("Trapper", 5.642402648925781, 243, 219.8224334716797)
+TDS:Place("Hacker", 4.192314147949219, 242.99998474121094, 226.70623779296875)
+TDS:Place("Hacker", -3.5779190063476562, 242.99998474121094, 225.54380798339844)
+TDS:Place("EvolvedMechaBase", 14.050854682922363, 243.0301971435547, 177.91244506835938)
+TDS:Place("EvolvedMechaBase", 15.038145065307617, 243.2168426513672, 168.926513671875)
+TDS:Place("EvolvedMechaBase", 6.029611110687256, 243, 168.36251831054688)
+
+-- [[ END OF STRATEGY ]]
