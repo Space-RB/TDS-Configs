@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-11-26 22:10 UTC | Easy | — | Farm, Minigunner, Paintballer, Boomerang, Militant | [Open](6-2026-11-26-22-10-18.txt) |
 | 7 | 2026-11-29 04:17 UTC | Easy | — | Militant, Scout, None | [Open](7-2026-11-29-04-17-22.txt) |
 | 8 | 2026-11-30 08:03 UTC | Easy | — | Militant, Crook Boss, Scout, Military Base, Minigunner | [Open](8-2026-11-30-08-03-54.txt) |
+| 9 | 2026-12-01 21:33 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Militant, Gatling Gun, None | [Open](9-2026-12-01-21-33-06.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
