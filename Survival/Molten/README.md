@@ -16,16 +16,16 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 5 | [Open](Lay%20By/README.md) |
+| Dead Ahead | 17 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 28 | [Open](Simplicity/README.md) |
 | Black Spot Exchange | 16 | [Open](Black%20Spot%20Exchange/README.md) |
-| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
+| Lay By | 5 | [Open](Lay%20By/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
