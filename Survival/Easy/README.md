@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 4 | [Open](Crossroads/README.md) |
+| Crossroads | 5 | [Open](Crossroads/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 81 | [Open](Gilded%20Path/README.md) |
