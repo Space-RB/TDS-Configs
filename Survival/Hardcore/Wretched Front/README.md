@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 688 recorded strategies available for this map**
+**📦 689 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -707,6 +707,7 @@ Select a strategy below and open its config file.
 | 686 | 2026-12-01 09:56 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](686-2026-12-01-09-56-04.txt) |
 | 687 | 2026-12-01 12:42 UTC | Hardcore | — | Soldier, Turret, EvolvedJuggernaut, Tesla, Commander | [Open](687-2026-12-01-12-42-06.txt) |
 | 688 | 2026-12-01 14:06 UTC | Hardcore | — | Golden Soldier, Turret, EvolvedJuggernaut, Tesla, Commander | [Open](688-2026-12-01-14-06-04.txt) |
+| 689 | 2026-12-01 14:44 UTC | Hardcore | — | Military Base, Mercenary Base, Electroshocker, Shotgunner, Pyromancer | [Open](689-2026-12-01-14-44-25.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
