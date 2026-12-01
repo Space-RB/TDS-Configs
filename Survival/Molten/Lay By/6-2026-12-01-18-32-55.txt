@@ -1,0 +1,122 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Warlock", "Slasher", "EvolvedEnforcer", "Archer", "Golden Cowboy")
+TDS:Mode("Molten")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", 2.930220603942871, 242.99998474121094, 266.99725341796875)
+TDS:Place("Cowboy", -2.747955322265625, 242.99998474121094, 266.9381408691406)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", -3.0101776123046875, 242.99998474121094, 269.5855407714844)
+
+-- [ Wave 3 ] --
+TDS:Place("Cowboy", 2.9666690826416016, 242.99998474121094, 269.5369873046875)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Archer", 3.3959579467773438, 242.99996948242188, 235.1597442626953)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Archer", -3.069643020629883, 242.99996948242188, 235.60043334960938)
+TDS:Upgrade(6)
+TDS:Place("Cowboy", -2.5287532806396484, 242.99998474121094, 272.0962829589844)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Place("Cowboy", 2.5027294158935547, 242.99998474121094, 272.047119140625)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Archer", 3.5180206298828125, 242.99998474121094, 232.1221923828125)
+TDS:Place("Archer", -3.097991943359375, 242.99996948242188, 232.56056213378906)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Place("Cowboy", -3.1583900451660156, 242.99998474121094, 274.6062927246094)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Cowboy", 2.5027294158935547, 242.99998474121094, 274.5871276855469)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+TDS:SetOption(5, "ArrowType", "Explosive")
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Archer", -2.538877487182617, 242.99998474121094, 229.5954132080078)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedEnforcer", 3.272218704223633, 243, 174.87814331054688)
+TDS:Upgrade(14)
+TDS:WaitForWave(17)
+TDS:Sell(14)
+TDS:Place("EvolvedEnforcer", 2.665559768676758, 243, 155.69354248046875)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(15)
+
+-- [[ END OF STRATEGY ]]
