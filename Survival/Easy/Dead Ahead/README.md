@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 59 recorded strategies available for this map**
+**📦 60 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -78,6 +78,7 @@ Select a strategy below and open its config file.
 | 57 | 2026-11-27 17:31 UTC | Easy | — | Military Base, Militant, None | [Open](57-2026-11-27-17-31-01.txt) |
 | 58 | 2026-11-27 17:31 UTC | Easy | — | Golden Pyromancer, Militant, Military Base, None | [Open](58-2026-11-27-17-31-41.txt) |
 | 59 | 2026-11-28 23:42 UTC | Easy | — | Militant, None | [Open](59-2026-11-28-23-42-28.txt) |
+| 60 | 2026-12-01 05:55 UTC | Easy | Broke, Committed, FlyingEnemies, Glass, HiddenEnemies, Limitation | Golden Soldier, DJ Booth, None | [Open](60-2026-12-01-05-55-50.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
