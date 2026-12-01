@@ -1,0 +1,52 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hacker", "EvolvedMechaBase", "Trapper", "Gatling Gun", "Commander")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 25 ] --
+TDS:Place("EvolvedMechaBase", 7.530209541320801, 243, 166.3714599609375)
+TDS:Place("EvolvedMechaBase", 16.530277252197266, 243.114990234375, 165.52272033691406)
+TDS:Place("EvolvedMechaBase", 17.622243881225586, 243, 174.49652099609375)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
