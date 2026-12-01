@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
+| Lay By | 5 | [Open](Lay%20By/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 28 | [Open](Simplicity/README.md) |
@@ -26,8 +26,8 @@ Choose one of the categories below to continue.
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
-| Lay By | 4 | [Open](Lay%20By/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
+| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
