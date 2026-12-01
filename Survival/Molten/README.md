@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
+| Lay By | 6 | [Open](Lay%20By/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 28 | [Open](Simplicity/README.md) |
@@ -26,7 +26,6 @@ Choose one of the categories below to continue.
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
-| Lay By | 5 | [Open](Lay%20By/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
@@ -36,6 +35,7 @@ Choose one of the categories below to continue.
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
+| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
