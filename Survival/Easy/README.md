@@ -16,11 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 8 | [Open](Lay%20By/README.md) |
+| Dead Ahead | 60 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 80 | [Open](Gilded%20Path/README.md) |
-| Dead Ahead | 59 | [Open](Dead%20Ahead/README.md) |
+| Lay By | 8 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
