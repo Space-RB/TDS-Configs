@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 28 recorded strategies available for this map**
+**📦 29 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -47,6 +47,7 @@ Select a strategy below and open its config file.
 | 26 | 2026-11-25 23:45 UTC | Molten | Glass, Limitation | Brawler, Shotgunner, DJ Booth, EvolvedJuggernaut, Hacker | [Open](26-2026-11-25-23-45-33.txt) |
 | 27 | 2026-11-26 23:18 UTC | Molten | — | Farm, DJ Booth, Commander, Militant, EvolvedJuggernaut | [Open](27-2026-11-26-23-18-32.txt) |
 | 28 | 2026-11-30 22:03 UTC | Molten | Glass, HiddenEnemies, Limitation | EvolvedMechaBase, EvolvedOperator, EvolvedJuggernaut, DJ Booth, Shotgunner | [Open](28-2026-11-30-22-03-02.txt) |
+| 29 | 2026-12-02 13:17 UTC | Molten | — | EvolvedMechaBase, Assassin, DJ Booth, Crook Boss, Turret | [Open](29-2026-12-02-13-17-54.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
