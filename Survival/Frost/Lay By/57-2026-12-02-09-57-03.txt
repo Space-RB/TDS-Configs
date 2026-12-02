@@ -1,0 +1,95 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.GUIWallpaperTransparency = 100
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedJuggernaut", "EvolvedMechaBase", "Time Dilator", "Trapper")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", -2.6317501068115234, 243.11895751953125, 221.36419677734375)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", -2.540286064147949, 243.12222290039062, 218.3151397705078)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Place("Trapper", 2.550313949584961, 242.99998474121094, 215.73040771484375)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Trapper", 2.542102813720703, 242.99998474121094, 225.5064239501953)
+TDS:Upgrade(4)
+TDS:Place("Trapper", 2.668447494506836, 242.99998474121094, 222.46905517578125)
+
+-- [ Wave 8 ] --
+TDS:Place("Trapper", 2.805044174194336, 242.99998474121094, 219.12107849121094)
+TDS:Place("Trapper", -2.959278106689453, 242.99998474121094, 215.3041534423828)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -5.106318950653076, 245.85601806640625, 172.65234375)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Place("Time Dilator", 20.93681526184082, 242.99996948242188, 220.04962158203125)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedJuggernaut", 2.691537857055664, 243, 206.01849365234375)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedMechaBase", -9.003480911254883, 243, 158.58401489257812)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Place("Trapper", -2.6317501068115234, 243.11895751953125, 221.36419677734375)
+TDS:Place("Trapper", -2.540286064147949, 243.12222290039062, 218.3151397705078)
+TDS:Place("Trapper", 2.550313949584961, 242.99998474121094, 215.73040771484375)
+TDS:Place("Trapper", 2.542102813720703, 242.99998474121094, 225.5064239501953)
+TDS:Place("Trapper", 2.668447494506836, 242.99998474121094, 222.46905517578125)
+TDS:Place("Trapper", 2.805044174194336, 242.99998474121094, 219.12107849121094)
+TDS:Place("Trapper", -2.959278106689453, 242.99998474121094, 215.3041534423828)
+TDS:Place("Gatling Gun", -5.106318950653076, 245.85601806640625, 172.65234375)
+TDS:Place("Time Dilator", 20.93681526184082, 242.99996948242188, 220.04962158203125)
+TDS:Place("EvolvedJuggernaut", 2.691537857055664, 243, 206.01849365234375)
+TDS:Place("EvolvedMechaBase", -4.86944580078125, 243, 155.71327209472656)
+TDS:Upgrade(22)
+
+-- [[ END OF STRATEGY ]]
