@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Space City | 5 | [Open](Space%20City/README.md) |
+| Space City | 6 | [Open](Space%20City/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
