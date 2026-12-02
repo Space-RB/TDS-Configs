@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Space City | 8 | [Open](Space%20City/README.md) |
+| Dead Ahead | 1 | [Open](Dead%20Ahead/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
 | U-Turn | 12 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
+| Space City | 8 | [Open](Space%20City/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
