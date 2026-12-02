@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 694 recorded strategies available for this map**
+**📦 695 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -713,6 +713,7 @@ Select a strategy below and open its config file.
 | 692 | 2026-12-01 17:31 UTC | Hardcore | — | Farm, Electroshocker, Crook Boss, EvolvedMechaBase, Boomerang | [Open](692-2026-12-01-17-31-15.txt) |
 | 693 | 2026-12-01 22:18 UTC | Hardcore | — | Farm, Boomerang, Crook Boss, EvolvedMechaBase, EvolvedEnforcer | [Open](693-2026-12-01-22-18-55.txt) |
 | 694 | 2026-12-02 05:29 UTC | Hardcore | — | Crook Boss, Farm, Military Base, Electroshocker, EvolvedMechaBase | [Open](694-2026-12-02-05-29-05.txt) |
+| 695 | 2026-12-02 23:27 UTC | Hardcore | — | Militant, Pyromancer, Minigunner, None | [Open](695-2026-12-02-23-27-20.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
