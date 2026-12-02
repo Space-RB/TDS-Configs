@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 55 recorded strategies available for this map**
+**📦 56 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -74,6 +74,7 @@ Select a strategy below and open its config file.
 | 53 | 2026-11-11 13:22 UTC | Frost | — | Trapper, Hacker, Mercenary Base, Gatling Gun, Medic | [Open](53-2026-11-11-13-22-34.txt) |
 | 54 | 2026-11-21 22:02 UTC | Frost | — | Minigunner, Trapper, None | [Open](54-2026-11-21-22-02-12.txt) |
 | 55 | 2026-11-21 22:12 UTC | Frost | — | Minigunner, Trapper, None | [Open](55-2026-11-21-22-12-17.txt) |
+| 56 | 2026-12-02 06:30 UTC | Frost | — | EvolvedMechaBase, Accelerator, Trapper, Gatling Gun, DJ Booth | [Open](56-2026-12-02-06-30-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
