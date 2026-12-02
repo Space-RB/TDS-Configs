@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-23 04:13 UTC | Fallen | — | Golden Demoman, Golden Crook Boss, Trapper, Gatling Gun, DJ Booth | [Open](3-2026-11-23-04-13-47.txt) |
 | 4 | 2026-12-02 23:19 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](4-2026-12-02-23-19-50.txt) |
 | 5 | 2026-12-02 23:20 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](5-2026-12-02-23-20-25.txt) |
+| 6 | 2026-12-02 23:21 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](6-2026-12-02-23-21-02.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
