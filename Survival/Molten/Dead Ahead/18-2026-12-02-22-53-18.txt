@@ -1,0 +1,38 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Paintballer", "Golden Cowboy", "EvolvedMechaBase", "EvolvedKingpin", "EvolvedEnforcer")
+TDS:Mode("Molten")
+TDS:GameInfo("Dead Ahead", {"Committed", "Glass", "HiddenEnemies", "Quarantine"})
+TDS:Ready()
+TDS:Place("Paintballer", -5.271780014038086, 1.000002145767212, -12.862900733947754)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Paintballer", 3.617950439453125, 0.9499762654304504, -3.563229560852051)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -8.55050277709961, 1.0000001192092896, -0.4940605163574219)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", 0.17917358875274658, 1.019989252090454, 8.535109519958496)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
