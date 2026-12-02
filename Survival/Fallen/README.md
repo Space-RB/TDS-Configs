@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 69 | [Open](Lay%20By/README.md) |
+| Lay By | 70 | [Open](Lay%20By/README.md) |
 
 | Simplicity | 102 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
