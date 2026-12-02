@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-06 19:15 UTC | Frost | — | Gatling Gun, DJ Booth, Engineer, Star Cannon, Commander | [Open](1-2026-11-06-19-15-33.txt) |
 
+| 2 | 2026-12-02 09:24 UTC | Frost | — | Gatling Gun, EvolvedJuggernaut, EvolvedMechaBase, Time Dilator, Demoman | [Open](2-2026-12-02-09-24-32.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
