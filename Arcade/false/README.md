@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 50 recorded strategies available for this map**
+**📦 51 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -68,6 +68,7 @@ Select a strategy below and open its config file.
 | 48 | 2026-11-29 18:22 UTC | Badlands | — | DJ Booth, Gatling Gun, Trapper, Hacker, Turret | [Open](48-2026-11-29-18-22-00.txt) |
 | 49 | 2026-11-29 18:53 UTC | Badlands | — | DJ Booth, Gatling Gun, Hacker, Trapper, Turret | [Open](49-2026-11-29-18-53-30.txt) |
 | 50 | 2026-11-30 19:07 UTC | Pizza Party | — | Gatling Gun, Trapper, Electroshocker, Ranger, Tesla | [Open](50-2026-11-30-19-07-26.txt) |
+| 51 | 2026-12-02 06:19 UTC | Badlands | — | Pyromancer, Commander, DJ Booth, Minigunner, Ranger | [Open](51-2026-12-02-06-19-16.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
