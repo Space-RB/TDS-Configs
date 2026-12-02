@@ -1,0 +1,199 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Hacker", "EvolvedEnforcer")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {"Committed", "ExplodingEnemies", "Fog", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+game:GetService("ReplicatedStorage").Network.fflags["RE:ask"]:FireServer("consumables.disabled")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "11C56875-EDE0-455C-9B2B-D8D698204D91")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.6758766174316406, -0.7216686606407166, -0.1496163308620453), pathName = 1, pathToEnd = 96.9320068359375, position = Vector3.new(0, 243.125, 249.928466796875)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "11C56875-EDE0-455C-9B2B-D8D698204D91")
+
+-- [ Wave 3 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "9333441F-A773-4C07-9917-1352CE8BDD01")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.5859712362289429, -0.796770453453064, 0.14762958884239197), pathName = 1, pathToEnd = 115.80801391601562, position = Vector3.new(0, 243.125, 270.6590881347656)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "9333441F-A773-4C07-9917-1352CE8BDD01")
+
+-- [ Wave 4 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "E7C9ADAF-03D5-4DE9-BCFA-274B9A4994AA")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.7105116844177246, -0.6800734400749207, 0.1807570904493332), pathName = 1, pathToEnd = 122.68399047851562, position = Vector3.new(0, 243.125, 276.1484680175781)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "E7C9ADAF-03D5-4DE9-BCFA-274B9A4994AA")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Supply Drop", "4DDF0862-94CD-4B60-B9CD-4E9AF1664AD8")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Supply Drop", {direction = Vector3.new(-0.2727358341217041, -0.5617246031761169, -0.7810766100883484), position = Vector3.new(-1.0689024925231934, 243.16543579101562, 258.67572021484375)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "4DDF0862-94CD-4B60-B9CD-4E9AF1664AD8")
+
+-- [ Wave 5 ] --
+TDS:Place("Gatling Gun", -5.330409049987793, 245.8693389892578, 171.92218017578125)
+
+-- [ Wave 6 ] --
+TDS:Place("DJ Booth", -10.352765083312988, 243, 172.78994750976562)
+TDS:SetOption(2, "Track", "Green")
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:SetOption(2, "Track", "Red")
+
+-- [ Wave 9 ] --
+TDS:SetOption(2, "Track", "Green")
+TDS:SetOption(2, "Track", "Green")
+TDS:SetOption(2, "Track", "Green")
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:SetOption(2, "Track", "Red")
+
+-- [ Wave 17 ] --
+TDS:SetOption(2, "Track", "Green")
+TDS:Upgrade(2)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 25 ] --
+TDS:SetOption(2, "Track", "Red")
+TDS:SetOption(2, "Track", "Green")
+
+-- [ Wave 28 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 29 ] --
+TDS:Place("EvolvedMechaBase", -2.5244035720825195, 243, 166.41331481933594)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(3)
+TDS:Ability(3, "Shock Barrier", {pathDistance = 9.292175192747822, pathName = "1"})
+TDS:Upgrade(3)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(3)
+TDS:Place("EvolvedMechaBase", -10.215497970581055, 243, 161.66265869140625)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(4)
+TDS:Place("EvolvedMechaBase", -18.694040298461914, 243, 164.79888916015625)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(5)
+TDS:SetOption(2, "Track", "Red")
+TDS:Place("Hacker", 6.194118499755859, 242.99998474121094, 275.563232421875)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6, 2)
+
+-- [ Wave 36 ] --
+TDS:Place("EvolvedEnforcer", 2.656251907348633, 242.99998474121094, 286.2182312011719)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7, 2)
+TDS:Place("EvolvedEnforcer", 2.656251907348633, 242.99998474121094, 284.17822265625)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8, 2)
+TDS:Place("EvolvedEnforcer", 2.656251907348633, 242.99998474121094, 282.1382141113281)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9, 2)
+TDS:Place("EvolvedEnforcer", -2.5178117752075195, 242.99998474121094, 286.83587646484375)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(10, 2)
+TDS:Place("EvolvedEnforcer", -2.5178117752075195, 242.99998474121094, 284.7958679199219)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(10, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:VoteSkip(37)
+
+-- [ Wave 38 ] --
+TDS:Place("Hacker", 2.504171371459961, 242.99996948242188, 235.05714416503906)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12, 2)
+TDS:Ability(3, "Shock Barrier", {pathDistance = 3.7655944679521256, pathName = "1"})
+TDS:Ability(5, "Shock Barrier", {pathDistance = 7.944580150846283, pathName = "1"})
+TDS:Ability(4, "Shock Barrier", {pathDistance = 12.864746223055546, pathName = "1"})
+
+-- [ Wave 39 ] --
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(10, "SWAT Van")
+
+-- [ Wave 40 ] --
+TDS:Ability(12, "Hologram Tower", {towerPosition = Vector3.new(-8.184354782104492, 245.99295043945312, 168.478759765625), towerToClone = 1}, true)
+TDS:Ability(3, "Bliss of Finality")
+TDS:Ability(11, "SWAT Van", true)
+TDS:Ability(9, "SWAT Van", true)
+TDS:Ability(10, "SWAT Van", true)
+TDS:Ability(8, "SWAT Van", true)
+TDS:Ability(7, "SWAT Van", true)
+TDS:Ability(3, "Shock Barrier", {pathDistance = 7.921966398430812, pathName = "1"}, true)
+TDS:Ability(5, "Shock Barrier", {pathDistance = 12.203460718873176, pathName = "1"}, true)
+TDS:Ability(4, "Shock Barrier", {pathDistance = 18.754119925058085, pathName = "1"}, true)
+
+-- [[ END OF STRATEGY ]]
