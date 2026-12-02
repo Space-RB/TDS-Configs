@@ -1,0 +1,85 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Pyromancer", "Minigunner", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -7.473128318786621, 0.9670964479446411, -31.72332191467285)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", 10.036432266235352, 1.3030604124069214, 22.65644073486328)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 6.850174903869629, 1.337871789932251, 22.61423110961914)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Militant", 10.053642272949219, 0.9314634799957275, 19.637361526489258)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 6.96131706237793, 1.0619802474975586, 19.575328826904297)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", 3.6374382972717285, 1.37303626537323, 22.654438018798828)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("Militant", 8.705230712890625, 0.4382232129573822, 16.299457550048828)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Place("Militant", 6.4184417724609375, 0.3328944444656372, 14.030670166015625)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", 11.750445365905762, 0.5521882772445679, 17.071468353271484)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Place("Militant", 13.085859298706055, 1.0206611156463623, 19.757299423217773)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Place("Militant", 13.141322135925293, 1.1816599369049072, 22.79705810546875)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Place("Minigunner", 6.237373352050781, 1.3910061120986938, 27.816913604736328)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
