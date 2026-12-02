@@ -1,0 +1,33 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Turret", "EvolvedJuggernaut", "DJ Booth", "Tesla")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {"ExplodingEnemies", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Soldier", -2.7634668350219727, 242.99998474121094, 266)
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", 6.986337661743164, 242.99998474121094, 268.9256896972656)
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", -7.970672130584717, 242.99998474121094, 268.2596435546875)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Soldier", 7.705355644226074, 242.99998474121094, 266)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
