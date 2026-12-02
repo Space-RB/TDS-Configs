@@ -1,0 +1,175 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 45
+_G.GUIClickSound = true
+_G.GUISectionTransparency = 40
+_G.GUISidebarTransparency = 30
+_G.GUIWallpaperId = "sit2.png"
+_G.GUIWindowTransparency = 25
+_G.HideUsername = true
+_G.MatchTrackerEnabled = false
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Trapper", "Electroshocker", "Ranger", "Tesla")
+TDS:Mode("Pizza Party")
+TDS:Place("Trapper", 7.545984745025635, 1.0368709564208984, -24.79186248779297)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", 4.250612735748291, 1.0368709564208984, -18.384811401367188)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Place("Electroshocker", 6.0974931716918945, 1.0368709564208984, -15.970141410827637)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Gatling Gun", -5.151028633117676, 7.007404327392578, -7.11905574798584)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("Tesla", 2.634629011154175, 1.0368709564208984, -15.235177040100098)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Place("Tesla", 2.791628122329712, 1.0368709564208984, -11.19822883605957)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Place("Ranger", -8.916097640991211, 10.007404327392578, -17.58563995361328)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(7)
+TDS:Place("Ranger", -8.907751083374023, 10.007404327392578, -14.54565143585205)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 26 ] --
+TDS:Place("Ranger", -8.907751083374023, 10.007404327392578, -11.505651473999023)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(5)
+TDS:Place("Ranger", -11.544631958007812, 10.007404327392578, -16.05841827392578)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(4)
+TDS:Place("Ranger", -11.540468215942383, 10.007404327392578, -13.025651931762695)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(5)
+TDS:Place("Ranger", -11.540468215942383, 10.007404327392578, -9.985651969909668)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Ranger", -8.69100570678711, 7.007404327392578, -7.106227874755859)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Ranger", -11.442511558532715, 7.007404327392578, -5.813626766204834)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(11)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Bear Traps")
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 38 ] --
+TDS:Place("Electroshocker", 7.384837627410889, 1.0368709564208984, -18.70186424255371)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Electroshocker", 9.127918243408203, 1.0368709564208984, -16.211227416992188)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [[ END OF STRATEGY ]]
