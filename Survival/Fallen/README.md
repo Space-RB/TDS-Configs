@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 76 | [Open](Lay%20By/README.md) |
+| Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
+| Lay By | 76 | [Open](Lay%20By/README.md) |
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
 | U-Turn | 12 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -27,7 +28,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
-| Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
