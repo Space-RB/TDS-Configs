@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 52 recorded strategies available for this map**
+**📦 53 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -70,6 +70,7 @@ Select a strategy below and open its config file.
 | 50 | 2026-11-30 19:07 UTC | Pizza Party | — | Gatling Gun, Trapper, Electroshocker, Ranger, Tesla | [Open](50-2026-11-30-19-07-26.txt) |
 | 51 | 2026-12-02 06:19 UTC | Badlands | — | Pyromancer, Commander, DJ Booth, Minigunner, Ranger | [Open](51-2026-12-02-06-19-16.txt) |
 | 52 | 2026-12-02 09:28 UTC | Pizza Party | — | Gatling Gun, Trapper, Electroshocker, Ranger, Tesla | [Open](52-2026-12-02-09-28-32.txt) |
+| 53 | 2026-12-02 13:35 UTC | Polluted Wasteland | — | Gatling Gun, EvolvedJuggernaut, Accelerator, Golden Scout, Engineer | [Open](53-2026-12-02-13-35-31.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
