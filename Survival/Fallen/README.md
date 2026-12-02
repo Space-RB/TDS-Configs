@@ -16,12 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 12 | [Open](U-Turn/README.md) |
+| Lay By | 65 | [Open](Lay%20By/README.md) |
 
 | Simplicity | 102 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
-| Lay By | 64 | [Open](Lay%20By/README.md) |
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
+| U-Turn | 12 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
