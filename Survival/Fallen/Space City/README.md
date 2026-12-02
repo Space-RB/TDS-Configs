@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-12-02 23:20 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](5-2026-12-02-23-20-25.txt) |
 | 6 | 2026-12-02 23:21 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](6-2026-12-02-23-21-02.txt) |
 | 7 | 2026-12-02 23:22 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](7-2026-12-02-23-22-06.txt) |
+| 8 | 2026-12-02 23:23 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](8-2026-12-02-23-23-19.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
