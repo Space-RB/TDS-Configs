@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 72 recorded strategies available for this map**
+**📦 73 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -91,6 +91,7 @@ Select a strategy below and open its config file.
 | 70 | 2026-12-02 14:05 UTC | Fallen | ExplodingEnemies, HiddenEnemies, Limitation | Golden Soldier, Turret, Military Base, EvolvedJuggernaut, Freezer | [Open](70-2026-12-02-14-05-50.txt) |
 | 71 | 2026-12-02 14:08 UTC | Fallen | ExplodingEnemies, HiddenEnemies, Limitation | Golden Soldier, Turret, Military Base, EvolvedJuggernaut, Freezer | [Open](71-2026-12-02-14-08-55.txt) |
 | 72 | 2026-12-02 14:16 UTC | Fallen | ExplodingEnemies, HiddenEnemies, Limitation | Golden Soldier, Turret, Military Base, EvolvedJuggernaut, Freezer | [Open](72-2026-12-02-14-16-02.txt) |
+| 73 | 2026-12-02 14:21 UTC | Fallen | ExplodingEnemies, HiddenEnemies, Limitation | Golden Soldier, Turret, Military Base, EvolvedJuggernaut, Freezer | [Open](73-2026-12-02-14-21-49.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
