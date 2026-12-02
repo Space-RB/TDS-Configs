@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 82 | [Open](Gilded%20Path/README.md) |
+| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
+| Gilded Path | 82 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 60 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -31,7 +32,6 @@ Choose one of the categories below to continue.
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
-| Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Retro Crossroads | 2 | [Open](Retro%20Crossroads/README.md) |
