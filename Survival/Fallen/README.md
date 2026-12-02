@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
+| Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
