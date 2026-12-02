@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-11-06 09:34 UTC | Molten | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Trapper, DJ Booth, Hacker, Gatling Gun, Assassin | [Open](4-2026-11-06-09-34-25.txt) |
 | 5 | 2026-12-01 16:56 UTC | Molten | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation | Trapper, Gatling Gun, EvolvedMechaBase, Hacker, Mercenary Base | [Open](5-2026-12-01-16-56-39.txt) |
 | 6 | 2026-12-01 18:32 UTC | Molten | — | Warlock, Slasher, EvolvedEnforcer, Archer, Golden Cowboy | [Open](6-2026-12-01-18-32-55.txt) |
+| 7 | 2026-12-02 22:19 UTC | Molten | Committed, Glass, HiddenEnemies | Golden Cowboy, EvolvedMechaBase, Paintballer, Sledger, EvolvedKingpin | [Open](7-2026-12-02-22-19-10.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
