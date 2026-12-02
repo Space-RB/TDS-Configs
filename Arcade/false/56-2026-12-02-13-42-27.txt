@@ -1,0 +1,62 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 45
+_G.GUIClickSound = true
+_G.GUISectionTransparency = 40
+_G.GUISidebarTransparency = 30
+_G.GUIWallpaperId = "sit2.png"
+_G.GUIWindowTransparency = 25
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, bypass_boss_for_fast_enemies = true, max_multi_targets = 3, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedJuggernaut", "Accelerator", "Golden Scout", "Engineer")
+TDS:Mode("Polluted Wasteland")
+TDS:Place("Engineer", 4.4235687255859375, 1.0000078678131104, -7.702128887176514)
+TDS:Place("Scout", 10.894098281860352, 1.0000078678131104, -8.833513259887695)
+TDS:Place("Scout", 8.74449348449707, 1.0000078678131104, -10.983118057250977)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", 12.42744255065918, 1.0000078678131104, -2.6905088424682617)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Place("Engineer", 1.3835687637329102, 1.0000078678131104, -7.702128887176514)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(5)
+TDS:Place("Engineer", -1.6564311981201172, 1.0000078678131104, -7.702128887176514)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:WaitForWave(4)
+TDS:Sell(3)
+TDS:Sell(5)
+TDS:Sell(1)
+TDS:Sell(4)
+
+-- [ Wave 5 ] --
+TDS:WaitForWave(5)
+TDS:Sell(2)
+TDS:Sell(6)
+
+-- [[ END OF STRATEGY ]]
