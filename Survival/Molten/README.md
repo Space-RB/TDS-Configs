@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 18 | [Open](Dead%20Ahead/README.md) |
+| Space City | 1 | [Open](Space%20City/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 29 | [Open](Simplicity/README.md) |
+| Dead Ahead | 18 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 16 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
