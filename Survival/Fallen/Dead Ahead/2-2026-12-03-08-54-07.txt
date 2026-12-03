@@ -1,0 +1,234 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, gui_hidden = true, max_multi_targets = 3}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "EvolvedKingpin", "Gatling Gun", "Commander", "Farm")
+TDS:Mode("Fallen")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", -2.7608180046081543, 0.9999873042106628, 18.03187370300293)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 17.336612701416016, 0.9999980330467224, 12.063936233520508)
+TDS:Place("Farm", 13.74643325805664, 0.9999980330467224, 12.083747863769531)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 17.93956184387207, 0.9999974966049194, 15.522814750671387)
+TDS:Place("Soldier", 2.064242362976074, 0.9499536752700806, 16.397212982177734)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 13.970085144042969, 0.9999974966049194, 15.645426750183105)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 18.395526885986328, 0.9999974370002747, 19.03221893310547)
+TDS:Place("Soldier", 1.8685944080352783, 0.9999880790710449, 19.566577911376953)
+TDS:Upgrade(9)
+TDS:Place("Farm", 14.8555269241333, 0.9999979138374329, 19.03221893310547)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(10)
+TDS:Place("Farm", 18.83393669128418, 0.9999974370002747, 22.54971694946289)
+TDS:Place("Farm", 15.296957015991211, 0.9999979138374329, 22.69591522216797)
+TDS:Upgrade(9)
+TDS:Place("Soldier", 1.725513219833374, 1.0249989032745361, 12.78825855255127)
+TDS:Upgrade(13)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 18.83393669128418, 0.9999979138374329, 26.089717864990234)
+TDS:Place("Farm", 15.296957015991211, 0.9999974370002747, 26.235916137695312)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", 15.713911056518555, 6.824999809265137, 6.782100677490234)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [ Wave 16 ] --
+TDS:Place("Commander", 14.798249244689941, 0.9999985694885254, 8.966411590576172)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("EvolvedKingpin", 4.718057155609131, 0.999999463558197, 3.2844505310058594)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("EvolvedKingpin", 7.279982566833496, 0.9999991655349731, 4.8814496994018555)
+TDS:Upgrade(19)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(15)
+TDS:Place("EvolvedKingpin", 9.429587364196777, 0.9999988675117493, 7.031054496765137)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+TDS:Place("EvolvedKingpin", 4.054592132568359, 0.9999999403953552, 0.29640769958496094)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(21, 2)
+TDS:Upgrade(18, 2)
+TDS:Upgrade(19, 2)
+TDS:Upgrade(20, 2)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(20, 2)
+TDS:Place("Commander", -3.2559032440185547, 0.9499558210372925, 9.623217582702637)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(18, 2)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(19, 2)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(16)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(20, 2)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(19, 2)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(18, 2)
+
+-- [ Wave 36 ] --
+TDS:Place("Soldier", -4.251236915588379, 0.9999933838844299, 15.38229751586914)
+TDS:Place("Soldier", -2.7608180046081543, 0.9999873042106628, 18.03187370300293)
+TDS:Upgrade(23)
+TDS:Place("Farm", 17.336612701416016, 0.9999980330467224, 12.063936233520508)
+TDS:Place("Farm", 13.74643325805664, 0.9999980330467224, 12.083747863769531)
+TDS:Place("Farm", 17.93956184387207, 0.9999974966049194, 15.522814750671387)
+TDS:Place("Soldier", 2.064242362976074, 0.9499536752700806, 16.397212982177734)
+TDS:Place("Farm", 13.970085144042969, 0.9999974966049194, 15.645426750183105)
+TDS:Place("Farm", 18.395526885986328, 0.9999974370002747, 19.03221893310547)
+TDS:Place("Soldier", 1.8685944080352783, 0.9999880790710449, 19.566577911376953)
+TDS:Place("Farm", 14.8555269241333, 0.9999979138374329, 19.03221893310547)
+TDS:Place("Farm", 18.83393669128418, 0.9999974370002747, 22.54971694946289)
+TDS:Place("Farm", 15.296957015991211, 0.9999979138374329, 22.69591522216797)
+TDS:Place("Soldier", 1.725513219833374, 1.0249989032745361, 12.78825855255127)
+TDS:Place("Farm", 18.83393669128418, 0.9999979138374329, 26.089717864990234)
+TDS:Place("Farm", 15.296957015991211, 0.9999974370002747, 26.235916137695312)
+TDS:Place("Gatling Gun", 15.713911056518555, 6.824999809265137, 6.782100677490234)
+TDS:Place("Commander", 14.798249244689941, 0.9999985694885254, 8.966411590576172)
+TDS:Place("EvolvedKingpin", 4.718057155609131, 0.999999463558197, 3.2844505310058594)
+TDS:Place("EvolvedKingpin", 7.279982566833496, 0.9999991655349731, 4.8814496994018555)
+TDS:Place("EvolvedKingpin", 9.429587364196777, 0.9999988675117493, 7.031054496765137)
+TDS:Place("EvolvedKingpin", 4.054592132568359, 0.9999999403953552, 0.29640769958496094)
+TDS:Place("Commander", -3.2559032440185547, 0.9499558210372925, 9.623217582702637)
+
+-- [[ END OF STRATEGY ]]
