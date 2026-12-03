@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
+| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -49,6 +49,7 @@ Choose one of the categories below to continue.
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
+| Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 </div>
