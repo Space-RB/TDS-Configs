@@ -1,0 +1,269 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Engineer", "EvolvedMechaBase", "Golden Minigunner", "Farm")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Farm", -11.396524429321289, 1.334848165512085, 37.13365936279297)
+TDS:Upgrade(1)
+TDS:Place("Farm", -11.449994087219238, 1.429630994796753, 33.281944274902344)
+TDS:Upgrade(2)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -11.63981819152832, 1.49461829662323, 29.72998809814453)
+TDS:VoteSkip(1)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -11.592473030090332, 1.555164098739624, 25.700801849365234)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", -1.0091609954833984, 0.8645476698875427, -25.065509796142578)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Place("Engineer", 0.8109508156776428, 0.6860482096672058, -22.661399841308594)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Place("Engineer", -2.967391014099121, 0.697257936000824, -22.739152908325195)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Place("Farm", -14.965106964111328, 1.398705005645752, 36.528533935546875)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", -15.003188133239746, 1.530624270439148, 32.988739013671875)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 12 ] --
+TDS:Place("Engineer", -1.12721586227417, 0.5786057114601135, -20.319368362426758)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", -15.768999099731445, 3.3262500762939453, -20.197900772094727)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(11)
+TDS:Place("Minigunner", 2.6361658573150635, 0.6383681297302246, -20.21009635925293)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(11)
+TDS:Place("Engineer", -4.130748748779297, 0.4775732159614563, -19.930559158325195)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 18 ] --
+TDS:Place("Engineer", 0.6851956844329834, 0.5512136220932007, -17.878719329833984)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(13)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(14)
+TDS:Place("Farm", -15.168935775756836, 1.5558969974517822, 29.452621459960938)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Farm", -15.126114845275879, 1.5547122955322266, 25.912879943847656)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(16)
+TDS:Place("Farm", -18.49353790283203, 1.3686347007751465, 36.81450271606445)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Farm", -18.49353790283203, 1.4623290300369263, 33.27450180053711)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedMechaBase", 2.0992021560668945, 1.3943440914154053, 45.15685272216797)
+TDS:Upgrade(19)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(14)
+TDS:Ability(19, "Shock Barrier", {pathDistance = 16.830662552895127, pathName = "1"})
+TDS:Upgrade(11)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(19)
+TDS:Place("Minigunner", 4.289119720458984, 0.6177389621734619, -17.65604019165039)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Minigunner", 2.3363218307495117, 0.4435705542564392, -15.326194763183594)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 32 ] --
+TDS:Place("EvolvedMechaBase", 2.0992021560668945, 1.4395325183868408, 36.116851806640625)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(5)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 33.993917110440975, pathName = "1"})
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+
+-- [ Wave 34 ] --
+TDS:Place("Minigunner", -2.2905735969543457, 0.3662905693054199, -17.510774612426758)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Minigunner", -5.915069103240967, 0.14224088191986084, -17.497020721435547)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(22, 2)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(16)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(15)
+TDS:Upgrade(18)
+TDS:Upgrade(17)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 22.60474228028181, pathName = "1"})
+TDS:Upgrade(5)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 65.6457634035859, pathName = "1"})
+TDS:Ability(19, "Shock Barrier", {pathDistance = 109.68936214399558, pathName = "1"}, true)
+TDS:Upgrade(6)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 17.66232865086286, pathName = "1"})
+
+-- [ Wave 38 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(13)
+TDS:Place("EvolvedMechaBase", -2.9553346633911133, 1.4796191453933716, 28.62196922302246)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25, 2)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(22, 2)
+TDS:Upgrade(25, 2)
+TDS:Upgrade(12)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(23)
+TDS:Upgrade(24)
+TDS:Ability(25, "Shock Barrier", {pathDistance = 42.5084546193523, pathName = "1"})
+TDS:Ability(22, "Shock Barrier", {pathDistance = 78.3941271010895, pathName = "1"}, true)
+TDS:Upgrade(20)
+TDS:Upgrade(12)
+TDS:Upgrade(21)
+
+-- [ Wave 41 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(24)
+TDS:Upgrade(11)
+TDS:Upgrade(19)
+
+-- [ Wave 42 ] --
+TDS:Ability(25, "Shock Barrier", {pathDistance = 18.830579052391553, pathName = "1"}, true)
+
+-- [[ END OF STRATEGY ]]
