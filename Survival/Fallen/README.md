@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 1 | [Open](Chess%20Board/README.md) |
+| Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -41,6 +41,7 @@ Choose one of the categories below to continue.
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
+| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 1 | [Open](Crystal%20Cave/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
