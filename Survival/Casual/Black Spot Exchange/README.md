@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-11-09 17:16 UTC | Casual | — | Sniper, Demoman, Soldier, None | [Open](5-2026-11-09-17-16-07.txt) |
 | 6 | 2026-11-09 17:24 UTC | Casual | — | Sniper, Demoman, Soldier, None | [Open](6-2026-11-09-17-24-06.txt) |
 | 7 | 2026-12-03 07:28 UTC | Casual | — | Militant, Trapper, Assassin, Commander, None | [Open](7-2026-12-03-07-28-04.txt) |
+| 8 | 2026-12-03 07:43 UTC | Casual | — | Militant, Trapper, Assassin, Commander, None | [Open](8-2026-12-03-07-43-32.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
