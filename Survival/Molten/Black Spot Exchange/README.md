@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 16 recorded strategies available for this map**
+**📦 17 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -35,6 +35,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-11-26 20:22 UTC | Molten | ExplodingEnemies, Glass, Limitation | Golden Scout, EvolvedJuggernaut, Hacker, Engineer, Commander | [Open](14-2026-11-26-20-22-54.txt) |
 | 15 | 2026-11-30 08:53 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedJuggernaut, Golden Scout, Commander, Engineer, Hacker | [Open](15-2026-11-30-08-53-22.txt) |
 | 16 | 2026-11-30 09:13 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedJuggernaut, Golden Scout, Commander, Engineer, Hacker | [Open](16-2026-11-30-09-13-08.txt) |
+| 17 | 2026-12-03 18:18 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | Golden Scout, Hacker, Commander, Engineer, EvolvedJuggernaut | [Open](17-2026-12-03-18-18-02.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
