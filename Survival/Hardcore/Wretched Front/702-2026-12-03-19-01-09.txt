@@ -1,0 +1,82 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 45
+_G.GUIClickSound = true
+_G.GUISectionTransparency = 40
+_G.GUISidebarTransparency = 30
+_G.GUIWallpaperId = "sit2.png"
+_G.GUIWindowTransparency = 25
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hunter", "Pyromancer", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -6.100439548492432, 0.9560600519180298, -32.04566192626953)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Hunter", -7.971165657043457, 0.23941564559936523, -18.557937622070312)
+
+-- [ Wave 8 ] --
+TDS:Place("Hunter", -5.075603485107422, 0.207763671875, -17.632022857666016)
+
+-- [ Wave 9 ] --
+TDS:Place("Hunter", -7.525284767150879, -0.10962748527526855, -12.607990264892578)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Place("Pyromancer", 0.11440753936767578, 1.4557156562805176, 30.87187957763672)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("Hunter", -4.716691017150879, -0.00826728343963623, -11.444632530212402)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Hunter", -9.67488956451416, -0.24231767654418945, -10.458385467529297)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Place("Hunter", -6.86629581451416, -0.17148637771606445, -9.295027732849121)
+
+-- [ Wave 21 ] --
+TDS:Place("Pyromancer", -9.919428825378418, -0.40424489974975586, -0.6754779815673828)
+TDS:WaitForWave(21)
+TDS:Sell(9)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
