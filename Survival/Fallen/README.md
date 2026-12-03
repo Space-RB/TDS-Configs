@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
+| Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 
 | Simplicity | 103 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | U-Turn | 12 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
+| Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
@@ -40,7 +41,6 @@ Choose one of the categories below to continue.
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Crystal Cave | 1 | [Open](Crystal%20Cave/README.md) |
-| Dead Ahead | 1 | [Open](Dead%20Ahead/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
