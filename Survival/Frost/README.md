@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Space City | 1 | [Open](Space%20City/README.md) |
+| Simplicity | 126 | [Open](Simplicity/README.md) |
 
-| Simplicity | 125 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 58 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
@@ -54,6 +53,7 @@ Choose one of the categories below to continue.
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
+| Space City | 1 | [Open](Space%20City/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 </div>
 
