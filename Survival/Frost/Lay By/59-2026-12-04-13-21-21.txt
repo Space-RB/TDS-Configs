@@ -1,0 +1,40 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Militant", "None", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {"Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -3.594552993774414, 242.99998474121094, 267.0036315917969)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", 2.5247602462768555, 242.99998474121094, 267.49786376953125)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", -3.0086512565612793, 242.99998474121094, 281.408935546875)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -2.8039650917053223, 242.99998474121094, 270.1140441894531)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
