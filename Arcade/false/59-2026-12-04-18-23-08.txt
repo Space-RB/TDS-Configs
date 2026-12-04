@@ -1,0 +1,346 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "Hacker", "Golden Soldier", "Star Cannon")
+TDS:Mode("Polluted Wasteland")
+TDS:Place("Soldier", 4.330536842346191, 1.0000078678131104, -7.957603454589844)
+TDS:Upgrade(1)
+TDS:Place("Soldier", -2.064178705215454, 1.0000078678131104, -7.852524757385254)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Place("Soldier", 1.1529054641723633, 1.0000078678131104, -7.897438049316406)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -0.49164482951164246, 1.0000078678131104, -10.454204559326172)
+TDS:Upgrade(4)
+TDS:Place("Soldier", 3.1420040130615234, 1.0000078678131104, -10.755637168884277)
+TDS:Upgrade(5)
+
+-- [ Wave 3 ] --
+TDS:Place("Hacker", 16.23468017578125, 1.0000078678131104, -8.4730806350708)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Place("Soldier", 9.960614204406738, 1.0000078678131104, -9.69353199005127)
+TDS:Upgrade(7)
+
+-- [ Wave 5 ] --
+TDS:Place("Soldier", 12.986503601074219, 1.0000078678131104, -8.365667343139648)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Place("Soldier", 12.30880355834961, 1.0000078678131104, -2.7343578338623047)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 7 ] --
+TDS:Place("Soldier", 13.843293190002441, 1.0000078678131104, -0.10993671417236328)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Soldier", 15.348803520202637, 1.0000078678131104, -2.7343578338623047)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", -11.4118070602417, 2.830002784729004, -15.383891105651855)
+TDS:Upgrade(12)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Place("Soldier", 19.12194061279297, 1.0000078678131104, -9.368786811828613)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Soldier", 21.149078369140625, 1.0000078678131104, -12.35173511505127)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 12 ] --
+TDS:Place("EvolvedMechaBase", -23.963302612304688, 1.0500003099441528, 16.59088706970215)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedMechaBase", -14.935123443603516, 1.0500003099441528, 16.12873077392578)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(16, 2)
+TDS:Place("EvolvedMechaBase", -32.99938201904297, 1.0500003099441528, 16.324729919433594)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(17, 2)
+TDS:Upgrade(6)
+TDS:Place("Hacker", 15.006650924682617, 1.0000078678131104, 2.6986570358276367)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Soldier", 16.88329315185547, 1.0000078678131104, -0.11005973815917969)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Soldier", 18.388803482055664, 1.0000078678131104, -2.7343578338623047)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Soldier", 19.83538055419922, 1.0000078678131104, 0.6157341003417969)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Soldier", 21.413694381713867, 1.0000078678131104, -2.531209945678711)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Soldier", 22.778383255004883, 1.0000078678131104, 1.3775291442871094)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Soldier", 28.246471405029297, 1.0000078678131104, -2.893561363220215)
+TDS:WaitForWave(17)
+TDS:Sell(24)
+
+-- [ Wave 18 ] --
+TDS:Place("Star Cannon", 1.9807896614074707, 2.8299999237060547, 4.430715084075928)
+TDS:Upgrade(25)
+TDS:SetTarget(25, "Last")
+TDS:SetTarget(25, "Strongest")
+TDS:Upgrade(25)
+TDS:Ability(16, "Shock Barrier", {pathDistance = 98.49791798363808, pathName = "1"})
+TDS:Upgrade(15)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(17, 2)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(12)
+TDS:Place("Soldier", 1.124063491821289, 1.0000078678131104, -13.02929401397705)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Soldier", 2.0023980140686035, 1.0000078678131104, -2.303189277648926)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Soldier", -0.975914478302002, 1.0000078678131104, -1.6938819885253906)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Soldier", -3.2498881816864014, 1.0000078678131104, 1.467167854309082)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("Soldier", -4.3846259117126465, 1.0000078678131104, 4.657196044921875)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Soldier", -3.3328840732574463, 1.0000078678131104, 7.57509708404541)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Soldier", 5.560858726501465, 1.0000078678131104, -1.258662223815918)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Soldier", 9.108001708984375, 1.0000078678131104, 3.328843116760254)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(6)
+TDS:Upgrade(18, 2)
+TDS:Upgrade(12)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(17, 2)
+
+-- [ Wave 21 ] --
+TDS:Ability(16, "Shock Barrier", {pathDistance = 32.52931486608141, pathName = "1"})
+TDS:Ability(16, "Emergency Order", {pathDistance = 256.91166401150195, pathName = "1"})
+TDS:Ability(17, "Emergency Order", {pathDistance = 257.00075876496714, pathName = "1"})
+TDS:Upgrade(25)
+TDS:Upgrade(12)
+TDS:WaitForWave(21)
+TDS:Sell(6)
+TDS:Place("Soldier", 16.019367218017578, 1.0000078678131104, -8.395787239074707)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:WaitForWave(22)
+TDS:Sell(3)
+TDS:Place("Hacker", 1.323581576347351, 1.0000078678131104, -8.01564884185791)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(25)
+TDS:Ability(16, "Shock Barrier", {pathDistance = 31.998455455691165, pathName = "1"})
+TDS:Place("Soldier", 8.650955200195312, 1.0000078678131104, -12.472694396972656)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Ability(16, "Shock Barrier", {pathDistance = 26.659839274327854, pathName = "1"})
+TDS:Ability(16, "Emergency Order", {pathDistance = 252.23049822342955, pathName = "1"})
+TDS:Ability(17, "Emergency Order", {pathDistance = 85.51637696969448, pathName = "1"})
+
+-- [ Wave 24 ] --
+TDS:Ability(16, "Shock Barrier", {pathDistance = 129.359219840429, pathName = "1"})
+TDS:Ability(15, "Shock Barrier", {pathDistance = 49.70214396715164, pathName = "1"})
+TDS:Ability(17, "Shock Barrier", {pathDistance = 170.87900718093442, pathName = "1"})
+TDS:Ability(35, "Hologram Tower", {towerPosition = Vector3.new(-42.13801574707031, 1.0499998331069946, 9.891077041625977), towerToClone = 17})
+TDS:Ability(15, "Bliss of Finality")
+TDS:Ability(17, "Emergency Order", {pathDistance = 268.20446448341414, pathName = "1"})
+TDS:Ability(16, "Emergency Order", {pathDistance = 265.9274647764037, pathName = "1"})
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-39.78589630126953, 1.0499998331069946, -0.08354759216308594), towerToClone = 17})
+
+-- [ Wave 25 ] --
+TDS:Ability(35, "Hologram Tower", {towerPosition = Vector3.new(-15.622066497802734, 2.8300023078918457, -12.728679656982422), towerToClone = 12})
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-45.0989990234375, 1.0499979257583618, 10.357738494873047), towerToClone = 17})
+TDS:Place("Soldier", -11.408907890319824, 1.0000078678131104, -8.381573677062988)
+TDS:Upgrade(37)
+TDS:Ability(16, "Emergency Order", {pathDistance = 210.22356669755703, pathName = "1"})
+TDS:Ability(17, "Emergency Order", {pathDistance = 256.68802223456316, pathName = "1"})
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Ability(16, "Shock Barrier", {pathDistance = 110.09617504729181, pathName = "1"}, true)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 176.32508998415292, pathName = "1"}, true)
+TDS:Ability(17, "Shock Barrier", {pathDistance = 120.05831861490269, pathName = "1"}, true)
+TDS:Ability(35, "Hologram Tower", {towerPosition = Vector3.new(-16.592226028442383, 2.830000400543213, -12.50519847869873), towerToClone = 12}, true)
+TDS:Ability(15, "Bliss of Finality", true)
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-44.41271209716797, 1.0499998331069946, 2.4163589477539062), towerToClone = 17})
+TDS:Ability(16, "Emergency Order", {pathDistance = 191.26857729103347, pathName = "1"})
+TDS:Ability(17, "Emergency Order", {pathDistance = 256.73242076323066, pathName = "1"})
+TDS:WaitForWave(25)
+TDS:Sell(12)
+TDS:Place("Gatling Gun", -12.364465713500977, 2.830002784729004, -14.863280296325684)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Ability(35, "Hologram Tower", {towerPosition = Vector3.new(-8.618053436279297, 2.8300023078918457, -18.326860427856445), towerToClone = 38}, true)
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-44.185585021972656, 1.0499998331069946, -0.06664085388183594), towerToClone = 17})
+TDS:Sell(38)
+TDS:Place("Gatling Gun", -13.495396614074707, 2.830002784729004, -14.385788917541504)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Sell(39)
+TDS:Place("Gatling Gun", -12.85882568359375, 2.830002784729004, -14.146608352661133)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Ability(35, "Hologram Tower", {towerPosition = Vector3.new(-8.791778564453125, 2.8300023078918457, -18.315216064453125), towerToClone = 40}, true)
+TDS:Ability(16, "Emergency Order", {pathDistance = 270.32364094257355, pathName = "1"}, true)
+TDS:Ability(17, "Emergency Order", {pathDistance = 270.31892283680077, pathName = "1"}, true)
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-33.89406204223633, 1.0499998331069946, 16.671110153198242), towerToClone = 17})
+TDS:Ability(18, "Hologram Tower", {towerPosition = Vector3.new(-42.26873016357422, 1.0499998331069946, 10.51553726196289), towerToClone = 17}, true)
+TDS:Sell(40)
+TDS:Place("Gatling Gun", -13.043661117553711, 2.830002784729004, -14.626320838928223)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Sell(41)
+TDS:Place("Gatling Gun", -13.192623138427734, 2.830002784729004, -13.601734161376953)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+
+-- [[ END OF STRATEGY ]]
