@@ -1,0 +1,93 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Scout", "Minigunner", "Shotgunner", "Military Base")
+TDS:Mode("Easy")
+TDS:GameInfo("Lay By", {"ExplodingEnemies", "Fog", "Limitation"})
+TDS:Ready()
+TDS:Place("Militant", -3.229182243347168, 242.99998474121094, 271.8376159667969)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", 2.6662912368774414, 242.99998474121094, 271.7972412109375)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -2.8062705993652344, 242.99998474121094, 274.8717346191406)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Militant", 2.556455612182617, 242.99998474121094, 274.9012145996094)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -2.8062705993652344, 242.99998474121094, 277.9117431640625)
+TDS:Upgrade(5)
+TDS:Place("Militant", 2.529995918273926, 242.99998474121094, 277.94110107421875)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -2.8062705993652344, 242.99998474121094, 280.9517517089844)
+TDS:Upgrade(7)
+TDS:Place("Militant", -2.5448575019836426, 242.99998474121094, 268.3736572265625)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 2.990227460861206, 243, 174.69505310058594)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 2.558990478515625, 242.99998474121094, 268.7020263671875)
+TDS:Upgrade(10)
+TDS:Upgrade(1)
+TDS:Place("Militant", 2.9636173248291016, 242.99998474121094, 280.95001220703125)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Place("Militant", -3.024749279022217, 242.99998474121094, 283.98388671875)
+TDS:Upgrade(12)
+TDS:Place("Militant", 2.9371042251586914, 242.99998474121094, 283.9898986816406)
+TDS:Upgrade(13)
+TDS:Place("Militant", -3.1132965087890625, 242.99998474121094, 287.0225830078125)
+TDS:Upgrade(14)
+TDS:Place("Militant", 2.86093807220459, 242.99998474121094, 287.0289306640625)
+TDS:Upgrade(15)
+
+-- [ Wave 15 ] --
+TDS:Place("Militant", -5.5414204597473145, 242.99998474121094, 282.27862548828125)
+TDS:Upgrade(16)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
