@@ -1,0 +1,48 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "EvolvedJuggernaut", "Scout", "Commander", "None")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Candy Valley", {"Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -11.656400680541992, 0.6268026828765869, -10.40546989440918)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", -10.966084480285645, 0.6269752979278564, -4.205440521240234)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Scout", -7.856545925140381, 0.6269791126251221, -4.062778472900391)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Scout", -4.824069976806641, 0.6269757747650146, -4.187686920166016)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Scout", -14.209772109985352, 0.626981258392334, -3.9858665466308594)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
