@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 20 | [Open](Dead%20Ahead/README.md) |
+| Crossroads | 4 | [Open](Crossroads/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 29 | [Open](Simplicity/README.md) |
+| Dead Ahead | 20 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
@@ -28,7 +29,6 @@ Choose one of the categories below to continue.
 | U-Turn | 6 | [Open](U-Turn/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
-| Crossroads | 3 | [Open](Crossroads/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
