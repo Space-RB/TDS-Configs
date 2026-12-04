@@ -1,0 +1,44 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Militant", "Military Base", "Scout", "Farm")
+TDS:Mode("Easy")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+TDS:Place("Militant", -0.0653960108757019, 0.9499614834785461, -37.585391998291016)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -3.2966949939727783, 0.9499330520629883, -37.06717300415039)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -6.316415786743164, 0.9499807357788086, -36.71662139892578)
+
+-- [ Wave 5 ] --
+TDS:Place("Militant", -5.153058052062988, 0.9999986886978149, -33.90802764892578)
+TDS:Place("Militant", 0.236466646194458, 1.0200053453445435, -34.59656524658203)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", 2.928342580795288, 0.9499838352203369, -38.20604705810547)
+TDS:Place("Militant", 3.219942569732666, 1.0000007152557373, -35.1800651550293)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -5.153058052062988, 1.0000050067901611, -30.868026733398438)
+TDS:Place("Militant", 0.236466646194458, 1.0200045108795166, -31.556564331054688)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 2.5658369064331055, 1.0000053644180298, -32.7088623046875)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", 14.996536254882812, 1.0000042915344238, -25.963735580444336)
+TDS:Place("Farm", 14.19007682800293, 1.0000027418136597, -16.57634735107422)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
