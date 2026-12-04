@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 83 | [Open](Gilded%20Path/README.md) |
+| Gilded Path | 84 | [Open](Gilded%20Path/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 60 | [Open](Dead%20Ahead/README.md) |
