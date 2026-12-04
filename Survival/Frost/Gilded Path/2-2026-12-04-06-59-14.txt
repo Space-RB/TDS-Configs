@@ -1,0 +1,25 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Brawler", "Freezer", "Shotgunner", "Militant", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", 6.678631782531738, 0.9153047800064087, -0.6410627365112305)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Place("Militant", 4.797173500061035, 0.9475177526473999, 1.7467632293701172)
+
+-- [[ END OF STRATEGY ]]
