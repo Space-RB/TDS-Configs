@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 19 recorded strategies available for this map**
+**📦 20 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -38,6 +38,7 @@ Select a strategy below and open its config file.
 | 17 | 2026-12-01 17:18 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, Gatling Gun, EvolvedJuggernaut, DJ Booth, Commander | [Open](17-2026-12-01-17-18-01.txt) |
 | 18 | 2026-12-02 22:53 UTC | Molten | Committed, Glass, HiddenEnemies, Quarantine | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, EvolvedEnforcer | [Open](18-2026-12-02-22-53-18.txt) |
 | 19 | 2026-12-04 04:34 UTC | Molten | — | Trapper, Gatling Gun, DJ Booth, Military Base, Militant | [Open](19-2026-12-04-04-34-31.txt) |
+| 20 | 2026-12-04 04:55 UTC | Molten | — | Trapper, Gatling Gun, DJ Booth, Military Base, Militant | [Open](20-2026-12-04-04-55-27.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
