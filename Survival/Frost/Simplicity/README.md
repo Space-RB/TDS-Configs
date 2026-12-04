@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 128 recorded strategies available for this map**
+**📦 129 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -147,6 +147,7 @@ Select a strategy below and open its config file.
 | 126 | 2026-12-03 15:39 UTC | Frost | — | Shotgunner, Freezer, Brawler, None | [Open](126-2026-12-03-15-39-45.txt) |
 | 127 | 2026-12-04 08:19 UTC | Frost | — | Brawler, Freezer, Shotgunner, None | [Open](127-2026-12-04-08-19-19.txt) |
 | 128 | 2026-12-04 18:32 UTC | Frost | — | Brawler, Commander, Golden Pyromancer, None | [Open](128-2026-12-04-18-32-40.txt) |
+| 129 | 2026-12-04 18:39 UTC | Frost | — | Brawler, Commander, Golden Pyromancer, None | [Open](129-2026-12-04-18-39-23.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
