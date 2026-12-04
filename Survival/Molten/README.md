@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
+| Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 29 | [Open](Simplicity/README.md) |
@@ -33,6 +33,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
+| Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
