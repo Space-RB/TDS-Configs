@@ -16,10 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 59 | [Open](Lay%20By/README.md) |
+| Simplicity | 128 | [Open](Simplicity/README.md) |
 
-| Simplicity | 127 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
+| Lay By | 59 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | Midnight Issue | 11 | [Open](Midnight%20Issue/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
