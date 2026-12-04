@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
+| Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
