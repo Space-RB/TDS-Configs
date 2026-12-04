@@ -1,0 +1,91 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Scout", "EvolvedKingpin", "DJ Booth", "Golden Minigunner", "Tesla")
+TDS:Mode("Molten")
+TDS:GameInfo("Abandoned City", {})
+TDS:Ready()
+TDS:Place("Scout", -37.659061431884766, 3.6537959575653076, 8.225300788879395)
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -37.516719818115234, 3.4999911785125732, 5.139833450317383)
+TDS:Place("Scout", -40.67502212524414, 3.4999895095825195, 7.843744277954102)
+TDS:Place("Scout", -37.739166259765625, 3.499994993209839, 1.811319351196289)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("EvolvedKingpin", -31.812789916992188, 3.5449907779693604, 4.875475883483887)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("EvolvedKingpin", -32.0782470703125, 3.5449941158294678, 7.903863906860352)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedKingpin", -29.322858810424805, 3.544994354248047, 6.61956262588501)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedKingpin", -29.588314056396484, 3.5449888706207275, 9.647950172424316)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Place("Minigunner", -26.675704956054688, 3.544989585876465, 8.114278793334961)
+TDS:Upgrade(9)
+TDS:Place("Minigunner", -26.679533004760742, 3.544989585876465, 11.154276847839355)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Place("Minigunner", -23.93267059326172, 3.544989585876465, 9.660858154296875)
+TDS:Upgrade(11)
+TDS:Place("Minigunner", -23.803668975830078, 3.544989585876465, 6.4909868240356445)
+TDS:Upgrade(12)
+TDS:Place("Minigunner", -22.99518585205078, 3.5449907779693604, 3.5604658126831055)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
