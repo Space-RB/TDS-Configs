@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-29 13:37 UTC | Frost | — | Soldier, Assassin, None | [Open](1-2026-10-29-13-37-05.txt) |
 
+| 2 | 2026-12-04 06:59 UTC | Frost | — | Brawler, Freezer, Shotgunner, Militant, None | [Open](2-2026-12-04-06-59-14.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
