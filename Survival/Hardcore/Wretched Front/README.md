@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 706 recorded strategies available for this map**
+**📦 707 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -725,6 +725,7 @@ Select a strategy below and open its config file.
 | 704 | 2026-12-03 21:51 UTC | Hardcore | — | Gatling Gun, Engineer, EvolvedMechaBase, Golden Minigunner, Farm | [Open](704-2026-12-03-21-51-01.txt) |
 | 705 | 2026-12-03 22:26 UTC | Hardcore | — | Gatling Gun, Farm, Engineer, EvolvedMechaBase, Turret | [Open](705-2026-12-03-22-26-47.txt) |
 | 706 | 2026-12-03 23:51 UTC | Hardcore | — | Farm, Engineer, Gatling Gun, EvolvedMechaBase, Hacker | [Open](706-2026-12-03-23-51-46.txt) |
+| 707 | 2026-12-04 12:26 UTC | Hardcore | — | Minigunner, Soldier, Shotgunner, Scout, Electroshocker | [Open](707-2026-12-04-12-26-49.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
