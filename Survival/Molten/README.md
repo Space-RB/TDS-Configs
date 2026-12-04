@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 4 | [Open](Crossroads/README.md) |
+| Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 29 | [Open](Simplicity/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
+| Crossroads | 4 | [Open](Crossroads/README.md) |
 | Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
@@ -43,7 +44,6 @@ Choose one of the categories below to continue.
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
-| Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
