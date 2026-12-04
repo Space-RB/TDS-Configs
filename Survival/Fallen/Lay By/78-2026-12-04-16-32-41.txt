@@ -1,0 +1,58 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Trapper", "DJ Booth", "EvolvedMechaBase", "Hacker")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {"Committed", "ExplodingEnemies", "Fog", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Trapper", -2.50677490234375, 242.99996948242188, 234.64901733398438)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+game:GetService("ReplicatedStorage").Network.fflags["RE:ask"]:FireServer("consumables.disabled")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "E49E73F4-976F-47D0-A5A4-F36D6F4B89D6")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.4678482413291931, -0.8058790564537048, -0.3628731369972229), pathName = 1, pathToEnd = 54.59600830078125, position = Vector3.new(0, 243.12501525878906, 205.6440887451172)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "E49E73F4-976F-47D0-A5A4-F36D6F4B89D6")
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "EB0E3E42-E600-490C-98B0-D8E44EE7E92B")
+
+-- [ Wave 6 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.3808925449848175, -0.4771333634853363, -0.792000412940979), pathName = 1, pathToEnd = 66.40400695800781, position = Vector3.new(0, 243.125, 219.19259643554688)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "EB0E3E42-E600-490C-98B0-D8E44EE7E92B")
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+
+-- [ Wave 9 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Napalm Strike", "5987C81B-2A6C-444C-A9A3-C6B403C5B890")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Napalm Strike", {direction = Vector3.new(0.49438557028770447, -0.5459287166595459, 0.6764205694198608), position = Vector3.new(0.18332195281982422, 243.16543579101562, 271.5806579589844)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "5987C81B-2A6C-444C-A9A3-C6B403C5B890")
+TDS:SetOption(1, "Trap", "Landmine")
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Gatling Gun", -4.72302770614624, 245.8353729248047, 173.7716522216797)
+
+-- [ Wave 11 ] --
+TDS:WaitForWave(11)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Place("Trapper", -2.50677490234375, 242.99996948242188, 234.64901733398438)
+TDS:Place("Gatling Gun", -4.72302770614624, 245.8353729248047, 173.7716522216797)
+TDS:VoteSkip(11)
+
+-- [[ END OF STRATEGY ]]
