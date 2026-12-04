@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
+| Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -25,11 +25,11 @@ Choose one of the categories below to continue.
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 2 | [Open](Retro%20Crossroads/README.md) |
 | Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
-| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
