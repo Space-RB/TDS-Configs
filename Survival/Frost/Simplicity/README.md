@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 126 recorded strategies available for this map**
+**📦 127 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -145,6 +145,7 @@ Select a strategy below and open its config file.
 | 124 | 2026-12-01 22:39 UTC | Frost | Committed, Glass, HiddenEnemies, Limitation | Golden Scout, Engineer, EvolvedJuggernaut, Hacker, DJ Booth | [Open](124-2026-12-01-22-39-45.txt) |
 | 125 | 2026-12-03 15:06 UTC | Frost | — | Shotgunner, Militant, Pyromancer, Commander, None | [Open](125-2026-12-03-15-06-29.txt) |
 | 126 | 2026-12-03 15:39 UTC | Frost | — | Shotgunner, Freezer, Brawler, None | [Open](126-2026-12-03-15-39-45.txt) |
+| 127 | 2026-12-04 08:19 UTC | Frost | — | Brawler, Freezer, Shotgunner, None | [Open](127-2026-12-04-08-19-19.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
