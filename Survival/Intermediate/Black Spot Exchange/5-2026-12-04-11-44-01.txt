@@ -1,0 +1,70 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Commander", "Gatling Gun", "Trapper", "Brawler")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", -12.344741821289062, 1.9991199970245361, 5.530833721160889)
+TDS:Place("Brawler", 11.852275848388672, 1.9991164207458496, 5.499483585357666)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Brawler", -22.409862518310547, 2.0000009536743164, -6.609159469604492)
+TDS:Place("Brawler", 21.612140655517578, 2.004406213760376, -7.64512300491333)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Brawler", -22.041446685791016, 2.000000476837158, -4.627718925476074)
+TDS:Place("Brawler", 21.88848114013672, 2.000000238418579, -2.8264083862304688)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Trapper", 6.3789238929748535, 1.9991350173950195, 4.081669330596924)
+TDS:Place("Trapper", -6.438901424407959, 1.9991350173950195, 3.8777098655700684)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Place("Trapper", -6.257472991943359, 1.9991356134414673, 0.7471246719360352)
+TDS:Upgrade(9)
+TDS:Place("Trapper", 6.118022441864014, 1.9991356134414673, 0.8237204551696777)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(10)
+TDS:Place("Trapper", -6.2971882820129395, 1.9991345405578613, 7.28847074508667)
+
+-- [ Wave 10 ] --
+TDS:Place("Trapper", 6.228532314300537, 1.9991345405578613, 7.321507930755615)
+TDS:Upgrade(12)
+TDS:Place("Trapper", -3.7399771213531494, 2.00128436088562, -2.6113038063049316)
+TDS:Upgrade(13)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -0.8825311660766602, 4.96284294128418, 11.033340454101562)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", 2.0385124683380127, 2.0117106437683105, 8.935550689697266)
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
