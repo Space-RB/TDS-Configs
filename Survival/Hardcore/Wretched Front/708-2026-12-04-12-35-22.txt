@@ -1,0 +1,61 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "Soldier", "Shotgunner", "Scout", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -7.198631286621094, -0.11010704189538956, -11.853534698486328)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", -0.7068414688110352, 0.5619254112243652, -19.47842025756836)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", 1.1195225715637207, 0.6231982707977295, -20.38726234436035)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("Scout", 5.602757453918457, 0.9383023977279663, -26.068363189697266)
+
+-- [ Wave 13 ] --
+TDS:Place("Minigunner", 3.7298336029052734, 0.6172269582748413, -17.49515151977539)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -1.0074281692504883, 0.6300345659255981, -21.496152877807617)
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Place("Electroshocker", 13.908377647399902, 1.106938362121582, 22.42185401916504)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("Electroshocker", -1.047182559967041, 1.467031478881836, 31.02490234375)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
