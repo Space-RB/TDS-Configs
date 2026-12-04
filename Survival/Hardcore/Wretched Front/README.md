@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 713 recorded strategies available for this map**
+**📦 714 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -732,6 +732,7 @@ Select a strategy below and open its config file.
 | 711 | 2026-12-04 15:22 UTC | Hardcore | — | EvolvedKingpin, Golden Crook Boss, Military Base, Farm, Boomerang | [Open](711-2026-12-04-15-22-10.txt) |
 | 712 | 2026-12-04 15:24 UTC | Hardcore | — | EvolvedKingpin, Golden Crook Boss, Military Base, Farm, Boomerang | [Open](712-2026-12-04-15-24-52.txt) |
 | 713 | 2026-12-04 15:28 UTC | Hardcore | — | EvolvedKingpin, Golden Crook Boss, Military Base, Farm, Boomerang | [Open](713-2026-12-04-15-28-47.txt) |
+| 714 | 2026-12-04 15:51 UTC | Hardcore | — | EvolvedJuggernaut, DJ Booth, Military Base, Farm, Golden Scout | [Open](714-2026-12-04-15-51-11.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
