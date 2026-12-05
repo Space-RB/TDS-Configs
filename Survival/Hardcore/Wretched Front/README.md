@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 739 recorded strategies available for this map**
+**📦 740 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -758,6 +758,7 @@ Select a strategy below and open its config file.
 | 737 | 2026-12-05 16:37 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](737-2026-12-05-16-37-02.txt) |
 | 738 | 2026-12-05 16:45 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](738-2026-12-05-16-45-18.txt) |
 | 739 | 2026-12-05 16:51 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](739-2026-12-05-16-51-50.txt) |
+| 740 | 2026-12-05 17:02 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](740-2026-12-05-17-02-03.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
