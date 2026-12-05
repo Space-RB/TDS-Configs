@@ -1,0 +1,102 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Cowboy", "Commander", "Gatling Gun", "Hacker", "Saboteur")
+TDS:Mode("Voidcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Cowboy", -0.9930448532104492, 0.8656379580497742, -25.086021423339844)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", 0.5377280712127686, 0.7039120197296143, -23.06995391845703)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -2.7558228969573975, 0.7461937665939331, -23.283050537109375)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Cowboy", 2.129683256149292, 0.6562385559082031, -20.96706199645996)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Cowboy", 3.648059368133545, 0.6223598122596741, -18.94913673400879)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Cowboy", -1.2583231925964355, 0.6194376945495605, -21.273902893066406)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Saboteur", 2.4729347229003906, 0.3977239727973938, -14.038122177124023)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", -10.336606979370117, 2.5826780796051025, -5.118767261505127)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+TDS:Place("Hacker", 1.8082265853881836, 0.9850202798843384, -29.71541976928711)
+TDS:Upgrade(9)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(9)
+TDS:Place("Cowboy", 0.29024744033813477, 0.5872306823730469, -19.26056480407715)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 24 ] --
+TDS:Place("Cowboy", -6.131924629211426, 0.7670251727104187, -22.661354064941406)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Cowboy", 1.7937198877334595, 0.5643080472946167, -17.213329315185547)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Place("Saboteur", -6.1676201820373535, 0.9316529035568237, -27.902202606201172)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
