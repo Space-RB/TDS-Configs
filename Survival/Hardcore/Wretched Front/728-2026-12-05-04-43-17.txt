@@ -1,0 +1,99 @@
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.SellFarms = true
+_G.SellFarmsWave = 30
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "Crook Boss", "Freezer", "Farm", "Boomerang")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -18.88516616821289, 1.4533230066299438, 32.920623779296875)
+TDS:Place("Farm", -18.67173957824707, 1.4455004930496216, 29.35504150390625)
+TDS:Place("Farm", -18.848976135253906, 1.3820388317108154, 36.4604377746582)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -22.386436462402344, 1.3556631803512573, 36.59450912475586)
+TDS:Upgrade(4)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Boomerang", 8.539247512817383, 1.3193763494491577, 22.614471435546875)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Place("Farm", -22.386436462402344, 1.3311139345169067, 33.054508209228516)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Farm", -22.20793914794922, 1.478783369064331, 29.519010543823242)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -25.924379348754883, 1.1361359357833862, 36.47381591796875)
+TDS:Place("Farm", -25.924379348754883, 1.1966640949249268, 32.933815002441406)
+TDS:Place("Farm", -25.745882034301758, 1.5522112846374512, 29.398317337036133)
+TDS:Place("Farm", -29.451526641845703, 1.038083791732788, 36.775184631347656)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Boomerang", 5.4992475509643555, 1.3526830673217773, 22.614471435546875)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+TDS:Place("Freezer", 9.031972885131836, 0.9636243581771851, 19.614667892456055)
+TDS:Place("Freezer", 5.991972923278809, 1.1159011125564575, 19.614667892456055)
+TDS:Upgrade(14)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
