@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -28,6 +28,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-11-22 00:36 UTC | Frost | — | EvolvedJuggernaut, Golden Pyromancer, EvolvedKingpin, DJ Booth, Cowboy | [Open](7-2026-11-22-00-36-56.txt) |
 | 8 | 2026-11-24 18:38 UTC | Frost | — | Accelerator, Warden, Golden Cowboy, DJ Booth, Brawler | [Open](8-2026-11-24-18-38-06.txt) |
 | 9 | 2026-12-05 18:23 UTC | Frost | — | Farm, Crook Boss, Militant, Turret, Commander | [Open](9-2026-12-05-18-23-08.txt) |
+| 10 | 2026-12-05 18:35 UTC | Frost | — | Farm, Crook Boss, Militant, Turret, Commander | [Open](10-2026-12-05-18-35-57.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
