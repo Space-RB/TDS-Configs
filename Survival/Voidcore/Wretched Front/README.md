@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 13 recorded strategies available for this map**
+**📦 14 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -32,6 +32,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-11-05 03:51 UTC | Voidcore | — | Farm, EvolvedKingpin, EvolvedJuggernaut, Shotgunner, Electroshocker | [Open](11-2026-11-05-03-51-21.txt) |
 | 12 | 2026-11-07 08:57 UTC | Voidcore | — | Star Cannon, Firework Technician, Hacker, Gatling Gun, Farm | [Open](12-2026-11-07-08-57-33.txt) |
 | 13 | 2026-11-28 05:57 UTC | Voidcore | — | Golden Pyromancer, EvolvedKingpin, Golden Scout, Military Base, Gatling Gun | [Open](13-2026-11-28-05-57-07.txt) |
+| 14 | 2026-12-05 02:07 UTC | Voidcore | — | Golden Cowboy, Commander, Gatling Gun, Hacker, Saboteur | [Open](14-2026-12-05-02-07-55.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
