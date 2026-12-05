@@ -1,0 +1,47 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Hacker", "Accelerator", "Engineer", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -8.320393562316895, 1.0000003576278687, -1.4100861549377441)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Hacker", -6.170788764953613, 0.9999880194664001, -3.5596907138824463)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Place("DJ Booth", 0.9605097770690918, 0.9999831914901733, -3.2262063026428223)
+TDS:Place("Hacker", -3.164158344268799, 0.999991774559021, -3.7975428104400635)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedMechaBase", 12.197872161865234, 0.9999744892120361, -11.764721870422363)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
