@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
+| Dead Ahead | 21 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 29 | [Open](Simplicity/README.md) |
-| Dead Ahead | 20 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 7 | [Open](Cataclysm/README.md) |
@@ -59,6 +58,7 @@ Choose one of the categories below to continue.
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
+| Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
