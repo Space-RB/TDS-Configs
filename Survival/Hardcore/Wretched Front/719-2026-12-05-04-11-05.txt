@@ -1,0 +1,91 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Assassin", "Commander", "Turret")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Assassin", -9.93070125579834, 1.0250368118286133, -34.877906799316406)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -11.01461124420166, 0.9643576741218567, -27.974634170532227)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -23.70621109008789, -0.37243354320526123, 9.994974136352539)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -22.712749481201172, -0.45559972524642944, 6.597234725952148)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -23.71346664428711, -0.4822615385055542, 2.376089096069336)
+TDS:Place("Farm", -24.644855499267578, -0.6626924872398376, -2.771841049194336)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", 4.485234260559082, 1.185495376586914, 19.571556091308594)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", 4.041146755218506, 0.40962669253349304, 14.773332595825195)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Place("Crook Boss", 1.551229476928711, 0.9608707427978516, 17.350784301757812)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 21 ] --
+TDS:Place("Turret", 6.845715045928955, 0.6161799430847168, 16.933425903320312)
+TDS:Place("Commander", 1.5576967000961304, 1.387473464012146, 20.390777587890625)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
