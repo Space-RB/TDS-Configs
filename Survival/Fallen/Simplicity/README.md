@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 108 recorded strategies available for this map**
+**📦 109 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -126,6 +126,7 @@ Select a strategy below and open its config file.
 | 106 | 2026-12-05 12:05 UTC | Fallen | HiddenEnemies | Commander, Turret, Assassin, Crook Boss, DJ Booth | [Open](106-2026-12-05-12-05-06.txt) |
 | 107 | 2026-12-05 12:07 UTC | Fallen | HiddenEnemies | Commander, Turret, Assassin, Crook Boss, DJ Booth | [Open](107-2026-12-05-12-07-37.txt) |
 | 108 | 2026-12-05 12:28 UTC | Fallen | — | Commander, Turret, Assassin, Crook Boss, DJ Booth | [Open](108-2026-12-05-12-28-11.txt) |
+| 109 | 2026-12-05 13:33 UTC | Fallen | — | EvolvedMechaBase, Hacker, Accelerator, Engineer, DJ Booth | [Open](109-2026-12-05-13-33-05.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
