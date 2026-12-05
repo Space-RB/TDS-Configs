@@ -1,0 +1,100 @@
+_G.AntiLag = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Military Base", "Boomerang", "Shotgunner")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"ExplodingEnemies", "Glass"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 20.620670318603516, 0.9953527450561523, 31.19936180114746)
+TDS:Place("Farm", 21.151897430419922, 1.024230718612671, 34.84260940551758)
+TDS:Place("Farm", 17.044422149658203, 1.1583117246627808, 35.787349700927734)
+TDS:Place("Farm", 21.225727081298828, 0.9072849750518799, 27.41956329345703)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 21.45907211303711, 0.7912918925285339, 23.5965576171875)
+
+-- [ Wave 3 ] --
+TDS:Place("Boomerang", 9.93752384185791, 1.2469422817230225, 22.118488311767578)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 22.443313598632812, 0.6727558374404907, 20.173595428466797)
+TDS:Upgrade(7)
+TDS:Place("Farm", 24.415813446044922, 0.5502853393554688, 17.281435012817383)
+TDS:Upgrade(8)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 22.700735092163086, 0.44328224658966064, 13.049213409423828)
+TDS:Place("Farm", 21.110370635986328, 0.4364889860153198, 9.616002082824707)
+TDS:Place("Farm", 12.80530071258545, 1.2498431205749512, 36.50352096557617)
+TDS:Upgrade(11)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", 6.194808006286621, 1.3922233581542969, 28.198755264282227)
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Place("Boomerang", 6.924247741699219, 1.3330618143081665, 22.52069091796875)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
