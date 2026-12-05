@@ -1,0 +1,38 @@
+_G.AntiLag = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Military Base", "Boomerang", "Shotgunner")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"ExplodingEnemies", "Glass"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 18.781173706054688, 1.1024904251098633, 35.20539474487305)
+TDS:Upgrade(1)
+TDS:Place("Farm", 15.282959938049316, 1.2062183618545532, 34.80785369873047)
+TDS:Place("Farm", 11.73593807220459, 1.2721585035324097, 35.7597770690918)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 21.42638397216797, 0.999019980430603, 31.7296142578125)
+TDS:Place("Farm", 21.583354949951172, 0.8896942138671875, 27.170812606811523)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 21.273746490478516, 0.7705800533294678, 22.90011215209961)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Place("Boomerang", 9.22580337524414, 1.2841464281082153, 22.349096298217773)
+TDS:Upgrade(7)
+TDS:Place("Farm", 22.939918518066406, 0.6201281547546387, 18.67116928100586)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
