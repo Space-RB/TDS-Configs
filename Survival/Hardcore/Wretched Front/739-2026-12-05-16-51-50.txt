@@ -1,0 +1,48 @@
+_G.AutoMoonPuzzle = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoXP = true
+_G.HideUsername = true
+_G.StartHubStrategy = "72e29820-a83f-4489-bc5b-4b59db894411"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Crook Boss", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", 13.689188957214355, 1.1606440544128418, 23.585968017578125)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Crook Boss", 7.832130432128906, 1.1806480884552002, 20.81521987915039)
+
+-- [ Wave 7 ] --
+TDS:Place("Pyromancer", -0.6462240219116211, 1.4615755081176758, 30.376916885375977)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
