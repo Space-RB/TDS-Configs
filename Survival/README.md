@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Voidcore | 18 | [Open](Voidcore/README.md) |
+| Voidcore | 19 | [Open](Voidcore/README.md) |
 
 | Hardcore | 972 | [Open](Hardcore/README.md) |
 | Frost | 406 | [Open](Frost/README.md) |
