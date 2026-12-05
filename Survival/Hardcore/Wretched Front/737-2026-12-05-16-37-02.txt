@@ -1,0 +1,30 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoXP = true
+_G.StartHubStrategy = "72e29820-a83f-4489-bc5b-4b59db894411"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Crook Boss", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Crook Boss", 2.8509626388549805, 1.4326112270355225, 31.876178741455078)
+
+-- [ Wave 5 ] --
+TDS:Place("Pyromancer", 14.1553316116333, 1.201169490814209, 27.35103988647461)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
