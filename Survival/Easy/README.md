@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 66 | [Open](Dead%20Ahead/README.md) |
+| Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 87 | [Open](Gilded%20Path/README.md) |
+| Dead Ahead | 66 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 11 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 5 | [Open](Crossroads/README.md) |
@@ -27,7 +28,6 @@ Choose one of the categories below to continue.
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
-| Summer Castle | 3 | [Open](Summer%20Castle/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
