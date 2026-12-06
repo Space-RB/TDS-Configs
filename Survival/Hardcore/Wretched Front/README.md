@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 754 recorded strategies available for this map**
+**📦 755 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -773,6 +773,7 @@ Select a strategy below and open its config file.
 | 752 | 2026-12-06 09:39 UTC | Hardcore | — | Hacker, Mercenary Base, Pyromancer, Crook Boss, Ace Pilot | [Open](752-2026-12-06-09-39-43.txt) |
 | 753 | 2026-12-06 12:04 UTC | Hardcore | — | Farm, Assassin, Commander, Military Base, Crook Boss | [Open](753-2026-12-06-12-04-41.txt) |
 | 754 | 2026-12-06 13:33 UTC | Hardcore | — | EvolvedOperator, EvolvedJuggernaut, EvolvedKingpin, Farm, Electroshocker | [Open](754-2026-12-06-13-33-08.txt) |
+| 755 | 2026-12-06 15:05 UTC | Hardcore | — | Shotgunner, Scout, Crook Boss, EvolvedJuggernaut, Electroshocker | [Open](755-2026-12-06-15-05-17.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
