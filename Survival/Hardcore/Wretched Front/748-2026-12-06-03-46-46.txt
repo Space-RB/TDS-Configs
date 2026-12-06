@@ -1,0 +1,161 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Spotlight Tech", "Military Base", "Minigunner", "Hunter")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Minigunner", -2.5945329666137695, 0.05590193718671799, -3.816162586212158)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -21.791305541992188, 1.0250498056411743, 41.41700744628906)
+TDS:Place("Farm", -21.57972526550293, 1.2496225833892822, 37.88333511352539)
+TDS:Place("Farm", -21.29537582397461, 1.3806554079055786, 34.245975494384766)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -21.433277130126953, 1.3612768650054932, 30.708662033081055)
+TDS:Place("Farm", -21.34956932067871, 1.66424560546875, 27.134883880615234)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -18.206581115722656, 1.0984768867492676, 41.10628128051758)
+TDS:Upgrade(3)
+TDS:Place("Farm", -17.944095611572266, 1.317509412765503, 37.576026916503906)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -17.761329650878906, 1.4789049625396729, 34.040748596191406)
+TDS:Place("Farm", -17.87721824645996, 1.4833171367645264, 30.471275329589844)
+TDS:Place("Farm", -17.45309066772461, 1.4716382026672363, 26.794387817382812)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:Place("Military Base", 29.635223388671875, 0.6752942204475403, 29.087989807128906)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Place("Spotlight Tech", -8.80752944946289, 4.295051574707031, 10.559333801269531)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 4.847647666931152, 1.048114538192749, 19.056644439697266)
+TDS:Upgrade(13)
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(14)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(11)
+TDS:Place("Military Base", 30.110431671142578, 0.5697618126869202, 24.498634338378906)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Military Base", 30.24697494506836, 0.19387519359588623, 19.90746307373047)
+TDS:Upgrade(16)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(16)
+TDS:Place("Military Base", 30.323345184326172, 0.025500118732452393, 15.25589370727539)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Military Base", 30.44818115234375, 0.303733766078949, 9.747902870178223)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(1)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 27 ] --
+TDS:Place("Hunter", 4.417013168334961, 1.4111511707305908, 29.12700843811035)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Hunter", 1.3772382736206055, 1.4397804737091064, 29.08995246887207)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 28 ] --
+TDS:Place("Hunter", 1.622394323348999, 1.2868890762329102, 19.00760841369629)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(20)
+TDS:Place("Hunter", 3.946850299835205, 0.4091017246246338, 14.725504875183105)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 30 ] --
+TDS:Place("Hunter", 2.7741594314575195, 1.4331872463226318, 31.820171356201172)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Hunter", -0.26143836975097656, 1.461291790008545, 31.656627655029297)
+TDS:Upgrade(24)
+
+-- [[ END OF STRATEGY ]]
