@@ -16,18 +16,18 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 12 | [Open](Cataclysm/README.md) |
+| Winter Abyss | 5 | [Open](Winter%20Abyss/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 30 | [Open](Simplicity/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
+| Cataclysm | 12 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
 | Crossroads | 4 | [Open](Crossroads/README.md) |
-| Winter Abyss | 4 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
