@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 119 | [Open](Simplicity/README.md) |
+| Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 
+| Simplicity | 119 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 23 | [Open](Cataclysm/README.md) |
@@ -32,7 +33,6 @@ Choose one of the categories below to continue.
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
-| Summer Castle | 3 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
