@@ -1,0 +1,75 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Scout", "Crook Boss", "EvolvedJuggernaut", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", 11.14303970336914, 1.2465519905090332, 22.421306610107422)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Scout", -16.932117462158203, -0.4939274787902832, -5.519439220428467)
+TDS:Place("Scout", -15.800749778747559, -0.524336040019989, -2.597123146057129)
+TDS:Place("Scout", -14.30933666229248, -0.5334305167198181, 0.1330866813659668)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", 8.124902725219727, 1.3083893060684204, 22.40308380126953)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Electroshocker", 9.741888046264648, 0.9566004872322083, 19.768442153930664)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", 9.932657241821289, 0.48080700635910034, -12.82347297668457)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Place("Crook Boss", 5.096186637878418, 1.3560659885406494, 22.59030532836914)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Electroshocker", 6.665463447570801, 1.1056650876998901, 19.786968231201172)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedJuggernaut", 2.150514602661133, 1.4439045190811157, 33.991458892822266)
+
+-- [[ END OF STRATEGY ]]
