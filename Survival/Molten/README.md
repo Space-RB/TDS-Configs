@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 6 | [Open](Winter%20Abyss/README.md) |
+| Chess Board | 3 | [Open](Chess%20Board/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 30 | [Open](Simplicity/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
+| Winter Abyss | 6 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 4 | [Open](Crossroads/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
@@ -34,7 +35,6 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
-| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
