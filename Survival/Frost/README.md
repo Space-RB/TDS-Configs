@@ -16,11 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
+| Wrecked Battlefield II | 4 | [Open](Wrecked%20Battlefield%20II/README.md) |
 
 | Simplicity | 134 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 59 | [Open](Lay%20By/README.md) |
+| Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | U-Turn | 10 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -34,7 +35,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
-| Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Black Spot Exchange | 2 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
