@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 1 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Winter Abyss | 6 | [Open](Winter%20Abyss/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 30 | [Open](Simplicity/README.md) |
@@ -27,7 +27,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
-| Winter Abyss | 5 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 4 | [Open](Crossroads/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
@@ -60,6 +59,7 @@ Choose one of the categories below to continue.
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
+| Wrecked Battlefield II | 1 | [Open](Wrecked%20Battlefield%20II/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
