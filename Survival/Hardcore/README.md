@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wretched Front | 760 | [Open](Wretched%20Front/README.md) |
+| Wretched Front | 761 | [Open](Wretched%20Front/README.md) |
 
 | Unknown | 182 | [Open](Unknown/README.md) |
 | Outskirts Commune | 48 | [Open](Outskirts%20Commune/README.md) |
