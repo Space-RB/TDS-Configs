@@ -1,0 +1,72 @@
+_G.AntiLag = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Shotgunner", "Scout", "Military Base", "Commander")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -2.623500347137451, 1.0163559913635254, -35.63862609863281)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -7.620617866516113, 0.9718841314315796, -32.04610061645508)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -9.66061782836914, 0.9937108755111694, -32.047603607177734)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -8.641919136047363, 0.9649367332458496, -30.280160903930664)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 19 ] --
+TDS:Place("Shotgunner", 3.7848944664001465, 1.4200729131698608, 30.432090759277344)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Scout", -5.027617454528809, 1.4700043201446533, 20.164474487304688)
+
+-- [ Wave 20 ] --
+TDS:Place("Military Base", -1.2215957641601562, 1.3766555786132812, 18.483726501464844)
+
+-- [ Wave 21 ] --
+TDS:Place("Shotgunner", 1.7531790733337402, 1.4396464824676514, 30.615753173828125)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
