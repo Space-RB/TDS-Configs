@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 5 | [Open](Winter%20Abyss/README.md) |
+| Wrecked Battlefield II | 1 | [Open](Wrecked%20Battlefield%20II/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 30 | [Open](Simplicity/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | U-Turn | 6 | [Open](U-Turn/README.md) |
+| Winter Abyss | 5 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 4 | [Open](Crossroads/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
