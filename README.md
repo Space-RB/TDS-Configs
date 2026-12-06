@@ -8,7 +8,7 @@
 
 The catalog has been reset. New recorder uploads will appear here.
 
-**📦 3387 strategies &nbsp; • &nbsp; 🎮 4 categories**
+**📦 3388 strategies &nbsp; • &nbsp; 🎮 4 categories**
 
 </div>
 
@@ -21,7 +21,7 @@ The catalog has been reset. New recorder uploads will appear here.
 | Category | Strategies | Open |
 |:---:|---:|:---:|
 
-| Survival | 2788 | [Open](Survival/README.md) |
+| Survival | 2789 | [Open](Survival/README.md) |
 | Event | 482 | [Open](Event/README.md) |
 | Arcade | 79 | [Open](Arcade/README.md) |
 | Sandbox | 38 | [Open](Sandbox/README.md) |
