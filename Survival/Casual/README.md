@@ -16,11 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
+| Dead Ahead | 12 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
-| Dead Ahead | 11 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
+| Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
