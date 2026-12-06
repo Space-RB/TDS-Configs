@@ -1,0 +1,90 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Pyromancer", "Soldier", "Farm", "Minigunner")
+TDS:Mode("Molten")
+TDS:GameInfo("Chess Board", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", -9.241836547851562, 0, 13.896677017211914)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -11.38411808013916, 0, 11.60516357421875)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", -6.40523624420166, 0, 16.51535415649414)
+TDS:Place("Soldier", -8.45947551727295, 0, 9.290932655334473)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Place("Soldier", -6.041958808898926, 0, 11.539302825927734)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Place("Soldier", -3.8071651458740234, 0, 13.592225074768066)
+TDS:Upgrade(6)
+TDS:Place("Farm", -35.995277404785156, 0, 6.462141036987305)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -36.592350006103516, 0, 1.456244945526123)
+TDS:Place("Soldier", -4.356435775756836, 0, 19.00687599182129)
+TDS:Upgrade(9)
+TDS:Place("Soldier", -1.604543685913086, 0, 16.329891204833984)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(10)
+TDS:Place("Soldier", -15.156835556030273, 0, 9.926605224609375)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", -36.7290153503418, 0, -3.160637140274048)
+TDS:Upgrade(12)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Place("Soldier", -12.778346061706543, 0, 7.158952713012695)
+TDS:Upgrade(13)
+TDS:Place("Soldier", -2.0957345962524414, 0, 21.263999938964844)
+TDS:Upgrade(14)
+TDS:Place("Soldier", 0.5922861099243164, 0, 18.993194580078125)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(14)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
