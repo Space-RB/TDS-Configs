@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 131 recorded strategies available for this map**
+**📦 132 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -150,6 +150,7 @@ Select a strategy below and open its config file.
 | 129 | 2026-12-04 18:39 UTC | Frost | — | Brawler, Commander, Golden Pyromancer, None | [Open](129-2026-12-04-18-39-23.txt) |
 | 130 | 2026-12-05 11:51 UTC | Frost | — | Golden Crook Boss, Assassin, Commander, DJ Booth, Turret | [Open](130-2026-12-05-11-51-20.txt) |
 | 131 | 2026-12-06 01:21 UTC | Frost | — | Assassin, Shotgunner, Turret, Commander, DJ Booth | [Open](131-2026-12-06-01-21-26.txt) |
+| 132 | 2026-12-06 01:29 UTC | Frost | — | Shotgunner, Turret, Commander, DJ Booth, Golden Scout | [Open](132-2026-12-06-01-29-32.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
