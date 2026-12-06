@@ -1,0 +1,66 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Pyromancer", "EvolvedKingpin", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -6.9115071296691895, 0.9605890512466431, -31.688186645507812)
+TDS:Upgrade(11)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 10.054347038269043, 1.3039944171905518, 22.66891098022461)
+TDS:Upgrade(12)
+TDS:Place("Militant", 6.804556846618652, 1.34004807472229, 22.65345001220703)
+TDS:Upgrade(13)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 10.160102844238281, 0.9299721717834473, 19.64445686340332)
+TDS:Upgrade(14)
+TDS:Place("Militant", 6.943441390991211, 1.0729628801345825, 19.649288177490234)
+TDS:Upgrade(15)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 3.565530776977539, 1.3718600273132324, 22.578678131103516)
+TDS:Upgrade(16)
+TDS:Place("Militant", 3.6419715881347656, 1.2186598777770996, 19.46561050415039)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedKingpin", 6.3579254150390625, 1.3897972106933594, 27.789072036743164)
+TDS:Upgrade(18)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(18)
+
+-- [[ END OF STRATEGY ]]
