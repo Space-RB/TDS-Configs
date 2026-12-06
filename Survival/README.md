@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Hardcore | 1016 | [Open](Hardcore/README.md) |
+| Hardcore | 1017 | [Open](Hardcore/README.md) |
 
 | Frost | 416 | [Open](Frost/README.md) |
 | Fallen | 407 | [Open](Fallen/README.md) |
