@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
+| Simplicity | 1 | [Open](Simplicity/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -40,6 +40,7 @@ Choose one of the categories below to continue.
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
 | U-Turn | 1 | [Open](U-Turn/README.md) |
 </div>
