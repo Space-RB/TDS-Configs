@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -31,6 +31,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-11-22 14:59 UTC | Fallen | — | Golden Cowboy, Engineer, EvolvedJuggernaut, Hacker, Military Base | [Open](10-2026-11-22-14-59-38.txt) |
 | 11 | 2026-11-23 05:17 UTC | Fallen | — | Engineer, Hacker, Gatling Gun, Boomerang, Commander | [Open](11-2026-11-23-05-17-26.txt) |
 | 12 | 2026-12-01 16:54 UTC | Fallen | — | Shotgunner, Trapper, Commander, DJ Booth, Minigunner | [Open](12-2026-12-01-16-54-02.txt) |
+| 13 | 2026-12-06 07:01 UTC | Fallen | — | Accelerator, Hacker, DJ Booth, Engineer, Farm | [Open](13-2026-12-06-07-01-54.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
