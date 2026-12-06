@@ -1,0 +1,74 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Turret", "Commander", "DJ Booth", "Golden Scout")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Scout", -18.191394805908203, 1.0000003576278687, -1.849705696105957)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Scout", -18.33685874938965, 0.9999834895133972, -4.880493640899658)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Scout", -18.222970962524414, 0.9999862313270569, -7.918359756469727)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Shotgunner", -12.004067420959473, 1.0000005960464478, -3.7235260009765625)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -9.964067459106445, 1.0000007152557373, -3.7235260009765625)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -12.004067420959473, 1.0000003576278687, -1.6835260391235352)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -9.964067459106445, 0.9999831914901733, -1.6835259199142456)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -7.924067497253418, 0.999985933303833, -3.7235260009765625)
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+TDS:Place("Shotgunner", -7.924067497253418, 1.0000003576278687, -1.6835260391235352)
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", -7.924067497253418, 1, 0.3564739227294922)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(10)
+TDS:Place("Shotgunner", -9.964067459106445, 0.9999831914901733, 0.3564739227294922)
+
+-- [[ END OF STRATEGY ]]
