@@ -1,0 +1,106 @@
+_G.AutoNecro = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Trapper", "Boomerang", "Assassin", "Shotgunner")
+TDS:Mode("Fallen")
+TDS:GameInfo("Sugar Rush", {})
+TDS:Place("Trapper", -21.12289810180664, 13.236721992492676, -42.65406799316406)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", -27.70082664489746, 13.243616104125977, -35.80311965942383)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", -16.702070236206055, 13.235730171203613, -48.81895065307617)
+
+-- [ Wave 4 ] --
+TDS:Place("Boomerang", -30.60919761657715, 13.22479248046875, -60.219478607177734)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Landmine")
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Landmine")
+TDS:SetOption(2, "Trap", "Spike")
+TDS:SetOption(2, "Trap", "Spike")
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:SetOption(3, "Trap", "Landmine")
+
+-- [ Wave 11 ] --
+TDS:Place("Electroshocker", -23.012832641601562, 13.226615905761719, -53.32503890991211)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("Boomerang", -25.766651153564453, 13.214354515075684, -58.60340118408203)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("Assassin", -24.33694076538086, 13.18509292602539, -65.18244171142578)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Assassin", -30.017440795898438, 13.209043502807617, -70.92530059814453)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Boomerang", -30.58082389831543, 13.214252471923828, -64.19348907470703)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:WaitForWave(16)
+TDS:Sell(9)
+TDS:Place("Assassin", -30.698780059814453, 13.214642524719238, -64.20428466796875)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Place("Shotgunner", -10.464906692504883, 13.27823543548584, -48.465084075927734)
+TDS:Place("Shotgunner", -8.397318840026855, 13.292337417602539, -48.54095458984375)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Place("Shotgunner", -25.96666717529297, 13.251548767089844, -25.508378982543945)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Trapper", -13.554311752319336, 13.255762100219727, -0.4007606506347656)
+TDS:Upgrade(14)
+TDS:WaitForWave(18)
+TDS:Sell(13)
+TDS:Upgrade(14)
+TDS:SetOption(14, "Trap", "Landmine")
+
+-- [[ END OF STRATEGY ]]
