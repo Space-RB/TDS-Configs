@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 121 | [Open](Simplicity/README.md) |
+| Farm Lands | 3 | [Open](Farm%20Lands/README.md) |
 
+| Simplicity | 121 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -37,7 +38,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
-| Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
