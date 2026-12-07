@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-07 01:05 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](4-2026-12-07-01-05-32.txt) |
 | 5 | 2026-12-07 01:09 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](5-2026-12-07-01-09-43.txt) |
 | 6 | 2026-12-07 18:46 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](6-2026-12-07-18-46-16.txt) |
+| 7 | 2026-12-07 18:51 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](7-2026-12-07-18-51-20.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
