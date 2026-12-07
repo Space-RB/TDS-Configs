@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 8 | [Open](Mason%20Arch/README.md) |
+| Mason Arch | 9 | [Open](Mason%20Arch/README.md) |
 
 | Simplicity | 124 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
