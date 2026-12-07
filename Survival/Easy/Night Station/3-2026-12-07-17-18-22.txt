@@ -1,0 +1,106 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "Cowboy", "Crook Boss", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Night Station", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", 137.87796020507812, 2.0749998092651367, -54.80854797363281)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", 140.41795349121094, 2.0749998092651367, -54.80854797363281)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Place("Cowboy", 142.95794677734375, 2.0749998092651367, -54.80854797363281)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Cowboy", 138.091064453125, 2.0749998092651367, -57.33959197998047)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Cowboy", 140.82261657714844, 2.0749998092651367, -57.481380462646484)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Cowboy", 143.33567810058594, 2.0749998092651367, -57.44219207763672)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Minigunner", 135.07699584960938, 2.0749998092651367, -44.7681770324707)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Minigunner", 134.98269653320312, 2.0749998092651367, -41.683223724365234)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Place("Minigunner", 135.27134704589844, 2.0749998092651367, -47.916316986083984)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Cowboy", 146.0612030029297, 2.0749998092651367, -57.5995979309082)
+TDS:Place("Cowboy", 145.91079711914062, 2.0749998092651367, -55.059810638427734)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
