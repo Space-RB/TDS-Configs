@@ -1,0 +1,87 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Military Base", "Minigunner", "Crook Boss", "Tesla")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Militant", 0.7616968154907227, 0.35813674330711365, -14.551898002624512)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Minigunner", -1.015303134918213, 0.8666832447052002, -25.093584060668945)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(5)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Place("Minigunner", 0.838049054145813, 0.6871684193611145, -22.68815803527832)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:Place("Minigunner", 2.675731897354126, 0.6400550603866577, -20.2313289642334)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:Place("Military Base", 10.652101516723633, 1.154531478881836, -28.438703536987305)
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:VoteSkip(12)
+TDS:Place("Military Base", 8.640804290771484, 1.2721139192581177, -32.522254943847656)
+
+-- [ Wave 13 ] --
+TDS:VoteSkip(13)
+TDS:Place("Military Base", 6.575814247131348, 1.3265552520751953, -36.55192947387695)
+
+-- [ Wave 14 ] --
+TDS:VoteSkip(14)
+TDS:Place("Military Base", 5.5002288818359375, 1.381324052810669, -40.96268081665039)
+
+-- [ Wave 15 ] --
+TDS:WaitForWave(15)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+
+-- [[ END OF STRATEGY ]]
