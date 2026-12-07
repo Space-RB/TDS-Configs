@@ -1,0 +1,104 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Military Base", "Minigunner", "Crook Boss", "Tesla")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Militant", 0.5952974557876587, 0.3538203239440918, -14.59484577178955)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Place("Minigunner", -1.0171489715576172, 0.8671720027923584, -25.09986686706543)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Place("Minigunner", 0.8195284605026245, 0.6857916116714478, -22.655651092529297)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Place("Tesla", -3.184615135192871, -0.0438663512468338, -7.269325256347656)
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Place("Minigunner", 2.671893358230591, 0.6388493776321411, -20.202104568481445)
+TDS:VoteSkip(17)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:VoteSkip(18)
+
+-- [ Wave 19 ] --
+TDS:Place("Minigunner", -2.962083339691162, 0.7052432298660278, -22.810422897338867)
+TDS:Upgrade(6)
+TDS:Place("Minigunner", -1.168569564819336, 0.5800257325172424, -20.355854034423828)
+TDS:VoteSkip(19)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:WaitForWave(20)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+
+-- [[ END OF STRATEGY ]]
