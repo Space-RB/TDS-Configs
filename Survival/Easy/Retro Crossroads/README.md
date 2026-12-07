@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-11-20 23:08 UTC | Easy | — | Farm, Shotgunner, Electroshocker, EvolvedOperator, Military Base | [Open](1-2026-11-20-23-08-30.txt) |
 
 | 2 | 2026-11-26 21:58 UTC | Easy | — | Farm, Minigunner, Paintballer, Boomerang, Militant | [Open](2-2026-11-26-21-58-36.txt) |
+| 3 | 2026-12-07 05:26 UTC | Easy | — | Scout, None | [Open](3-2026-12-07-05-26-07.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
