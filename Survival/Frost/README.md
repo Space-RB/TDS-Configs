@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Enchanted Forest | 1 | [Open](Enchanted%20Forest/README.md) |
 
 | Simplicity | 134 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -29,6 +29,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
+| Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
