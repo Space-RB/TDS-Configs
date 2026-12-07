@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 48 recorded strategies available for this map**
+**📦 49 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -67,6 +67,7 @@ Select a strategy below and open its config file.
 | 46 | 2026-12-03 17:30 UTC | Hardcore | — | Pyromancer, Hunter, EvolvedJuggernaut, EvolvedEnforcer, None | [Open](46-2026-12-03-17-30-31.txt) |
 | 47 | 2026-12-05 03:12 UTC | Hardcore | — | Military Base, Ace Pilot, Pyromancer, None | [Open](47-2026-12-05-03-12-57.txt) |
 | 48 | 2026-12-06 15:22 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](48-2026-12-06-15-22-57.txt) |
+| 49 | 2026-12-07 03:53 UTC | Hardcore | — | Crook Boss, Military Base, Trapper, Mortar, Shotgunner | [Open](49-2026-12-07-03-53-44.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
