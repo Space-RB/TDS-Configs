@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 764 recorded strategies available for this map**
+**📦 765 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -783,6 +783,7 @@ Select a strategy below and open its config file.
 | 762 | 2026-12-06 19:35 UTC | Hardcore | — | Pyromancer, Shotgunner, Scout, Military Base, Commander | [Open](762-2026-12-06-19-35-14.txt) |
 | 763 | 2026-12-06 19:41 UTC | Hardcore | — | Pyromancer, Shotgunner, Scout, Military Base, Commander | [Open](763-2026-12-06-19-41-36.txt) |
 | 764 | 2026-12-06 21:12 UTC | Hardcore | — | Militant, Pyromancer, EvolvedKingpin, None | [Open](764-2026-12-06-21-12-50.txt) |
+| 765 | 2026-12-07 05:04 UTC | Hardcore | — | Pyromancer, Militant, None | [Open](765-2026-12-07-05-04-19.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
