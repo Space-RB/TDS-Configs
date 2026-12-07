@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 3 | [Open](Cataclysm/README.md) |
+| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 
 | Simplicity | 134 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -33,7 +33,7 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
-| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
+| Cataclysm | 3 | [Open](Cataclysm/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
