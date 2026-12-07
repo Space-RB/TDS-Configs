@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 60 recorded strategies available for this map**
+**📦 61 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -78,6 +78,7 @@ Select a strategy below and open its config file.
 | 58 | 2026-12-03 22:17 UTC | Polluted Wasteland | — | Gatling Gun, EvolvedMechaBase, Golden Soldier, Hacker, Star Cannon | [Open](58-2026-12-03-22-17-19.txt) |
 | 59 | 2026-12-04 18:23 UTC | Polluted Wasteland | — | Gatling Gun, EvolvedMechaBase, Hacker, Golden Soldier, Star Cannon | [Open](59-2026-12-04-18-23-08.txt) |
 | 60 | 2026-12-05 00:01 UTC | Polluted Wasteland | — | Gatling Gun, EvolvedMechaBase, Hacker, Golden Soldier, Star Cannon | [Open](60-2026-12-05-00-01-44.txt) |
+| 61 | 2026-12-07 12:56 UTC | Polluted Wasteland | — | Engineer, EvolvedJuggernaut, EvolvedKingpin, Accelerator, Hacker | [Open](61-2026-12-07-12-56-21.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
