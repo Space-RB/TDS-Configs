@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 776 recorded strategies available for this map**
+**📦 777 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -795,6 +795,7 @@ Select a strategy below and open its config file.
 | 774 | 2026-12-07 18:19 UTC | Hardcore | — | Pyromancer, Minigunner, Crook Boss, None | [Open](774-2026-12-07-18-19-31.txt) |
 | 775 | 2026-12-07 18:24 UTC | Hardcore | — | Pyromancer, Minigunner, Crook Boss, None | [Open](775-2026-12-07-18-24-41.txt) |
 | 776 | 2026-12-07 18:52 UTC | Hardcore | — | Military Base, Pyromancer, Ace Pilot, Cowboy, Mercenary Base | [Open](776-2026-12-07-18-52-55.txt) |
+| 777 | 2026-12-07 19:44 UTC | Hardcore | — | Militant, Military Base, Minigunner, Crook Boss, Tesla | [Open](777-2026-12-07-19-44-46.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
