@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Enchanted Forest | 1 | [Open](Enchanted%20Forest/README.md) |
+| Cataclysm | 3 | [Open](Cataclysm/README.md) |
 
 | Simplicity | 134 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -38,7 +38,6 @@ Choose one of the categories below to continue.
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Black Spot Exchange | 2 | [Open](Black%20Spot%20Exchange/README.md) |
-| Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
 | Gilded Path | 2 | [Open](Gilded%20Path/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
@@ -47,6 +46,7 @@ Choose one of the categories below to continue.
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
+| Enchanted Forest | 1 | [Open](Enchanted%20Forest/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Iceville | 1 | [Open](Iceville/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
