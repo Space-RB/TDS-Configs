@@ -1,0 +1,169 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Minigunner", "Crook Boss", "Tesla", "Turret")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Militant", -17.802427291870117, 1.0000003576278687, -1.8038511276245117)
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Place("Minigunner", -11.810247421264648, 1.0000007152557373, -3.786046028137207)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Minigunner", -8.770247459411621, 1.0000007152557373, -3.786046028137207)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Minigunner", -5.730247497558594, 0.9999886155128479, -3.786046028137207)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", -7.7089738845825195, 0.9999852180480957, -0.9143997430801392)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", -10.748887062072754, 1.000000238418579, -0.9373421669006348)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Place("Tesla", -2.1902475357055664, 0.9999929666519165, -3.786046028137207)
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Place("Minigunner", 12.154515266418457, 0.9999908208847046, -8.807257652282715)
+TDS:Upgrade(8)
+TDS:Place("Minigunner", 11.343700408935547, 0.9999830722808838, -11.77697467803955)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(14)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:Place("Minigunner", 8.30370044708252, 0.999996542930603, -11.77697467803955)
+TDS:Upgrade(10)
+TDS:Place("Minigunner", 5.544548511505127, 0.9999942183494568, -10.50747013092041)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(11)
+TDS:Place("Minigunner", 9.114777565002441, 0.9999909996986389, -8.847169876098633)
+TDS:Upgrade(12)
+TDS:Place("Minigunner", 6.352887153625488, 0.9999831914901733, -7.576909065246582)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Place("Tesla", 1.849752426147461, 0.9999831914901733, -3.786046028137207)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:VoteSkip(18)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Place("Turret", -2.637967586517334, 0.9999831914901733, 2.246312379837036)
+TDS:VoteSkip(19)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(15)
+TDS:VoteSkip(20)
+TDS:Upgrade(15)
+
+-- [ Wave 21 ] --
+TDS:Place("Turret", 1.4020323753356934, 0.9999831914901733, 2.246312379837036)
+TDS:VoteSkip(21)
+TDS:Upgrade(16)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 23 ] --
+TDS:Place("Turret", 5.442032337188721, 0.9999831914901733, 2.246312379837036)
+TDS:Upgrade(17)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(17)
+TDS:Place("Crook Boss", 0.2827277183532715, 0.9999831914901733, -8.805413246154785)
+TDS:Place("Crook Boss", -2.757272243499756, 1.0000014305114746, -8.805413246154785)
+TDS:Place("Crook Boss", -5.797272205352783, 0.9999958276748657, -8.805413246154785)
+TDS:VoteSkip(24)
+TDS:Place("Crook Boss", -8.837272644042969, 0.999986469745636, -8.805413246154785)
+
+-- [ Wave 25 ] --
+TDS:Place("Crook Boss", 5.358180522918701, 0.9999831914901733, -3.1399269104003906)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(19)
+TDS:VoteSkip(25)
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:VoteSkip(26)
+TDS:Place("Minigunner", -7.7089738845825195, 0.9999997019767761, 2.1256003379821777)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 27 ] --
+TDS:Place("Minigunner", 8.982032775878906, 0.9999831914901733, 2.246312379837036)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:WaitForWave(27)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+TDS:Sell(19)
+TDS:Sell(20)
+TDS:Sell(21)
+TDS:Sell(22)
+TDS:Sell(23)
+TDS:Sell(24)
+
+-- [[ END OF STRATEGY ]]
