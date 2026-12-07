@@ -1,0 +1,105 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Military Base", "Minigunner", "Crook Boss", "Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Pyromancer", -5.529164791107178, 0.9580347537994385, -31.828344345092773)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", 0.1739586591720581, 0.3389115631580353, -14.786253929138184)
+TDS:Upgrade(2)
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Militant", -1.048253059387207, 0.8666650056838989, -25.08275032043457)
+TDS:Upgrade(3)
+TDS:VoteSkip(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", 1.035048246383667, 0.5565200448036194, -17.701751708984375)
+TDS:Upgrade(4)
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(7)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(9)
+
+-- [ Wave 10 ] --
+TDS:Place("Pyromancer", 3.616239309310913, 0.575405478477478, -16.095808029174805)
+TDS:Upgrade(5)
+TDS:VoteSkip(10)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:VoteSkip(12)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:VoteSkip(13)
+
+-- [ Wave 14 ] --
+TDS:Place("Minigunner", -1.9203910827636719, 0.34103214740753174, -16.989728927612305)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+
+-- [ Wave 16 ] --
+TDS:Place("Minigunner", -1.0593013763427734, 0.5654110908508301, -19.90522575378418)
+TDS:Upgrade(7)
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", -7.413551330566406, -0.10442471504211426, -12.654090881347656)
+TDS:Upgrade(8)
+TDS:WaitForWave(17)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+
+-- [[ END OF STRATEGY ]]
