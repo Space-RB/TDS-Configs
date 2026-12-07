@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 124 | [Open](Simplicity/README.md) |
+| Mason Arch | 6 | [Open](Mason%20Arch/README.md) |
 
+| Simplicity | 124 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -27,7 +28,6 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
-| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
