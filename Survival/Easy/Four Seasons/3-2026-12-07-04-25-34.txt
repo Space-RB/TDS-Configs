@@ -1,0 +1,34 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoTrials = true
+_G.HideUsername = true
+_G.StartHubStrategy = "698F7CDC-72A5-4704-8DDE-AFC35BB1212D"
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Sniper", "Demoman", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Four Seasons", {})
+TDS:Ready()
+
+-- [ Wave 4 ] --
+TDS:Place("Scout", 28.49437141418457, 0.7499982118606567, 5.018690586090088)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Demoman", -17.93578338623047, 0.7500020861625671, -19.956804275512695)
+
+-- [ Wave 5 ] --
+TDS:Place("Demoman", 23.777305603027344, 0.7499786019325256, 15.512929916381836)
+
+-- [ Wave 6 ] --
+TDS:Place("Demoman", 48.229087829589844, 0.7500002384185791, -7.590593338012695)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
