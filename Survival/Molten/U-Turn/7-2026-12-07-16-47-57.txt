@@ -1,0 +1,222 @@
+_G.AutoChain = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Military Base", "Minigunner", "Crook Boss", "Commander")
+TDS:Mode("Molten")
+TDS:GameInfo("U-Turn", {})
+TDS:Place("Militant", 8.868949890136719, 1.0000064373016357, -8.754916191101074)
+TDS:Ready()
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Minigunner", 15.756051063537598, 1.0000064373016357, -6.374190807342529)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Minigunner", 12.720008850097656, 1.0000064373016357, -6.529258728027344)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Commander", 8.868949890136719, 1.0000064373016357, -5.714916229248047)
+TDS:Upgrade(4)
+TDS:Place("Minigunner", 15.756051063537598, 1.0000064373016357, -3.334190845489502)
+TDS:VoteSkip(9)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", 12.720008850097656, 1.0000064373016357, -3.4892587661743164)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Minigunner", 15.756051063537598, 1.0000064373016357, -0.2941908836364746)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Place("Minigunner", 15.756051063537598, 1.0000064373016357, -9.414190292358398)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Minigunner", 12.720008850097656, 1.0000064373016357, -9.569258689880371)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Place("Minigunner", 12.720008850097656, 1.0000064373016357, -0.44925880432128906)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Place("Minigunner", 15.756051063537598, 1.0000064373016357, -12.454190254211426)
+TDS:Upgrade(11)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+TDS:Place("Minigunner", 9.669279098510742, 1.0000064373016357, -11.71104621887207)
+TDS:Upgrade(12)
+TDS:Place("Minigunner", 9.75740909576416, 1.0000064373016357, -2.8076424598693848)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Place("Crook Boss", 3.8633275032043457, 1.0000064373016357, -10.278704643249512)
+TDS:Place("Crook Boss", 3.8633275032043457, 1.0000064373016357, -7.238704681396484)
+TDS:Place("Crook Boss", 3.8633275032043457, 1.0000064373016357, -4.198704719543457)
+TDS:VoteSkip(18)
+TDS:Place("Crook Boss", 3.8633275032043457, 1.0000064373016357, -1.1587047576904297)
+
+-- [ Wave 19 ] --
+TDS:Place("Crook Boss", 3.8633275032043457, 1.0000064373016357, 1.8812952041625977)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:WaitForWave(21)
+TDS:Sell(1)
+TDS:Place("Minigunner", 9.840147972106934, 1.0000064373016357, -8.595605850219727)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 22 ] --
+TDS:Place("Minigunner", 9.75740909576416, 1.0000064373016357, 0.23235750198364258)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(4)
+TDS:Place("Minigunner", 9.392953872680664, 1.0000064373016357, -14.704320907592773)
+TDS:Upgrade(21)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(21)
+TDS:Place("Minigunner", 11.542558670043945, 1.0000064373016357, -16.853925704956055)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Minigunner", 14.351152420043945, 1.0000064373016357, -18.017282485961914)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Place("Military Base", -2.823380947113037, 1.0000064373016357, 0.9190816879272461)
+TDS:Place("Military Base", -2.823380947113037, 1.0000064373016357, -3.6209182739257812)
+TDS:Place("Military Base", -2.823380947113037, 1.0000064373016357, -8.160918235778809)
+TDS:Place("Military Base", -2.823380947113037, 1.0000064373016357, -12.700918197631836)
+TDS:Place("Military Base", -0.12302851676940918, 1.0000064373016357, -16.350534439086914)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(28)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+TDS:Upgrade(4)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(20)
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+TDS:Upgrade(2)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(19)
+TDS:Upgrade(12)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(22)
+TDS:Upgrade(23)
+TDS:Upgrade(15)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(14)
+TDS:Upgrade(18)
+TDS:Upgrade(28)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(13)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(19)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(20)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+TDS:Upgrade(28)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+
+-- [[ END OF STRATEGY ]]
