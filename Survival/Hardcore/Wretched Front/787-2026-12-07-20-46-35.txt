@@ -1,0 +1,147 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Military Base", "Minigunner", "Crook Boss", "Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Pyromancer", -4.562044620513916, 0.9634178876876831, -31.66817283630371)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", 0.0054975152015686035, 0.33283254504203796, -14.859498977661133)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 2.8508400917053223, 0.39575064182281494, -13.609245300292969)
+TDS:Upgrade(3)
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 0.48870205879211426, 0.5440660715103149, -17.860851287841797)
+TDS:Upgrade(4)
+TDS:VoteSkip(9)
+TDS:Place("Militant", 3.264370918273926, 0.5920007228851318, -16.620986938476562)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Militant", 2.9502904415130615, 0.6236748099327087, -19.644718170166016)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 5.659433841705322, 0.564555287361145, -14.772603034973145)
+TDS:Upgrade(7)
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", -2.352147102355957, 0.30186161398887634, -16.778642654418945)
+TDS:Upgrade(8)
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", 0.1746220588684082, 0.6227483749389648, -20.88458251953125)
+TDS:Upgrade(9)
+TDS:Place("Militant", -2.666227340698242, 0.5362546443939209, -19.8023738861084)
+TDS:Upgrade(10)
+TDS:VoteSkip(13)
+
+-- [ Wave 14 ] --
+TDS:Place("Militant", -5.160740852355957, 0.2307325005531311, -17.941999435424805)
+TDS:Upgrade(11)
+TDS:Place("Militant", -2.1830227375030518, 0.6821116805076599, -22.803726196289062)
+TDS:Upgrade(12)
+TDS:VoteSkip(14)
+TDS:Place("Militant", -5.474821090698242, 0.4874955415725708, -20.965730667114258)
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+TDS:WaitForWave(15)
+TDS:Sell(5)
+TDS:Place("Pyromancer", 3.2643704414367676, 0.5920007228851318, -16.620986938476562)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(14)
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(14)
+TDS:VoteSkip(17)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(10)
+TDS:VoteSkip(18)
+TDS:Upgrade(9)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:VoteSkip(19)
+TDS:Place("Minigunner", -7.271262168884277, -0.10164612531661987, -12.56378173828125)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(15)
+TDS:VoteSkip(20)
+TDS:Upgrade(15)
+
+-- [ Wave 21 ] --
+TDS:VoteSkip(21)
+
+-- [ Wave 22 ] --
+TDS:Place("Minigunner", 9.726020812988281, 0.5493890643119812, 17.314680099487305)
+TDS:Upgrade(16)
+TDS:VoteSkip(22)
+TDS:WaitForWave(22)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+
+-- [[ END OF STRATEGY ]]
