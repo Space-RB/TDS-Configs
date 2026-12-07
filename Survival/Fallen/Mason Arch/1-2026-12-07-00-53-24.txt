@@ -1,0 +1,38 @@
+_G.AutoNecro = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Electroshocker", "Trapper", "Shotgunner", "Boomerang")
+TDS:Mode("Fallen")
+TDS:GameInfo("Mason Arch", {})
+TDS:Place("Boomerang", 0.17905950546264648, 1.0806553363800049, 57.75373840332031)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Boomerang", 0.13887208700180054, 1.0500080585479736, -44.347816467285156)
+TDS:VoteSkip(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:WaitForWave(4)
+TDS:Sell(1)
+TDS:Sell(2)
+
+-- [[ END OF STRATEGY ]]
