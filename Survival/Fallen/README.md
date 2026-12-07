@@ -16,18 +16,18 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
+| Cataclysm | 24 | [Open](Cataclysm/README.md) |
 
 | Simplicity | 119 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
-| Cataclysm | 23 | [Open](Cataclysm/README.md) |
 | U-Turn | 13 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
+| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
