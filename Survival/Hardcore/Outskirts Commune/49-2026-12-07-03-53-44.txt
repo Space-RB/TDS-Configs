@@ -1,0 +1,64 @@
+_G.AutoGems = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.StartHubStrategy = "236F7316-9FF3-4D38-A0E5-6D8B1A1C71BD"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Military Base", "Trapper", "Mortar", "Shotgunner")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+TDS:Place("Trapper", -16.50033950805664, 501.3629455566406, 22.022842407226562)
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 15.112823486328125, 501.2839050292969, 12.17306137084961)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Military Base", 14.92286491394043, 504.05908203125, -23.70256233215332)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", -7.989810943603516, 503.08599853515625, -15.498501777648926)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Mortar", -7.221792697906494, 505.8803405761719, 6.0053510665893555)
+
+-- [ Wave 12 ] --
+TDS:Place("Military Base", 15.32388973236084, 504.0986633300781, -28.507526397705078)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -2.8155908584594727, 502.5315856933594, -3.9459915161132812)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Place("Mortar", 9.183120727539062, 505.6708984375, -17.588275909423828)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", 19.443147659301758, 504.03326416015625, -24.51519775390625)
+
+-- [ Wave 19 ] --
+TDS:Place("Mortar", 9.549026489257812, 505.7541809082031, -14.36713981628418)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
