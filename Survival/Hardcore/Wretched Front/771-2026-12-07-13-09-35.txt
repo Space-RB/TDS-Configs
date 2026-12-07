@@ -1,0 +1,124 @@
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "EvolvedEnforcer", "EvolvedOperator", "Farm", "Boomerang")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -10.43450927734375, 1.5427095890045166, 24.88291358947754)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -10.434492111206055, 1.5288262367248535, 28.422889709472656)
+TDS:Place("Farm", -10.434492111206055, 1.4743835926055908, 31.962890625)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -10.434490203857422, 1.3916401863098145, 35.502891540527344)
+TDS:Upgrade(4)
+TDS:Place("Farm", -13.965629577636719, 1.5810317993164062, 25.13349151611328)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Boomerang", 6.376493453979492, 1.342660665512085, 22.6048526763916)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Place("Farm", -13.795980453491211, 1.5600172281265259, 29.403987884521484)
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Place("Farm", -13.802074432373047, 1.488810420036316, 32.9439811706543)
+TDS:Place("Farm", -17.289608001708984, 1.6758848428726196, 23.915800094604492)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", -16.700834274291992, 1.506110429763794, 27.380767822265625)
+TDS:Place("Farm", -17.000568389892578, 1.5059773921966553, 30.908056259155273)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Place("Boomerang", 3.336493492126465, 1.374305009841919, 22.6048526763916)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("EvolvedOperator", 4.8564934730529785, 1.2241010665893555, 20.2652587890625)
+TDS:Place("EvolvedOperator", 7.382884979248047, 1.0991499423980713, 20.002685546875)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Place("EvolvedOperator", 6.49315881729126, 0.7033320665359497, 17.663925170898438)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(6)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedEnforcer", 8.91649341583252, 1.3148319721221924, 22.6048526763916)
+TDS:Upgrade(16)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedJuggernaut", 1.2324588298797607, 1.3203797340393066, 19.15599250793457)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(6)
+TDS:Place("EvolvedEnforcer", 10.956493377685547, 1.2767555713653564, 22.6048526763916)
+
+-- [[ END OF STRATEGY ]]
