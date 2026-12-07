@@ -16,13 +16,13 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 9 | [Open](Mason%20Arch/README.md) |
+| Simplicity | 125 | [Open](Simplicity/README.md) |
 
-| Simplicity | 124 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 13 | [Open](U-Turn/README.md) |
+| Mason Arch | 9 | [Open](Mason%20Arch/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
