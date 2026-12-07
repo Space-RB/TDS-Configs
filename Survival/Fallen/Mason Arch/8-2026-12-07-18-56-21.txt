@@ -1,0 +1,53 @@
+_G.AutoNecro = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Electroshocker", "Trapper", "Shotgunner", "Boomerang")
+TDS:Mode("Fallen")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+TDS:Place("Trapper", -2.6130056381225586, 1.0500080585479736, -17.525421142578125)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", 2.6955440044403076, 1.0500080585479736, -17.4599666595459)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 0.01471555233001709, 1.0500080585479736, -8.939541816711426)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", 3.6574621200561523, 1.0500080585479736, -14.444648742675781)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Electroshocker", -3.530838966369629, 1.0500080585479736, -14.558652877807617)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:WaitForWave(9)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+
+-- [[ END OF STRATEGY ]]
