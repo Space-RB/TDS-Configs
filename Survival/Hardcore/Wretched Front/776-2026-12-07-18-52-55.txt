@@ -1,0 +1,85 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Pyromancer", "Ace Pilot", "Cowboy", "Mercenary Base")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -9.1594877243042, 0.9874830842018127, -31.942354202270508)
+
+-- [ Wave 2 ] --
+TDS:Place("Ace Pilot", -5.929408073425293, 0.9576713442802429, -32.08446502685547)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", -10.155029296875, 1.0298218727111816, -35.11455535888672)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Military Base", -26.494796752929688, -0.40602564811706543, 7.441279888153076)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Ace Pilot", 6.8185529708862305, 0.5479785203933716, -14.23459243774414)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Military Base", -27.365764617919922, -0.574594259262085, 2.834763526916504)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("Pyromancer", -8.746853828430176, 0.9503068923950195, -28.766098022460938)
+TDS:Upgrade(7)
+TDS:Place("Cowboy", -7.579283714294434, 1.0027711391448975, -35.237918853759766)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -28.992137908935547, -0.8556973934173584, -1.7376279830932617)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Place("Ace Pilot", 11.66073226928711, 1.1153652667999268, 21.40697479248047)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Place("Cowboy", -0.8035888671875, 1.4675941467285156, 32.12004852294922)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
