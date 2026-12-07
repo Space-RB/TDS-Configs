@@ -1,0 +1,55 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Hacker", "Military Base", "DJ Booth", "Engineer")
+TDS:Mode("Frost")
+TDS:GameInfo("Wrecked Battlefield", {"Broke"})
+TDS:Ready()
+TDS:Place("Engineer", 9.261751174926758, 3.5999786853790283, 19.751928329467773)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", 8.827757835388184, 3.59997820854187, 16.743066787719727)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("DJ Booth", 12.865777969360352, 3.5999841690063477, 16.616621017456055)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 9.882802963256836, 3.5999953746795654, 13.89201831817627)
+TDS:Upgrade(4)
+TDS:Place("Engineer", 6.886199474334717, 3.59997820854187, 14.403846740722656)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Engineer", 5.831154823303223, 3.59997820854187, 17.25489616394043)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", 6.265148162841797, 3.59997820854187, 20.263757705688477)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+TDS:Place("Hacker", 3.456554412841797, 3.59997820854187, 19.100400924682617)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
