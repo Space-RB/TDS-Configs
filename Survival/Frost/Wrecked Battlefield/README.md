@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 4 recorded strategies available for this map**
+**📦 5 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 2 | 2026-10-30 07:29 UTC | Frost | Glass, Limitation | Gatling Gun, EvolvedJuggernaut, Golden Cowboy, Mortar, Hacker | [Open](2-2026-10-30-07-29-59.txt) |
 | 3 | 2026-11-30 21:57 UTC | Frost | — | Golden Cowboy, EvolvedKingpin, EvolvedMechaBase, Gatling Gun, DJ Booth | [Open](3-2026-11-30-21-57-47.txt) |
 | 4 | 2026-11-30 22:05 UTC | Frost | — | Golden Cowboy, EvolvedKingpin, EvolvedMechaBase, Gatling Gun, DJ Booth | [Open](4-2026-11-30-22-05-31.txt) |
+| 5 | 2026-12-07 14:03 UTC | Frost | Broke | Gatling Gun, Hacker, Military Base, DJ Booth, Engineer | [Open](5-2026-12-07-14-03-27.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
