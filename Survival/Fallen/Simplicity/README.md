@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 128 recorded strategies available for this map**
+**📦 129 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -146,6 +146,7 @@ Select a strategy below and open its config file.
 | 126 | 2026-12-07 19:00 UTC | Fallen | — | Shotgunner, Scout, None | [Open](126-2026-12-07-19-00-07.txt) |
 | 127 | 2026-12-07 21:03 UTC | Fallen | — | Militant, Military Base, Minigunner, Crook Boss, Tesla | [Open](127-2026-12-07-21-03-57.txt) |
 | 128 | 2026-12-07 21:25 UTC | Fallen | — | Militant, Minigunner, Crook Boss, Tesla, Turret | [Open](128-2026-12-07-21-25-10.txt) |
+| 129 | 2026-12-07 21:38 UTC | Fallen | — | Militant, Minigunner, Crook Boss, Tesla, Turret | [Open](129-2026-12-07-21-38-20.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
