@@ -1,0 +1,130 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Turret", "DJ Booth", "EvolvedMechaBase", "Shotgunner")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Militant", 0.024945378303527832, 1.0000081062316895, 24.685575485229492)
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Shotgunner", -4.658627986907959, 1.0000081062316895, 34.989810943603516)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Militant", -3.0149049758911133, 1.0000081062316895, 24.655410766601562)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Militant", -1.5211032629013062, 1.0000081062316895, 27.303081512451172)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", -1.4688563346862793, 1.0000081062316895, 22.037904739379883)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -10.722311973571777, 1.0000081062316895, 30.091323852539062)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", -4.150697708129883, 1.0000081062316895, 18.994070053100586)
+TDS:Upgrade(7)
+TDS:SetOption(7, "Track", "Green")
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Place("Turret", -4.928245544433594, 1.0749973058700562, 4.032398223876953)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Place("Militant", 1.5709940195083618, 1.0000081062316895, 22.068069458007812)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Militant", 1.5188966989517212, 1.0000081062316895, 27.303081512451172)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(10)
+TDS:Place("Militant", 3.0649452209472656, 1.0000081062316895, 24.685575485229492)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", -10.036796569824219, 1.0000081062316895, 19.186317443847656)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Place("Shotgunner", -7.996796607971191, 1.0000081062316895, 19.186317443847656)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Shotgunner", -10.487308502197266, 1.0000081062316895, 21.189172744750977)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Shotgunner", -8.447351455688477, 1.0000081062316895, 21.175941467285156)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Shotgunner", -10.595841407775879, 1.0000081062316895, 27.933652877807617)
+TDS:Upgrade(16)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(16)
+TDS:Place("Shotgunner", -8.712165832519531, 1.0000081062316895, 30.01990509033203)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Shotgunner", -8.556509017944336, 1.0000081062316895, 27.98585319519043)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:WaitForWave(20)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+
+-- [[ END OF STRATEGY ]]
