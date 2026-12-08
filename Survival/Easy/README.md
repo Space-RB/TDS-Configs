@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 1 | [Open](Chess%20Board/README.md) |
+| Lay By | 12 | [Open](Lay%20By/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 88 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 66 | [Open](Dead%20Ahead/README.md) |
-| Lay By | 11 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 5 | [Open](Crossroads/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
@@ -36,6 +35,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
+| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
