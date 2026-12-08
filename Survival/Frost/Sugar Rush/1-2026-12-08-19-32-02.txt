@@ -1,0 +1,50 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Minigunner", "Brawler", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Sugar Rush", {})
+TDS:Ready()
+TDS:Place("Brawler", -28.729408264160156, 13.20349407196045, -72.20762634277344)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Brawler", -28.95323944091797, 13.206865310668945, -74.86917114257812)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", -29.114479064941406, 13.217344284057617, -76.90278625488281)
+TDS:Upgrade(3)
+TDS:Place("Farm", -28.78211212158203, 13.243914604187012, -54.76236343383789)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -24.222890853881836, 13.229928970336914, -54.610374450683594)
+TDS:Place("Brawler", -25.891813278198242, 13.18944263458252, -71.80900573730469)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Place("Brawler", -28.778974533081055, 13.2302827835083, -79.79702758789062)
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", -19.761789321899414, 13.216489791870117, -53.698204040527344)
+TDS:Upgrade(8)
+TDS:Place("Brawler", -14.852006912231445, 13.007823944091797, -17.05624771118164)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
