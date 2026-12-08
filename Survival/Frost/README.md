@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 136 | [Open](Simplicity/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 
+| Simplicity | 136 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 59 | [Open](Lay%20By/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
