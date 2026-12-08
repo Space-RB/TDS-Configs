@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-01 18:32 UTC | Molten | — | Warlock, Slasher, EvolvedEnforcer, Archer, Golden Cowboy | [Open](6-2026-12-01-18-32-55.txt) |
 | 7 | 2026-12-02 22:19 UTC | Molten | Committed, Glass, HiddenEnemies | Golden Cowboy, EvolvedMechaBase, Paintballer, Sledger, EvolvedKingpin | [Open](7-2026-12-02-22-19-10.txt) |
 | 8 | 2026-12-07 22:03 UTC | Molten | — | Crook Boss, Tesla, Turret, Scout, Shotgunner | [Open](8-2026-12-07-22-03-04.txt) |
+| 9 | 2026-12-08 18:33 UTC | Molten | — | Farm, DJ Booth, EvolvedMechaBase, Turret, Militant | [Open](9-2026-12-08-18-33-48.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
