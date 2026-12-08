@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
+| Simplicity | 129 | [Open](Simplicity/README.md) |
 
-| Simplicity | 128 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -54,6 +53,7 @@ Choose one of the categories below to continue.
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 </div>
 
