@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
+| Simplicity | 135 | [Open](Simplicity/README.md) |
 
-| Simplicity | 134 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 59 | [Open](Lay%20By/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
@@ -30,6 +29,7 @@ Choose one of the categories below to continue.
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
