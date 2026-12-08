@@ -1,0 +1,364 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.SellFarms = true
+_G.SellFarmsWave = 40
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "DJ Booth", "EvolvedMechaBase", "Militant", "Mortar")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Militant", -8.798975944519043, 0.9999865293502808, -8.802833557128906)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -6.211905002593994, 1.8661611080169678, 13.4909086227417)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -9.749824523925781, 1.8661918640136719, 13.612268447875977)
+TDS:Upgrade(3)
+TDS:Place("Farm", -6.22539758682251, 1.8661892414093018, 17.0308837890625)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:VoteSkip(4)
+TDS:Place("Militant", 0.2832963764667511, 0.9999831914901733, -8.82197093963623)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:VoteSkip(5)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -9.749824523925781, 1.866189956665039, 17.152267456054688)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Mortar", 2.3336856365203857, 10.0264253616333, 9.975809097290039)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Place("Farm", -5.776857376098633, 1.8661892414093018, 20.5423526763916)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", -9.276612281799316, 1.8661946058273315, 20.642536163330078)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:VoteSkip(10)
+TDS:Upgrade(9)
+TDS:Place("Farm", -5.184544086456299, 1.8661880493164062, 24.032447814941406)
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", -8.722941398620605, 1.8661880493164062, 24.13896942138672)
+TDS:Upgrade(11)
+TDS:VoteSkip(11)
+TDS:Upgrade(11)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+TDS:Place("Militant", 7.286733627319336, 0.9999632835388184, -3.350325584411621)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:VoteSkip(12)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("DJ Booth", 0.44810575246810913, 0.9999831914901733, -2.808339834213257)
+TDS:SetOption(13, "Track", "Green")
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedMechaBase", 0.2832963764667511, 0.9999995827674866, -14.861970901489258)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(14)
+TDS:VoteSkip(16)
+TDS:Upgrade(14)
+
+-- [ Wave 17 ] --
+TDS:Place("Mortar", 5.142279624938965, 10.0264253616333, 11.139166831970215)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:VoteSkip(17)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(13)
+TDS:Place("Farm", -12.953717231750488, 1.4456748962402344, 12.106795310974121)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Farm", -13.163171768188477, 1.6643447875976562, 15.640593528747559)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedMechaBase", 16.889495849609375, 0.9999959468841553, -3.7411983013153076)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+TDS:Place("Mortar", 3.0902132987976074, 10.0264253616333, 13.339289665222168)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(18)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(18, 2)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 29 ] --
+TDS:Place("EvolvedMechaBase", 9.046534538269043, 1.0000028610229492, -17.081714630126953)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20, 2)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Mortar", 6.048099994659424, 10.064092636108398, 14.041078567504883)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 31 ] --
+TDS:Place("Militant", -2.526841163635254, 0.9999831914901733, 2.204340934753418)
+TDS:Place("Militant", 5.333286762237549, 0.9999831914901733, -5.667909622192383)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(23)
+
+-- [ Wave 32 ] --
+TDS:Place("Militant", 6.996581077575684, 0.9999831914901733, -8.189043998718262)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Militant", 6.4623870849609375, 0.9999907612800598, -11.507794380187988)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("Militant", 9.468700408935547, 0.9999951720237732, -11.056485176086426)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Militant", 11.618305206298828, 0.9999910593032837, -8.906880378723145)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Militant", -3.546532154083252, 0.9999911785125732, -3.4120516777038574)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Militant", -6.586532115936279, 0.9999874234199524, -3.4120516777038574)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("Militant", 0.5131587982177734, 0.9999831914901733, 2.204340934753418)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Militant", 3.553158760070801, 0.9999831914901733, 2.204340934753418)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Militant", 6.593158721923828, 0.9999831914901733, 2.204340934753418)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Militant", 9.633158683776855, 0.9999632835388184, 2.204340934753418)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+
+-- [ Wave 33 ] --
+TDS:Place("Militant", 12.30316162109375, 0.9999935626983643, 0.17175531387329102)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Militant", -7.749889373779297, 1.0000001192092896, -0.6034579277038574)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Militant", -2.7567036151885986, 1.0000014305114746, -8.82197093963623)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Place("Militant", -5.796703338623047, 0.9999960660934448, -8.82197093963623)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Place("Militant", -9.600523948669434, 1.0000005960464478, -3.015252113342285)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("Militant", -11.83897590637207, 0.9999859929084778, -8.802833557128906)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Place("Militant", -4.874342918395996, 0.9999922513961792, -11.718667030334473)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+
+-- [ Wave 38 ] --
+TDS:WaitForWave(38)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+TDS:Sell(19)
+TDS:Sell(20)
+TDS:Sell(21)
+TDS:Sell(22)
+TDS:Sell(23)
+TDS:Sell(24)
+TDS:Sell(25)
+TDS:Sell(26)
+TDS:Sell(27)
+TDS:Sell(28)
+TDS:Sell(29)
+TDS:Sell(30)
+TDS:Sell(31)
+TDS:Sell(32)
+TDS:Sell(33)
+TDS:Sell(34)
+TDS:Sell(35)
+TDS:Sell(36)
+TDS:Sell(37)
+TDS:Sell(38)
+TDS:Sell(39)
+TDS:Sell(40)
+
+-- [[ END OF STRATEGY ]]
