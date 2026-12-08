@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-12-01 21:33 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Militant, Gatling Gun, None | [Open](9-2026-12-01-21-33-06.txt) |
 | 10 | 2026-12-04 14:36 UTC | Easy | ExplodingEnemies, Fog, Limitation | Militant, Scout, Minigunner, Shotgunner, Military Base | [Open](10-2026-12-04-14-36-41.txt) |
 | 11 | 2026-12-04 14:43 UTC | Easy | ExplodingEnemies, Fog, Limitation | Militant, Scout, Minigunner, Shotgunner, Military Base | [Open](11-2026-12-04-14-43-29.txt) |
+| 12 | 2026-12-08 15:05 UTC | Easy | Glass, Quarantine | Soldier, Military Base, EvolvedJuggernaut, DJ Booth, Hacker | [Open](12-2026-12-08-15-05-08.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
