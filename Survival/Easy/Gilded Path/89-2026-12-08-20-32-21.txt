@@ -1,0 +1,43 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Shotgunner", "None", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+TDS:Place("Soldier", -3.390597105026245, 1.0122871398925781, 19.076946258544922)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -0.37191009521484375, 0.9657368659973145, 18.717609405517578)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Soldier", -6.73779296875, 0.9758888483047485, 19.73176383972168)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", 13.628116607666016, 0.9746172428131104, 28.71633529663086)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -19.05375099182129, 1.0871610641479492, 12.914308547973633)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Place("Soldier", 7.115488529205322, 0.9760080575942993, -34.04888153076172)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", 13.84913158416748, 1.0148054361343384, 24.480327606201172)
+
+-- [[ END OF STRATEGY ]]
