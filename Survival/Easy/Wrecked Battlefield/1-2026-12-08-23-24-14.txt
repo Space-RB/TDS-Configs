@@ -1,0 +1,100 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoTrials = true
+_G.HideUsername = true
+_G.StartHubStrategy = "698F7CDC-72A5-4704-8DDE-AFC35BB1212D"
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Sniper", "Demoman", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Place("Scout", 2.211324453353882, 0.9999390840530396, 33.5567741394043)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Sniper", -3.001269578933716, 7.012988567352295, 26.903974533081055)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Sniper", -5.458959102630615, 7.012992858886719, 27.39931869506836)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Sniper", -7.579562187194824, 7.013006210327148, 26.05716896057129)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Sniper", -7.842445373535156, 7.013005256652832, 23.53080940246582)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Place("Sniper", -5.338217735290527, 7.012998104095459, 24.86219024658203)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Sniper", -2.0292506217956543, 6.656426429748535, 24.55732536315918)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+TDS:Place("Sniper", -1.0572295188903809, 6.656425952911377, 22.210670471191406)
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Place("Demoman", 7.745589256286621, 0.9999743700027466, -16.9521427154541)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Place("Scout", 10.419650077819824, 0.9999732971191406, -15.382669448852539)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Demoman", 4.705589294433594, 0.9999743700027466, -16.9521427154541)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
