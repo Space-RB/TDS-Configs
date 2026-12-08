@@ -16,19 +16,19 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Toyboard | 4 | [Open](Toyboard/README.md) |
+| Cataclysm | 14 | [Open](Cataclysm/README.md) |
 
 | Simplicity | 35 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Dead Ahead | 25 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
-| Cataclysm | 13 | [Open](Cataclysm/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 5 | [Open](Crossroads/README.md) |
+| Toyboard | 4 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
