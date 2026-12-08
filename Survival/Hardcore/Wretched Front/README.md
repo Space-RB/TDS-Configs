@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 791 recorded strategies available for this map**
+**📦 792 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -810,6 +810,7 @@ Select a strategy below and open its config file.
 | 789 | 2026-12-08 05:36 UTC | Hardcore | — | EvolvedMechaBase, Golden Pyromancer, Shotgunner, None | [Open](789-2026-12-08-05-36-37.txt) |
 | 790 | 2026-12-08 05:46 UTC | Hardcore | — | EvolvedMechaBase, Golden Pyromancer, Shotgunner, None | [Open](790-2026-12-08-05-46-15.txt) |
 | 791 | 2026-12-08 08:55 UTC | Hardcore | — | Tesla, Ranger, Minigunner, Hunter, Pyromancer | [Open](791-2026-12-08-08-55-09.txt) |
+| 792 | 2026-12-08 11:08 UTC | Hardcore | — | Assassin, Farm, Crook Boss, Commander, EvolvedMechaBase | [Open](792-2026-12-08-11-08-30.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
