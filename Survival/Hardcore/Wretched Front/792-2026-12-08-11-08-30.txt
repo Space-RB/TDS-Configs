@@ -1,0 +1,22 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Farm", "Crook Boss", "Commander", "EvolvedMechaBase")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedMechaBase", -2.1158690452575684, 1.4037729501724243, 21.797834396362305)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
