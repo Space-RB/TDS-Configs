@@ -1,0 +1,89 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.SellFarms = true
+_G.SellFarmsWave = 30
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "DJ Booth", "EvolvedMechaBase", "Mortar", "Minigunner")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Cataclysm", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Mortar", 1.2904351949691772, 6.259464263916016, -3.315373420715332)
+TDS:Place("Farm", -7.706142425537109, 1.0000081062316895, -45.496585845947266)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -7.634564399719238, 1.0000081062316895, -41.95730972290039)
+TDS:Upgrade(3)
+TDS:Place("Farm", -4.168961524963379, 1.0000081062316895, -45.3553466796875)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", -3.005544662475586, 1.0749973058700562, 3.806661367416382)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Place("Farm", -4.09738302230835, 1.0000081062316895, -41.816070556640625)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Minigunner", -0.03918170928955078, 1.074997067451477, 4.471712112426758)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Place("Minigunner", -2.0983142852783203, 1.0749932527542114, 6.708132266998291)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Mortar", -1.0679309368133545, 6.259464263916016, -1.3922818899154663)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:WaitForWave(13)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+
+-- [[ END OF STRATEGY ]]
