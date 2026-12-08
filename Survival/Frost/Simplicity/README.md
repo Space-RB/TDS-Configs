@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 135 recorded strategies available for this map**
+**📦 136 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -154,6 +154,7 @@ Select a strategy below and open its config file.
 | 133 | 2026-12-06 02:03 UTC | Frost | — | Engineer, Shotgunner, Commander, DJ Booth, Turret | [Open](133-2026-12-06-02-03-43.txt) |
 | 134 | 2026-12-06 03:13 UTC | Frost | — | Golden Scout, Shotgunner, None | [Open](134-2026-12-06-03-13-34.txt) |
 | 135 | 2026-12-08 14:25 UTC | Frost | — | Gatling Gun, Hacker, DJ Booth, EvolvedKingpin, Golden Cowboy | [Open](135-2026-12-08-14-25-19.txt) |
+| 136 | 2026-12-08 18:30 UTC | Frost | — | Gatling Gun, Hacker, EvolvedKingpin, EvolvedMechaBase, Engineer | [Open](136-2026-12-08-18-30-53.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
