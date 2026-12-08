@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
+| Crossroads | 5 | [Open](Crossroads/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Simplicity | 34 | [Open](Simplicity/README.md) |
@@ -28,7 +28,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
-| Crossroads | 4 | [Open](Crossroads/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
@@ -39,6 +38,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
+| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
