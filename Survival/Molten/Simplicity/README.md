@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 32 recorded strategies available for this map**
+**📦 33 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -51,6 +51,7 @@ Select a strategy below and open its config file.
 | 30 | 2026-12-06 11:47 UTC | Molten | — | Shotgunner, Military Base, Minigunner, Crook Boss, Assassin | [Open](30-2026-12-06-11-47-39.txt) |
 | 31 | 2026-12-07 23:25 UTC | Molten | — | Crook Boss, Scout, Shotgunner, Minigunner, Tesla | [Open](31-2026-12-07-23-25-52.txt) |
 | 32 | 2026-12-08 00:05 UTC | Molten | — | Crook Boss, Scout, Shotgunner, Minigunner, Tesla | [Open](32-2026-12-08-00-05-02.txt) |
+| 33 | 2026-12-08 06:10 UTC | Molten | — | Scout, Shotgunner, Tesla, Turret, Ranger | [Open](33-2026-12-08-06-10-50.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
