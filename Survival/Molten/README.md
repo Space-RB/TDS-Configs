@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 25 | [Open](Dead%20Ahead/README.md) |
+| Toyboard | 3 | [Open](Toyboard/README.md) |
 
 | Simplicity | 35 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
+| Dead Ahead | 25 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 13 | [Open](Cataclysm/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
@@ -43,7 +44,6 @@ Choose one of the categories below to continue.
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
-| Toyboard | 2 | [Open](Toyboard/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
