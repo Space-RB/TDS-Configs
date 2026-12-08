@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 34 | [Open](Simplicity/README.md) |
+| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 
 | Unknown | 35 | [Open](Unknown/README.md) |
+| Simplicity | 34 | [Open](Simplicity/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 13 | [Open](Cataclysm/README.md) |
@@ -51,7 +52,6 @@ Choose one of the categories below to continue.
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
-| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
 | Sky Islands | 1 | [Open](Sky%20Islands/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
