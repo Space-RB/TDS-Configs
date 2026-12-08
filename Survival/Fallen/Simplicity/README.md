@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 136 recorded strategies available for this map**
+**📦 137 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -154,6 +154,7 @@ Select a strategy below and open its config file.
 | 134 | 2026-12-08 14:18 UTC | Fallen | — | Assassin, Military Base, DJ Booth, Hacker, Gatling Gun | [Open](134-2026-12-08-14-18-18.txt) |
 | 135 | 2026-12-08 17:10 UTC | Fallen | — | Farm, DJ Booth, EvolvedMechaBase, Militant, Mortar | [Open](135-2026-12-08-17-10-34.txt) |
 | 136 | 2026-12-08 17:18 UTC | Fallen | — | Farm, DJ Booth, EvolvedMechaBase, Militant, Mortar | [Open](136-2026-12-08-17-18-01.txt) |
+| 137 | 2026-12-08 17:42 UTC | Fallen | — | Farm, DJ Booth, EvolvedMechaBase, Militant, Mortar | [Open](137-2026-12-08-17-42-05.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
