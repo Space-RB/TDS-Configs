@@ -1,0 +1,305 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.SellFarms = true
+_G.SellFarmsWave = 35
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Scout", "Shotgunner", "Minigunner", "Tesla")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Scout", -23.704959869384766, 1.0000009536743164, -5.258851051330566)
+TDS:Place("Scout", -23.704959869384766, 1.0000004768371582, -2.218851089477539)
+TDS:Place("Scout", -23.704959869384766, 0.9999999403953552, 0.8211488723754883)
+TDS:Place("Scout", -18.113969802856445, 1.0000003576278687, -1.8236117362976074)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Shotgunner", -17.726409912109375, 0.9999834895133972, -6.25867223739624)
+TDS:VoteSkip(4)
+TDS:Place("Scout", 14.275323867797852, 0.9999816417694092, 9.274914741516113)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:WaitForWave(6)
+TDS:Sell(6)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", -12.171634674072266, 1.0000005960464478, -3.4706616401672363)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", -9.155284881591797, 1.0000007152557373, -3.7652597427368164)
+TDS:Upgrade(8)
+TDS:Place("Minigunner", -6.1152849197387695, 0.9999881386756897, -3.7652597427368164)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:WaitForWave(11)
+TDS:Sell(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -17.726409912109375, 1.0000007152557373, -4.218671798706055)
+TDS:Place("Shotgunner", -17.726409912109375, 1.0000004768371582, -2.1786718368530273)
+TDS:Place("Shotgunner", -17.726409912109375, 0.9999875426292419, -8.29867172241211)
+
+-- [ Wave 13 ] --
+TDS:WaitForWave(13)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Place("Scout", -15.248138427734375, 0.9999896883964539, -8.844482421875)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Place("Tesla", -2.7053627967834473, 0.9999920129776001, -2.884375810623169)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(12)
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Place("Tesla", 1.33463716506958, 0.9999831914901733, -2.884375810623169)
+TDS:Place("Minigunner", -7.728874683380127, 0.9999852776527405, -1.0222055912017822)
+TDS:Upgrade(16)
+TDS:Place("Minigunner", -7.728874206542969, 0.9999997615814209, 2.017794370651245)
+TDS:Upgrade(17)
+TDS:Place("Shotgunner", -10.23017406463623, 0.9999831914901733, -1.463909387588501)
+
+-- [ Wave 23 ] --
+TDS:Place("Shotgunner", -9.76386833190918, 0.9999831914901733, 0.49779462814331055)
+TDS:Place("Shotgunner", -12.120015144348145, 1.000000238418579, -0.8023586273193359)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(18)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+
+-- [ Wave 25 ] --
+TDS:Place("Shotgunner", -11.682757377624512, 0.9999998807907104, 1.1902289390563965)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:VoteSkip(25)
+
+-- [ Wave 26 ] --
+TDS:Place("Minigunner", 12.171630859375, 0.9999908208847046, -8.807393074035645)
+TDS:Upgrade(22)
+TDS:Place("Minigunner", 9.131630897521973, 0.9999909400939941, -8.807393074035645)
+TDS:Upgrade(23)
+TDS:Place("Minigunner", 10.651630401611328, 0.9999938607215881, -11.440110206604004)
+TDS:Upgrade(24)
+TDS:Place("Minigunner", 7.611630439758301, 0.9999959468841553, -11.440110206604004)
+TDS:Upgrade(25)
+TDS:Place("Minigunner", 5.4620256423950195, 0.9999958872795105, -9.290505409240723)
+TDS:Upgrade(26)
+TDS:Place("Minigunner", 6.982026100158691, 0.9999831914901733, -6.6577887535095215)
+TDS:Upgrade(27)
+TDS:WaitForWave(26)
+TDS:Sell(23)
+TDS:Sell(25)
+
+-- [ Wave 27 ] --
+TDS:Place("Shotgunner", 6.507616996765137, 0.9999915957450867, -11.600865364074707)
+TDS:WaitForWave(27)
+TDS:Sell(28)
+TDS:Place("Shotgunner", 9.679614067077637, 0.9999914169311523, -9.093456268310547)
+TDS:Place("Minigunner", 7.611791610717773, 0.9999958872795105, -11.408818244934082)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(30)
+
+-- [ Wave 28 ] --
+TDS:Place("Minigunner", -7.728874206542969, 0.9999992251396179, 5.057794570922852)
+TDS:Upgrade(31)
+TDS:Place("Minigunner", -0.05984216928482056, 0.9999831914901733, -8.8255615234375)
+TDS:Upgrade(32)
+TDS:Place("Minigunner", -3.099842071533203, 1.0000014305114746, -8.8255615234375)
+TDS:Upgrade(33)
+TDS:Upgrade(14)
+TDS:Place("Minigunner", -6.1398420333862305, 0.9999929070472717, -8.8255615234375)
+TDS:Upgrade(34)
+TDS:Place("Minigunner", -9.179841995239258, 0.9999860525131226, -8.8255615234375)
+TDS:Place("Minigunner", -12.219841957092285, 0.9999834895133972, -8.8255615234375)
+TDS:Upgrade(36)
+TDS:Upgrade(35)
+TDS:Place("Minigunner", 12.323028564453125, 0.9999812245368958, -3.7938547134399414)
+TDS:Upgrade(37)
+TDS:Place("Minigunner", 12.323028564453125, 0.9999755024909973, -0.7538547515869141)
+TDS:Upgrade(38)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(15)
+TDS:Place("Crook Boss", -2.670156478881836, 0.9999831914901733, 2.2878894805908203)
+TDS:Place("Crook Boss", 0.3698434829711914, 0.9999831914901733, 2.2878894805908203)
+TDS:Place("Crook Boss", 3.4098434448242188, 0.9999831914901733, 2.2878894805908203)
+TDS:Place("Crook Boss", 6.449843406677246, 0.9999831914901733, 2.2878894805908203)
+TDS:Place("Crook Boss", 4.937289237976074, 0.9999831914901733, -3.0847628116607666)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Place("Minigunner", 9.489843368530273, 0.9999632835388184, 2.2878894805908203)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Place("Minigunner", 12.529830932617188, 0.9999895095825195, 2.2791030406951904)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+
+-- [ Wave 30 ] --
+TDS:Place("Minigunner", 14.955745697021484, 0.9999952912330627, -2.273854970932007)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Place("Minigunner", -4.619842052459717, 0.9999955892562866, -11.45827865600586)
+TDS:Place("Minigunner", -1.5798420906066895, 1.0000019073486328, -11.45827865600586)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(32)
+TDS:Upgrade(33)
+TDS:Upgrade(9)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(31)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(36)
+TDS:Upgrade(35)
+TDS:Upgrade(34)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(30)
+TDS:Upgrade(24)
+TDS:Upgrade(22)
+TDS:Upgrade(37)
+TDS:Upgrade(38)
+TDS:Upgrade(45)
+TDS:Upgrade(44)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(18)
+TDS:Upgrade(29)
+TDS:Upgrade(39)
+TDS:Upgrade(40)
+TDS:VoteSkip(31)
+TDS:Upgrade(41)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(42)
+TDS:Upgrade(43)
+TDS:Upgrade(9)
+TDS:Upgrade(32)
+TDS:Upgrade(33)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(14)
+TDS:VoteSkip(33)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(21)
+TDS:VoteSkip(34)
+TDS:Upgrade(39)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(40)
+TDS:Upgrade(41)
+TDS:Upgrade(42)
+TDS:Upgrade(43)
+TDS:Upgrade(45)
+TDS:Upgrade(38)
+TDS:Upgrade(37)
+TDS:Upgrade(46)
+TDS:Upgrade(22)
+TDS:Upgrade(30)
+TDS:Upgrade(24)
+TDS:Upgrade(48)
+TDS:Upgrade(47)
+TDS:Upgrade(34)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(31)
+TDS:Upgrade(37)
+TDS:Upgrade(38)
+TDS:Upgrade(44)
+TDS:Upgrade(9)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(31)
+
+-- [[ END OF STRATEGY ]]
