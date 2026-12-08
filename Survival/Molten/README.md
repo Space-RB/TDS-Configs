@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Toyboard | 3 | [Open](Toyboard/README.md) |
+| Toyboard | 4 | [Open](Toyboard/README.md) |
 
 | Simplicity | 35 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
