@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 12 | [Open](Dead%20Ahead/README.md) |
+| Sugar Rush | 3 | [Open](Sugar%20Rush/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
+| Dead Ahead | 12 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
@@ -28,7 +29,6 @@ Choose one of the categories below to continue.
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
-| Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
