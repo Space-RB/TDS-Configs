@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 134 recorded strategies available for this map**
+**📦 135 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -152,6 +152,7 @@ Select a strategy below and open its config file.
 | 132 | 2026-12-08 09:41 UTC | Fallen | — | Golden Crook Boss, Commander, Turret, Assassin, Ranger | [Open](132-2026-12-08-09-41-39.txt) |
 | 133 | 2026-12-08 13:07 UTC | Fallen | — | Assassin, Military Base, DJ Booth, Hacker, Gatling Gun | [Open](133-2026-12-08-13-07-28.txt) |
 | 134 | 2026-12-08 14:18 UTC | Fallen | — | Assassin, Military Base, DJ Booth, Hacker, Gatling Gun | [Open](134-2026-12-08-14-18-18.txt) |
+| 135 | 2026-12-08 17:10 UTC | Fallen | — | Farm, DJ Booth, EvolvedMechaBase, Militant, Mortar | [Open](135-2026-12-08-17-10-34.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
