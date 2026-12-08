@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sugar Rush | 3 | [Open](Sugar%20Rush/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Dead Ahead | 12 | [Open](Dead%20Ahead/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
+| Sugar Rush | 3 | [Open](Sugar%20Rush/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
