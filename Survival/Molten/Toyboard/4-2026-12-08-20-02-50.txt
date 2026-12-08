@@ -1,0 +1,101 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Minigunner", "Brawler", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Toyboard", {})
+TDS:Ready()
+TDS:Place("Brawler", 11.244930267333984, 1.6870002746582031, -2.9295921325683594)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Brawler", 11.325214385986328, 1.6870002746582031, 0.20312273502349854)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", 9.460309982299805, 1.6870002746582031, -1.0924098491668701)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Brawler", 12.674955368041992, 1.6870002746582031, -1.3219999074935913)
+TDS:Upgrade(4)
+TDS:Place("Farm", 18.16790771484375, 1.6870002746582031, 17.746822357177734)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 14.01675796508789, 1.6870002746582031, 17.908174514770508)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 18.88928985595703, 1.6870002746582031, 21.920974731445312)
+TDS:Place("Farm", 14.022062301635742, 1.6870002746582031, 21.62520980834961)
+TDS:Place("Farm", 16.560302734375, 1.6870002746582031, 25.74221420288086)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 7 ] --
+TDS:Place("Brawler", 9.663679122924805, 1.6870002746582031, 1.3867188692092896)
+TDS:Upgrade(10)
+TDS:Place("Brawler", 12.453729629516602, 1.6870002746582031, 2.4810104370117188)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", -12.225685119628906, 1.6870002746582031, -5.80527400970459)
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", -9.110790252685547, 1.6870002746582031, -5.737949848175049)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("Crook Boss", -10.62485122680664, 1.6870002746582031, -8.389636993408203)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Place("Crook Boss", -11.319281578063965, 1.6870002746582031, -2.9035449028015137)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
