@@ -1,0 +1,108 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.SellFarms = true
+_G.SellFarmsWave = 40
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "DJ Booth", "EvolvedMechaBase", "Militant", "Mortar")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Militant", -8.3965482711792, 0.999987006187439, -8.810005187988281)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -9.547124862670898, 1.8661702871322632, 15.607686996459961)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -6.007197856903076, 1.866170048713684, 15.63045883178711)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -5.9743733406066895, 1.8661892414093018, 19.170307159423828)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", 0.10054910182952881, 0.9999831914901733, -8.822257995605469)
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+TDS:Place("Farm", -9.514300346374512, 1.8661997318267822, 19.14753532409668)
+TDS:Upgrade(6)
+TDS:Place("Farm", -6.269320964813232, 1.8661880493164062, 22.697998046875)
+TDS:Upgrade(7)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -9.809247970581055, 1.8661880493164062, 22.67522621154785)
+TDS:Upgrade(8)
+TDS:Place("Farm", -13.077672958374023, 1.693987488746643, 15.866191864013672)
+TDS:Upgrade(9)
+
+-- [ Wave 6 ] --
+TDS:Place("Mortar", 2.449225902557373, 10.0264253616333, 9.91806411743164)
+TDS:Upgrade(10)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -13.044849395751953, 1.8662081956863403, 19.40604019165039)
+TDS:Place("Farm", -13.339797019958496, 1.8661880493164062, 22.933731079101562)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:WaitForWave(12)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+
+-- [[ END OF STRATEGY ]]
