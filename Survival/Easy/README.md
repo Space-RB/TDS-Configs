@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Night Station | 3 | [Open](Night%20Station/README.md) |
+| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 88 | [Open](Gilded%20Path/README.md) |
@@ -29,6 +29,7 @@ Choose one of the categories below to continue.
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
+| Night Station | 3 | [Open](Night%20Station/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
