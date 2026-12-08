@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 131 recorded strategies available for this map**
+**📦 132 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -149,6 +149,7 @@ Select a strategy below and open its config file.
 | 129 | 2026-12-07 21:38 UTC | Fallen | — | Militant, Minigunner, Crook Boss, Tesla, Turret | [Open](129-2026-12-07-21-38-20.txt) |
 | 130 | 2026-12-08 07:45 UTC | Fallen | — | Golden Crook Boss, Commander, Turret, Ranger, Golden Soldier | [Open](130-2026-12-08-07-45-54.txt) |
 | 131 | 2026-12-08 08:12 UTC | Fallen | — | Golden Crook Boss, Commander, Turret, Ranger, Golden Soldier | [Open](131-2026-12-08-08-12-01.txt) |
+| 132 | 2026-12-08 09:41 UTC | Fallen | — | Golden Crook Boss, Commander, Turret, Assassin, Ranger | [Open](132-2026-12-08-09-41-39.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
