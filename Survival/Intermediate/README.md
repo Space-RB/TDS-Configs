@@ -16,12 +16,13 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
+| Medieval Times | 2 | [Open](Medieval%20Times/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
+| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
@@ -37,7 +38,6 @@ Choose one of the categories below to continue.
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
-| Medieval Times | 1 | [Open](Medieval%20Times/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
