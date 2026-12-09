@@ -1,0 +1,76 @@
+_G.AntiLag = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "EvolvedKingpin", "Farm", "Engineer", "None")
+TDS:Mode("Fallen")
+TDS:GameInfo("Portland", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -11.675615310668945, 3.9999263286590576, 35.041725158691406)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", -8.635615348815918, 3.9999263286590576, 35.041725158691406)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 18.422300338745117, 4.039951801300049, -50.09027099609375)
+TDS:Place("Farm", 18.093685150146484, 4.039951801300049, -46.11561584472656)
+TDS:Place("Farm", 18.433609008789062, 4.039951801300049, -42.58616638183594)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", 18.283279418945312, 4.039951801300049, -38.76539611816406)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 18.30923080444336, 3.999873161315918, -34.72933578491211)
+TDS:Place("Farm", 14.882535934448242, 4.039951801300049, -50.1310920715332)
+TDS:Place("Farm", 14.555556297302246, 4.039951801300049, -46.00053405761719)
+TDS:Place("Farm", 14.908151626586914, 4.039951801300049, -42.265625)
+TDS:Place("Farm", 14.717779159545898, 4.039951801300049, -38.495601654052734)
+TDS:Place("Farm", 14.24260139465332, 3.999631881713867, -35.01639938354492)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", -7.932771682739258, 2.999948024749756, -12.507780075073242)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", -5.53887939453125, 3.9999260902404785, 35.063785552978516)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(14)
+TDS:Place("Engineer", -6.329661846160889, 3.999979257583618, 29.635555267333984)
+TDS:Place("Engineer", -10.07133674621582, 3.9999756813049316, 29.989194869995117)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(16)
+
+-- [[ END OF STRATEGY ]]
