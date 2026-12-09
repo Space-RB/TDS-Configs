@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
+| Simplicity | 4 | [Open](Simplicity/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Dead Ahead | 12 | [Open](Dead%20Ahead/README.md) |
@@ -26,12 +26,12 @@ Choose one of the categories below to continue.
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
-| Simplicity | 3 | [Open](Simplicity/README.md) |
 | Sugar Rush | 3 | [Open](Sugar%20Rush/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
