@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 804 recorded strategies available for this map**
+**📦 805 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -823,6 +823,7 @@ Select a strategy below and open its config file.
 | 802 | 2026-12-09 03:09 UTC | Hardcore | — | EvolvedJuggernaut, Scout, Military Base, Pyromancer, Boomerang | [Open](802-2026-12-09-03-09-12.txt) |
 | 803 | 2026-12-09 10:44 UTC | Hardcore | — | Pyromancer, Militant, Military Base, None | [Open](803-2026-12-09-10-44-32.txt) |
 | 804 | 2026-12-09 13:08 UTC | Hardcore | — | Electroshocker, Farm, Crook Boss, Military Base, None | [Open](804-2026-12-09-13-08-38.txt) |
+| 805 | 2026-12-09 13:20 UTC | Hardcore | — | Electroshocker, Farm, Military Base, DJ Booth, Golden Soldier | [Open](805-2026-12-09-13-20-49.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
