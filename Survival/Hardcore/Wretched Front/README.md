@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 801 recorded strategies available for this map**
+**📦 802 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -820,6 +820,7 @@ Select a strategy below and open its config file.
 | 799 | 2026-12-09 01:34 UTC | Hardcore | — | Pyromancer, Minigunner, Shotgunner, None | [Open](799-2026-12-09-01-34-32.txt) |
 | 800 | 2026-12-09 01:56 UTC | Hardcore | — | Shotgunner, Pyromancer, Military Base, Scout, Farm | [Open](800-2026-12-09-01-56-37.txt) |
 | 801 | 2026-12-09 02:08 UTC | Hardcore | — | Shotgunner, Pyromancer, Military Base, Scout, Farm | [Open](801-2026-12-09-02-08-02.txt) |
+| 802 | 2026-12-09 03:09 UTC | Hardcore | — | EvolvedJuggernaut, Scout, Military Base, Pyromancer, Boomerang | [Open](802-2026-12-09-03-09-12.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
