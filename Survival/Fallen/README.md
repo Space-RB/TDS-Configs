@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 137 | [Open](Simplicity/README.md) |
+| Portland | 2 | [Open](Portland/README.md) |
 
+| Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -49,7 +50,6 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
-| Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
