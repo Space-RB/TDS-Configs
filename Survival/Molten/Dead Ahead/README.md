@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 25 recorded strategies available for this map**
+**📦 26 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -44,6 +44,7 @@ Select a strategy below and open its config file.
 | 23 | 2026-12-08 14:38 UTC | Molten | Glass, Limitation | EvolvedOperator, Hacker, DJ Booth, Commander, Star Cannon | [Open](23-2026-12-08-14-38-03.txt) |
 | 24 | 2026-12-08 19:06 UTC | Molten | Glass, Limitation | EvolvedOperator, Hacker, Commander, DJ Booth, EvolvedJuggernaut | [Open](24-2026-12-08-19-06-33.txt) |
 | 25 | 2026-12-08 19:36 UTC | Molten | — | EvolvedOperator, Hacker, DJ Booth, Commander, Star Cannon | [Open](25-2026-12-08-19-36-27.txt) |
+| 26 | 2026-12-09 15:57 UTC | Molten | Glass, Limitation | EvolvedOperator, Hacker, Commander, DJ Booth, EvolvedJuggernaut | [Open](26-2026-12-09-15-57-25.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
