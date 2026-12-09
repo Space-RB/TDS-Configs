@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Hot Spot | 1 | [Open](Hot%20Spot/README.md) |
+| Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 89 | [Open](Gilded%20Path/README.md) |
