@@ -1,0 +1,86 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Boomerang", "Farm", "Crook Boss", "EvolvedJuggernaut")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 26.81159210205078, 0.853518009185791, 37.21942901611328)
+TDS:Place("Farm", -5.381373405456543, 1.5096843242645264, 32.436824798583984)
+TDS:Place("Farm", 23.348533630371094, 0.906869649887085, 38.496009826660156)
+TDS:Place("Farm", 25.79589080810547, 1.0262144804000854, 33.52054977416992)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 29.578149795532227, 0.8079270124435425, 31.570653915405273)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Place("Boomerang", 10.7757568359375, 1.0100210905075073, 20.46194076538086)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Place("Farm", 31.068565368652344, 0.5407720804214478, 28.359695434570312)
+TDS:Place("Farm", 32.35832214355469, 0.26060983538627625, 24.758512496948242)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 33.20478439331055, -0.10275796055793762, 20.945322036743164)
+TDS:Place("Farm", 33.03452682495117, -0.45936134457588196, 16.10859489440918)
+TDS:Place("Farm", 34.21953201293945, -0.818497896194458, 11.714584350585938)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", 1.6022768020629883, 1.4477171897888184, 33.17020034790039)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Place("Boomerang", 7.903158187866211, 1.2136088609695435, 21.513813018798828)
+TDS:Upgrade(13)
+TDS:Place("Boomerang", 8.333330154418945, 0.8030943870544434, 18.50440216064453)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedMechaBase", 5.07611083984375, 1.4486949443817139, 43.025978088378906)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
