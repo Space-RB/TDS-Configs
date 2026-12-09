@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 70 recorded strategies available for this map**
+**📦 71 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -89,6 +89,7 @@ Select a strategy below and open its config file.
 | 68 | 2026-12-08 20:58 UTC | Easy | — | Shotgunner, Militant, None | [Open](68-2026-12-08-20-58-05.txt) |
 | 69 | 2026-12-09 04:55 UTC | Easy | — | EvolvedJuggernaut, Scout, Shotgunner, Crook Boss, Assassin | [Open](69-2026-12-09-04-55-28.txt) |
 | 70 | 2026-12-09 14:15 UTC | Easy | — | Electroshocker, Military Base, DJ Booth, Golden Soldier, Militant | [Open](70-2026-12-09-14-15-34.txt) |
+| 71 | 2026-12-09 18:21 UTC | Easy | — | EvolvedKingpin, Militant, Farm, Scout, Minigunner | [Open](71-2026-12-09-18-21-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
