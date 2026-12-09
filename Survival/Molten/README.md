@@ -16,12 +16,13 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 15 | [Open](Cataclysm/README.md) |
+| Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 
 | Simplicity | 35 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Dead Ahead | 25 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
+| Cataclysm | 15 | [Open](Cataclysm/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
@@ -56,7 +57,6 @@ Choose one of the categories below to continue.
 | Sky Islands | 1 | [Open](Sky%20Islands/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
-| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield II | 1 | [Open](Wrecked%20Battlefield%20II/README.md) |
