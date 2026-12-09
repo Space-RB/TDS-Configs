@@ -1,0 +1,64 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Scout", "Military Base", "Pyromancer", "Boomerang")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -5.612920761108398, 0.9683663249015808, -32.941646575927734)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Boomerang", -0.3902120590209961, 0.5902562141418457, -19.980327606201172)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:Place("Scout", -0.8047981262207031, 0.8342466354370117, -24.847658157348633)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Military Base", 7.625970840454102, 0.6897879838943481, -22.495363235473633)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Place("Pyromancer", -1.649418830871582, 0.37325772643089294, -17.213380813598633)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Boomerang", 5.225517272949219, 1.2554004192352295, 21.353351593017578)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", 13.491329193115234, 1.0071853399276733, 19.569137573242188)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedJuggernaut", -0.6973295211791992, 1.4705891609191895, 33.65363693237305)
+
+-- [[ END OF STRATEGY ]]
