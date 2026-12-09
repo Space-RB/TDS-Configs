@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-11-21 19:04 UTC | Molten | — | Gatling Gun, DJ Booth, Electroshocker, Farm, Golden Crook Boss | [Open](1-2026-11-21-19-04-32.txt) |
 
 | 2 | 2026-12-09 14:28 UTC | Molten | — | Militant, Minigunner, Commander, DJ Booth, Farm | [Open](2-2026-12-09-14-28-15.txt) |
+| 3 | 2026-12-09 14:56 UTC | Molten | — | Militant, Minigunner, Commander, DJ Booth, Farm | [Open](3-2026-12-09-14-56-17.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
