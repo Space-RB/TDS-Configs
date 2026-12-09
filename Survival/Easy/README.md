@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
+| Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 89 | [Open](Gilded%20Path/README.md) |
