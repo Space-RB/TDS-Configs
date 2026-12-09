@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 14 recorded strategies available for this map**
+**📦 15 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -33,6 +33,7 @@ Select a strategy below and open its config file.
 | 12 | 2026-12-06 11:05 UTC | Casual | Limitation | Soldier, Shotgunner, None | [Open](12-2026-12-06-11-05-05.txt) |
 | 13 | 2026-12-09 17:49 UTC | Casual | — | EvolvedKingpin, Militant, Farm, Shotgunner, Scout | [Open](13-2026-12-09-17-49-20.txt) |
 | 14 | 2026-12-09 18:54 UTC | Casual | — | EvolvedKingpin, Militant, Farm, Minigunner, Scout | [Open](14-2026-12-09-18-54-23.txt) |
+| 15 | 2026-12-09 19:06 UTC | Casual | — | EvolvedKingpin, Militant, Farm, Minigunner, Scout | [Open](15-2026-12-09-19-06-15.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
