@@ -1,0 +1,127 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Shotgunner", "Assassin", "Militant", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Hot Spot", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", 4.234429836273193, -2.253875255584717, -38.37938690185547)
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:VoteSkip(2)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Assassin", 9.532955169677734, -2.2651803493499756, -41.27040481567383)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:VoteSkip(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 0.30144262313842773, -2.0094523429870605, -33.5108528137207)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Assassin", 9.532955169677734, -2.262821674346924, -39.230403900146484)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Scout", 4.480132102966309, -2.258493661880493, -35.819068908691406)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 9.527275085449219, -2.2752652168273926, -33.19208908081055)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Assassin", 2.270380973815918, -2.2412705421447754, -38.857330322265625)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Assassin", 4.343396186828613, -2.247652530670166, -44.04375457763672)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Place("Assassin", 9.532955169677734, -2.2751457691192627, -43.310401916503906)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(9)
+TDS:Place("Militant", -2.376476764678955, -1.658998727798462, -32.20228576660156)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Assassin", 2.303396224975586, -2.235164165496826, -44.04375457763672)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(10)
+TDS:Place("Militant", -23.0159912109375, -2.243147373199463, 2.273754119873047)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Assassin", -25.21961212158203, -2.211458206176758, -11.031148910522461)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(3)
+TDS:Place("Assassin", -2.026301383972168, -2.214860200881958, -38.945281982421875)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
