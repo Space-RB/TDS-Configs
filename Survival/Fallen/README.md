@@ -16,10 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 139 | [Open](Simplicity/README.md) |
+| Lay By | 80 | [Open](Lay%20By/README.md) |
 
+| Simplicity | 139 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
-| Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | U-Turn | 13 | [Open](U-Turn/README.md) |
