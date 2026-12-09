@@ -1,0 +1,125 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "EvolvedEnforcer", "EvolvedMechaBase", "Time Dilator", "Electroshocker")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", -7.616238117218018, 0.9999861121177673, -3.2723283767700195)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Electroshocker", -7.975471496582031, 1.0000001192092896, -0.24922561645507812)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedEnforcer", -5.082333087921143, 0.9999891519546509, -3.096470594406128)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedEnforcer", -7.975471496582031, 0.9999997019767761, 2.290774345397949)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Electroshocker", 20.487150192260742, 0.9999982714653015, 11.119704246520996)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+TDS:Place("EvolvedEnforcer", -3.0739502906799316, 0.9999915361404419, -2.8910932540893555)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedJuggernaut", -2.498448133468628, 0.9999831914901733, 2.2135162353515625)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+TDS:Place("Electroshocker", -0.5972094535827637, 0.9999831914901733, -3.4544355869293213)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("EvolvedEnforcer", 1.858232021331787, 0.9999831914901733, -2.9079556465148926)
+TDS:Upgrade(9)
+TDS:Place("EvolvedEnforcer", 3.9227893352508545, 0.9999831914901733, -2.9641990661621094)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Electroshocker", 6.431240558624268, 0.9999831914901733, -3.2809529304504395)
+TDS:Place("Electroshocker", 6.268562316894531, 0.9999831914901733, -6.316596984863281)
+TDS:Place("Electroshocker", 5.449864387512207, 0.9999958276748657, -9.22352409362793)
+TDS:Place("Electroshocker", 8.49689769744873, 0.9999909996986389, -8.860269546508789)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("EvolvedMechaBase", 1.9765772819519043, 1.8662075996398926, 21.120569229125977)
+
+-- [ Wave 25 ] --
+TDS:Place("Time Dilator", 11.45203971862793, 0.9999976754188538, 14.423413276672363)
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(15)
+TDS:Place("Time Dilator", 2.890263557434082, 1.8662148714065552, -30.122570037841797)
+TDS:Upgrade(17)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(15)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
