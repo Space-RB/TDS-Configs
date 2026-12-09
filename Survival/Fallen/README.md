@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Portland | 3 | [Open](Portland/README.md) |
+| Simplicity | 138 | [Open](Simplicity/README.md) |
 
-| Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 79 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -35,6 +34,7 @@ Choose one of the categories below to continue.
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Farm Lands | 3 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
+| Portland | 3 | [Open](Portland/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
