@@ -1,0 +1,21 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Engineer", "DJ Booth", "Hacker", "EvolvedEnforcer", "EvolvedJuggernaut")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {"Committed", "ExplodingEnemies", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -12.087517738342285, 1.0000005960464478, -3.5971927642822266)
+
+-- [[ END OF STRATEGY ]]
