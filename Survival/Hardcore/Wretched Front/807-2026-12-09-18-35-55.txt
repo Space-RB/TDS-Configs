@@ -1,0 +1,36 @@
+_G.AutoGems = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.StartHubStrategy = "14E924D8-D9ED-4F3F-B96C-415C751A105A"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Farm", "Militant", "DJ Booth", "Ranger")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -7.111284255981445, 0.960877537727356, -31.49432373046875)
+TDS:Place("Farm", 4.553942680358887, 1.261221170425415, -37.34077072143555)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 6.220297813415527, 1.2151412963867188, -34.12986755371094)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
