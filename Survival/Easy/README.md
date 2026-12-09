@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
+| Hot Spot | 1 | [Open](Hot%20Spot/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 89 | [Open](Gilded%20Path/README.md) |
@@ -37,6 +37,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
