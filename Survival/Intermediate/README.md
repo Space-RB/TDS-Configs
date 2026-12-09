@@ -16,17 +16,17 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 3 | [Open](Simplicity/README.md) |
+| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
-| Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
+| Simplicity | 3 | [Open](Simplicity/README.md) |
 | Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
