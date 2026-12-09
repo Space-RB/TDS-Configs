@@ -1,0 +1,36 @@
+_G.AutoDJ = true
+_G.AutoMoonPuzzle = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.SellFarms = true
+_G.SellFarmsWave = 25
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Militant", "Farm", "Minigunner", "Scout")
+TDS:Mode("Casual")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+TDS:Place("Militant", -0.1152111291885376, 1.0200039148330688, -29.575698852539062)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 16.866403579711914, 0.9999979734420776, -32.46029281616211)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", 15.904512405395508, 1.0000046491622925, -28.918197631835938)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Place("Farm", 15.209615707397461, 1.0000041723251343, -25.447071075439453)
+
+-- [[ END OF STRATEGY ]]
