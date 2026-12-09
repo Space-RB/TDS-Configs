@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-12-06 09:44 UTC | Intermediate | — | Farm, Assassin, DJ Booth, Engineer, EvolvedKingpin | [Open](1-2026-12-06-09-44-52.txt) |
 
 | 2 | 2026-12-08 07:12 UTC | Intermediate | — | Scout, Shotgunner, Tesla, Ranger, Minigunner | [Open](2-2026-12-08-07-12-20.txt) |
+| 3 | 2026-12-09 15:35 UTC | Intermediate | — | Farm, Crook Boss, Electroshocker, Commander, None | [Open](3-2026-12-09-15-35-07.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
