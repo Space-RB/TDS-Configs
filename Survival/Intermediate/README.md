@@ -16,11 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 5 | [Open](Cataclysm/README.md) |
+| Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
+| Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
@@ -29,7 +30,6 @@ Choose one of the categories below to continue.
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
-| Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | Simplicity | 2 | [Open](Simplicity/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
