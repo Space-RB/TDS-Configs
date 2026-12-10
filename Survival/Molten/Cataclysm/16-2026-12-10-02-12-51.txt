@@ -1,0 +1,78 @@
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Cowboy", "Crook Boss", "Militant", "Military Base", "Electroshocker")
+TDS:Mode("Molten")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Cowboy", -5.140142440795898, 1.0000081062316895, 24.18750762939453)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 0.24257135391235352, 1.0000081062316895, 35.53440475463867)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Cowboy", -2.809633731842041, 1.0000081062316895, 23.17739486694336)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Cowboy", -3.100104570388794, 1.0000081062316895, 25.70073127746582)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:VoteSkip(7)
+
+-- [ Wave 8 ] --
+TDS:Place("Cowboy", 0.9758129119873047, 1.0000081062316895, -30.666812896728516)
+TDS:WaitForWave(8)
+TDS:Sell(5)
+TDS:Place("Cowboy", -4.849671363830566, 1.0000081062316895, 21.66417121887207)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("Cowboy", -5.446758270263672, 1.0000081062316895, 26.672746658325195)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Cowboy", -2.5030174255371094, 1.0000081062316895, 20.692155838012695)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Cowboy", -3.415175437927246, 1.0000081062316895, 28.18717384338379)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Electroshocker", -9.835527420043945, 1.0000081062316895, 19.459394454956055)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Place("Electroshocker", -9.633828163146973, 1.0000081062316895, 29.05401039123535)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Place("Electroshocker", -1.908407211303711, 1.0000081062316895, -38.07789993286133)
+
+-- [[ END OF STRATEGY ]]
