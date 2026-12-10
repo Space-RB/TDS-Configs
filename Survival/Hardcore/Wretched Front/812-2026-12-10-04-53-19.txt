@@ -1,0 +1,82 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Militant", "Scout", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -7.24342155456543, 0.9669076800346375, -31.96078872680664)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 0.647364616394043, 1.3710391521453857, 21.8409423828125)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", 3.7175073623657227, 1.3179072141647339, 21.790510177612305)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 1.0799860954284668, 1.4412665367126465, 28.407554626464844)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 4.162853240966797, 1.4119412899017334, 28.35790252685547)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Militant", 4.47041130065918, 1.4110705852508545, 31.382305145263672)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("Militant", 1.43074369430542, 1.444790244102478, 31.4272518157959)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Place("Scout", 6.857758522033691, 1.2429230213165283, 21.58791732788086)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Scout", 9.896353721618652, 1.1679937839508057, 21.49551010131836)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", 4.780180931091309, 1.3966412544250488, 35.10793685913086)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 18 ] --
+TDS:Place("Militant", -1.554250955581665, 1.474344253540039, 32.002933502197266)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 19 ] --
+TDS:Place("Militant", -2.3889143466949463, 1.4117754697799683, 21.69057846069336)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
