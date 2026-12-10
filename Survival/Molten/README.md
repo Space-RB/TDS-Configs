@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 16 | [Open](Cataclysm/README.md) |
+| Cataclysm | 17 | [Open](Cataclysm/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
