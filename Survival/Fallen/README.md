@@ -16,15 +16,15 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 8 | [Open](Crossroads/README.md) |
+| Simplicity | 140 | [Open](Simplicity/README.md) |
 
-| Simplicity | 139 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 82 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | U-Turn | 13 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
+| Crossroads | 8 | [Open](Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
