@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Toyboard | 5 | [Open](Toyboard/README.md) |
+| Crossroads | 6 | [Open](Crossroads/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -28,7 +28,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
-| Crossroads | 5 | [Open](Crossroads/README.md) |
+| Toyboard | 5 | [Open](Toyboard/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
