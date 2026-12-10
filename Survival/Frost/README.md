@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
+| Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -31,7 +31,6 @@ Choose one of the categories below to continue.
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
-| Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
 | Cataclysm | 3 | [Open](Cataclysm/README.md) |
@@ -54,6 +53,7 @@ Choose one of the categories below to continue.
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
+| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
