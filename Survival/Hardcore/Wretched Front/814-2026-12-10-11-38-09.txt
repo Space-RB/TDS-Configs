@@ -1,0 +1,86 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "EvolvedMechaBase", "Gatling Gun", "Pyromancer", "Turret")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Pyromancer", -5.894894599914551, 0.953355610370636, -31.619762420654297)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", -9.039910316467285, 2.286609172821045, -6.937427997589111)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 17 ] --
+TDS:Place("Pyromancer", -2.8945813179016113, 0.9671367406845093, -31.130149841308594)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 22 ] --
+TDS:Place("Turret", -4.819231986999512, 0.16758835315704346, -17.01544761657715)
+TDS:Upgrade(4)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 25 ] --
+TDS:Place("Turret", -4.473867416381836, 0.5535513162612915, -21.040658950805664)
+TDS:Upgrade(5)
+
+-- [ Wave 26 ] --
+TDS:Place("Turret", -1.1606149673461914, 0.5202516913414001, -18.728958129882812)
+TDS:Upgrade(6)
+
+-- [ Wave 28 ] --
+TDS:Place("DJ Booth", -8.697524070739746, 0.31785765290260315, -19.375627517700195)
+TDS:Upgrade(7)
+TDS:SetOption(7, "Track", "Green")
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(2)
+TDS:WaitForWave(29)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+
+-- [[ END OF STRATEGY ]]
