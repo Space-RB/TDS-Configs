@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-29 15:02 UTC | Easy | — | DJ Booth, Ranger, Commander, Brawler, Hacker | [Open](3-2026-11-29-15-02-06.txt) |
 | 4 | 2026-12-01 22:33 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, JailedTowers, Limitation, Quarantine | Militant, Gatling Gun, None | [Open](4-2026-12-01-22-33-32.txt) |
 | 5 | 2026-12-01 22:40 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, JailedTowers, Limitation, Quarantine | Militant, Gatling Gun, Trapper, None | [Open](5-2026-12-01-22-40-11.txt) |
+| 6 | 2026-12-10 10:34 UTC | Easy | — | Soldier, Shotgunner, Militant, None | [Open](6-2026-12-10-10-34-48.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
