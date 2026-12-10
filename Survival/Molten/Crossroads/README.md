@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-24 07:44 UTC | Molten | — | EvolvedJuggernaut, Accelerator, Engineer, Farm, EvolvedEnforcer | [Open](3-2026-11-24-07-44-11.txt) |
 | 4 | 2026-12-04 12:09 UTC | Molten | Limitation | EvolvedJuggernaut, Commander, Gatling Gun, Cowboy, Pyromancer | [Open](4-2026-12-04-12-09-51.txt) |
 | 5 | 2026-12-08 12:02 UTC | Molten | — | Engineer, EvolvedJuggernaut, EvolvedKingpin, EvolvedMechaBase, Farm | [Open](5-2026-12-08-12-02-20.txt) |
+| 6 | 2026-12-10 14:16 UTC | Molten | — | Archer, Minigunner, Farm, Military Base, None | [Open](6-2026-12-10-14-16-53.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
