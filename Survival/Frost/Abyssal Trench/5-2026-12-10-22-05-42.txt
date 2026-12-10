@@ -1,0 +1,31 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Hacker", "DJ Booth", "EvolvedMechaBase", "Engineer")
+TDS:Mode("Frost")
+TDS:GameInfo("Abyssal Trench", {"Glass"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -3.559925079345703, 0.44747740030288696, -4.113155364990234)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", 67.56550598144531, 0.44159334897994995, -1.0846607685089111)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
