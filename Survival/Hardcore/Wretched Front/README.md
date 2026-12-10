@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 818 recorded strategies available for this map**
+**📦 819 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -837,6 +837,7 @@ Select a strategy below and open its config file.
 | 816 | 2026-12-10 13:17 UTC | Hardcore | Limitation | Farm, EvolvedMechaBase, Hacker, EvolvedKingpin, Gatling Gun | [Open](816-2026-12-10-13-17-51.txt) |
 | 817 | 2026-12-10 14:02 UTC | Hardcore | — | Farm, Pyromancer, Electroshocker, Minigunner, Slime Trooper | [Open](817-2026-12-10-14-02-53.txt) |
 | 818 | 2026-12-10 14:52 UTC | Hardcore | — | Pyromancer, Military Base, Hunter, None | [Open](818-2026-12-10-14-52-26.txt) |
+| 819 | 2026-12-10 16:32 UTC | Hardcore | — | Shotgunner, Minigunner, Pursuit, Farm, Pyromancer | [Open](819-2026-12-10-16-32-04.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
