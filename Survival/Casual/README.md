@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 15 | [Open](Dead%20Ahead/README.md) |
+| Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
+| Dead Ahead | 15 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
 | Simplicity | 5 | [Open](Simplicity/README.md) |
