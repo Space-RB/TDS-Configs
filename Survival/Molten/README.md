@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
+| Toyboard | 5 | [Open](Toyboard/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -30,7 +30,6 @@ Choose one of the categories below to continue.
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 5 | [Open](Crossroads/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
-| Toyboard | 4 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
@@ -47,6 +46,7 @@ Choose one of the categories below to continue.
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
+| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
