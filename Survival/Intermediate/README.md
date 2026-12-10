@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Medieval Times | 2 | [Open](Medieval%20Times/README.md) |
+| Toyboard | 1 | [Open](Toyboard/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -32,6 +32,7 @@ Choose one of the categories below to continue.
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
+| Medieval Times | 2 | [Open](Medieval%20Times/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
