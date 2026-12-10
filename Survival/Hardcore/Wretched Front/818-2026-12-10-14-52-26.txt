@@ -1,0 +1,63 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Military Base", "Hunter", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -8.376908302307129, 0.9820820093154907, -32.23956298828125)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 5.35789680480957, 1.4017810821533203, 28.940439224243164)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 2.358814239501953, 1.429464340209961, 28.522899627685547)
+
+-- [ Wave 15 ] --
+TDS:Place("Hunter", 1.0536842346191406, 1.3673903942108154, 21.388830184936523)
+
+-- [ Wave 17 ] --
+TDS:Place("Hunter", 5.2066240310668945, 1.397143840789795, 31.976673126220703)
+
+-- [ Wave 18 ] --
+TDS:Place("Military Base", -14.636876106262207, 1.566887378692627, 29.458114624023438)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Place("Military Base", -13.906183242797852, 1.4558860063552856, 33.938926696777344)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Place("Military Base", -16.99346923828125, 1.4979348182678223, 25.400102615356445)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Place("Military Base", -18.529903411865234, 1.465003252029419, 31.841480255126953)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
