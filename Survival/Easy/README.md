@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 90 | [Open](Gilded%20Path/README.md) |
+| Necropolis | 1 | [Open](Necropolis/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
+| Gilded Path | 90 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 71 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
