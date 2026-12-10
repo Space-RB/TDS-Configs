@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Necropolis | 1 | [Open](Necropolis/README.md) |
+| Crossroads | 6 | [Open](Crossroads/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 90 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 71 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
-| Crossroads | 5 | [Open](Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
@@ -43,6 +42,7 @@ Choose one of the categories below to continue.
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
+| Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
