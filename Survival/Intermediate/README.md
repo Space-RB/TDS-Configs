@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Crossroads | 1 | [Open](Crossroads/README.md) |
 
 | Lay By | 6 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
+| Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
