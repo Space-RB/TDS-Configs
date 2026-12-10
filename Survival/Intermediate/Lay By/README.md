@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-11-12 02:24 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](4-2026-11-12-02-24-11.txt) |
 | 5 | 2026-11-12 02:38 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](5-2026-11-12-02-38-40.txt) |
 | 6 | 2026-11-12 02:44 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](6-2026-11-12-02-44-27.txt) |
+| 7 | 2026-12-10 23:03 UTC | Intermediate | — | Scout, Shotgunner, None | [Open](7-2026-12-10-23-03-56.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
