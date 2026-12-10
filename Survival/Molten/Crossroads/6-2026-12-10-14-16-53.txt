@@ -1,0 +1,54 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Archer", "Minigunner", "Farm", "Military Base", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Archer", 10.745611190795898, 0.9999983906745911, 9.6610107421875)
+TDS:Place("Farm", 18.019306182861328, 0.9999952912330627, 28.860445022583008)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 18.021127700805664, 0.9999946355819702, 32.93115997314453)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", 21.550052642822266, 0.999995231628418, 29.091190338134766)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 21.53319549560547, 0.9999945163726807, 33.37498474121094)
+TDS:Upgrade(5)
+TDS:Place("Farm", 25.073949813842773, 0.9999952912330627, 28.753925323486328)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 25.06587028503418, 0.9999945163726807, 33.60258865356445)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 28.925649642944336, 0.9999952912330627, 28.59206199645996)
+TDS:Place("Farm", 28.587377548217773, 0.9999945759773254, 33.241214752197266)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Place("Farm", 32.71357727050781, 0.9999954104423523, 27.99105453491211)
+TDS:Place("Farm", 31.941574096679688, 0.9999947547912598, 32.083763122558594)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Place("Minigunner", 9.203483581542969, 0.9999988079071045, 7.041193962097168)
+
+-- [[ END OF STRATEGY ]]
