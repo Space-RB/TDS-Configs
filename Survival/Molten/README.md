@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 29 | [Open](Dead%20Ahead/README.md) |
+| Crossroads | 7 | [Open](Crossroads/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
+| Dead Ahead | 29 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
@@ -27,7 +28,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
-| Crossroads | 6 | [Open](Crossroads/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
