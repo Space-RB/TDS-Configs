@@ -1,0 +1,236 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, max_multi_targets = 3, rgb_speed = 0.1, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedMechaBase", "Hacker", "EvolvedKingpin", "Gatling Gun")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"Limitation"})
+TDS:Ready()
+TDS:Place("Farm", -11.141057014465332, 1.0451852083206177, -35.57735061645508)
+TDS:Place("Farm", -7.565239906311035, 1.0069125890731812, -35.67539978027344)
+TDS:Place("Farm", -4.015525817871094, 1.0043772459030151, -35.438411712646484)
+TDS:Place("Farm", -0.37792110443115234, 1.0268305540084839, -35.3222770690918)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -11.044991493225098, 1.0080145597457886, -32.05872344970703)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -7.349130630493164, 0.9696839451789856, -32.12540817260742)
+TDS:Place("Farm", -3.820333957672119, 0.9696334600448608, -31.75784683227539)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Place("Farm", 0.46937131881713867, 0.9826716184616089, -31.704374313354492)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", -11.161957740783691, 0.9682630896568298, -28.26007080078125)
+TDS:Upgrade(9)
+TDS:Place("Farm", -7.397374153137207, 0.9324357509613037, -28.3765811920166)
+TDS:Upgrade(10)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", -8.389283180236816, 2.2864413261413574, -5.745176792144775)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedKingpin", -0.3376427888870239, 0.1516147255897522, -9.466634750366211)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Hacker", -6.271552085876465, 0.135115385055542, -17.673749923706055)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(8)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(7)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(13, 2)
+TDS:Place("EvolvedKingpin", -3.114133358001709, 0.05211132764816284, -10.69642448425293)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 32 ] --
+TDS:Place("EvolvedKingpin", -1.9783539772033691, -0.004942428320646286, -6.943666458129883)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15, 2)
+
+-- [ Wave 33 ] --
+TDS:Place("EvolvedKingpin", -3.457932472229004, 0.20800316333770752, -16.51478385925293)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(11)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(16, 2)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(14, 2)
+TDS:Upgrade(15, 2)
+TDS:Upgrade(15, 2)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 38 ] --
+TDS:Place("EvolvedMechaBase", -1.0876283645629883, 0.860683023929596, -24.985952377319336)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("EvolvedMechaBase", 9.172327995300293, 0.4809335172176361, -11.359808921813965)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("EvolvedMechaBase", -12.047295570373535, 0.45428702235221863, -20.405759811401367)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(19, 2)
+TDS:Upgrade(19, 2)
+
+-- [ Wave 40 ] --
+TDS:Place("Hacker", 1.498906135559082, 1.3897676467895508, 22.6353759765625)
+TDS:Upgrade(19, 2)
+TDS:Upgrade(17)
+
+-- [ Wave 41 ] --
+TDS:Upgrade(18)
+
+-- [ Wave 42 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20, 2)
+
+-- [ Wave 43 ] --
+TDS:Place("EvolvedKingpin", -0.24571776390075684, 0.1557675004005432, -9.454096794128418)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(21, 2)
+
+-- [[ END OF STRATEGY ]]
