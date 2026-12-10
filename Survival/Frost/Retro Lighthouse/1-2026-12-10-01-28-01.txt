@@ -1,0 +1,53 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Pyromancer", "Farm", "Hacker", "Engineer")
+TDS:Mode("Frost")
+TDS:GameInfo("Retro Lighthouse", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -25.049192428588867, -0.000030279159545898438, -58.44619369506836)
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -9.24466323852539, -0.000020459294319152832, 2.596508026123047)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -8.704873085021973, -0.000020056962966918945, 5.078487396240234)
+TDS:Place("Farm", -24.543996810913086, -0.000017762184143066406, 19.347126007080078)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -21.005252838134766, -0.000017777085304260254, 19.25279998779297)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -17.46932029724121, -0.00001780688762664795, 19.083160400390625)
+
+-- [ Wave 5 ] --
+TDS:Place("Pyromancer", 11.536983489990234, -0.000020489096641540527, 2.369964599609375)
+TDS:Upgrade(6)
+TDS:Place("Farm", -13.93541431427002, -0.000017762184143066406, 19.290786743164062)
+TDS:Upgrade(8)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -9.065143585205078, -0.00001761317253112793, 20.277637481689453)
+TDS:Upgrade(9)
+TDS:Place("Farm", -24.61540412902832, -0.000018328428268432617, 15.807846069335938)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 7 ] --
+TDS:Place("Engineer", -9.028257369995117, -0.000033095479011535645, -75.93482971191406)
+
+-- [ Wave 8 ] --
+TDS:Place("Hacker", -37.97479248046875, -0.000023365020751953125, -15.467920303344727)
+TDS:Place("Engineer", -34.93487548828125, -0.000023350119590759277, -15.445182800292969)
+
+-- [[ END OF STRATEGY ]]
