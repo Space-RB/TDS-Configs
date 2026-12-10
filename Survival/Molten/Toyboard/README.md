@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 4 recorded strategies available for this map**
+**📦 5 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 2 | 2026-11-02 13:52 UTC | Molten | — | Electroshocker, Pyromancer, Sniper, None | [Open](2-2026-11-02-13-52-35.txt) |
 | 3 | 2026-12-08 19:58 UTC | Molten | — | Farm, Crook Boss, Minigunner, Brawler, None | [Open](3-2026-12-08-19-58-22.txt) |
 | 4 | 2026-12-08 20:02 UTC | Molten | — | Farm, Crook Boss, Minigunner, Brawler, None | [Open](4-2026-12-08-20-02-50.txt) |
+| 5 | 2026-12-10 03:52 UTC | Molten | — | Scout, Shotgunner, Assassin, Militant, Military Base | [Open](5-2026-12-10-03-52-26.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
