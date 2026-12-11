@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-01 22:33 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, JailedTowers, Limitation, Quarantine | Militant, Gatling Gun, None | [Open](4-2026-12-01-22-33-32.txt) |
 | 5 | 2026-12-01 22:40 UTC | Easy | ExplodingEnemies, Fog, Glass, HiddenEnemies, JailedTowers, Limitation, Quarantine | Militant, Gatling Gun, Trapper, None | [Open](5-2026-12-01-22-40-11.txt) |
 | 6 | 2026-12-10 10:34 UTC | Easy | — | Soldier, Shotgunner, Militant, None | [Open](6-2026-12-10-10-34-48.txt) |
+| 7 | 2026-12-11 11:35 UTC | Easy | Glass | EvolvedJuggernaut, Ranger, EvolvedOperator, Golden Cowboy, Golden Minigunner | [Open](7-2026-12-11-11-35-27.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
