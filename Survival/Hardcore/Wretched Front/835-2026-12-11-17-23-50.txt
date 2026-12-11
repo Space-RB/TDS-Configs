@@ -1,0 +1,58 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoNecro = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Militant", "Minigunner", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", 11.94847297668457, 1.1409741640090942, 21.593334197998047)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Military Base", 32.60625457763672, 0.0772971361875534, 22.385805130004883)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -6.723444938659668, -0.19480139017105103, -6.740745544433594)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Military Base", 32.621978759765625, -0.332014262676239, 17.84583282470703)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Minigunner", -6.640442848205566, -0.2562705874443054, -3.4598114490509033)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Place("Military Base", 33.457427978515625, -0.636695146560669, 12.867568969726562)
+
+-- [[ END OF STRATEGY ]]
