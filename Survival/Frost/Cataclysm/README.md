@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 
 | 2 | 2026-10-26 03:53 UTC | Frost | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, DJ Booth, Freezer, Electroshocker, None | [Open](2-2026-10-26-03-53-39.txt) |
 | 3 | 2026-12-07 13:49 UTC | Frost | — | Gatling Gun, Hacker, Military Base, DJ Booth, Engineer | [Open](3-2026-12-07-13-49-51.txt) |
+| 4 | 2026-12-11 17:40 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Tesla | [Open](4-2026-12-11-17-40-46.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
