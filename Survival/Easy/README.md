@@ -16,10 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 94 | [Open](Gilded%20Path/README.md) |
+| Dead Ahead | 73 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
-| Dead Ahead | 72 | [Open](Dead%20Ahead/README.md) |
+| Gilded Path | 94 | [Open](Gilded%20Path/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 6 | [Open](Crossroads/README.md) |
