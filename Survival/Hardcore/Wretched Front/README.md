@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 841 recorded strategies available for this map**
+**📦 842 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -860,6 +860,7 @@ Select a strategy below and open its config file.
 | 839 | 2026-12-11 19:56 UTC | Hardcore | — | Boomerang, Farm, Freezer, Crook Boss, EvolvedMechaBase | [Open](839-2026-12-11-19-56-56.txt) |
 | 840 | 2026-12-11 20:35 UTC | Hardcore | — | Military Base, Minigunner, Hunter, Pyromancer, None | [Open](840-2026-12-11-20-35-50.txt) |
 | 841 | 2026-12-11 21:17 UTC | Hardcore | — | Pyromancer, DJ Booth, Crook Boss, Farm, None | [Open](841-2026-12-11-21-17-21.txt) |
+| 842 | 2026-12-11 21:23 UTC | Hardcore | — | Pyromancer, DJ Booth, Crook Boss, Farm, Militant | [Open](842-2026-12-11-21-23-09.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
