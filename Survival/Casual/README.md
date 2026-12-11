@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
+| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 16 | [Open](Unknown/README.md) |
-| Dead Ahead | 15 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
 | Simplicity | 5 | [Open](Simplicity/README.md) |
@@ -33,6 +32,7 @@ Choose one of the categories below to continue.
 | U-Turn | 2 | [Open](U-Turn/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
+| Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
