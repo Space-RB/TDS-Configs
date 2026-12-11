@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-12-11 17:50 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Turret | [Open](5-2026-12-11-17-50-59.txt) |
 | 6 | 2026-12-11 17:55 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Turret | [Open](6-2026-12-11-17-55-34.txt) |
 | 7 | 2026-12-11 18:08 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Turret | [Open](7-2026-12-11-18-08-56.txt) |
+| 8 | 2026-12-11 18:17 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Turret | [Open](8-2026-12-11-18-17-02.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
