@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 835 recorded strategies available for this map**
+**📦 836 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -854,6 +854,7 @@ Select a strategy below and open its config file.
 | 833 | 2026-12-11 16:55 UTC | Hardcore | — | Golden Crook Boss, Farm, Freezer, Boomerang, Golden Minigunner | [Open](833-2026-12-11-16-55-30.txt) |
 | 834 | 2026-12-11 17:12 UTC | Hardcore | — | EvolvedMechaBase, Farm, Minigunner, Shotgunner, Pyromancer | [Open](834-2026-12-11-17-12-57.txt) |
 | 835 | 2026-12-11 17:23 UTC | Hardcore | — | Military Base, Militant, Minigunner, None | [Open](835-2026-12-11-17-23-50.txt) |
+| 836 | 2026-12-11 17:28 UTC | Hardcore | — | Military Base, Militant, Minigunner, None | [Open](836-2026-12-11-17-28-23.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
