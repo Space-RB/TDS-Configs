@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Stronghold | 6 | [Open](Winter%20Stronghold/README.md) |
+| Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 
 | Simplicity | 141 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
