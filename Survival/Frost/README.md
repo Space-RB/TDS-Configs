@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
+| Enchanted Forest | 2 | [Open](Enchanted%20Forest/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | U-Turn | 10 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
+| Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
@@ -46,7 +47,6 @@ Choose one of the categories below to continue.
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
-| Enchanted Forest | 1 | [Open](Enchanted%20Forest/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Iceville | 1 | [Open](Iceville/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
