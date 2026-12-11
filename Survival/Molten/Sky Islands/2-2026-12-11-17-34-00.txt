@@ -1,0 +1,77 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoTrials = true
+_G.HideUsername = true
+_G.StartHubStrategy = "698F7CDC-72A5-4704-8DDE-AFC35BB1212D"
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Shotgunner", "Military Base", "Militant", "Electroshocker")
+TDS:Mode("Molten")
+TDS:GameInfo("Sky Islands", {})
+TDS:Place("Scout", 9.20512866973877, 0.9999957084655762, 26.12327003479004)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Scout", 24.007320404052734, 1.0000020265579224, -12.388575553894043)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Militant", 12.160865783691406, 0.9999958872795105, 25.28335189819336)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Place("Electroshocker", 9.410443305969238, 0.9999966621398926, 20.821517944335938)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -23.417699813842773, 0.4999968409538269, 4.143002510070801)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("Shotgunner", 2.050020217895508, 0.9999969005584717, 19.070720672607422)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 20 ] --
+TDS:WaitForWave(20)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+
+-- [[ END OF STRATEGY ]]
