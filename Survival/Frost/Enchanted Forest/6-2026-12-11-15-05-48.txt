@@ -1,0 +1,47 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Gatling Gun", "Engineer", "Hacker", "Sniper")
+TDS:Mode("Frost")
+TDS:GameInfo("Enchanted Forest", {})
+TDS:Place("Sniper", -21.513593673706055, 3.3172335624694824, 23.660247802734375)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:WaitForWave(2)
+TDS:Sell(1)
+TDS:Place("Sniper", -22.308170318603516, 6.488507270812988, 27.830411911010742)
+TDS:Sell(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Sniper", -39.38188171386719, 5.089632987976074, 26.970165252685547)
+TDS:WaitForWave(3)
+TDS:Sell(3)
+TDS:Place("Sniper", -41.2119140625, 6.4885149002075195, 8.23343563079834)
+TDS:Sell(4)
+TDS:Place("Sniper", -10.307156562805176, 11.501906394958496, -6.92812442779541)
+
+-- [ Wave 4 ] --
+TDS:WaitForWave(4)
+TDS:Sell(5)
+TDS:Place("Sniper", -9.284324645996094, 11.503546714782715, -1.1612343788146973)
+TDS:Sell(6)
+TDS:Place("Sniper", -5.278606414794922, 11.67711067199707, -4.034839153289795)
+TDS:Sell(7)
+TDS:Place("Sniper", -9.033676147460938, 11.588851928710938, -12.680379867553711)
+TDS:Sell(8)
+
+-- [[ END OF STRATEGY ]]
