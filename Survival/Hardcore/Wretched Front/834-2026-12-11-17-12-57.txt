@@ -1,0 +1,78 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Farm", "Minigunner", "Shotgunner", "Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -2.0641229152679443, 0.9951635599136353, -33.071144104003906)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Shotgunner", -7.3020124435424805, 0.9690061211585999, -32.10902786254883)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", -12.236065864562988, 1.4362359046936035, 32.48047637939453)
+TDS:Place("Farm", -12.348021507263184, 1.5314534902572632, 28.386661529541016)
+TDS:Place("Farm", -12.16456127166748, 1.3473517894744873, 36.10674285888672)
+TDS:Place("Farm", -16.99667739868164, 1.504903793334961, 28.804569244384766)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -17.588516235351562, 1.4863086938858032, 32.82894515991211)
+TDS:Place("Farm", -17.72710609436035, 1.3411240577697754, 37.345848083496094)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -9.676936149597168, 0.9912154078483582, -31.790904998779297)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Place("Farm", -12.77062702178955, 1.2244633436203003, 40.091400146484375)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Minigunner", 5.038779258728027, 1.4037973880767822, 28.4569091796875)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedMechaBase", -0.17789745330810547, 1.460101842880249, 31.50122833251953)
+
+-- [[ END OF STRATEGY ]]
