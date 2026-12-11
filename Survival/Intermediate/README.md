@@ -16,13 +16,14 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Crossroads | 3 | [Open](Crossroads/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
+| Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
@@ -30,7 +31,6 @@ Choose one of the categories below to continue.
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
-| Crossroads | 2 | [Open](Crossroads/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
