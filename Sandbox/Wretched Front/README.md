@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 
 | 2 | 2026-12-09 11:21 UTC | Sandbox | — | EvolvedJuggernaut, Crook Boss, Commander, Freezer, Farm | [Open](2-2026-12-09-11-21-51.txt) |
 | 3 | 2026-12-10 13:34 UTC | Sandbox | — | EvolvedJuggernaut, Crook Boss, Commander, Freezer, Farm | [Open](3-2026-12-10-13-34-58.txt) |
+| 4 | 2026-12-11 11:10 UTC | Sandbox | — | EvolvedJuggernaut, Crook Boss, Commander, Freezer, Farm | [Open](4-2026-12-11-11-10-34.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
