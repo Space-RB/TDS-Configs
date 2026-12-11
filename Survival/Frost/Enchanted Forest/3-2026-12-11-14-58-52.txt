@@ -1,0 +1,46 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Gatling Gun", "Engineer", "Hacker", "Scout")
+TDS:Mode("Frost")
+TDS:GameInfo("Enchanted Forest", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", 16.001468658447266, 1.15254807472229, 0.6107158660888672)
+TDS:WaitForWave(3)
+TDS:Sell(1)
+TDS:Place("Scout", 24.23314666748047, 1.5654873847961426, 0.9301280975341797)
+TDS:Sell(2)
+TDS:Place("Scout", 15.119318962097168, 1.9237241744995117, -15.443668365478516)
+TDS:Sell(3)
+TDS:Place("Scout", 25.289043426513672, 1.9237241744995117, -24.20730972290039)
+TDS:Sell(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Scout", 25.53377914428711, 1.9237241744995117, -27.31964683532715)
+TDS:WaitForWave(4)
+TDS:Sell(5)
+TDS:Place("Scout", 18.745412826538086, 1.9237241744995117, -33.389686584472656)
+TDS:Sell(6)
+TDS:Place("Scout", 30.92230224609375, 1.9237241744995117, -25.113483428955078)
+TDS:Sell(7)
+TDS:Place("Scout", 8.861526489257812, 1.763500452041626, 12.805429458618164)
+TDS:Sell(8)
+TDS:Place("Scout", 4.860574722290039, 1.7132525444030762, 11.912105560302734)
+TDS:Sell(9)
+
+-- [[ END OF STRATEGY ]]
