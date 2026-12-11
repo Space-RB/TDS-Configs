@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
+| Cataclysm | 4 | [Open](Cataclysm/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | U-Turn | 10 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
+| Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
@@ -34,7 +35,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
-| Cataclysm | 3 | [Open](Cataclysm/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
