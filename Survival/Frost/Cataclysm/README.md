@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 16 recorded strategies available for this map**
+**📦 17 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -35,6 +35,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-12-11 20:32 UTC | Frost | — | Gatling Gun, Engineer, Hacker, DJ Booth, EvolvedJuggernaut | [Open](14-2026-12-11-20-32-17.txt) |
 | 15 | 2026-12-11 20:40 UTC | Frost | — | Gatling Gun, Engineer, Hacker, DJ Booth, EvolvedJuggernaut | [Open](15-2026-12-11-20-40-28.txt) |
 | 16 | 2026-12-11 21:06 UTC | Frost | — | Gatling Gun, Engineer, Hacker, DJ Booth, EvolvedJuggernaut | [Open](16-2026-12-11-21-06-50.txt) |
+| 17 | 2026-12-11 21:13 UTC | Frost | — | Gatling Gun, Engineer, Hacker, EvolvedJuggernaut, Turret | [Open](17-2026-12-11-21-13-08.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
