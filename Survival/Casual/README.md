@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
+| Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
 
+| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -25,7 +26,6 @@ Choose one of the categories below to continue.
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
-| Retro Crossroads | 3 | [Open](Retro%20Crossroads/README.md) |
 | Sugar Rush | 3 | [Open](Sugar%20Rush/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
