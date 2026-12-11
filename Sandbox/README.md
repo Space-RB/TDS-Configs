@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wretched Front | 7 | [Open](Wretched%20Front/README.md) |
+| Wretched Front | 8 | [Open](Wretched%20Front/README.md) |
 
 | Lay By | 19 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
