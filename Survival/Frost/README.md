@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Enchanted Forest | 3 | [Open](Enchanted%20Forest/README.md) |
+| Enchanted Forest | 4 | [Open](Enchanted%20Forest/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
