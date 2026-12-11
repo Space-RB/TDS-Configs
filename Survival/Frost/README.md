@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
+| Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -26,7 +26,7 @@ Choose one of the categories below to continue.
 | U-Turn | 10 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
-| Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
+| Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
