@@ -1,0 +1,32 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Engineer", "Hacker", "EvolvedJuggernaut", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Cataclysm", {})
+TDS:Ready()
+
+-- [ Wave 30 ] --
+TDS:WaitForWave(30)
+TDS:Sell(6)
+TDS:Place("EvolvedJuggernaut", 0.7624111175537109, 1.0749932527542114, 9.575884819030762)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Sell(9)
+TDS:Sell(5)
+TDS:Place("Gatling Gun", 6.920721054077148, 6.1494646072387695, -15.757131576538086)
+
+-- [[ END OF STRATEGY ]]
