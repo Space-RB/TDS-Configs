@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 829 recorded strategies available for this map**
+**📦 830 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -848,6 +848,7 @@ Select a strategy below and open its config file.
 | 827 | 2026-12-11 12:11 UTC | Hardcore | — | Golden Crook Boss, Freezer, Boomerang, Farm, Golden Minigunner | [Open](827-2026-12-11-12-11-43.txt) |
 | 828 | 2026-12-11 12:24 UTC | Hardcore | — | Golden Crook Boss, Freezer, Boomerang, Farm, Golden Minigunner | [Open](828-2026-12-11-12-24-50.txt) |
 | 829 | 2026-12-11 12:38 UTC | Hardcore | — | Golden Crook Boss, Freezer, Boomerang, Farm, Golden Minigunner | [Open](829-2026-12-11-12-38-32.txt) |
+| 830 | 2026-12-11 15:41 UTC | Hardcore | — | Freezer, Boomerang, Crook Boss, Farm, EvolvedJuggernaut | [Open](830-2026-12-11-15-41-49.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
