@@ -1,0 +1,163 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Engineer", "Hacker", "Turret", "Tesla")
+TDS:Mode("Frost")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Engineer", -0.478687047958374, 1.0000081062316895, 24.617097854614258)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", -0.4966716766357422, 1.0000081062316895, 21.577150344848633)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Place("Hacker", -3.5129857063293457, 1.0000081062316895, 24.43100357055664)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+TDS:Place("Engineer", 2.5414555072784424, 1.0000081062316895, 21.6838436126709)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Engineer", 2.5414555072784424, 1.0000081062316895, 24.72384262084961)
+TDS:VoteSkip(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+TDS:Place("Gatling Gun", -2.865164279937744, 6.259464263916016, -1.40108323097229)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("Turret", -4.567317962646484, 1.0749969482421875, 4.598836898803711)
+TDS:Upgrade(7)
+TDS:VoteSkip(17)
+
+-- [ Wave 18 ] --
+TDS:Place("Turret", -0.5273189544677734, 1.0749969482421875, 4.601441383361816)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:VoteSkip(20)
+TDS:Place("Turret", -2.5495738983154297, 1.0749932527542114, 8.098880767822266)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+TDS:VoteSkip(21)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(3)
+TDS:Place("Tesla", 5.044613838195801, 1.0000081062316895, 19.18068504333496)
+TDS:Upgrade(10)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(10)
+TDS:VoteSkip(24)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(9)
+TDS:VoteSkip(29)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 31 ] --
+TDS:Place("Hacker", 2.7432146072387695, 1.0749932527542114, 5.956140518188477)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(3)
+TDS:Upgrade(11)
+
+-- [ Wave 32 ] --
+TDS:Place("Tesla", -2.545063018798828, 1.0749984979629517, 1.1013972759246826)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(12)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(7)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(3, 2)
+TDS:VoteSkip(37)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
