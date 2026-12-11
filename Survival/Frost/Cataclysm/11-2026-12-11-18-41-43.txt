@@ -1,0 +1,115 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Gatling Gun", "Engineer", "Hacker", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Engineer", 0.8619537949562073, 1.0000081062316895, 24.462562561035156)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 0.8289281725883484, 1.0000081062316895, 21.422740936279297)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Hacker", -1.7871203422546387, 1.0000081062316895, 22.97125244140625)
+TDS:Upgrade(3)
+TDS:VoteSkip(5)
+TDS:Place("Engineer", -1.7871203422546387, 1.0000081062316895, 19.931251525878906)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 3.4780023097991943, 1.0000081062316895, 22.914051055908203)
+TDS:VoteSkip(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:VoteSkip(8)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+TDS:Place("Gatling Gun", -3.2650063037872314, 6.259464263916016, -1.3768579959869385)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+
+-- [ Wave 16 ] --
+TDS:Place("Turret", -4.79279899597168, 1.074997067451477, 4.542001724243164)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Place("Turret", -0.7529029846191406, 1.0749969482421875, 4.570860862731934)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:VoteSkip(20)
+TDS:Place("Turret", -2.7978439331054688, 1.0749932527542114, 8.055084228515625)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+TDS:VoteSkip(21)
+TDS:Upgrade(3)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
