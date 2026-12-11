@@ -1,0 +1,86 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUIAutoLoadWindowSize = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Pyromancer", "Turret", "EvolvedMechaBase", "Crook Boss")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Retro Crossroads", {})
+TDS:Ready()
+TDS:Place("Farm", -113.33141326904297, -44.53631591796875, 70.00816345214844)
+TDS:Place("Farm", -116.83120727539062, -44.53631591796875, 70.17317199707031)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -120.37393188476562, -44.53631591796875, 70.09010314941406)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", -125.4901123046875, -44.53631591796875, 30.062862396240234)
+TDS:Place("Farm", -123.9477310180664, -44.53631591796875, 70.1775894165039)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -113.2018051147461, -44.53631591796875, 66.47053527832031)
+TDS:Upgrade(6)
+TDS:Place("Farm", -116.80180358886719, -44.53631591796875, 66.45999908447266)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", -120.956787109375, -44.53631591796875, 66.57791900634766)
+TDS:Upgrade(8)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -124.49491119384766, -44.53631591796875, 66.6932601928711)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Place("Crook Boss", -119.94606018066406, -44.53631591796875, 35.76826477050781)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
