@@ -1,0 +1,78 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Sniper", "None", "None", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Retro Lighthouse", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Sniper", -31.404281616210938, 8.751067161560059, -14.258033752441406)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Sniper", -28.91106414794922, 8.751067161560059, -13.92741584777832)
+
+-- [ Wave 4 ] --
+TDS:Place("Sniper", -26.371065139770508, 8.751067161560059, -13.925337791442871)
+TDS:Place("Sniper", -23.800106048583984, 8.751067161560059, -14.011343002319336)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Sniper", -31.15317726135254, 8.751067161560059, -16.942462921142578)
+TDS:Place("Sniper", -28.517122268676758, 8.751067161560059, -16.72176742553711)
+
+-- [ Wave 7 ] --
+TDS:Place("Sniper", -25.866159439086914, 8.751067161560059, -16.784061431884766)
+TDS:Place("Sniper", -23.161334991455078, 8.751067161560059, -17.07486915588379)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
