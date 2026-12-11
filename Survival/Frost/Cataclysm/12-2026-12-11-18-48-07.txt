@@ -1,0 +1,68 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Engineer", "Hacker", "Turret", "Tesla")
+TDS:Mode("Frost")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Engineer", -0.4644966125488281, 1.0000081062316895, 24.00666618347168)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 2.574846029281616, 1.0000081062316895, 24.06987762451172)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Place("Hacker", -3.1577610969543457, 1.0000081062316895, 22.59672737121582)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:VoteSkip(5)
+TDS:Place("Engineer", -0.5900861620903015, 1.0000081062316895, 20.969261169433594)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Engineer", 2.449256420135498, 1.0000081062316895, 21.032472610473633)
+TDS:VoteSkip(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:VoteSkip(7)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:VoteSkip(9)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Engineer", 4.750748634338379, 1.0000081062316895, 19.101051330566406)
+TDS:Upgrade(6)
+TDS:VoteSkip(10)
+
+-- [[ END OF STRATEGY ]]
