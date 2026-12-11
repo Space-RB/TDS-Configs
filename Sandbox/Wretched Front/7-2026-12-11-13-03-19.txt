@@ -1,0 +1,20 @@
+_G.AutoChain = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Crook Boss", "Commander", "Freezer", "Farm")
+TDS:Mode("Sandbox")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Freezer", 5.875734329223633, 1.4045699834823608, -41.55404281616211)
+TDS:Place("Freezer", 5.875734329223633, 1.3495821952819824, -38.514041900634766)
+TDS:Place("Freezer", 7.039092063903809, 1.3018860816955566, -35.705448150634766)
+
+-- [[ END OF STRATEGY ]]
