@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 7 | [Open](Lay%20By/README.md) |
+| Crossroads | 2 | [Open](Crossroads/README.md) |
 
+| Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
@@ -35,7 +36,6 @@ Choose one of the categories below to continue.
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
-| Crossroads | 1 | [Open](Crossroads/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
