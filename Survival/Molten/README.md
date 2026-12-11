@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 7 | [Open](Crossroads/README.md) |
+| Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
+| Crossroads | 7 | [Open](Crossroads/README.md) |
 | U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
@@ -55,7 +56,6 @@ Choose one of the categories below to continue.
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
-| Sky Islands | 1 | [Open](Sky%20Islands/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
