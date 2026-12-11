@@ -1,0 +1,162 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Gatling Gun", "Engineer", "Hacker", "Tesla")
+TDS:Mode("Frost")
+TDS:GameInfo("Cataclysm", {})
+TDS:Place("Engineer", -1.6651701927185059, 1.0000081062316895, 24.778583526611328)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Place("Hacker", -4.705051898956299, 1.0000081062316895, 24.80541229248047)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -3.208345413208008, 1.0000081062316895, 22.15938377380371)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Place("Engineer", -0.16834545135498047, 1.0000081062316895, 22.15938377380371)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", 1.3748297691345215, 1.0000081062316895, 24.778583526611328)
+TDS:Upgrade(5)
+TDS:VoteSkip(9)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -1.3725223541259766, 1.0749977827072144, 2.776862621307373)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("Tesla", 1.6025266647338867, 1.0000081062316895, 19.03173065185547)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:VoteSkip(17)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Ability(2, "Hologram Tower", {towerPosition = Vector3.new(-5.501033782958984, 1.074997901916504, 2.6846365928649902), towerToClone = 6})
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:VoteSkip(21)
+
+-- [ Wave 22 ] --
+TDS:Ability(2, "Hologram Tower", {towerPosition = Vector3.new(-5.81324577331543, 1.0749976634979248, 2.6979589462280273), towerToClone = 6})
+TDS:Upgrade(6)
+
+-- [ Wave 23 ] --
+TDS:VoteSkip(23)
+
+-- [ Wave 24 ] --
+TDS:Ability(2, "Hologram Tower", {towerPosition = Vector3.new(-5.652303695678711, 1.0749932527542114, 3.256667137145996), towerToClone = 6}, true)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedMechaBase", -23.804256439208984, 1.0000081062316895, 31.360858917236328)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("EvolvedMechaBase", -23.788698196411133, 1.0000081062316895, 22.320873260498047)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Ability(2, "Hologram Tower")
+TDS:Ability(2, "Hologram Tower")
+
+-- [ Wave 28 ] --
+TDS:Place("EvolvedMechaBase", -23.275333404541016, 1.0000081062316895, 13.313833236694336)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(7)
+TDS:Place("Tesla", -1.4752779006958008, 1.0749932527542114, 6.815555572509766)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(2, 2)
+TDS:Upgrade(7)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Hacker", 1.4822540283203125, 1.0749932527542114, 4.870149612426758)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12, 2)
+
+-- [ Wave 36 ] --
+TDS:Ability(12, "Hologram Tower")
+TDS:Ability(12, "Hologram Tower")
+TDS:Ability(12, "Hologram Tower")
+TDS:Ability(12, "Hologram Tower")
+TDS:Ability(12, "Hologram Tower")
+
+-- [ Wave 37 ] --
+TDS:Ability(12, "Hologram Tower")
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
