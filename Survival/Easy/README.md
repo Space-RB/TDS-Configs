@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
+| Dead Ahead | 76 | [Open](Dead%20Ahead/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 94 | [Open](Gilded%20Path/README.md) |
-| Dead Ahead | 75 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
@@ -37,6 +36,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
+| Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
