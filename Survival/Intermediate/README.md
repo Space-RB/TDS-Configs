@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 4 | [Open](Simplicity/README.md) |
+| U-Turn | 3 | [Open](U-Turn/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Simplicity | 4 | [Open](Simplicity/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
@@ -36,7 +37,6 @@ Choose one of the categories below to continue.
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
-| U-Turn | 2 | [Open](U-Turn/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
