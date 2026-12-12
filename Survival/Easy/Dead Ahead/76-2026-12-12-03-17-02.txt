@@ -1,0 +1,86 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.GUIMusicVolume = 79
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "EvolvedKingpin", "Shotgunner", "Ace Pilot", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Dead Ahead", {"Glass", "HiddenEnemies"})
+TDS:Ready()
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Soldier", -0.12786388397216797, 1.0200051069259644, -33.615848541259766)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Soldier", -0.12786388397216797, 1.0200042724609375, -30.575847625732422)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -4.519050598144531, 0.9499222636222839, -36.726318359375)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -1.3760873079299927, 0.9499499797821045, -37.378807067871094)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -0.7987840175628662, 0.9499550461769104, -37.336997985839844)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -0.9068171977996826, 0.949954092502594, -37.39482879638672)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Ace Pilot", -7.727476119995117, 1.0000040531158447, -32.31534957885742)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Place("EvolvedKingpin", -7.047246932983398, 0.9499653577804565, -36.48173522949219)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(12, 2)
+TDS:Place("EvolvedKingpin", -5.008059501647949, 1.000004529953003, -27.916534423828125)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13, 2)
+TDS:Place("EvolvedKingpin", -7.727474689483643, 0.9999982118606567, -29.27535057067871)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+
+-- [[ END OF STRATEGY ]]
