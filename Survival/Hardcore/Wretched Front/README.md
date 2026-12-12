@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 854 recorded strategies available for this map**
+**📦 855 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -873,6 +873,7 @@ Select a strategy below and open its config file.
 | 852 | 2026-12-12 20:37 UTC | Hardcore | — | Military Base, Pyromancer, Hunter, None | [Open](852-2026-12-12-20-37-45.txt) |
 | 853 | 2026-12-12 21:12 UTC | Hardcore | — | Pyromancer, Military Base, Hunter, None | [Open](853-2026-12-12-21-12-42.txt) |
 | 854 | 2026-12-12 21:39 UTC | Hardcore | — | Pyromancer, Military Base, Hunter, None | [Open](854-2026-12-12-21-39-24.txt) |
+| 855 | 2026-12-12 21:48 UTC | Hardcore | — | Pyromancer, Military Base, Hunter, None | [Open](855-2026-12-12-21-48-22.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
