@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 44 recorded strategies available for this map**
+**📦 45 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -63,6 +63,7 @@ Select a strategy below and open its config file.
 | 42 | 2026-12-12 13:50 UTC | Molten | — | Crook Boss, Assassin, None | [Open](42-2026-12-12-13-50-25.txt) |
 | 43 | 2026-12-12 14:00 UTC | Molten | — | Crook Boss, Assassin, None | [Open](43-2026-12-12-14-00-58.txt) |
 | 44 | 2026-12-12 17:20 UTC | Molten | — | Assassin, Turret, Crook Boss, None | [Open](44-2026-12-12-17-20-23.txt) |
+| 45 | 2026-12-12 18:58 UTC | Molten | — | Shotgunner, Assassin, Crook Boss, None | [Open](45-2026-12-12-18-58-04.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
