@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
+| Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -46,6 +46,7 @@ Choose one of the categories below to continue.
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
+| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
 </div>
 
