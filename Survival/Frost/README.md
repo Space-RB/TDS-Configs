@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 11 | [Open](U-Turn/README.md) |
+| Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
+| U-Turn | 11 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
