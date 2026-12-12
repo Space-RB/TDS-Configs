@@ -1,0 +1,105 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "Crook Boss", "Farm", "Medic", "Militant")
+TDS:Mode("Casual")
+TDS:GameInfo("Cataclysm", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -1.3245248794555664, 1.0000081062316895, 25.212087631225586)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -23.2513370513916, 1.0000081062316895, 35.675079345703125)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -4.360224723815918, 1.0000081062316895, 25.050447463989258)
+TDS:Place("Farm", -24.178773880004883, 1.0000081062316895, 32.09798812866211)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -24.402015686035156, 1.0000081062316895, 28.103744506835938)
+TDS:Place("Farm", -24.571069717407227, 1.0000081062316895, 24.256996154785156)
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Minigunner", -2.888313055038452, 1.0000081062316895, 27.791202545166016)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", -5.9253315925598145, 1.0000081062316895, 27.656600952148438)
+TDS:Place("Minigunner", -2.964221954345703, 1.0000081062316895, 22.349933624267578)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", -19.43763542175293, 1.0000081062316895, 34.3418083190918)
+TDS:Place("Farm", -20.52634048461914, 1.0000081062316895, 30.234193801879883)
+TDS:Place("Farm", -21.20577621459961, 1.0000081062316895, 25.97698211669922)
+TDS:Place("Farm", -20.60965347290039, 1.0000081062316895, 21.914241790771484)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Place("Minigunner", -6.308659553527832, 1.0000081062316895, 22.716951370239258)
+TDS:Upgrade(14)
+
+-- [ Wave 15 ] --
+TDS:Place("Minigunner", -0.8665952682495117, 1.0000081062316895, -11.309396743774414)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
