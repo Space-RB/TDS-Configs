@@ -1,0 +1,77 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Minigunner", "Golden Cowboy", "Pursuit", "DJ Booth", "Military Base")
+TDS:Mode("Fallen")
+TDS:GameInfo("Retro Stained Temple", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", -8.791942596435547, 0.9999983310699463, -1.3004179000854492)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", -8.373126029968262, 0.9999984502792358, -3.8056507110595703)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Cowboy", -8.75067138671875, 0.9999982118606567, 1.2392466068267822)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("Cowboy", -6.234073638916016, 0.9999982118606567, 1.5832431316375732)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", -6.275344371795654, 0.9999983310699463, -0.9564215540885925)
+TDS:Place("Military Base", 4.470535755157471, 0.9999973177909851, 21.56728172302246)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Cowboy", -5.841007232666016, 0.9999984502792358, -3.605715274810791)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Place("Military Base", -0.3017825782299042, 0.9999973773956299, 21.207279205322266)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Cowboy", -3.6949784755706787, 0.9999982118606567, 1.5154484510421753)
+TDS:Upgrade(9)
+TDS:Place("Cowboy", -3.600351572036743, 0.9999983310699463, -1.022788405418396)
+TDS:Upgrade(10)
+TDS:Place("Cowboy", -3.3017287254333496, 0.9999984502792358, -3.545173168182373)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(11)
+TDS:Place("Cowboy", -10.907719612121582, 0.9999984502792358, -3.640017509460449)
+TDS:Upgrade(12)
+TDS:Place("Cowboy", -11.326536178588867, 0.9999983310699463, -1.134784460067749)
+TDS:Upgrade(13)
+TDS:Place("Cowboy", -11.285745620727539, 0.9999982118606567, 1.3973664045333862)
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
