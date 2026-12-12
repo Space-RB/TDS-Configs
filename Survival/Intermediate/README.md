@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 2 | [Open](U-Turn/README.md) |
+| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -36,6 +36,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
+| U-Turn | 2 | [Open](U-Turn/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
