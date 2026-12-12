@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 67 recorded strategies available for this map**
+**📦 68 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -85,6 +85,7 @@ Select a strategy below and open its config file.
 | 65 | 2026-12-09 11:43 UTC | Polluted Wasteland | — | EvolvedKingpin, EvolvedOperator, EvolvedJuggernaut, EvolvedMechaBase, Engineer | [Open](65-2026-12-09-11-43-34.txt) |
 | 66 | 2026-12-11 05:52 UTC | Polluted Wasteland | — | Hacker, EvolvedMechaBase, Gatling Gun, EvolvedOperator, Mercenary Base | [Open](66-2026-12-11-05-52-03.txt) |
 | 67 | 2026-12-12 12:36 UTC | Pizza Party | — | EvolvedKingpin, EvolvedJuggernaut, Military Base, Farm, Militant | [Open](67-2026-12-12-12-36-53.txt) |
+| 68 | 2026-12-12 14:20 UTC | Pizza Party | — | Engineer, Commander, Farm, Turret, Ranger | [Open](68-2026-12-12-14-20-17.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
