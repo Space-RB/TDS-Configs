@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 1 | [Open](Cataclysm/README.md) |
+| Cataclysm | 2 | [Open](Cataclysm/README.md) |
 
 | Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
