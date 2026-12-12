@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 40 recorded strategies available for this map**
+**📦 41 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -59,6 +59,7 @@ Select a strategy below and open its config file.
 | 38 | 2026-12-12 11:12 UTC | Molten | Committed, ExplodingEnemies, Glass, HiddenEnemies, Limitation | Brawler, Engineer, Hacker, EvolvedEnforcer, DJ Booth | [Open](38-2026-12-12-11-12-29.txt) |
 | 39 | 2026-12-12 13:17 UTC | Molten | — | Crook Boss, Assassin, None | [Open](39-2026-12-12-13-17-36.txt) |
 | 40 | 2026-12-12 13:25 UTC | Molten | — | Crook Boss, Assassin, None | [Open](40-2026-12-12-13-25-28.txt) |
+| 41 | 2026-12-12 13:32 UTC | Molten | — | Crook Boss, Assassin, None | [Open](41-2026-12-12-13-32-17.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
