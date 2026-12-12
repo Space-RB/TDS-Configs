@@ -1,0 +1,48 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "None", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -1.0404043197631836, 0.8681941032409668, -25.106782913208008)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", 0.5343759655952454, 0.7022807598114014, -23.031919479370117)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -2.8886704444885254, 0.7270327210426331, -23.030420303344727)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", -1.1763253211975098, 0.614579439163208, -21.154394149780273)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("EvolvedOperator", 4.775743007659912, 0.9151464700698853, -25.826488494873047)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
