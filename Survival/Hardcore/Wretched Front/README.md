@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 845 recorded strategies available for this map**
+**📦 846 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -864,6 +864,7 @@ Select a strategy below and open its config file.
 | 843 | 2026-12-12 03:41 UTC | Hardcore | — | Golden Scout, Shotgunner, Golden Pyromancer, Military Base, Golden Minigunner | [Open](843-2026-12-12-03-41-08.txt) |
 | 844 | 2026-12-12 03:47 UTC | Hardcore | — | Golden Scout, Shotgunner, Golden Pyromancer, Military Base, Golden Minigunner | [Open](844-2026-12-12-03-47-57.txt) |
 | 845 | 2026-12-12 03:54 UTC | Hardcore | — | Golden Scout, Shotgunner, Golden Pyromancer, Military Base, Golden Minigunner | [Open](845-2026-12-12-03-54-40.txt) |
+| 846 | 2026-12-12 11:49 UTC | Hardcore | — | EvolvedOperator, None | [Open](846-2026-12-12-11-49-11.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
