@@ -1,0 +1,25 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUISnow = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Engineer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -19.459684371948242, 502.40185546875, 4.267294406890869)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -20.730266571044922, 502.580322265625, 0.9529304504394531)
+
+-- [[ END OF STRATEGY ]]
