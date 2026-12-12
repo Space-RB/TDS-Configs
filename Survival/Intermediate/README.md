@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 3 | [Open](U-Turn/README.md) |
+| Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -30,6 +30,7 @@ Choose one of the categories below to continue.
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
+| U-Turn | 3 | [Open](U-Turn/README.md) |
 | Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
@@ -45,7 +46,6 @@ Choose one of the categories below to continue.
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
-| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
 </div>
