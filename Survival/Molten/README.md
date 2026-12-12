@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
+| U-Turn | 8 | [Open](U-Turn/README.md) |
 
 | Simplicity | 36 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -27,7 +27,6 @@ Choose one of the categories below to continue.
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
-| U-Turn | 7 | [Open](U-Turn/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
@@ -45,6 +44,7 @@ Choose one of the categories below to continue.
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
+| Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
