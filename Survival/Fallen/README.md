@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
+| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 
 | Simplicity | 141 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -28,6 +28,7 @@ Choose one of the categories below to continue.
 | Crossroads | 8 | [Open](Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
+| Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
@@ -50,7 +51,6 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
-| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
