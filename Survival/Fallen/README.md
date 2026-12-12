@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
+| Simplicity | 142 | [Open](Simplicity/README.md) |
 
-| Simplicity | 141 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 83 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -42,6 +41,7 @@ Choose one of the categories below to continue.
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
+| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
