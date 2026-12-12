@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Intermediate | 80 | [Open](Intermediate/README.md) |
+| Intermediate | 81 | [Open](Intermediate/README.md) |
 
 | Hardcore | 1117 | [Open](Hardcore/README.md) |
 | Fallen | 459 | [Open](Fallen/README.md) |
