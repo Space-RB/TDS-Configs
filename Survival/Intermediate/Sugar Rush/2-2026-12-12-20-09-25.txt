@@ -1,0 +1,32 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Crook Boss", "Shotgunner", "Cowboy", "DJ Booth")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Sugar Rush", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", -31.330137252807617, 13.217323303222656, -64.03485107421875)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", -30.644567489624023, 13.221319198608398, -61.5891227722168)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Cowboy", -33.78579330444336, 13.224352836608887, -64.66976928710938)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -33.10422134399414, 13.228365898132324, -62.222923278808594)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
