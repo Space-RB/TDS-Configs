@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 3 | [Open](Crossroads/README.md) |
+| U-Turn | 2 | [Open](U-Turn/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
@@ -45,7 +46,6 @@ Choose one of the categories below to continue.
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
-| U-Turn | 1 | [Open](U-Turn/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
