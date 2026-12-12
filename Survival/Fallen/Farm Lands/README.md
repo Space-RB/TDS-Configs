@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 
 | 2 | 2026-11-20 08:15 UTC | Fallen | — | DJ Booth, Gatling Gun, Militant, Engineer, Hacker | [Open](2-2026-11-20-08-15-40.txt) |
 | 3 | 2026-12-07 09:53 UTC | Fallen | — | Hacker, EvolvedMechaBase, Gatling Gun, Accelerator, Golden Soldier | [Open](3-2026-12-07-09-53-49.txt) |
+| 4 | 2026-12-12 16:19 UTC | Fallen | — | Trapper, Military Base, Mercenary Base, Brawler, None | [Open](4-2026-12-12-16-19-46.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
