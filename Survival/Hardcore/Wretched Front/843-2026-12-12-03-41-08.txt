@@ -1,0 +1,51 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Scout", "Shotgunner", "Golden Pyromancer", "Military Base", "Golden Minigunner")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -6.005433082580566, 0.9660913944244385, -32.997474670410156)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", -8.536808013916016, 0.989224910736084, -32.788330078125)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Scout", -10.493775367736816, 1.0364010334014893, -35.406063079833984)
+TDS:Place("Scout", -7.4647626876831055, 1.0057010650634766, -35.66429901123047)
+
+-- [ Wave 9 ] --
+TDS:Place("Scout", -4.424762725830078, 1.0036523342132568, -35.66429901123047)
+TDS:Place("Scout", -1.3847627639770508, 1.0213526487350464, -35.66429901123047)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
