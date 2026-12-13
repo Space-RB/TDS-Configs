@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
+| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 
 | Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
@@ -43,6 +43,7 @@ Choose one of the categories below to continue.
 | Moon Base | 1 | [Open](Moon%20Base/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
+| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
