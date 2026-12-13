@@ -1,0 +1,27 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedEnforcer", "EvolvedJuggernaut", "Farm", "Electroshocker")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", 2.503713607788086, 242.99998474121094, 225.2089080810547)
+TDS:Place("Farm", -22.963619232177734, 242.99998474121094, 224.55857849121094)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
