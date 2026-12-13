@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 48 recorded strategies available for this map**
+**📦 49 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -67,6 +67,7 @@ Select a strategy below and open its config file.
 | 46 | 2026-12-13 06:12 UTC | Molten | — | Shotgunner, Assassin, Crook Boss, None | [Open](46-2026-12-13-06-12-24.txt) |
 | 47 | 2026-12-13 06:17 UTC | Molten | — | Shotgunner, Assassin, Crook Boss, EvolvedJuggernaut, None | [Open](47-2026-12-13-06-17-51.txt) |
 | 48 | 2026-12-13 06:28 UTC | Molten | — | Shotgunner, Assassin, Crook Boss, EvolvedJuggernaut, None | [Open](48-2026-12-13-06-28-09.txt) |
+| 49 | 2026-12-13 13:02 UTC | Molten | — | Shotgunner, Assassin, EvolvedJuggernaut, Scout, Military Base | [Open](49-2026-12-13-13-02-24.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
