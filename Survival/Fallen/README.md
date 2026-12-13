@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
+| Lay By | 84 | [Open](Lay%20By/README.md) |
 
 | Simplicity | 142 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
-| Lay By | 83 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | U-Turn | 13 | [Open](U-Turn/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Dusty Bridges | 6 | [Open](Dusty%20Bridges/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
+| Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
