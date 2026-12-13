@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 78 recorded strategies available for this map**
+**📦 79 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -97,6 +97,7 @@ Select a strategy below and open its config file.
 | 76 | 2026-12-12 03:17 UTC | Easy | Glass, HiddenEnemies | Soldier, EvolvedKingpin, Shotgunner, Ace Pilot, None | [Open](76-2026-12-12-03-17-02.txt) |
 | 77 | 2026-12-12 11:31 UTC | Easy | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation | Soldier, None | [Open](77-2026-12-12-11-31-48.txt) |
 | 78 | 2026-12-12 22:39 UTC | Easy | — | Militant, None | [Open](78-2026-12-12-22-39-12.txt) |
+| 79 | 2026-12-13 16:59 UTC | Easy | — | Shotgunner, Militant, None | [Open](79-2026-12-13-16-59-07.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
