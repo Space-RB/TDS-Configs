@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Meltdown | 1 | [Open](Meltdown/README.md) |
+| Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 97 | [Open](Gilded%20Path/README.md) |
@@ -45,6 +45,7 @@ Choose one of the categories below to continue.
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
+| Meltdown | 1 | [Open](Meltdown/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
