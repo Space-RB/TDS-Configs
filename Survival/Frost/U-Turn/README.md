@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-12-05 18:23 UTC | Frost | — | Farm, Crook Boss, Militant, Turret, Commander | [Open](9-2026-12-05-18-23-08.txt) |
 | 10 | 2026-12-05 18:35 UTC | Frost | — | Farm, Crook Boss, Militant, Turret, Commander | [Open](10-2026-12-05-18-35-57.txt) |
 | 11 | 2026-12-12 01:41 UTC | Frost | Glass | Golden Minigunner, Golden Cowboy, Pursuit, DJ Booth, Military Base | [Open](11-2026-12-12-01-41-56.txt) |
+| 12 | 2026-12-13 06:19 UTC | Frost | — | EvolvedMechaBase, Electroshocker, DJ Booth, Golden Crook Boss, Farm | [Open](12-2026-12-13-06-19-25.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
