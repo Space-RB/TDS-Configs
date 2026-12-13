@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 45 | [Open](Simplicity/README.md) |
+| Medieval Times | 1 | [Open](Medieval%20Times/README.md) |
 
+| Simplicity | 45 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Dead Ahead | 29 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
