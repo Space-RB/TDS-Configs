@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 7 | [Open](Dusty%20Bridges/README.md) |
+| Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
