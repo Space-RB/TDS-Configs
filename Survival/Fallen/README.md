@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
+| Night Station | 2 | [Open](Night%20Station/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | U-Turn | 13 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
+| Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
@@ -50,7 +51,6 @@ Choose one of the categories below to continue.
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
-| Night Station | 1 | [Open](Night%20Station/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 1 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
