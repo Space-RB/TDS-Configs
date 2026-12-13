@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Medieval Times | 1 | [Open](Medieval%20Times/README.md) |
+| Simplicity | 46 | [Open](Simplicity/README.md) |
 
-| Simplicity | 45 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Dead Ahead | 29 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -53,6 +52,7 @@ Choose one of the categories below to continue.
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
+| Medieval Times | 1 | [Open](Medieval%20Times/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
