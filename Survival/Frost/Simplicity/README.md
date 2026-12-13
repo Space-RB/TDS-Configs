@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 139 recorded strategies available for this map**
+**📦 140 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -158,6 +158,7 @@ Select a strategy below and open its config file.
 | 137 | 2026-12-09 17:01 UTC | Frost | ExplodingEnemies | Assassin, Turret, Crook Boss, DJ Booth, Commander | [Open](137-2026-12-09-17-01-16.txt) |
 | 138 | 2026-12-13 12:51 UTC | Frost | — | Golden Scout, DJ Booth, Engineer, EvolvedJuggernaut, Turret | [Open](138-2026-12-13-12-51-41.txt) |
 | 139 | 2026-12-13 18:08 UTC | Frost | — | Assassin, DJ Booth, Golden Crook Boss, Commander, Turret | [Open](139-2026-12-13-18-08-19.txt) |
+| 140 | 2026-12-13 18:38 UTC | Frost | — | Assassin, DJ Booth, Golden Crook Boss, Commander, Turret | [Open](140-2026-12-13-18-38-33.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
