@@ -1,0 +1,179 @@
+_G.AutoChain = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.SellFarms = true
+_G.SellFarmsWave = 40
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "DJ Booth", "Golden Crook Boss", "Commander", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Assassin", -17.84698486328125, 1.0000003576278687, -1.844494342803955)
+TDS:Place("Assassin", -17.84698486328125, 1.0000007152557373, -3.8844943046569824)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -18.003826141357422, 0.9999834895133972, -5.918456077575684)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Assassin", -11.977930068969727, 1.0000005960464478, -3.6607418060302734)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Assassin", -12.109238624572754, 1.0000003576278687, -1.6249723434448242)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Assassin", -9.9379301071167, 1.0000007152557373, -3.6607418060302734)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("DJ Booth", -2.469608783721924, 0.9999831914901733, 3.0656957626342773)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", 1.5588288307189941, 0.9999831914901733, 3.371124267578125)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Crook Boss", 4.597768783569336, 0.9999831914901733, 3.290844440460205)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", 7.633114337921143, 0.9999831914901733, 3.45900821685791)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(10)
+TDS:Place("Commander", -7.398896217346191, 0.9999865293502808, -3.7307865619659424)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+TDS:Place("Assassin", 0.26513415575027466, 0.9999831914901733, -8.866241455078125)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 20 ] --
+TDS:Place("Assassin", -1.7748658657073975, 0.9999951124191284, -8.866241455078125)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("Crook Boss", 0.22922146320343018, 0.9999983906745911, -11.405986785888672)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Crook Boss", -2.803013801574707, 1.0000019073486328, -11.188850402832031)
+TDS:Upgrade(15)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 23 ] --
+TDS:Place("Commander", -4.358896255493164, 0.9999902844429016, -3.7307865619659424)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Commander", -1.3188962936401367, 0.9999831914901733, -3.7307865619659424)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Turret", -7.82414436340332, 1.0000001192092896, -0.2120060920715332)
+TDS:Upgrade(18)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(18)
+TDS:Place("Turret", -7.82414436340332, 0.999999463558197, 3.827993869781494)
+TDS:Upgrade(19)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(19)
+TDS:Place("Turret", -5.537996292114258, 0.9999985694885254, 9.208465576171875)
+TDS:Upgrade(20)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(7)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(14)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(18)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(10)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(14)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
