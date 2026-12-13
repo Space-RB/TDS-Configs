@@ -1,0 +1,58 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hunter", "Pyromancer", "Military Base", "Minigunner", "Crook Boss")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.131438255310059, 0.9561746716499329, -32.08003234863281)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 5.639826774597168, 1.397324800491333, 28.10854148864746)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 2.6053152084350586, 1.4266550540924072, 28.2913875579834)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("Hunter", -0.3818333148956299, 1.4558700323104858, 28.855789184570312)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Hunter", 5.769284248352051, 1.3896687030792236, 31.145784378051758)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Place("Military Base", -16.24819564819336, 1.5235810279846191, 31.467552185058594)
+TDS:Place("Minigunner", -0.15353775024414062, 1.416366457939148, 20.51673126220703)
+
+-- [ Wave 21 ] --
+TDS:Place("Crook Boss", -3.6798362731933594, 1.4545320272445679, 21.03943634033203)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
