@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 55 recorded strategies available for this map**
+**📦 56 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -74,6 +74,7 @@ Select a strategy below and open its config file.
 | 53 | 2026-12-12 17:18 UTC | Hardcore | — | Farm, Gatling Gun, DJ Booth, EvolvedMechaBase, Engineer | [Open](53-2026-12-12-17-18-10.txt) |
 | 54 | 2026-12-12 17:37 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](54-2026-12-12-17-37-00.txt) |
 | 55 | 2026-12-12 17:37 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](55-2026-12-12-17-37-08.txt) |
+| 56 | 2026-12-13 09:20 UTC | Hardcore | — | Electroshocker, Sniper, Military Base, Crook Boss, Farm | [Open](56-2026-12-13-09-20-21.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
