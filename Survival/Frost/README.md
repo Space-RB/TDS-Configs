@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
+| Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
 
 | Simplicity | 137 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -36,6 +36,7 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
+| Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Black Spot Exchange | 2 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -54,7 +55,6 @@ Choose one of the categories below to continue.
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
-| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
