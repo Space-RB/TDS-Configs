@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Molten | 259 | [Open](Molten/README.md) |
+| Molten | 260 | [Open](Molten/README.md) |
 
 | Hardcore | 1132 | [Open](Hardcore/README.md) |
 | Fallen | 462 | [Open](Fallen/README.md) |
