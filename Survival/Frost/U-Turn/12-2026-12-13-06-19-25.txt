@@ -1,0 +1,81 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Electroshocker", "DJ Booth", "Golden Crook Boss", "Farm")
+TDS:Mode("Frost")
+TDS:GameInfo("U-Turn", {})
+TDS:Ready()
+TDS:Place("Farm", -4.091148376464844, 1.0000064373016357, -27.5504150390625)
+TDS:Place("Farm", -0.5601184368133545, 1.0000064373016357, -27.298568725585938)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", -3.0436325073242188, 1.0000064373016357, -4.539132595062256)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Electroshocker", -3.0436325073242188, 1.0000064373016357, -1.4991326332092285)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", -3.7408909797668457, 1.0000064373016357, -24.001567840576172)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -0.20807743072509766, 1.0000064373016357, -23.7761173248291)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", -0.003812074661254883, 1.0000064373016357, -4.572195053100586)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Crook Boss", -0.003812074661254883, 1.0000064373016357, -1.5321948528289795)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:VoteSkip(17)
+TDS:WaitForWave(17)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+
+-- [[ END OF STRATEGY ]]
