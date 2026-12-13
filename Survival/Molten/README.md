@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 50 | [Open](Simplicity/README.md) |
+| Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 
+| Simplicity | 50 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Dead Ahead | 33 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -34,7 +35,6 @@ Choose one of the categories below to continue.
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
-| Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
