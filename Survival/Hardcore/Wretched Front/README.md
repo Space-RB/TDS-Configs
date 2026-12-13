@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 872 recorded strategies available for this map**
+**📦 873 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -891,6 +891,7 @@ Select a strategy below and open its config file.
 | 870 | 2026-12-13 08:48 UTC | Hardcore | — | Electroshocker, Sniper, Cowboy, Crook Boss, Turret | [Open](870-2026-12-13-08-48-06.txt) |
 | 871 | 2026-12-13 08:51 UTC | Hardcore | — | Electroshocker, Sniper, Cowboy, Crook Boss, Turret | [Open](871-2026-12-13-08-51-18.txt) |
 | 872 | 2026-12-13 09:00 UTC | Hardcore | — | Electroshocker, Sniper, Cowboy, Crook Boss, Turret | [Open](872-2026-12-13-09-00-33.txt) |
+| 873 | 2026-12-13 09:46 UTC | Hardcore | — | Pyromancer, Hunter, EvolvedJuggernaut, Crook Boss, Golden Scout | [Open](873-2026-12-13-09-46-46.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
