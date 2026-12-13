@@ -1,0 +1,49 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Golden Crook Boss", "Farm", "Military Base", "Golden Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.9073052406311035, 0.9600738286972046, -31.640409469604492)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("EvolvedOperator", 1.862349510192871, 0.5540887117385864, -17.041643142700195)
+TDS:Place("EvolvedOperator", 1.4919769763946533, 0.37679222226142883, -14.52879810333252)
+
+-- [ Wave 8 ] --
+TDS:Place("EvolvedOperator", 2.1611697673797607, 0.6220155954360962, -19.56400489807129)
+TDS:Place("EvolvedOperator", -0.900858998298645, 0.3006085157394409, -15.27818775177002)
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedOperator", -0.6364185810089111, 0.4664769172668457, -17.804384231567383)
+TDS:Place("EvolvedOperator", -0.26464056968688965, 0.6063835620880127, -20.317028045654297)
+
+-- [ Wave 10 ] --
+TDS:Place("Pyromancer", 7.165653228759766, 0.5649083852767944, -14.857927322387695)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
