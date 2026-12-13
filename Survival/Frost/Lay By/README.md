@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 61 recorded strategies available for this map**
+**📦 62 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -80,6 +80,7 @@ Select a strategy below and open its config file.
 | 59 | 2026-12-04 13:21 UTC | Frost | Limitation | Pyromancer, Militant, None | [Open](59-2026-12-04-13-21-21.txt) |
 | 60 | 2026-12-13 10:23 UTC | Frost | Glass, HiddenEnemies | Gatling Gun, EvolvedEnforcer, EvolvedJuggernaut, Engineer, Farm | [Open](60-2026-12-13-10-23-18.txt) |
 | 61 | 2026-12-13 10:24 UTC | Frost | Glass, HiddenEnemies | Gatling Gun, EvolvedEnforcer, EvolvedJuggernaut, Engineer, Farm | [Open](61-2026-12-13-10-24-15.txt) |
+| 62 | 2026-12-13 10:27 UTC | Frost | — | Gatling Gun, EvolvedEnforcer, EvolvedJuggernaut, Farm, Electroshocker | [Open](62-2026-12-13-10-27-23.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
