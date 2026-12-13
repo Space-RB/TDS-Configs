@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 69 recorded strategies available for this map**
+**📦 70 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -87,6 +87,7 @@ Select a strategy below and open its config file.
 | 67 | 2026-12-12 12:36 UTC | Pizza Party | — | EvolvedKingpin, EvolvedJuggernaut, Military Base, Farm, Militant | [Open](67-2026-12-12-12-36-53.txt) |
 | 68 | 2026-12-12 14:20 UTC | Pizza Party | — | Engineer, Commander, Farm, Turret, Ranger | [Open](68-2026-12-12-14-20-17.txt) |
 | 69 | 2026-12-12 20:22 UTC | Badlands | — | Assassin, None | [Open](69-2026-12-12-20-22-38.txt) |
+| 70 | 2026-12-13 09:56 UTC | Badlands | — | Assassin, None | [Open](70-2026-12-13-09-56-22.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
