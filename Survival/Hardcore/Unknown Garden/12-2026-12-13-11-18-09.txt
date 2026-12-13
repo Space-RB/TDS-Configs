@@ -1,0 +1,70 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Pyromancer", "Hunter", "Military Base", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Unknown Garden", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", 63.26318359375, 302.609375, -10.535652160644531)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 128.72666931152344, 299.7585754394531, -9.617257118225098)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 129.77069091796875, 299.836181640625, -12.472358703613281)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("Hunter", 125.78701782226562, 299.7554016113281, -10.47326946258545)
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Place("Crook Boss", 124.88985443115234, 299.7359313964844, -15.404637336730957)
+
+-- [ Wave 19 ] --
+TDS:Place("Hunter", 127.87925720214844, 299.77996826171875, -14.852288246154785)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Place("Hunter", 130.26971435546875, 299.865478515625, -17.490928649902344)
+TDS:Upgrade(7)
+
+-- [ Wave 23 ] --
+TDS:WaitForWave(23)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+
+-- [[ END OF STRATEGY ]]
