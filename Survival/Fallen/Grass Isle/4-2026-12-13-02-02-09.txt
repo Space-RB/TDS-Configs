@@ -1,0 +1,69 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Cowboy", "Commander", "Scout", "Shotgunner", "Crook Boss")
+TDS:Mode("Fallen")
+TDS:GameInfo("Grass Isle", {})
+TDS:Ready()
+TDS:Place("Scout", 4.1634111404418945, 1.000004529953003, -28.209928512573242)
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", 15.401750564575195, 1.000003457069397, -21.174888610839844)
+TDS:Place("Scout", 14.766420364379883, 1.0000025033950806, -15.179693222045898)
+TDS:Place("Scout", 8.522014617919922, 1.0000019073486328, -11.941923141479492)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Cowboy", 9.055705070495605, 1.0000032186508179, -19.580501556396484)
+TDS:Upgrade(5)
+TDS:Place("Cowboy", 9.86572265625, 1.0000026226043701, -16.41010284423828)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Place("Commander", 10.642931938171387, 1.0000035762786865, -21.875019073486328)
+TDS:Place("Cowboy", -12.704991340637207, 1.000002384185791, -14.71549129486084)
+TDS:Upgrade(8)
+
+-- [ Wave 6 ] --
+TDS:Place("Cowboy", 6.745385646820068, 1.0000027418136597, -16.574398040771484)
+TDS:Place("Cowboy", 11.727141380310059, 1.000002145767212, -13.074760437011719)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 4.652573585510254, 1.0000019073486328, -11.541805267333984)
+TDS:Upgrade(11)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", -2.9781994819641113, 1.0000038146972656, -23.545833587646484)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -4.768454551696777, 1.000001072883606, -6.708698272705078)
+TDS:Upgrade(13)
+TDS:Place("Shotgunner", -2.526228427886963, 1.0000025033950806, -15.71719741821289)
+TDS:Upgrade(14)
+TDS:Place("Cowboy", -0.31641197204589844, 0.9999767541885376, 24.81216812133789)
+TDS:Place("Cowboy", 8.951066970825195, 0.9999958872795105, 25.150127410888672)
+
+-- [[ END OF STRATEGY ]]
