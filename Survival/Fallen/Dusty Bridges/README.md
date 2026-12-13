@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-11-15 06:11 UTC | Fallen | — | Pyromancer, Assassin, None | [Open](5-2026-11-15-06-11-26.txt) |
 | 6 | 2026-11-15 06:14 UTC | Fallen | — | Pyromancer, Assassin, None | [Open](6-2026-11-15-06-14-24.txt) |
 | 7 | 2026-12-13 14:05 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine, SpeedyEnemies | Gatling Gun, EvolvedMechaBase, Trapper, Military Base, EvolvedKingpin | [Open](7-2026-12-13-14-05-49.txt) |
+| 8 | 2026-12-13 14:15 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine, SpeedyEnemies | Gatling Gun, EvolvedMechaBase, Trapper, Military Base, EvolvedKingpin | [Open](8-2026-12-13-14-15-19.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
