@@ -1,0 +1,59 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Sniper", "Cowboy", "Crook Boss", "Turret")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", -6.074546813964844, 1.0360329151153564, -41.61862564086914)
+TDS:Upgrade(1)
+TDS:Place("Electroshocker", 4.820817947387695, 0.5380648374557495, -14.925355911254883)
+
+-- [ Wave 3 ] --
+TDS:Place("Electroshocker", -10.412053108215332, 1.0833587646484375, -41.599525451660156)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -5.339570045471191, 0.9601044654846191, -31.900230407714844)
+TDS:Place("Cowboy", -2.852487802505493, 0.9722304344177246, -31.384458541870117)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", -3.684600353240967, 0.9905120134353638, -33.7842903137207)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Electroshocker", -4.212113857269287, 1.0766000747680664, -44.0845832824707)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Sniper", -15.018446922302246, 3.195608377456665, -18.725549697875977)
+
+-- [ Wave 8 ] --
+TDS:Place("Sniper", -16.558725357055664, 3.244985580444336, -16.705860137939453)
+TDS:Place("Sniper", -18.545848846435547, 3.3042194843292236, -15.1548433303833)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Cowboy", -4.542700290679932, 0.9608967304229736, -29.488468170166016)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Cowboy", -1.1902294158935547, 1.0037460327148438, -33.30500411987305)
+TDS:Upgrade(12)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
