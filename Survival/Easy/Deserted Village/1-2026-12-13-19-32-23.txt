@@ -1,0 +1,102 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Shotgunner", "Military Base", "Militant", "Electroshocker")
+TDS:Mode("Easy")
+TDS:GameInfo("Deserted Village", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Place("Militant", -14.243855476379395, 1.0000059604644775, -11.372163772583008)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", -13.53186321258545, 1.0000059604644775, -8.420068740844727)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", -16.44810676574707, 1.0000059604644775, -9.278631210327148)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Scout", -31.54640007019043, 1.0000059604644775, 3.9778850078582764)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -33.50148391723633, 1.0000059604644775, 2.394390344619751)
+TDS:Upgrade(5)
+TDS:Place("Military Base", -46.67621612548828, 1.0000059604644775, -15.979251861572266)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", -29.64179229736328, 1.0000059604644775, -3.5161705017089844)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Place("Electroshocker", -32.681793212890625, 1.0000059604644775, -3.5161705017089844)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Electroshocker", -29.64179229736328, 1.0000059604644775, -6.556170463562012)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Place("Electroshocker", -32.681793212890625, 1.0000059604644775, -6.556170463562012)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Military Base", -46.67621612548828, 1.0000059604644775, -20.51925277709961)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Military Base", -42.14799880981445, 1.0000059604644775, -16.306116104125977)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Military Base", -42.14799880981445, 1.0000059604644775, -20.846115112304688)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
