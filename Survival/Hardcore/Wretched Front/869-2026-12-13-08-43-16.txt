@@ -1,0 +1,101 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Sniper", "Cowboy", "Crook Boss", "Turret")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", -4.615015983581543, 1.0898404121398926, -41.59237289428711)
+TDS:Upgrade(1)
+TDS:Place("Electroshocker", -7.599339485168457, 1.0602762699127197, -40.7397575378418)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Electroshocker", -4.394069671630859, 1.0642774105072021, -44.58737564086914)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("Cowboy", -2.96317720413208, 1.012009859085083, -35.444862365722656)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Cowboy", -0.42317724227905273, 1.0259536504745483, -35.444862365722656)
+TDS:Upgrade(5)
+TDS:Place("Sniper", -14.90798568725586, 3.1670820713043213, -18.429227828979492)
+
+-- [ Wave 7 ] --
+TDS:Place("Sniper", -16.979087829589844, 3.3225960731506348, -16.95880699157715)
+TDS:Place("Sniper", -19.16303825378418, 3.3978614807128906, -15.634596824645996)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Cowboy", -1.5124311447143555, 0.9999089241027832, -33.15027618408203)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Sniper", -20.267793655395508, 3.5454869270324707, -17.92176055908203)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Place("Cowboy", -5.503177165985107, 0.993740439414978, -35.444862365722656)
+TDS:Upgrade(11)
+TDS:Place("Cowboy", -4.233177185058594, 0.9812712669372559, -33.24515914916992)
+TDS:Upgrade(12)
+TDS:Place("Sniper", -18.09653091430664, 3.491746425628662, -19.239797592163086)
+TDS:Upgrade(13)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Place("Electroshocker", -7.321288108825684, 1.0409801006317139, -43.76701354980469)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(14)
+TDS:Place("Electroshocker", -10.639087677001953, 1.1098588705062866, -40.700618743896484)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+TDS:Place("Electroshocker", -3.466156005859375, -0.061619214713573456, 5.532985210418701)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [[ END OF STRATEGY ]]
