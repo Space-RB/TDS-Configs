@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
+| Chess Board | 6 | [Open](Chess%20Board/README.md) |
 
 | Simplicity | 52 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
@@ -29,13 +29,13 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
-| Chess Board | 5 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
+| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
