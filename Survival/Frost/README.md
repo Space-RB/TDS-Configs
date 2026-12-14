@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
+| Atlas Colosseum | 1 | [Open](Atlas%20Colosseum/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -58,6 +58,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
+| Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
