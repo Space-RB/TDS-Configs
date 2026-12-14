@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
+| Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -36,13 +36,13 @@ Choose one of the categories below to continue.
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
+| Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
-| Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
