@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
+| Harbor | 1 | [Open](Harbor/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 97 | [Open](Gilded%20Path/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
