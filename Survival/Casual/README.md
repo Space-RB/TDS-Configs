@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
+| Dead Ahead | 17 | [Open](Dead%20Ahead/README.md) |
 
-| Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -30,6 +29,7 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
