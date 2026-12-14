@@ -1,0 +1,76 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "DJ Booth", "EvolvedJuggernaut", "EvolvedMechaBase", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -30.072391510009766, -0.9759209156036377, -15.968382835388184)
+TDS:Place("Farm", -29.638626098632812, -0.9455897212028503, -12.45506477355957)
+TDS:Place("Farm", -33.61195373535156, -1.3740744590759277, -16.024019241333008)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -33.17818832397461, -1.2790215015411377, -12.51069450378418)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 10.524999618530273, 1.2889386415481567, 22.601600646972656)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Electroshocker", 7.484999656677246, 1.3303766250610352, 22.601600646972656)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Electroshocker", 10.594959259033203, 0.896623969078064, 19.562406539916992)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Electroshocker", 7.554959297180176, 1.0304816961288452, 19.562406539916992)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -29.51976776123047, -1.0440901517868042, -8.917060852050781)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
