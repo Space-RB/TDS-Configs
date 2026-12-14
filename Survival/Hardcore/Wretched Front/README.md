@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 887 recorded strategies available for this map**
+**📦 888 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -906,6 +906,7 @@ Select a strategy below and open its config file.
 | 885 | 2026-12-14 02:30 UTC | Hardcore | — | EvolvedJuggernaut, EvolvedKingpin, Electroshocker, Farm, None | [Open](885-2026-12-14-02-30-51.txt) |
 | 886 | 2026-12-14 02:37 UTC | Hardcore | — | EvolvedJuggernaut, EvolvedKingpin, Electroshocker, Farm, None | [Open](886-2026-12-14-02-37-35.txt) |
 | 887 | 2026-12-14 04:33 UTC | Hardcore | — | Military Base, DJ Booth, Farm, Golden Crook Boss, Accelerator | [Open](887-2026-12-14-04-33-05.txt) |
+| 888 | 2026-12-14 04:34 UTC | Hardcore | — | Farm, DJ Booth, EvolvedJuggernaut, EvolvedMechaBase, Electroshocker | [Open](888-2026-12-14-04-34-09.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
