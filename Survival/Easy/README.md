@@ -16,11 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 14 | [Open](Lay%20By/README.md) |
+| Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 97 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 80 | [Open](Dead%20Ahead/README.md) |
+| Lay By | 14 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
@@ -28,7 +29,6 @@ Choose one of the categories below to continue.
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
-| Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Night Station | 3 | [Open](Night%20Station/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
