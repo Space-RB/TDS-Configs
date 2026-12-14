@@ -1,0 +1,346 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "EvolvedKingpin", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Atlas Colosseum", {})
+TDS:Place("EvolvedOperator", -2.1716396808624268, 0.1500004231929779, 3.7296180725097656)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", 0.1850043535232544, 0.1499769240617752, 2.8186442852020264)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", -0.034889817237854004, 0.1499999761581421, 0.32761695981025696)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", 2.2774221897125244, 0.1499747931957245, 1.3787180185317993)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:Place("Gatling Gun", -0.7342675924301147, 9.608692169189453, 0.8681790828704834)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedOperator", 2.4782259464263916, 0.14998038113117218, 3.9107682704925537)
+TDS:Place("EvolvedOperator", -0.19881205260753632, 0.15000203251838684, 5.329477787017822)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedEnforcer", 1.9350602626800537, 0.14998486638069153, 6.104700088500977)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedEnforcer", 3.930629014968872, 0.14998489618301392, 5.681255340576172)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedEnforcer", 10.323439598083496, 0.1499980092048645, -15.857555389404297)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedKingpin", -1.9649457931518555, 0.14999820291996002, -1.687075138092041)
+TDS:SetOption(11, "Unit 1", "Money Runner")
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 23 ] --
+TDS:SetOption(11, "Unit 2", "Money Runner")
+TDS:Upgrade(11)
+TDS:VoteSkip(23)
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedKingpin", -4.2259111404418945, 0.14999626576900482, -3.719226121902466)
+TDS:SetOption(12, "Unit 1", "Money Runner")
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:SetOption(12, "Unit 2", "Money Runner")
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedJuggernaut", -4.895256996154785, 0.1499979943037033, 1.0940896272659302)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 28 ] --
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(11, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(13, 2)
+TDS:Place("EvolvedKingpin", -6.955554485321045, 0.14999553561210632, -2.381075620651245)
+TDS:Upgrade(14)
+
+-- [ Wave 29 ] --
+TDS:SetOption(14, "Unit 1", "Money Runner")
+TDS:Upgrade(14)
+TDS:SetOption(14, "Unit 2", "Money Runner")
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("EvolvedKingpin", -1.3355344533920288, 0.14999723434448242, -4.661203384399414)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Unit 1", "Money Runner")
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Unit 2", "Money Runner")
+
+-- [ Wave 30 ] --
+TDS:Upgrade(15)
+TDS:Ability(14, "Bounty", {ReplicatorFolder = nil})
+
+-- [ Wave 31 ] --
+TDS:Upgrade(5)
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(9, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(11, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(9, 2)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(9, 2)
+TDS:Upgrade(8, 2)
+TDS:Ability(11, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(8, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Upgrade(8, 2)
+
+-- [ Wave 33 ] --
+TDS:Place("EvolvedEnforcer", 3.299558639526367, 0.1499888002872467, 7.621191024780273)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(14, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(16, 2)
+TDS:Upgrade(16, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Upgrade(5)
+
+-- [ Wave 34 ] --
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+
+-- [ Wave 35 ] --
+TDS:Upgrade(13, 2)
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(11, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil})
+
+-- [ Wave 36 ] --
+TDS:Ability(16, "SWAT Van")
+TDS:Upgrade(13, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(14, "Bounty", {ReplicatorFolder = nil})
+
+-- [ Wave 37 ] --
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil}, true)
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 38 ] --
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil})
+TDS:Ability(11, "Bounty", {ReplicatorFolder = nil}, true)
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(10)
+
+-- [ Wave 39 ] --
+TDS:Ability(10, "Helicopter Reposition", {position = Vector3.new(2.5668392181396484, 0.14999985694885254, -3.438262939453125), towerModel = 13})
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(14, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("EvolvedOperator", -0.42087221145629883, 0.1499965637922287, -7.268370628356934)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("EvolvedOperator", -3.056866407394409, 0.14999549090862274, -6.856906890869141)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("EvolvedOperator", -1.6381564140319824, 0.14999504387378693, -9.49937915802002)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("EvolvedOperator", 4.7079081535339355, 0.1499975472688675, -10.658539772033691)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(19)
+TDS:Place("EvolvedOperator", 6.503959655761719, 0.14999917149543762, -8.862488746643066)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("EvolvedOperator", 8.292116165161133, 0.15000087022781372, -6.869540214538574)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("EvolvedOperator", 5.456954479217529, 0.15000203251838684, -0.9864599704742432)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:SetOption(15, "Unit 1", "Lackey")
+TDS:SetOption(15, "Unit 2", "Lackey")
+TDS:SetOption(12, "Unit 1", "Lackey")
+TDS:SetOption(12, "Unit 2", "Lackey")
+TDS:SetOption(14, "Unit 1", "Lackey")
+TDS:SetOption(14, "Unit 2", "Lackey")
+TDS:SetOption(11, "Unit 1", "Lackey")
+TDS:SetOption(11, "Unit 2", "Lackey")
+TDS:Ability(16, "SWAT Van")
+TDS:Place("EvolvedOperator", 4.815735340118408, 0.1499761939048767, 1.471270203590393)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("EvolvedOperator", 7.2716193199157715, 0.14997589588165283, 0.7907825708389282)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("EvolvedOperator", 6.018169403076172, 0.14998161792755127, 3.7086238861083984)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(16, "SWAT Van")
+TDS:Ability(14, "Bounty", {ReplicatorFolder = nil}, true)
+TDS:Ability(12, "Bounty", {ReplicatorFolder = nil}, true)
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Ability(16, "SWAT Van", true)
+TDS:Ability(8, "SWAT Van", true)
+TDS:Ability(9, "SWAT Van", true)
+
+-- [[ END OF STRATEGY ]]
