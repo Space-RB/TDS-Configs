@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 144 recorded strategies available for this map**
+**📦 145 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -162,6 +162,7 @@ Select a strategy below and open its config file.
 | 142 | 2026-12-10 12:16 UTC | Fallen | — | Assassin, Shotgunner, None | [Open](142-2026-12-10-12-16-44.txt) |
 | 143 | 2026-12-12 15:08 UTC | Fallen | — | Shotgunner, EvolvedOperator, None | [Open](143-2026-12-12-15-08-03.txt) |
 | 144 | 2026-12-13 04:01 UTC | Fallen | — | EvolvedJuggernaut, Assassin, Commander, Golden Crook Boss, Accelerator | [Open](144-2026-12-13-04-01-20.txt) |
+| 145 | 2026-12-14 18:11 UTC | Fallen | — | EvolvedOperator, Farm, Gatling Gun, Accelerator, EvolvedJuggernaut | [Open](145-2026-12-14-18-11-38.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
