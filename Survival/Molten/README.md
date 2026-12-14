@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 9 | [Open](U-Turn/README.md) |
+| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 
 | Simplicity | 52 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 11 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
+| U-Turn | 9 | [Open](U-Turn/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
@@ -37,7 +38,6 @@ Choose one of the categories below to continue.
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
-| Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
