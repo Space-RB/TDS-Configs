@@ -1,0 +1,191 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMoonPuzzle = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.SellFarms = true
+_G.SellFarmsWave = 20
+_G.StarCannonMin = 100
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Farm", "EvolvedMechaBase", "Golden Scout", "Shotgunner")
+TDS:Mode("Easy")
+TDS:GameInfo("Dead Ahead", {"Fog", "Glass", "HiddenEnemies"})
+TDS:Ready()
+TDS:Place("Militant", -0.15018832683563232, 1.020005464553833, -34.91432571411133)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 9.282037734985352, 1.0000051259994507, -31.4373779296875)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", 7.351439952850342, 1.000004529953003, -27.836448669433594)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", 10.29221248626709, 1.0000040531158447, -24.74160385131836)
+
+-- [ Wave 4 ] --
+TDS:Place("Scout", -4.9991607666015625, 0.9999992251396179, -33.70613098144531)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Place("Farm", 11.217759132385254, 1.000003457069397, -21.324739456176758)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", 0.19185638427734375, 1.0200046300888062, -31.91684341430664)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -1.0022430419921875, 0.9999939799308777, -7.565013885498047)
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 0.19185638427734375, 1.0200037956237793, -28.876842498779297)
+TDS:Upgrade(9)
+TDS:Place("Militant", -4.9991607666015625, 1.0000050067901611, -30.66613006591797)
+TDS:Upgrade(10)
+TDS:Upgrade(2)
+TDS:Place("Farm", 11.113582611083984, 1.0000028610229492, -17.487960815429688)
+TDS:Upgrade(11)
+
+-- [ Wave 9 ] --
+TDS:Place("Farm", 10.659421920776367, 1.0000022649765015, -13.977214813232422)
+TDS:Place("Militant", -4.9991607666015625, 1.000004529953003, -27.626129150390625)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(6)
+TDS:Upgrade(12)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -3.37913179397583, 0.9499322772026062, -36.98632049560547)
+TDS:Upgrade(14)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Place("Farm", 10.821977615356445, 1.0000016689300537, -10.109600067138672)
+TDS:Upgrade(15)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Farm", 11.713539123535156, 1.0000009536743164, -5.576043605804443)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Farm", 7.795894622802734, 1.0000035762786865, -22.231624603271484)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Farm", 7.498720169067383, 1.0000028610229492, -17.50433349609375)
+TDS:Upgrade(18)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Militant", -0.1267012357711792, 1.020002841949463, -25.76366424560547)
+TDS:Upgrade(19)
+TDS:Place("Militant", -4.9991607666015625, 1.0000040531158447, -24.58612823486328)
+TDS:Upgrade(20)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedMechaBase", 4.348654270172119, 0.9499582052230835, -12.034895896911621)
+TDS:Upgrade(21)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+TDS:Place("Scout", 0.13294506072998047, 1.020002007484436, -22.765111923217773)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(21)
+TDS:Place("Militant", -4.9991607666015625, 1.000003457069397, -21.546127319335938)
+TDS:Upgrade(23)
+TDS:Place("Militant", -0.10203081369400024, 1.0200011730194092, -19.726640701293945)
+TDS:Upgrade(24)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 20 ] --
+TDS:Place("Shotgunner", -0.8737118244171143, 0.9499543905258179, -37.451541900634766)
+TDS:Place("Shotgunner", 1.1365175247192383, 1.0000029802322388, -37.10430145263672)
+TDS:Place("Shotgunner", 2.3323488235473633, 1.000001311302185, -35.4515495300293)
+TDS:Place("Shotgunner", -5.402215480804443, 0.9499983191490173, -36.724151611328125)
+TDS:Place("Shotgunner", -6.923059940338135, 0.9499795436859131, -35.364505767822266)
+TDS:Place("Shotgunner", -7.479623794555664, 0.9999980926513672, -33.1594123840332)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(29)
+TDS:Upgrade(30)
+TDS:Place("Militant", 3.0289225578308105, 1.0000053644180298, -33.00893020629883)
+TDS:Upgrade(31)
+TDS:Place("Militant", 3.0289225578308105, 1.0000048875808716, -29.968931198120117)
+TDS:Upgrade(32)
+TDS:Place("Militant", 2.672297477722168, 1.0000044107437134, -26.949922561645508)
+TDS:Upgrade(33)
+TDS:Place("Militant", -8.0391206741333, 0.9999955296516418, -30.681800842285156)
+TDS:Upgrade(34)
+TDS:Place("Militant", -8.0391206741333, 1.000004529953003, -27.641799926757812)
+TDS:Upgrade(35)
+TDS:Upgrade(30)
+TDS:Upgrade(29)
+TDS:Upgrade(27)
+TDS:Upgrade(30)
+TDS:Upgrade(20)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(23)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(34)
+
+-- [[ END OF STRATEGY ]]
