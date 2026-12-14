@@ -1,0 +1,95 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Shotgunner", "Minigunner", "Military Base", "Scout")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", -2.2418453693389893, 0.9999945163726807, -8.826498985290527)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", 0.24123255908489227, 0.9999831914901733, -10.580401420593262)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -18.16459083557129, 1.0000003576278687, -1.8456158638000488)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -18.38535499572754, 1.0000007152557373, -3.8736352920532227)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -18.49402618408203, 0.9999834895133972, -6.1234588623046875)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -18.464208602905273, 0.999987006187439, -8.700008392333984)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", -15.653176307678223, 0.9999904036521912, -8.95512866973877)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -13.358924865722656, 0.9999862909317017, -8.82041072845459)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Soldier", 0.24643632769584656, 0.9999831914901733, -8.929115295410156)
+TDS:Upgrade(9)
+TDS:Place("Soldier", -2.7558789253234863, 1.0000015497207642, -9.120461463928223)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Shotgunner", -18.157602310180664, 1.0000003576278687, -1.8166818618774414)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", -18.125389099121094, 1.0000007152557373, -3.8564271926879883)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Shotgunner", -18.071157455444336, 0.9999834895133972, -5.8957061767578125)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Shotgunner", -18.531064987182617, 0.999987006187439, -8.785752296447754)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Shotgunner", -9.278631210327148, 1.000000238418579, -1.2978286743164062)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Shotgunner", -11.462443351745605, 1.0000003576278687, -1.3683462142944336)
+TDS:Upgrade(16)
+TDS:Place("Shotgunner", -7.8361334800720215, 0.9999856948852539, -2.740326404571533)
+
+-- [[ END OF STRATEGY ]]
