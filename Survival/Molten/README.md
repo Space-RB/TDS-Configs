@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 39 | [Open](Dead%20Ahead/README.md) |
+| Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
 
 | Simplicity | 50 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
