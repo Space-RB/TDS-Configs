@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 85 | [Open](Lay%20By/README.md) |
+| Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
+| Lay By | 85 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 14 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
@@ -46,7 +47,6 @@ Choose one of the categories below to continue.
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
-| Crystal Cave | 1 | [Open](Crystal%20Cave/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
