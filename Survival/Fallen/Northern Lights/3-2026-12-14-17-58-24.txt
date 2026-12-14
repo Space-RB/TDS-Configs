@@ -1,0 +1,140 @@
+_G.AutoChain = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.MatchTrackerEnabled = false
+_G.SellFarms = true
+_G.SellFarmsWave = 40
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedOperator", "Accelerator", "DJ Booth", "EvolvedKingpin")
+TDS:Mode("Fallen")
+TDS:GameInfo("Northern Lights", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -19.329944610595703, 2.407318592071533, -4.202563285827637)
+TDS:Place("EvolvedOperator", -21.86969566345215, 2.2492589950561523, -4.167047500610352)
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -19.151491165161133, 2.1660258769989014, -6.715556621551514)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -21.860240936279297, 2.1012818813323975, -6.707029819488525)
+TDS:Place("Farm", -27.012245178222656, 2.1133713722229004, -1.3952226638793945)
+TDS:Upgrade(5)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -27.012245178222656, 2.1066484451293945, -4.935222625732422)
+TDS:Upgrade(6)
+TDS:Place("Farm", -27.370847702026367, 2.0856049060821533, -8.457012176513672)
+TDS:Upgrade(7)
+
+-- [ Wave 4 ] --
+TDS:Place("EvolvedOperator", -26.081022262573242, 2.2702579498291016, 1.4986371994018555)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -25.644262313842773, 2.3210291862487793, 1.869776725769043)
+TDS:Upgrade(9)
+TDS:Place("Farm", -22.158044815063477, 2.2863612174987793, 1.2550477981567383)
+TDS:Upgrade(10)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(10)
+TDS:Place("EvolvedOperator", -13.66926383972168, 2.4028594493865967, -4.327977180480957)
+TDS:Upgrade(11)
+
+-- [ Wave 7 ] --
+TDS:Place("EvolvedOperator", -13.662307739257812, 2.2718775272369385, -6.86796760559082)
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+TDS:Place("Farm", -27.577041625976562, 1.9818236827850342, -11.991002082824707)
+TDS:Upgrade(13)
+TDS:Place("Farm", -24.128002166748047, 1.8986752033233643, -12.788326263427734)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Place("EvolvedKingpin", -7.030861854553223, 2.127445936203003, -4.548641681671143)
+TDS:Upgrade(15)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 13 ] --
+TDS:Place("EvolvedKingpin", -7.030867576599121, 2.0299696922302246, -7.588609218597412)
+TDS:Upgrade(16)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(16)
+TDS:Place("EvolvedOperator", -13.96500015258789, 2.1058907508850098, -9.400732040405273)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Farm", -20.595365524291992, 1.9119893312454224, -13.016775131225586)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 15 ] --
+TDS:Place("Farm", -19.410648345947266, 2.5030484199523926, 3.48740291595459)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Farm", -29.155826568603516, 2.3713502883911133, 1.4219846725463867)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedKingpin", -10.036458015441895, 2.3027572631835938, -4.386405944824219)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("EvolvedKingpin", -10.036458015441895, 2.1657841205596924, -7.426405906677246)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(18)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(22)
+TDS:Place("DJ Booth", -8.540172576904297, 2.3413143157958984, 1.0194592475891113)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+
+-- [ Wave 20 ] --
+TDS:Place("Accelerator", -1.497971534729004, 1.9854761362075806, -5.887978553771973)
+TDS:Upgrade(24)
+
+-- [[ END OF STRATEGY ]]
