@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
+| Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
