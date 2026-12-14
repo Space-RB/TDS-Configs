@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
+| Chess Board | 4 | [Open](Chess%20Board/README.md) |
 
 | Simplicity | 50 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -30,9 +30,9 @@ Choose one of the categories below to continue.
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
+| Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
-| Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
