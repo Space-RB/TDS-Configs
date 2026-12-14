@@ -16,14 +16,14 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
+| Lay By | 85 | [Open](Lay%20By/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
-| Lay By | 84 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 14 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
+| Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
