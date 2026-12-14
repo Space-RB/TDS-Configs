@@ -1,0 +1,113 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "EvolvedJuggernaut", "EvolvedMechaBase", "Electroshocker", "Farm")
+TDS:Mode("Frost")
+TDS:GameInfo("U-Turn", {})
+TDS:Place("Farm", -2.0557808876037598, 1.0000064373016357, -28.160202026367188)
+TDS:Place("Farm", 1.4170360565185547, 1.0000064373016357, -27.473804473876953)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", 3.8032913208007812, 1.0000064373016357, -5.709835052490234)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 3.8032913208007812, 1.0000064373016357, -2.669835090637207)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -2.508918285369873, 1.0000064373016357, -24.649324417114258)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 1.139283537864685, 1.0000064373016357, -23.944717407226562)
+TDS:Upgrade(6)
+TDS:Place("Farm", 0.9275420904159546, 1.0000064373016357, -20.411054611206055)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", 3.8032913208007812, 1.0000064373016357, -8.749835014343262)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -5.566157341003418, 1.0000064373016357, -28.617212295532227)
+TDS:Upgrade(9)
+TDS:Place("Farm", -6.181751251220703, 1.0099989175796509, -25.03310203552246)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", -4.65922212600708, 1.0000064373016357, -21.837244033813477)
+TDS:Upgrade(11)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Electroshocker", 0.7727422714233398, 1.0000064373016357, -2.9093616008758545)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Electroshocker", 0.7727422714233398, 1.0000064373016357, -5.949361801147461)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Electroshocker", 0.5161277651786804, 1.0000064373016357, -8.978511810302734)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 13 ] --
+TDS:Place("Farm", 4.660022735595703, 1.0000064373016357, -24.313493728637695)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Farm", 4.980162620544434, 1.0000064373016357, -27.86705207824707)
+TDS:Upgrade(16)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedJuggernaut", 1.993087649345398, 1.0000064373016357, 0.9419183731079102)
+TDS:Upgrade(17)
+
+-- [ Wave 17 ] --
+TDS:WaitForWave(17)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+
+-- [[ END OF STRATEGY ]]
