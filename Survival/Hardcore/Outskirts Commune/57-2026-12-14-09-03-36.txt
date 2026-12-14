@@ -1,0 +1,44 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Crook Boss", "EvolvedJuggernaut", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -11.573478698730469, 501.30023193359375, 26.94185447692871)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Place("Crook Boss", -10.38119888305664, 502.743408203125, -12.487740516662598)
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedJuggernaut", -7.942436218261719, 502.4413757324219, -7.698409080505371)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
