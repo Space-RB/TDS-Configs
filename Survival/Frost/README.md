@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 147 | [Open](Simplicity/README.md) |
+| Night Station | 1 | [Open](Night%20Station/README.md) |
 
+| Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 63 | [Open](Lay%20By/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
