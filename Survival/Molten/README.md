@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 6 | [Open](Chess%20Board/README.md) |
+| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
 
 | Simplicity | 52 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
@@ -29,6 +29,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
+| Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
@@ -61,7 +62,6 @@ Choose one of the categories below to continue.
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
-| Wrecked Battlefield II | 1 | [Open](Wrecked%20Battlefield%20II/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
