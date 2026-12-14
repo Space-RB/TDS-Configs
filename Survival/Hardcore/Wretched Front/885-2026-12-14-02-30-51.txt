@@ -1,0 +1,114 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "EvolvedKingpin", "Electroshocker", "Farm", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Place("Farm", -31.837169647216797, -1.19322669506073, -12.62890911102295)
+TDS:Place("Farm", -35.36201858520508, -1.4187968969345093, -12.30175495147705)
+TDS:Place("Farm", -32.08001708984375, -1.2539632320404053, -16.16057014465332)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -35.60486602783203, -1.5712753534317017, -15.833415031433105)
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(2)
+TDS:Upgrade(4)
+
+-- [ Wave 3 ] --
+TDS:Place("Electroshocker", 11.603933334350586, 1.2898945808410645, 22.882213592529297)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Electroshocker", 11.603933334350586, 1.2751225233078003, 25.92221450805664)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", 8.576640129089355, 1.318542718887329, 22.60455322265625)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:WaitForWave(8)
+TDS:Sell(6)
+TDS:Place("Electroshocker", 5.536640167236328, 1.3518493175506592, 22.60455322265625)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedKingpin", 2.496640205383301, 1.381042242050171, 22.60455322265625)
+
+-- [ Wave 11 ] --
+TDS:SetOption(9, "Unit 1", "Money Runner")
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:SetOption(9, "Unit 2", "Money Runner")
+
+-- [ Wave 15 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("Electroshocker", 11.761466979980469, 0.9920144081115723, 19.846302032470703)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Electroshocker", 8.734173774719238, 0.9722634553909302, 19.56863784790039)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 17 ] --
+TDS:Place("Electroshocker", 5.694173812866211, 1.1245402097702026, 19.56863784790039)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(12)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:SetOption(9, "Unit 1", "Lackey")
+TDS:SetOption(9, "Unit 2", "Lackey")
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedKingpin", 2.9145660400390625, 1.056367039680481, 18.337629318237305)
+
+-- [[ END OF STRATEGY ]]
