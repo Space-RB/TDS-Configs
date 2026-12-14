@@ -1,0 +1,81 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "DJ Booth", "Crook Boss", "Electroshocker", "Turret")
+TDS:Mode("Molten")
+TDS:GameInfo("Grass Isle", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", 13.274518013000488, 1.0000029802322388, -17.875782012939453)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", 10.411752700805664, 1.0000027418136597, -16.852954864501953)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Electroshocker", 11.534167289733887, 1.0000022649765015, -14.053309440612793)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", 5.334315299987793, 1.0000032186508179, -19.467817306518555)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("Minigunner", 10.915984153747559, 1.0000032186508179, -19.864551544189453)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Turret", 7.153952598571777, 1.0000025033950806, -15.136735916137695)
+TDS:Place("Minigunner", -15.572526931762695, 1.000002145767212, -13.009501457214355)
+TDS:Place("Electroshocker", -3.695406913757324, 0.9999829530715942, 10.710895538330078)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
