@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 144 recorded strategies available for this map**
+**📦 145 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -163,6 +163,7 @@ Select a strategy below and open its config file.
 | 142 | 2026-12-13 19:41 UTC | Frost | — | DJ Booth, Crook Boss, Assassin, Turret, Commander | [Open](142-2026-12-13-19-41-07.txt) |
 | 143 | 2026-12-14 01:10 UTC | Frost | — | Soldier, Shotgunner, Minigunner, Military Base, Scout | [Open](143-2026-12-14-01-10-16.txt) |
 | 144 | 2026-12-14 01:19 UTC | Frost | — | Soldier, Shotgunner, Minigunner, Military Base, Scout | [Open](144-2026-12-14-01-19-09.txt) |
+| 145 | 2026-12-14 03:20 UTC | Frost | — | Militant, Assassin, Freezer, None | [Open](145-2026-12-14-03-20-23.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
