@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Night Station | 1 | [Open](Night%20Station/README.md) |
+| Toyboard | 1 | [Open](Toyboard/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -54,6 +54,7 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
+| Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
