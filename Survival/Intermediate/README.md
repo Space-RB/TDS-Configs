@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Harbor | 2 | [Open](Harbor/README.md) |
+| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -36,6 +36,7 @@ Choose one of the categories below to continue.
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 2 | [Open](Gilded%20Path/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
+| Harbor | 2 | [Open](Harbor/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
