@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 
 | Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
@@ -37,7 +37,6 @@ Choose one of the categories below to continue.
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
-| Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
 | Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
@@ -48,6 +47,7 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
+| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
 </div>
 
