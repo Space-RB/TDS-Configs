@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 919 recorded strategies available for this map**
+**📦 920 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -938,6 +938,7 @@ Select a strategy below and open its config file.
 | 917 | 2026-12-14 18:48 UTC | Hardcore | — | Farm, Freezer, Commander, Crook Boss, EvolvedJuggernaut | [Open](917-2026-12-14-18-48-44.txt) |
 | 918 | 2026-12-14 18:49 UTC | Hardcore | — | EvolvedOperator, Golden Pyromancer, Hacker, EvolvedMechaBase, None | [Open](918-2026-12-14-18-49-23.txt) |
 | 919 | 2026-12-14 22:24 UTC | Hardcore | — | Rocketeer, Assassin, Pyromancer, Hunter, Shotgunner | [Open](919-2026-12-14-22-24-32.txt) |
+| 920 | 2026-12-14 22:32 UTC | Hardcore | — | Rocketeer, Pyromancer, Hunter, Shotgunner, EvolvedMechaBase | [Open](920-2026-12-14-22-32-05.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
