@@ -1,0 +1,25 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "DJ Booth", "EvolvedJuggernaut", "EvolvedMechaBase", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -24.51575469970703, 0.29597461223602295, -28.834129333496094)
+TDS:Place("Farm", -25.377269744873047, -0.03953176736831665, -25.273738861083984)
+TDS:Place("Farm", -28.05509376525879, -0.2053810954093933, -28.765708923339844)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
