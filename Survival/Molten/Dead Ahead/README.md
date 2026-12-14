@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 33 recorded strategies available for this map**
+**📦 34 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -52,6 +52,7 @@ Select a strategy below and open its config file.
 | 31 | 2026-12-13 12:04 UTC | Molten | ExplodingEnemies, Glass | EvolvedOperator, Hacker, Commander, DJ Booth, EvolvedMechaBase | [Open](31-2026-12-13-12-04-58.txt) |
 | 32 | 2026-12-13 12:22 UTC | Molten | ExplodingEnemies, Glass | EvolvedOperator, Hacker, Commander, DJ Booth, EvolvedMechaBase | [Open](32-2026-12-13-12-22-10.txt) |
 | 33 | 2026-12-13 12:37 UTC | Molten | ExplodingEnemies, Glass | EvolvedOperator, Hacker, Commander, DJ Booth, EvolvedEnforcer | [Open](33-2026-12-13-12-37-44.txt) |
+| 34 | 2026-12-14 06:36 UTC | Molten | HiddenEnemies | EvolvedOperator, Hacker, DJ Booth, Commander, Turret | [Open](34-2026-12-14-06-36-22.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
