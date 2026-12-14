@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 4 | [Open](Chess%20Board/README.md) |
+| Chess Board | 5 | [Open](Chess%20Board/README.md) |
 
 | Simplicity | 50 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
