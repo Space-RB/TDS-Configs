@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 145 recorded strategies available for this map**
+**📦 146 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -164,6 +164,7 @@ Select a strategy below and open its config file.
 | 143 | 2026-12-14 01:10 UTC | Frost | — | Soldier, Shotgunner, Minigunner, Military Base, Scout | [Open](143-2026-12-14-01-10-16.txt) |
 | 144 | 2026-12-14 01:19 UTC | Frost | — | Soldier, Shotgunner, Minigunner, Military Base, Scout | [Open](144-2026-12-14-01-19-09.txt) |
 | 145 | 2026-12-14 03:20 UTC | Frost | — | Militant, Assassin, Freezer, None | [Open](145-2026-12-14-03-20-23.txt) |
+| 146 | 2026-12-14 05:15 UTC | Frost | — | Gatling Gun, Golden Scout, Hacker, EvolvedMechaBase, DJ Booth | [Open](146-2026-12-14-05-15-37.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
