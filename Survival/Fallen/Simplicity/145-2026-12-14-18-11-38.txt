@@ -1,0 +1,304 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {auto_fire = false, beta_dps = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Farm", "Gatling Gun", "Accelerator", "EvolvedJuggernaut")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("EvolvedOperator", -12.082146644592285, 1.0000005960464478, -3.611553192138672)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -9.542146682739258, 1.0000007152557373, -3.611553192138672)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Place("EvolvedOperator", -12.667899131774902, 1.000000238418579, -1.1332850456237793)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", -10.127907752990723, 0.9999831914901733, -1.1400187015533447)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 5.266322135925293, 1.8662147521972656, -29.383169174194336)
+TDS:Place("Farm", 8.80433177947998, 1.8662147521972656, -29.501859664916992)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", 8.82650089263916, 1.4294081926345825, -25.961944580078125)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Place("Farm", 12.302912712097168, 1.0890090465545654, -26.629817962646484)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 12.450390815734863, 1.0000038146972656, -23.13301658630371)
+TDS:Upgrade(9)
+TDS:Place("Farm", 15.990368843078613, 1.0000038146972656, -23.145505905151367)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", 15.990158081054688, 1.0000032186508179, -19.605506896972656)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Farm", 12.20838451385498, 1.0000032186508179, -19.476619720458984)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Farm", 11.661598205566406, 1.8662152290344238, -31.591747283935547)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Farm", 7.805389404296875, 1.8662153482437134, -33.068763732910156)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("EvolvedOperator", -12.116841316223145, 0.9999998807907104, 1.3462178707122803)
+TDS:Upgrade(15)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedOperator", -9.576849937438965, 0.9999831914901733, 1.3394842147827148)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(15)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", -5.239288330078125, 0.9999985694885254, 9.276725769042969)
+TDS:Upgrade(17)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(5)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(17)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(17)
+TDS:Place("EvolvedJuggernaut", -2.6021785736083984, 0.9999831914901733, 2.2279677391052246)
+
+-- [ Wave 28 ] --
+TDS:Place("Accelerator", -6.5021467208862305, 0.9999876022338867, -3.611553192138672)
+TDS:Place("Accelerator", -2.962430238723755, 0.9999918937683105, -3.5667855739593506)
+TDS:Place("Accelerator", 0.5771615505218506, 0.9999831914901733, -3.6205637454986572)
+TDS:Place("Accelerator", 4.114101409912109, 0.9999831914901733, -3.7677245140075684)
+
+-- [ Wave 29 ] --
+TDS:Place("Accelerator", 0.2832987606525421, 0.9999831914901733, -8.860432624816895)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(18, 2)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(18, 2)
+TDS:Upgrade(18, 2)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(18, 2)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("EvolvedOperator", 7.115262031555176, 0.9999831914901733, -3.3330342769622803)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 40 ] --
+TDS:Place("EvolvedOperator", 6.306179046630859, 0.9999831914901733, -5.87399959564209)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("EvolvedOperator", 5.334163188934326, 0.9999951720237732, -8.220653533935547)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("EvolvedOperator", 5.749565601348877, 0.9999926090240479, -10.724388122558594)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("EvolvedOperator", 8.260141372680664, 0.9999952912330627, -11.109889030456543)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("EvolvedOperator", 10.713332176208496, 0.9999896287918091, -11.768261909484863)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("EvolvedOperator", 12.275407791137695, 0.9999925494194031, -9.710723876953125)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("EvolvedOperator", 9.512556076049805, 0.9999910593032837, -8.900125503540039)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("EvolvedOperator", -7.78079891204834, 0.9999995231628418, 3.135535478591919)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("EvolvedOperator", 1.187821388244629, 0.9999831914901733, 2.2279677391052246)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+
+-- [[ END OF STRATEGY ]]
