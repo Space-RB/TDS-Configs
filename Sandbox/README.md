@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Polluted Wasteland II | 2 | [Open](Polluted%20Wasteland%20II/README.md) |
+| Polluted Wasteland II | 3 | [Open](Polluted%20Wasteland%20II/README.md) |
 
 | Lay By | 19 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
