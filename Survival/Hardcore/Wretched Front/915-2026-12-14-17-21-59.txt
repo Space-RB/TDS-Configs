@@ -1,0 +1,89 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Crook Boss", "Pyromancer", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", 1.1052756309509277, 0.4108913242816925, -15.806852340698242)
+TDS:Place("EvolvedOperator", -0.6321512460708618, 0.45713794231414795, -17.6596736907959)
+TDS:Place("EvolvedOperator", -2.4995405673980713, 0.5126907825469971, -19.381433486938477)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -6.975250244140625, 0.9588336944580078, -31.43818473815918)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("EvolvedOperator", 3.644953966140747, 0.5529429912567139, -15.847277641296387)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(1)
+TDS:Place("EvolvedOperator", 1.8411527872085571, 0.6022914052009583, -18.237918853759766)
+TDS:WaitForWave(17)
+TDS:Sell(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedOperator", 0.10372567176818848, 0.6105509400367737, -20.090740203857422)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("EvolvedOperator", -2.9788050651550293, 0.25416770577430725, -16.687658309936523)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Place("Crook Boss", -5.640149116516113, 0.14828741550445557, -17.37278938293457)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("Crook Boss", -5.109968662261963, 0.4557507038116455, -20.366199493408203)
+
+-- [[ END OF STRATEGY ]]
