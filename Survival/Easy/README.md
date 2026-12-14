@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
+| Gilded Path | 98 | [Open](Gilded%20Path/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
-| Gilded Path | 97 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 80 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -33,6 +32,7 @@ Choose one of the categories below to continue.
 | Night Station | 3 | [Open](Night%20Station/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
+| Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
