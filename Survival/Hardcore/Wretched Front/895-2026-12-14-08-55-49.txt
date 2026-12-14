@@ -1,0 +1,116 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Ranger", "Pyromancer", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -6.63160514831543, 0.9620042443275452, -32.14509201049805)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("EvolvedOperator", 7.223357200622559, 1.3335435390472412, 22.608625411987305)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Place("EvolvedOperator", 9.465800285339355, 1.1769964694976807, 21.415708541870117)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", 7.3114824295043945, 1.1119284629821777, 20.070154190063477)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedOperator", 5.0553364753723145, 1.2658131122589111, 21.23694610595703)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedOperator", 9.553924560546875, 0.8205972909927368, 18.87723731994629)
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Place("EvolvedOperator", 6.539686679840088, 0.7077651023864746, 17.68899154663086)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedOperator", 4.266635894775391, 1.0126445293426514, 18.822500228881836)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedOperator", 2.570014238357544, 1.3581573963165283, 20.712759017944336)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedOperator", 8.764274597167969, 0.45626384019851685, 16.46310043334961)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedOperator", 11.624879837036133, 1.3041912317276, 23.472068786621094)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedOperator", 0.7739629745483398, 1.3926591873168945, 22.50881004333496)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("EvolvedOperator", 3.143190383911133, 1.423520565032959, 29.269023895263672)
+TDS:Place("EvolvedOperator", 0.10562896728515625, 1.4537980556488037, 30.10382080078125)
+TDS:Place("EvolvedOperator", 2.7883238792419434, 1.4355864524841309, 32.98663330078125)
+TDS:Place("EvolvedOperator", -3.645787239074707, 1.3745465278625488, 41.14065170288086)
+TDS:WaitForWave(23)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+
+-- [[ END OF STRATEGY ]]
