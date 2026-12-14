@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
+| Harbor | 2 | [Open](Harbor/README.md) |
 
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
@@ -41,11 +41,11 @@ Choose one of the categories below to continue.
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
-| Harbor | 1 | [Open](Harbor/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
+| Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
