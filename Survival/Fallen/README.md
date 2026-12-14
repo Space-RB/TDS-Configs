@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
+| Simplicity | 144 | [Open](Simplicity/README.md) |
 
-| Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 85 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -37,6 +36,7 @@ Choose one of the categories below to continue.
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
+| Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
