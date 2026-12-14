@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 899 recorded strategies available for this map**
+**📦 900 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -918,6 +918,7 @@ Select a strategy below and open its config file.
 | 897 | 2026-12-14 09:56 UTC | Hardcore | — | EvolvedJuggernaut, Hunter, Pyromancer, None | [Open](897-2026-12-14-09-56-07.txt) |
 | 898 | 2026-12-14 10:19 UTC | Hardcore | — | EvolvedJuggernaut, Hunter, Pyromancer, None | [Open](898-2026-12-14-10-19-49.txt) |
 | 899 | 2026-12-14 10:25 UTC | Hardcore | — | EvolvedJuggernaut, Hunter, Pyromancer, None | [Open](899-2026-12-14-10-25-00.txt) |
+| 900 | 2026-12-14 10:30 UTC | Hardcore | — | Minigunner, Electroshocker, None | [Open](900-2026-12-14-10-30-55.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
