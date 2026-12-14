@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
+| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 
 | Dead Ahead | 16 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
@@ -45,6 +45,7 @@ Choose one of the categories below to continue.
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
+| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
