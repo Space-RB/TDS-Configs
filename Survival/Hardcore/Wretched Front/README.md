@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 904 recorded strategies available for this map**
+**📦 905 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -923,6 +923,7 @@ Select a strategy below and open its config file.
 | 902 | 2026-12-14 11:03 UTC | Hardcore | — | EvolvedJuggernaut, Hunter, Pyromancer, None | [Open](902-2026-12-14-11-03-47.txt) |
 | 903 | 2026-12-14 12:39 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](903-2026-12-14-12-39-57.txt) |
 | 904 | 2026-12-14 14:45 UTC | Hardcore | — | Pyromancer, Militant, EvolvedMechaBase, None | [Open](904-2026-12-14-14-45-39.txt) |
+| 905 | 2026-12-14 14:49 UTC | Hardcore | — | Pyromancer, Hunter, Military Base, None | [Open](905-2026-12-14-14-49-39.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
