@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 5 | [Open](Chess%20Board/README.md) |
+| Dead Ahead | 34 | [Open](Dead%20Ahead/README.md) |
 
 | Simplicity | 50 | [Open](Simplicity/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
-| Dead Ahead | 33 | [Open](Dead%20Ahead/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 11 | [Open](Retro%20Crossroads/README.md) |
@@ -29,6 +28,7 @@ Choose one of the categories below to continue.
 | U-Turn | 8 | [Open](U-Turn/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
+| Chess Board | 5 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
