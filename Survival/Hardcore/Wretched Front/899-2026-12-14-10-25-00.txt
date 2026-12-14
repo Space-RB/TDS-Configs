@@ -1,0 +1,41 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Hunter", "Pyromancer", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 7.708021640777588, 0.44882601499557495, 16.072650909423828)
+
+-- [ Wave 13 ] --
+TDS:Place("Hunter", 5.208959579467773, 0.3678814768791199, 14.341670989990234)
+
+-- [ Wave 15 ] --
+TDS:Place("Hunter", 3.2405753135681152, 0.29815539717674255, 12.024978637695312)
+
+-- [ Wave 17 ] --
+TDS:Place("Hunter", 11.113595008850098, 0.6795561909675598, 18.109054565429688)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedJuggernaut", 10.831165313720703, 0.27310889959335327, 9.337455749511719)
+
+-- [[ END OF STRATEGY ]]
