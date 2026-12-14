@@ -16,9 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
+| Simplicity | 51 | [Open](Simplicity/README.md) |
 
-| Simplicity | 50 | [Open](Simplicity/README.md) |
+| Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
