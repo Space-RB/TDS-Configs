@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 895 recorded strategies available for this map**
+**📦 896 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -914,6 +914,7 @@ Select a strategy below and open its config file.
 | 893 | 2026-12-14 04:45 UTC | Hardcore | — | Farm, DJ Booth, EvolvedJuggernaut, EvolvedMechaBase, Electroshocker | [Open](893-2026-12-14-04-45-31.txt) |
 | 894 | 2026-12-14 08:47 UTC | Hardcore | — | EvolvedOperator, Hacker, DJ Booth, Accelerator, Commander | [Open](894-2026-12-14-08-47-57.txt) |
 | 895 | 2026-12-14 08:55 UTC | Hardcore | — | EvolvedOperator, Ranger, Pyromancer, None | [Open](895-2026-12-14-08-55-49.txt) |
+| 896 | 2026-12-14 09:33 UTC | Hardcore | — | EvolvedJuggernaut, Electroshocker, None | [Open](896-2026-12-14-09-33-33.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
