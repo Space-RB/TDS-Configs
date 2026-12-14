@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 16 recorded strategies available for this map**
+**📦 17 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -35,6 +35,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-12-09 18:54 UTC | Casual | — | EvolvedKingpin, Militant, Farm, Minigunner, Scout | [Open](14-2026-12-09-18-54-23.txt) |
 | 15 | 2026-12-09 19:06 UTC | Casual | — | EvolvedKingpin, Militant, Farm, Minigunner, Scout | [Open](15-2026-12-09-19-06-15.txt) |
 | 16 | 2026-12-11 15:53 UTC | Casual | — | Assassin, Crook Boss, None | [Open](16-2026-12-11-15-53-15.txt) |
+| 17 | 2026-12-14 21:59 UTC | Casual | — | Electroshocker, Farm, Minigunner, Commander, Cowboy | [Open](17-2026-12-14-21-59-34.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
