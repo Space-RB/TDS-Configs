@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Harbor | 1 | [Open](Harbor/README.md) |
+| Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 97 | [Open](Gilded%20Path/README.md) |
@@ -40,11 +40,11 @@ Choose one of the categories below to continue.
 | Necropolis | 2 | [Open](Necropolis/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
-| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
+| Harbor | 1 | [Open](Harbor/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
