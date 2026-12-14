@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Night Station | 2 | [Open](Night%20Station/README.md) |
+| U-Turn | 14 | [Open](U-Turn/README.md) |
 
 | Simplicity | 143 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
-| U-Turn | 13 | [Open](U-Turn/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
@@ -41,6 +40,7 @@ Choose one of the categories below to continue.
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
+| Night Station | 2 | [Open](Night%20Station/README.md) |
 | Northern Lights | 2 | [Open](Northern%20Lights/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
