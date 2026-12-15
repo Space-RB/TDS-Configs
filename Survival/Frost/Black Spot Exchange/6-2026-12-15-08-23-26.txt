@@ -1,0 +1,105 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "EvolvedKingpin", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Place("EvolvedOperator", -1.6935765743255615, 1.99913489818573, 5.122375011444092)
+TDS:Ready()
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Place("EvolvedOperator", 0.8391220569610596, 1.99913489818573, 4.929925441741943)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(2)
+TDS:Place("EvolvedOperator", -1.7023988962173462, 1.9991352558135986, 2.582390308380127)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", 0.8302998542785645, 1.9991353750228882, 2.3899407386779785)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:VoteSkip(4)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(7)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Gatling Gun", -0.2512439489364624, 4.962850093841553, 10.10503101348877)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Place("EvolvedEnforcer", -0.5804299712181091, 1.9991356134414673, 0.5860719680786133)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:VoteSkip(15)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedEnforcer", -2.5787439346313477, 1.9991356134414673, 0.4667062759399414)
+TDS:Place("EvolvedEnforcer", 1.418063759803772, 1.9991357326507568, 0.17665529251098633)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:VoteSkip(17)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
