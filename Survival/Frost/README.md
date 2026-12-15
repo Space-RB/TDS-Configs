@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
+| Simplicity | 148 | [Open](Simplicity/README.md) |
 
-| Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 63 | [Open](Lay%20By/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
@@ -59,6 +58,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
+| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
