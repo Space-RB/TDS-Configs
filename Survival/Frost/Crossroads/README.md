@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -28,6 +28,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-11-30 17:59 UTC | Frost | — | Trapper, Gatling Gun, DJ Booth, EvolvedMechaBase, Military Base | [Open](7-2026-11-30-17-59-03.txt) |
 | 8 | 2026-11-30 18:06 UTC | Frost | — | Trapper, Gatling Gun, DJ Booth, EvolvedMechaBase, Military Base | [Open](8-2026-11-30-18-06-21.txt) |
 | 9 | 2026-12-15 14:45 UTC | Frost | — | Trapper, Gatling Gun, DJ Booth, EvolvedMechaBase, Military Base | [Open](9-2026-12-15-14-45-49.txt) |
+| 10 | 2026-12-15 14:49 UTC | Frost | — | Trapper, Gatling Gun, DJ Booth, EvolvedMechaBase, Military Base | [Open](10-2026-12-15-14-49-43.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
