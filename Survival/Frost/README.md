@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 18 | [Open](U-Turn/README.md) |
+| U-Turn | 19 | [Open](U-Turn/README.md) |
 
 | Simplicity | 149 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
