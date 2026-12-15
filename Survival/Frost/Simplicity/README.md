@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 149 recorded strategies available for this map**
+**📦 150 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -168,6 +168,7 @@ Select a strategy below and open its config file.
 | 147 | 2026-12-14 07:24 UTC | Frost | Glass, HiddenEnemies, Limitation | Militant, Assassin, Freezer, None | [Open](147-2026-12-14-07-24-25.txt) |
 | 148 | 2026-12-15 19:07 UTC | Frost | — | Militant, DJ Booth, Commander, Turret, Crook Boss | [Open](148-2026-12-15-19-07-36.txt) |
 | 149 | 2026-12-15 19:20 UTC | Frost | — | Militant, DJ Booth, Commander, Turret, Crook Boss | [Open](149-2026-12-15-19-20-51.txt) |
+| 150 | 2026-12-15 21:01 UTC | Frost | — | Cowboy, Engineer, EvolvedJuggernaut, DJ Booth, EvolvedKingpin | [Open](150-2026-12-15-21-01-44.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
