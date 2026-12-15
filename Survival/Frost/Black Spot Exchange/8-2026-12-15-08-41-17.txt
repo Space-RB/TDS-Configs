@@ -1,0 +1,223 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "EvolvedKingpin", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Place("EvolvedOperator", -1.6687390804290771, 1.9991347789764404, 5.453699111938477)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Place("EvolvedOperator", 0.8686549663543701, 1.99913489818573, 5.338676452636719)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -1.6792672872543335, 1.9991352558135986, 2.9137208461761475)
+TDS:VoteSkip(2)
+TDS:Place("EvolvedOperator", 0.8581271171569824, 1.9991352558135986, 2.7986981868743896)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(7)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Gatling Gun", -0.301987886428833, 4.962850093841553, 10.07711124420166)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:VoteSkip(13)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedEnforcer", -6.449469089508057, 1.9991353750228882, 2.2747316360473633)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedEnforcer", 6.483202934265137, 1.9991353750228882, 2.569753408432007)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:VoteSkip(15)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedEnforcer", -0.49686291813850403, 1.9991356134414673, 0.9525938034057617)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedEnforcer", -14.055171966552734, 1.999117374420166, 6.160044193267822)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:VoteSkip(17)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedEnforcer", 11.79336929321289, 1.9991164207458496, 5.758084774017334)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(5)
+TDS:Place("EvolvedKingpin", -4.158172130584717, 1.9991350173950195, 4.19400691986084)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:SetOption(11, "Unit 1", "Money Runner")
+TDS:SetOption(11, "Unit 2", "Money Runner")
+TDS:Upgrade(11)
+TDS:SetOption(11, "Unit 1", "Lackey")
+TDS:SetOption(11, "Unit 2", "Lackey")
+TDS:Upgrade(11, 2)
+TDS:Place("EvolvedKingpin", 3.347559928894043, 1.9991350173950195, 4.0583906173706055)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12, 2)
+TDS:Place("EvolvedKingpin", 3.020768404006958, 1.9991356134414673, 1.0360064506530762)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(13, 2)
+TDS:Place("EvolvedKingpin", -3.8564467430114746, 1.9991354942321777, 1.1690173149108887)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 28 ] --
+TDS:Place("EvolvedJuggernaut", 2.9527499675750732, 2.0084824562072754, 8.504217147827148)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:WaitForWave(28)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Place("EvolvedOperator", -1.6687390804290771, 1.9991347789764404, 5.453699111938477)
+TDS:Place("EvolvedOperator", 0.8686549663543701, 1.99913489818573, 5.338676452636719)
+TDS:Place("EvolvedOperator", -1.6792672872543335, 1.9991352558135986, 2.9137208461761475)
+TDS:Place("EvolvedOperator", 0.8581271171569824, 1.9991352558135986, 2.7986981868743896)
+TDS:Place("Gatling Gun", -0.301987886428833, 4.962850093841553, 10.07711124420166)
+TDS:Place("EvolvedEnforcer", -6.449469089508057, 1.9991353750228882, 2.2747316360473633)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(19)
+TDS:Place("EvolvedEnforcer", 6.483202934265137, 1.9991353750228882, 2.569753408432007)
+TDS:Place("EvolvedEnforcer", -0.49686291813850403, 1.9991356134414673, 0.9525938034057617)
+TDS:Place("EvolvedEnforcer", -14.055171966552734, 1.999117374420166, 6.160044193267822)
+TDS:Place("EvolvedEnforcer", 11.79336929321289, 1.9991164207458496, 5.758084774017334)
+TDS:Place("EvolvedKingpin", -4.158172130584717, 1.9991350173950195, 4.19400691986084)
+TDS:Place("EvolvedKingpin", 3.347559928894043, 1.9991350173950195, 4.0583906173706055)
+TDS:Place("EvolvedKingpin", 3.020768404006958, 1.9991356134414673, 1.0360064506530762)
+TDS:Place("EvolvedKingpin", -3.8564467430114746, 1.9991354942321777, 1.1690173149108887)
+TDS:Place("EvolvedJuggernaut", 2.9527499675750732, 2.0084824562072754, 8.504217147827148)
+TDS:Sell(17)
+TDS:Sell(16)
+TDS:Sell(30)
+TDS:Place("EvolvedJuggernaut", -0.2288970947265625, 1.9991346597671509, 6.415224075317383)
+TDS:Place("EvolvedOperator", -1.9211206436157227, 1.9991358518600464, -0.8406127691268921)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("EvolvedOperator", 0.9441072940826416, 1.9991358518600464, -0.8272107839584351)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("EvolvedOperator", -4.352156162261963, 1.999875545501709, -1.5765920877456665)
+TDS:Place("EvolvedOperator", -0.47869619727134705, 2.0017199516296387, -2.931309461593628)
+TDS:Place("EvolvedOperator", 3.315030097961426, 2.000095844268799, -1.7384322881698608)
+TDS:Place("EvolvedOperator", 5.442063331604004, 1.9991358518600464, -0.35014981031417847)
+TDS:Place("EvolvedOperator", -6.354069709777832, 1.9991357326507568, -0.013280510902404785)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("EvolvedOperator", 3.5370028018951416, 2.0060012340545654, 6.841951370239258)
+TDS:Place("EvolvedOperator", -3.9768643379211426, 1.9991345405578613, 6.978109359741211)
+TDS:Place("EvolvedOperator", 5.714869022369385, 1.9991347789764404, 5.534855365753174)
+TDS:Place("EvolvedOperator", -6.308812141418457, 1.9991347789764404, 5.971322059631348)
+TDS:Place("EvolvedOperator", -6.01474142074585, 2.022149085998535, 8.494241714477539)
+TDS:Place("EvolvedOperator", 5.714869022369385, 1.9991344213485718, 8.07485580444336)
+TDS:Place("EvolvedOperator", 3.5370028018951416, 2.018244504928589, 9.381952285766602)
+
+-- [[ END OF STRATEGY ]]
