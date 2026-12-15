@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-11-29 17:14 UTC | Frost | — | Scout, Boomerang, Electroshocker, DJ Booth, Pyromancer | [Open](1-2026-11-29-17-14-48.txt) |
 
 | 2 | 2026-11-29 17:16 UTC | Frost | — | Scout, Boomerang, Electroshocker, DJ Booth, Pyromancer | [Open](2-2026-11-29-17-16-43.txt) |
+| 3 | 2026-12-15 08:01 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, Gatling Gun | [Open](3-2026-12-15-08-01-01.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
