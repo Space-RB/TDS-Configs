@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
+| Gilded Path | 100 | [Open](Gilded%20Path/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
-| Gilded Path | 99 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 81 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Night Station | 3 | [Open](Night%20Station/README.md) |
+| Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
