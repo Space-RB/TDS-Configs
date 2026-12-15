@@ -1,0 +1,113 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedKingpin", "Mercenary Base", "Military Base", "Electroshocker")
+TDS:Mode("Fallen")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 30.8818359375, 3.5999796390533447, -21.80971908569336)
+TDS:Place("Farm", 30.20724105834961, 3.6000006198883057, -18.205244064331055)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Electroshocker", 17.07510757446289, 0.9999792575836182, -23.91939353942871)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 30.11937141418457, 3.5999908447265625, -14.666336059570312)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", 9.095492362976074, 3.59997820854187, 18.772972106933594)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", 29.353836059570312, 3.599994659423828, -11.09261703491211)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", 12.595498085021973, 0.9999783039093018, -22.550952911376953)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Mercenary Base", -12.50638198852539, 3.5999677181243896, -14.568830490112305)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedKingpin", 9.451441764831543, 0.9999744892120361, -17.153444290161133)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -5.94221305847168, 3.5999934673309326, -21.962265014648438)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedKingpin", 10.294127464294434, 0.9999724626541138, -14.232574462890625)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+
+-- [ Wave 21 ] --
+TDS:Place("Electroshocker", 14.504399299621582, 0.9999803304672241, -25.542062759399414)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
