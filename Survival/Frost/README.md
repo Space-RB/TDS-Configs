@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Atlas Colosseum | 1 | [Open](Atlas%20Colosseum/README.md) |
+| Atlas Colosseum | 2 | [Open](Atlas%20Colosseum/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
