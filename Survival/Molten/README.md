@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 53 | [Open](Simplicity/README.md) |
+| Crossroads | 8 | [Open](Crossroads/README.md) |
 
+| Simplicity | 53 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -26,7 +27,6 @@ Choose one of the categories below to continue.
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | U-Turn | 9 | [Open](U-Turn/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
-| Crossroads | 7 | [Open](Crossroads/README.md) |
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
