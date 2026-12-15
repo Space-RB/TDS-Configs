@@ -1,0 +1,96 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Farm", "Military Base", "Pulse Trooper", "Cowboy")
+TDS:Mode("Easy")
+TDS:GameInfo("Retro Lighthouse", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -15.0048828125, -0.000022917985916137695, -12.705562591552734)
+TDS:Place("Farm", -14.894730567932129, -0.000022351741790771484, -9.167276382446289)
+
+-- [ Wave 2 ] --
+TDS:Place("Assassin", -43.0986328125, -0.00002212822437286377, -7.8480682373046875)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -37.37117385864258, -0.0000232011079788208, -14.517444610595703)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Military Base", -40.069122314453125, -0.000018924474716186523, 12.092491149902344)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Pulse Trooper", -26.177383422851562, -0.00002130866050720215, -2.709789276123047)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -35.562034606933594, -0.000018909573554992676, 12.13174057006836)
+TDS:Place("Military Base", -31.071805953979492, -0.000018805265426635742, 12.802146911621094)
+TDS:Place("Military Base", -26.535388946533203, -0.000018775463104248047, 12.98248291015625)
+TDS:Place("Military Base", -26.864551544189453, -0.00001806020736694336, 17.51053237915039)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+TDS:Ability(6, "Sweeper")
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
