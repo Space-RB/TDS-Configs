@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 41 | [Open](Dead%20Ahead/README.md) |
+| Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 
 | Simplicity | 53 | [Open](Simplicity/README.md) |
+| Dead Ahead | 41 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
@@ -47,7 +48,6 @@ Choose one of the categories below to continue.
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
-| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
