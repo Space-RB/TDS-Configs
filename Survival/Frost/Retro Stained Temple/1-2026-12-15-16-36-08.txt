@@ -1,0 +1,55 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Militant", "Shotgunner", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Retro Stained Temple", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", 1.4515154361724854, 0.9999988675117493, -13.02550220489502)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -1.588484525680542, 0.9999988675117493, -13.02550220489502)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -4.628484725952148, 0.9999988675117493, -13.02550220489502)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Pyromancer", -1.9875495433807373, 0.9999989867210388, -16.039196014404297)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Pyromancer", 1.117078185081482, 0.9999989867210388, -16.04705047607422)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", -7.668484687805176, 0.9999988675117493, -13.025503158569336)
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", -5.9487104415893555, 0.9999986290931702, -7.945486068725586)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Pyromancer", -5.0275492668151855, 0.9999989867210388, -16.039196014404297)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
