@@ -1,0 +1,40 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.MatchTrackerEnabled = false
+_G.AutoGatlingSettings = {beta_raw_fire = true, gui_hidden = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+TDS:Place("Trapper", 2.6103620529174805, 0.9999995827674866, 2.514373779296875)
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 2.6103620529174805, 0.9999990463256836, 5.554373741149902)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", 5.650362014770508, 0.9999995827674866, 2.514373779296875)
+
+-- [ Wave 4 ] --
+TDS:Place("Military Base", -2.5255508422851562, 0.9999995827674866, 2.5219902992248535)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
