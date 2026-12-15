@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 10 | [Open](Crossroads/README.md) |
+| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | U-Turn | 17 | [Open](U-Turn/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
+| Crossroads | 10 | [Open](Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
