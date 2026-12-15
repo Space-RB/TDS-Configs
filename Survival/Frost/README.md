@@ -16,12 +16,12 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 149 | [Open](Simplicity/README.md) |
+| U-Turn | 18 | [Open](U-Turn/README.md) |
 
+| Simplicity | 149 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 63 | [Open](Lay%20By/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
-| U-Turn | 17 | [Open](U-Turn/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | Crossroads | 10 | [Open](Crossroads/README.md) |
