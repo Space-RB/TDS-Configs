@@ -1,0 +1,29 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "Trapper", "DJ Booth", "Hacker")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {"Committed", "ExplodingEnemies", "Fog", "Glass", "HiddenEnemies", "Limitation", "Quarantine"})
+TDS:Ready()
+
+-- [ Wave 33 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "D8D908B0-E7EE-4A1B-B86F-A1F404BF0E99")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.5834964513778687, -0.810466468334198, 0.05173111706972122), pathName = 1, pathToEnd = 115.80801391601562, position = Vector3.new(0, 243.12501525878906, 270.16119384765625)})
+TDS:Place("EvolvedMechaBase", -4.918281555175781, 243, 162.5789337158203)
+TDS:Upgrade(7)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "D8D908B0-E7EE-4A1B-B86F-A1F404BF0E99")
+
+-- [[ END OF STRATEGY ]]
