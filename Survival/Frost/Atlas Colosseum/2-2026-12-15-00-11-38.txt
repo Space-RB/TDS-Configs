@@ -1,0 +1,217 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "EvolvedKingpin", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Atlas Colosseum", {})
+TDS:Place("EvolvedOperator", -2.13486909866333, 0.15000024437904358, 3.273190498352051)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", 0.40513086318969727, 0.14997801184654236, 3.273190498352051)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", 0.40513086318969727, 0.14997251331806183, 0.7331905364990234)
+TDS:Upgrade(3)
+TDS:VoteSkip(5)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("EvolvedOperator", -0.8648691177368164, 0.15000176429748535, 5.47289514541626)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("EvolvedOperator", 2.6048355102539062, 0.14997629821300507, 2.003190517425537)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Gatling Gun", -0.8989133834838867, 9.638854026794434, 0.8097044229507446)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Place("EvolvedEnforcer", 1.4204034805297852, 0.14998292922973633, 5.325828552246094)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedEnforcer", 3.1408228874206543, 0.14998137950897217, 4.229581832885742)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+TDS:Place("EvolvedEnforcer", 0.6309306621551514, 0.1499866396188736, 7.206874847412109)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedEnforcer", 9.062959671020508, 0.14999817311763763, -14.061664581298828)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedEnforcer", 11.05711555480957, 0.14999893307685852, -14.491716384887695)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 24 ] --
+TDS:VoteSkip(24)
+TDS:Upgrade(6)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedJuggernaut", 1.9551407098770142, 0.14999881386756897, -4.616372585296631)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(12, 2)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(7, 2)
+TDS:Ability(7, "SWAT Van")
+TDS:Upgrade(9, 2)
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(8, 2)
+TDS:Ability(8, "SWAT Van")
+
+-- [ Wave 31 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(10, 2)
+TDS:Ability(10, "SWAT Van")
+TDS:Upgrade(11)
+TDS:Ability(8, "SWAT Van")
+
+-- [ Wave 32 ] --
+TDS:Upgrade(11, 2)
+TDS:Ability(11, "SWAT Van")
+TDS:Place("EvolvedKingpin", -2.3745546340942383, 0.14999893307685852, 0.49350506067276)
+TDS:Place("EvolvedKingpin", -1.371704339981079, 0.14999818801879883, -2.3880808353424072)
+TDS:Place("EvolvedKingpin", -4.356537342071533, 0.14999701082706451, -1.8115642070770264)
+TDS:Place("EvolvedKingpin", -3.363398790359497, 0.14999626576900482, -4.684763431549072)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13, 2)
+TDS:Upgrade(15)
+TDS:Ability(10, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15, 2)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+TDS:Ability(10, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(7, 2)
+TDS:Upgrade(7, 2)
+TDS:Ability(10, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(8, 2)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(8, 2)
+TDS:Upgrade(9, 2)
+TDS:Ability(10, "SWAT Van")
+TDS:Ability(11, "SWAT Van")
+TDS:Ability(8, "SWAT Van")
+TDS:Ability(7, "SWAT Van")
+TDS:Ability(9, "SWAT Van")
+TDS:Upgrade(9, 2)
+TDS:Upgrade(10, 2)
+TDS:Upgrade(10, 2)
+TDS:Upgrade(11, 2)
+
+-- [ Wave 36 ] --
+TDS:Ability(10, "SWAT Van", true)
+TDS:Ability(11, "SWAT Van", true)
+TDS:Ability(8, "SWAT Van", true)
+TDS:Ability(7, "SWAT Van", true)
+TDS:Ability(9, "SWAT Van", true)
+TDS:Upgrade(11, 2)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(12, 2)
+TDS:VoteSkip(37)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
