@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
+| Crossroads | 9 | [Open](Crossroads/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -26,7 +26,6 @@ Choose one of the categories below to continue.
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
-| Crossroads | 8 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
@@ -35,6 +34,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
+| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
