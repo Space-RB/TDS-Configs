@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 
 | Simplicity | 52 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
@@ -33,7 +33,6 @@ Choose one of the categories below to continue.
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
-| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
@@ -48,6 +47,7 @@ Choose one of the categories below to continue.
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
+| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
