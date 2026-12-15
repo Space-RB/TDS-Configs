@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-15 08:23 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, Gatling Gun | [Open](6-2026-12-15-08-23-26.txt) |
 | 7 | 2026-12-15 08:27 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, Gatling Gun | [Open](7-2026-12-15-08-27-20.txt) |
 | 8 | 2026-12-15 08:41 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, Gatling Gun | [Open](8-2026-12-15-08-41-17.txt) |
+| 9 | 2026-12-15 09:46 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, Gatling Gun | [Open](9-2026-12-15-09-46-07.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
