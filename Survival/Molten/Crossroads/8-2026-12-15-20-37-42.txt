@@ -1,0 +1,55 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoMilitary = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Military Base", "None", "None", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 16 ] --
+TDS:Place("Farm", 9.864668846130371, 0.9999977946281433, 13.418575286865234)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Farm", 10.478639602661133, 0.9999983310699463, 9.932225227355957)
+TDS:Place("Farm", 14.841543197631836, 0.9999983906745911, 9.688825607299805)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Place("Farm", 28.886104583740234, 0.9999971985816956, 16.979331970214844)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Farm", 28.698450088500977, 0.9999977946281433, 13.44430923461914)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Farm", 28.589618682861328, 0.9999983310699463, 9.905982971191406)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Place("Military Base", 30.934621810913086, 0.9999996423721313, 2.11630916595459)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
