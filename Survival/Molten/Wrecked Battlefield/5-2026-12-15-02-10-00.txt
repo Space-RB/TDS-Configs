@@ -1,0 +1,76 @@
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 35
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "Mercenary Base", "Brawler", "Turret")
+TDS:Mode("Molten")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Ready()
+TDS:Place("Brawler", 8.114601135253906, 0.9999427795410156, 28.245338439941406)
+TDS:Place("Brawler", 5.825318336486816, 0.9999459385871887, 23.698143005371094)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", 9.99931526184082, 0.9999433159828186, 27.464664459228516)
+TDS:Place("Brawler", 7.7100324630737305, 0.9999464750289917, 22.917469024658203)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", 12.055801391601562, 0.9999438524246216, 26.73238754272461)
+TDS:Place("Brawler", 9.594746589660645, 0.9999470710754395, 22.136795043945312)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 35.03925704956055, 3.5999794006347656, 16.148197174072266)
+TDS:Place("Farm", 30.835451126098633, 3.5999832153320312, 16.314748764038086)
+TDS:Place("Farm", 34.80670928955078, 3.599996566772461, 20.00166130065918)
+TDS:Place("Farm", 31.294612884521484, 3.599996566772461, 20.44525909423828)
+TDS:Place("Farm", 35.1351318359375, 3.5999960899353027, 23.855592727661133)
+TDS:Place("Farm", 31.0148868560791, 3.5999960899353027, 23.983966827392578)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 34.958099365234375, 3.5999953746795654, 27.979473114013672)
+TDS:Place("Farm", 31.22329330444336, 3.5999953746795654, 27.741472244262695)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", 35.55567932128906, 3.5999016761779785, 12.486279487609863)
+TDS:Place("Farm", 31.470977783203125, 3.5999882221221924, 12.630317687988281)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Brawler", 3.3296618461608887, 0.9999585151672363, 5.751854419708252)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Brawler", 14.118917465209961, 0.999943733215332, 26.897750854492188)
+TDS:Upgrade(18)
+TDS:Place("Brawler", 11.479460716247559, 0.9999475479125977, 21.356121063232422)
+TDS:Upgrade(19)
+
+-- [[ END OF STRATEGY ]]
