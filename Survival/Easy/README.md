@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 99 | [Open](Gilded%20Path/README.md) |
+| Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
+| Gilded Path | 99 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 81 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
