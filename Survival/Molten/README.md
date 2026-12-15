@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
+| Simplicity | 53 | [Open](Simplicity/README.md) |
 
-| Simplicity | 52 | [Open](Simplicity/README.md) |
 | Dead Ahead | 40 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
+| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
