@@ -1,0 +1,233 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "DJ Booth", "Commander", "Turret", "Crook Boss")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Militant", -15.648183822631836, 0.9999902248382568, -8.803545951843262)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -12.608183860778809, 0.9999834895133972, -8.803545951843262)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -9.568183898925781, 0.9999855756759644, -8.803545951843262)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -6.528183937072754, 0.9999892711639404, -8.803545951843262)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Militant", -14.128183364868164, 0.999991238117218, -11.436263084411621)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", -11.419771194458008, 0.9999828934669495, -12.96114730834961)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", -17.168182373046875, 0.9999916553497314, -11.436263084411621)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", -14.055797576904297, 0.999994695186615, -14.475400924682617)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", -5.121157169342041, 0.99998939037323, -3.7992684841156006)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(9)
+TDS:Place("Commander", -9.161157608032227, 1.0000007152557373, -3.7992687225341797)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", -1.2194637060165405, 0.9999831914901733, -2.9178175926208496)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(11)
+TDS:Place("Crook Boss", 1.8205362558364868, 0.9999831914901733, -2.9178175926208496)
+
+-- [ Wave 16 ] --
+TDS:SetOption(9, "Track", "Purple")
+TDS:Upgrade(12)
+
+-- [ Wave 17 ] --
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(12)
+TDS:Place("Crook Boss", 4.923815727233887, 0.9999831914901733, -3.0979208946228027)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 18 ] --
+TDS:Place("Turret", -2.679326057434082, 0.9999831914901733, 2.340351104736328)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 21 ] --
+TDS:Place("Turret", 1.3606739044189453, 0.9999831914901733, 2.340351104736328)
+TDS:Upgrade(15)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 23 ] --
+TDS:Place("Turret", 0.28334546089172363, 0.9999831914901733, -8.813017845153809)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 24 ] --
+TDS:Place("Crook Boss", -3.4881839752197266, 1.0000014305114746, -8.803545951843262)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Crook Boss", -2.045289993286133, 1.0000019073486328, -11.479299545288086)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:SetOption(9, "Track", "Purple")
+
+-- [ Wave 25 ] --
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(15)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(10)
+
+-- [ Wave 28 ] --
+TDS:SetOption(9, "Track", "Purple")
+TDS:Place("Commander", -12.193730354309082, 1.0000005960464478, -3.320514678955078)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Commander", -7.707797050476074, 1.0000001192092896, -0.704925537109375)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(9)
+
+-- [ Wave 29 ] --
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+TDS:SetOption(9, "Track", "Red")
+
+-- [ Wave 30 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(18)
+
+-- [ Wave 31 ] --
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(17)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+
+-- [ Wave 33 ] --
+TDS:SetOption(9, "Track", "Red")
+TDS:Upgrade(16)
+TDS:Place("Militant", 7.073420524597168, 0.9999831914901733, -5.247525215148926)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Militant", 5.449710845947266, 0.9999948143959045, -7.792253017425537)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Militant", 5.892269134521484, 0.9999916553497314, -10.789734840393066)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Militant", 8.784976959228516, 0.999996542930603, -11.766953468322754)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Militant", 12.062739372253418, 0.9999756217002869, -11.787491798400879)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("Militant", 10.899381637573242, 0.9999911785125732, -8.978898048400879)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Militant", -12.690191268920898, 1.0000001192092896, -0.3276205062866211)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Militant", -10.068205833435059, 0.9999998807907104, 1.2108173370361328)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+
+-- [ Wave 34 ] --
+TDS:Place("Militant", -7.918601036071777, 0.9999995231628418, 3.360421895980835)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("Militant", -12.690191268920898, 0.9999996423721313, 2.7123794555664062)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:SetOption(9, "Track", "Green")
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:SetOption(9, "Track", "Red")
+
+-- [ Wave 35 ] --
+TDS:Upgrade(16)
+TDS:Place("Militant", 4.900673866271973, 0.9999831914901733, 2.340351104736328)
+TDS:Upgrade(31)
+TDS:Place("Militant", 7.940673828125, 0.9999831914901733, 2.340351104736328)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(31)
+TDS:Place("Militant", 10.980673789978027, 0.9999909400939941, 2.340351104736328)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("Militant", 12.33664608001709, 0.999981164932251, -3.7501888275146484)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Militant", -18.159828186035156, 1.0000003576278687, -1.8471899032592773)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+
+-- [ Wave 36 ] --
+TDS:Place("Militant", -18.29172134399414, 0.9999834895133972, -4.884327411651611)
+TDS:Upgrade(36)
+TDS:Place("Militant", -18.55479621887207, 0.9999857544898987, -7.9129228591918945)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(36)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
