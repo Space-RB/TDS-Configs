@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Wrecked Battlefield II | 4 | [Open](Wrecked%20Battlefield%20II/README.md) |
 
 | Simplicity | 53 | [Open](Simplicity/README.md) |
 | Dead Ahead | 41 | [Open](Dead%20Ahead/README.md) |
