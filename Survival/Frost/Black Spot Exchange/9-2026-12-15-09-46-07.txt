@@ -1,0 +1,40 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "EvolvedKingpin", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+
+-- [ Wave 29 ] --
+TDS:WaitForWave(29)
+TDS:Sell(2)
+TDS:Sell(1)
+TDS:Sell(11)
+TDS:Place("EvolvedJuggernaut", -0.2288970947265625, 1.9991346597671509, 6.415224075317383)
+TDS:Place("EvolvedOperator", -19.38330078125, 1.9999992847442627, 3.0112152099609375)
+TDS:Place("EvolvedOperator", -22.305517196655273, 1.9999988079071045, 5.920589447021484)
+TDS:Place("EvolvedOperator", -26.825544357299805, 1.9999979734420776, 11.207812309265137)
+TDS:Place("EvolvedOperator", -19.03656578063965, 1.999997854232788, 11.254316329956055)
+TDS:Place("EvolvedOperator", 22.43308448791504, 1.9999990463256836, 4.482399940490723)
+TDS:Place("EvolvedOperator", 17.777345657348633, 1.999998688697815, 6.138472557067871)
+TDS:Place("EvolvedOperator", 11.722444534301758, 1.999123215675354, 2.2482056617736816)
+TDS:Place("EvolvedOperator", 22.49142074584961, 2, -1.7815885543823242)
+TDS:Place("EvolvedOperator", -22.14211654663086, 1.9999995231628418, 1.5388574600219727)
+TDS:Place("EvolvedOperator", -27.621559143066406, 1.999998927116394, 5.158138275146484)
+TDS:Place("EvolvedOperator", -22.488178253173828, 2.000000238418579, -2.9365711212158203)
+TDS:Place("EvolvedOperator", -6.256704807281494, 2.001783847808838, -2.97814679145813)
+
+-- [[ END OF STRATEGY ]]
