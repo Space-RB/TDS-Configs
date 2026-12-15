@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
+| Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 
 | Simplicity | 147 | [Open](Simplicity/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
+| Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
@@ -38,7 +39,6 @@ Choose one of the categories below to continue.
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
-| Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
