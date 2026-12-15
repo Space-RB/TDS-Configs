@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 925 recorded strategies available for this map**
+**📦 926 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -944,6 +944,7 @@ Select a strategy below and open its config file.
 | 923 | 2026-12-15 00:24 UTC | Hardcore | — | Boomerang, Farm, Crook Boss, Freezer, None | [Open](923-2026-12-15-00-24-59.txt) |
 | 924 | 2026-12-15 00:38 UTC | Hardcore | — | Boomerang, Farm, Crook Boss, Freezer, Gatling Gun | [Open](924-2026-12-15-00-38-36.txt) |
 | 925 | 2026-12-15 02:00 UTC | Hardcore | — | Soldier, Crook Boss, Commander, Farm, Military Base | [Open](925-2026-12-15-02-00-22.txt) |
+| 926 | 2026-12-15 02:27 UTC | Hardcore | — | Soldier, Crook Boss, Farm, Military Base, Necromancer | [Open](926-2026-12-15-02-27-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
