@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 16 recorded strategies available for this map**
+**📦 17 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -35,6 +35,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-12-14 05:27 UTC | Frost | — | DJ Booth, EvolvedJuggernaut, EvolvedMechaBase, Electroshocker, Farm | [Open](14-2026-12-14-05-27-48.txt) |
 | 15 | 2026-12-15 08:09 UTC | Frost | — | EvolvedOperator, DJ Booth, Engineer, EvolvedJuggernaut, Accelerator | [Open](15-2026-12-15-08-09-25.txt) |
 | 16 | 2026-12-15 08:37 UTC | Frost | — | EvolvedOperator, DJ Booth, Engineer, EvolvedJuggernaut, Accelerator | [Open](16-2026-12-15-08-37-31.txt) |
+| 17 | 2026-12-15 08:54 UTC | Frost | — | EvolvedOperator, DJ Booth, Engineer, EvolvedJuggernaut, Accelerator | [Open](17-2026-12-15-08-54-09.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
