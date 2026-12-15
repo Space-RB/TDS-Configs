@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
+| Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 99 | [Open](Gilded%20Path/README.md) |
@@ -39,7 +39,7 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
-| Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
+| Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
