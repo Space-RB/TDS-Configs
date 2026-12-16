@@ -1,0 +1,54 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedJuggernaut", "Military Base", "Golden Crook Boss", "Golden Pyromancer")
+TDS:Mode("Fallen")
+TDS:GameInfo("Forest Camp", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", 8.98117446899414, 1.000016450881958, 1.2792797088623047)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -26.969905853271484, 1.000016450881958, 5.846654891967773)
+TDS:Place("Farm", -28.57330322265625, 1.000016450881958, 11.644659042358398)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Place("Farm", -32.227081298828125, 1.000016450881958, 7.43571662902832)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -33.13024139404297, 1.000016450881958, 13.130521774291992)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -27.776473999023438, 1.000016450881958, 17.305269241333008)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", -10.723980903625488, 1.0275025367736816, -1.752272129058838)
+TDS:Place("Farm", -25.336048126220703, 1.000016450881958, 0.7914409637451172)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
