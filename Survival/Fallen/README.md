@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
+| Retro Crossroads | 9 | [Open](Retro%20Crossroads/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -27,10 +27,10 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
-| Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
+| Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
