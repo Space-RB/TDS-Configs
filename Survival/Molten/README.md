@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 55 | [Open](Simplicity/README.md) |
+| Simplicity | 56 | [Open](Simplicity/README.md) |
 
 | Dead Ahead | 43 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
