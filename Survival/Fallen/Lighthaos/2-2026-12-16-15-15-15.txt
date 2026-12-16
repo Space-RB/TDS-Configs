@@ -1,0 +1,35 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Military Base", "Mercenary Base", "EvolvedKingpin", "EvolvedMechaBase")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lighthaos", {})
+TDS:Ready()
+TDS:Place("Farm", -5.085258483886719, 1.0515159368515015, -13.738306045532227)
+TDS:Place("Farm", -5.07973575592041, 1.026942491531372, -17.278301239013672)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -5.125139236450195, 0.9941271543502808, -20.818010330200195)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -5.310142517089844, 0.9391444325447083, -24.353172302246094)
+TDS:Upgrade(4)
+TDS:Place("Farm", -4.562473297119141, 0.9484814405441284, -27.816469192504883)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
