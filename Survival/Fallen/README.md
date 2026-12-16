@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
+| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
