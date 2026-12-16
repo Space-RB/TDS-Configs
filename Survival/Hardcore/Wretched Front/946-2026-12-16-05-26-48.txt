@@ -1,0 +1,502 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedEnforcer", "Executioner", "EvolvedMechaBase", "Farm")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", 18.777759552001953, 1.5450960397720337, -24.61640167236328)
+TDS:Place("Farm", 18.69260025024414, 1.3616176843643188, -21.07742691040039)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Place("Farm", 22.462291717529297, 1.598010778427124, -23.2199649810791)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", 22.462291717529297, 1.6442921161651611, -19.67996597290039)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Executioner", 6.548521041870117, 1.3879740238189697, 27.78656005859375)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Place("Farm", 25.99756622314453, 1.504530429840088, -19.497093200683594)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedEnforcer", -7.520181655883789, -0.11530894041061401, -12.380807876586914)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Gatling Gun", -8.048504829406738, 4.287701606750488, 10.248523712158203)
+
+-- [ Wave 15 ] --
+TDS:Place("Farm", 23.305564880371094, 1.5476782321929932, -16.280183792114258)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", 26.83861541748047, 1.317981243133545, -16.058454513549805)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", 24.395360946655273, 1.445389986038208, -12.761067390441895)
+TDS:Place("Farm", 15.999136924743652, 1.5322816371917725, -29.615215301513672)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(11)
+TDS:Place("Farm", 16.96088409423828, 0.9219362735748291, -17.989910125732422)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+TDS:VoteSkip(19)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+TDS:Place("EvolvedEnforcer", -0.9990682601928711, 0.8622694611549377, -25.036699295043945)
+TDS:VoteSkip(20)
+TDS:Upgrade(14)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedMechaBase", -6.79488468170166, -0.299143522977829, -2.462325096130371)
+TDS:Upgrade(13)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+TDS:Upgrade(15)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(13)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(13)
+
+-- [ Wave 28 ] --
+TDS:VoteSkip(28)
+TDS:Upgrade(8)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(15)
+TDS:WaitForWave(29)
+TDS:Sell(5)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(14)
+TDS:Place("EvolvedEnforcer", 0.347051203250885, 0.7156357765197754, -23.35158348083496)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:WaitForWave(30)
+TDS:Sell(7)
+TDS:Place("EvolvedEnforcer", -2.874959945678711, 0.8289002776145935, -23.96509552001953)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(2)
+TDS:Upgrade(17)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(17)
+TDS:Upgrade(9)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(8)
+TDS:Place("EvolvedEnforcer", -1.4909095764160156, 0.6701837778091431, -22.466428756713867)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("EvolvedEnforcer", 0.19463741779327393, 0.6269427537918091, -21.317285537719727)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(15)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(15)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 16.777085395920675, pathName = "1"})
+TDS:WaitForWave(36)
+TDS:Sell(19)
+TDS:Upgrade(8)
+
+-- [ Wave 37 ] --
+TDS:Place("EvolvedEnforcer", -7.398674964904785, -0.1038939356803894, -12.65395736694336)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(15)
+TDS:Place("EvolvedMechaBase", -15.834884643554688, -0.5252569913864136, -2.462325096130371)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(21)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 22.975942674989856, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 9.110687295759266, pathName = "1"})
+
+-- [ Wave 40 ] --
+TDS:Place("EvolvedMechaBase", 4.201852798461914, 0.254921555519104, 0.07764947414398193)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 28.502496328035402, pathName = "1"})
+TDS:Upgrade(22)
+TDS:Ability(15, "Bliss of Finality")
+
+-- [ Wave 41 ] --
+TDS:Ability(15, "Shock Barrier", {pathDistance = 23.15264311072755, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 14.116604572828521, pathName = "1"})
+TDS:Ability(22, "Shock Barrier", {pathDistance = 18.348691056361016, pathName = "1"})
+TDS:Place("Executioner", -6.121160984039307, 0.6941725015640259, -22.043062210083008)
+TDS:Place("Executioner", -3.367610454559326, 0.5750626921653748, -20.754823684692383)
+TDS:Place("Executioner", -0.38222646713256836, 0.5976582169532776, -20.181167602539062)
+TDS:Place("Executioner", 2.657773494720459, 0.6377348303794861, -20.181167602539062)
+TDS:Place("Executioner", -9.152618408203125, 0.6135743260383606, -22.270803451538086)
+TDS:Place("Executioner", -8.026680946350098, 0.30905967950820923, -19.44700050354004)
+TDS:Place("Executioner", -5.199746608734131, 0.26366573572158813, -18.328947067260742)
+TDS:Place("Executioner", -2.2465946674346924, 0.38587477803230286, -17.718324661254883)
+
+-- [ Wave 42 ] --
+TDS:Place("Executioner", 0.6569037437438965, 0.4538763165473938, -16.81760597229004)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 35.340754763298094, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 55.7481024087914, pathName = "1"})
+TDS:Ability(22, "Bliss of Finality")
+
+-- [ Wave 43 ] --
+TDS:Ability(21, "Bliss of Finality")
+TDS:Ability(15, "Shock Barrier", {pathDistance = 113.17499855521848, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 123.68624479598823, pathName = "1"})
+TDS:Ability(22, "Shock Barrier", {pathDistance = 139.0733533935728, pathName = "1"})
+TDS:Ability(15, "Bliss of Finality")
+
+-- [ Wave 44 ] --
+TDS:Ability(22, "Shock Barrier", {pathDistance = 87.60141286821785, pathName = "1"})
+TDS:Ability(22, "Bliss of Finality")
+TDS:Ability(15, "Shock Barrier", {pathDistance = 95.20299091268966, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 101.95837295651093, pathName = "1"})
+TDS:Ability(18, "Helicopter Reposition", {position = Vector3.new(3.259904384613037, 0.6152743101119995, -17.362842559814453), towerModel = 20})
+
+-- [ Wave 45 ] --
+TDS:Ability(21, "Bliss of Finality")
+TDS:Ability(15, "Shock Barrier", {pathDistance = 33.024616850229286, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 21.07048720334493, pathName = "1"})
+TDS:Ability(22, "Shock Barrier", {pathDistance = 11.325016897129856, pathName = "1"})
+TDS:Ability(15, "Bliss of Finality")
+TDS:Ability(22, "Bliss of Finality", true)
+TDS:WaitForWave(45)
+TDS:Sell(24)
+TDS:Sell(23)
+TDS:Sell(27)
+TDS:Sell(28)
+TDS:Sell(29)
+TDS:Sell(25)
+TDS:Sell(26)
+TDS:Sell(31)
+TDS:Sell(30)
+TDS:Place("Executioner", -9.282816886901855, 1.012433409690857, -34.318321228027344)
+TDS:Place("Executioner", -3.6845955848693848, 1.0004925727844238, -34.800514221191406)
+TDS:Place("Executioner", 0.7454938888549805, 1.026345133781433, -35.638221740722656)
+TDS:Place("Executioner", 1.6014270782470703, 1.1499369144439697, -38.933231353759766)
+TDS:Place("Executioner", 2.341613292694092, 1.2462406158447266, -41.881744384765625)
+TDS:Place("Executioner", 5.302120208740234, 1.3763409852981567, -41.19109344482422)
+TDS:Place("Executioner", 4.561933994293213, 1.2800372838974, -38.24258041381836)
+TDS:Place("Executioner", 3.7675282955169678, 1.1610655784606934, -35.30821228027344)
+TDS:Place("Executioner", 1.970751166343689, 1.0317738056182861, -32.856082916259766)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 112.86535248633743, pathName = "1"})
+TDS:Ability(21, "Shock Barrier", {pathDistance = 119.1981484269756, pathName = "1"})
+TDS:Sell(35)
+TDS:Sell(36)
+TDS:Sell(37)
+TDS:Sell(38)
+TDS:Sell(39)
+TDS:Sell(34)
+TDS:Sell(40)
+TDS:Sell(33)
+TDS:Sell(32)
+TDS:Ability(21, "Bliss of Finality", true)
+TDS:Sell(18)
+TDS:Sell(17)
+TDS:Sell(14)
+TDS:Sell(16)
+TDS:Sell(20)
+TDS:Place("EvolvedEnforcer", -3.583970069885254, -0.06696004420518875, 4.732365608215332)
+TDS:Place("EvolvedEnforcer", -5.538378715515137, -0.08115754276514053, 5.317077159881592)
+TDS:Place("EvolvedEnforcer", -7.4255194664001465, -0.106281578540802, 6.091866970062256)
+TDS:Place("EvolvedEnforcer", -9.46115779876709, -0.2088470458984375, 6.225193023681641)
+TDS:Place("EvolvedEnforcer", -10.21834659576416, -0.11277350783348083, 8.119544982910156)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41, 2)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42, 2)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43, 2)
+TDS:Ability(43, "SWAT Van")
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44, 2)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45, 2)
+TDS:Ability(44, "SWAT Van")
+TDS:Place("Executioner", -1.305222511291504, 0.12365962564945221, -4.981393814086914)
+TDS:Place("Executioner", 1.6071062088012695, 0.21919912099838257, -5.785426139831543)
+TDS:Place("Executioner", -2.4684929847717285, -0.004579484462738037, -7.790040969848633)
+TDS:Place("Executioner", -5.455999374389648, -0.1348334550857544, -8.352134704589844)
+TDS:Place("Executioner", 4.497725486755371, 0.2974509298801422, -6.658693313598633)
+TDS:Place("Executioner", 10.876602172851562, 0.5175222158432007, -3.529642343521118)
+TDS:Place("Executioner", 13.026206970214844, 0.5565499067306519, -5.67924690246582)
+TDS:Place("Executioner", -4.288716793060303, 0.009567677974700928, -11.213699340820312)
+TDS:Place("Executioner", -7.897237777709961, -0.18522435426712036, -10.197044372558594)
+TDS:Upgrade(54)
+TDS:Upgrade(54)
+TDS:Upgrade(54)
+TDS:Upgrade(54)
+TDS:Upgrade(54)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Ability(15, "Bliss of Finality", true)
+TDS:Ability(41, "SWAT Van")
+TDS:Ability(42, "SWAT Van")
+TDS:Ability(43, "SWAT Van", true)
+TDS:Ability(45, "SWAT Van")
+TDS:Ability(44, "SWAT Van", true)
+TDS:Ability(22, "Shock Barrier", {pathDistance = 180.37505247263428, pathName = "1"}, true)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 170.889872510051, pathName = "1"}, true)
+TDS:Ability(21, "Shock Barrier", {pathDistance = 186.54530456700235, pathName = "1"}, true)
+
+-- [[ END OF STRATEGY ]]
