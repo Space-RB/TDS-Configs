@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Lighthaos | 2 | [Open](Lighthaos/README.md) |
+| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -43,6 +43,7 @@ Choose one of the categories below to continue.
 | Portland | 3 | [Open](Portland/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
+| Lighthaos | 2 | [Open](Lighthaos/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
