@@ -1,0 +1,70 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Minigunner", "Boomerang", "Electroshocker", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Boomerang", -3.734452247619629, 0.009330987930297852, -10.296640396118164)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Place("Electroshocker", 6.109340667724609, 0.5908946990966797, -15.157175064086914)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Place("Electroshocker", 10.078086853027344, 0.5647004842758179, -16.85769271850586)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Electroshocker", 10.302620887756348, 0.48337358236312866, -13.247295379638672)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Boomerang", -0.7050327062606812, 0.13934171199798584, -9.65869140625)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Minigunner", -9.535405158996582, 0.15127962827682495, -17.89918327331543)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedKingpin", -2.853825569152832, 0.014196718111634254, -3.3117260932922363)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
