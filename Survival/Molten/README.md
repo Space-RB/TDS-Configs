@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 56 | [Open](Simplicity/README.md) |
+| Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
 
+| Simplicity | 56 | [Open](Simplicity/README.md) |
 | Dead Ahead | 43 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -51,7 +52,6 @@ Choose one of the categories below to continue.
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
-| Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Medieval Times | 1 | [Open](Medieval%20Times/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
