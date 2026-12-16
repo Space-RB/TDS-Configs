@@ -1,0 +1,95 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Shotgunner", "EvolvedOperator", "None", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -18.17543601989746, 1.0000004768371582, -2.3896560668945312)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", -18.17543601989746, 0.9999834895133972, -4.429656028747559)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -18.24859619140625, 0.9999834895133972, -6.468343734741211)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -18.00201416015625, 0.9999874234199524, -8.493386268615723)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -24.000776290893555, 1.0000011920928955, -6.784760475158691)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -18.232397079467773, 0.999989926815033, -10.508358001708984)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", -12.254308700561523, 1.0000005960464478, -3.099212646484375)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Shotgunner", -12.511958122253418, 1.000000238418579, -1.0653457641601562)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Place("Shotgunner", -10.22960376739502, 0.9999831914901733, -3.3485517501831055)
+TDS:Place("Shotgunner", -10.488556861877441, 1.000000238418579, -1.3250541687011719)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedOperator", -7.450915813446045, 1.8661892414093018, 19.852975845336914)
+
+-- [[ END OF STRATEGY ]]
