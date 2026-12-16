@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
+| U-Turn | 2 | [Open](U-Turn/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 101 | [Open](Gilded%20Path/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
+| Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
@@ -55,7 +56,6 @@ Choose one of the categories below to continue.
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
-| U-Turn | 1 | [Open](U-Turn/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
