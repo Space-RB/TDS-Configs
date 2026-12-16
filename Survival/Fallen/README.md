@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
+| Northern Lights | 4 | [Open](Northern%20Lights/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -38,7 +38,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
-| Northern Lights | 3 | [Open](Northern%20Lights/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
@@ -50,6 +49,7 @@ Choose one of the categories below to continue.
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
+| Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
