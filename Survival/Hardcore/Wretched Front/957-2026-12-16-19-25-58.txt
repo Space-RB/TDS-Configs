@@ -1,0 +1,50 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Hunter", "Shotgunner", "EvolvedMechaBase", "Militant")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -5.320411682128906, 0.9662753939628601, -32.5145263671875)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 5.993330955505371, 1.3945045471191406, 28.368070602416992)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 2.954939842224121, 1.4236944913864136, 28.467439651489258)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("Hunter", -0.06953787803649902, 1.4516167640686035, 28.16062355041504)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Hunter", 5.993330955505371, 1.3852298259735107, 31.408069610595703)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedMechaBase", -16.803176879882812, 1.5149562358856201, 29.31568145751953)
+
+-- [[ END OF STRATEGY ]]
