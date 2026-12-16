@@ -1,0 +1,177 @@
+_G.AutoDJ = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Engineer", "EvolvedJuggernaut", "EvolvedOperator", "DJ Booth", "Accelerator")
+TDS:Mode("Frost")
+TDS:GameInfo("U-Turn", {"ExplodingEnemies", "Glass", "Limitation"})
+TDS:Place("EvolvedOperator", 8.931448936462402, 1.0000064373016357, -3.2589259147644043)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", 8.931448936462402, 1.0000064373016357, -0.718925952911377)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", 8.931448936462402, 1.0000064373016357, 1.8210740089416504)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("EvolvedOperator", 11.469451904296875, 1.0000064373016357, -3.158222198486328)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", 11.469451904296875, 1.0000064373016357, -0.6182222366333008)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", 11.469451904296875, 1.0000064373016357, 1.9217777252197266)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedOperator", 8.931448936462402, 1.0000064373016357, -5.798925876617432)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("EvolvedOperator", 11.469451904296875, 1.0000064373016357, -5.6982221603393555)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Place("EvolvedOperator", 14.006150245666504, 1.0000064373016357, -5.82768440246582)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("EvolvedOperator", 14.006150245666504, 1.0000064373016357, -3.287684440612793)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("DJ Booth", 3.820603847503662, 1.0000064373016357, 3.749919891357422)
+TDS:Upgrade(11)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+TDS:SetOption(11, "Track", "Green")
+
+-- [ Wave 13 ] --
+TDS:Upgrade(11)
+TDS:Place("Engineer", 3.820603847503662, 1.0000064373016357, -0.29008007049560547)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+TDS:Place("Engineer", 3.820603847503662, 1.0000064373016357, -3.330080032348633)
+TDS:Upgrade(13)
+TDS:SetOption(11, "Track", "Purple")
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:SetOption(11, "Track", "Green")
+TDS:Upgrade(13)
+TDS:Place("Engineer", 3.820603847503662, 1.0000064373016357, -6.37007999420166)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Place("Engineer", 0.7843313217163086, 1.0000064373016357, -0.13958454132080078)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(15)
+TDS:Place("Engineer", 0.7843313217163086, 1.0000064373016357, -3.179584503173828)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(16)
+TDS:Place("Engineer", 0.7843313217163086, 1.0000064373016357, -6.2195844650268555)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(17)
+TDS:SetOption(11, "Track", "Purple")
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(11)
+TDS:SetOption(11, "Track", "Green")
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:SetOption(11, "Track", "Purple")
+
+-- [ Wave 26 ] --
+TDS:SetOption(11, "Track", "Green")
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(12)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 28 ] --
+TDS:SetOption(11, "Track", "Purple")
+TDS:Upgrade(14)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:VoteSkip(29)
+TDS:WaitForWave(29)
+TDS:Sell(1)
+
+-- [[ END OF STRATEGY ]]
