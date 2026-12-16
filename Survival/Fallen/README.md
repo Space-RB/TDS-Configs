@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
+| Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -45,6 +45,7 @@ Choose one of the categories below to continue.
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
+| Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
