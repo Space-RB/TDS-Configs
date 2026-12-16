@@ -1,0 +1,93 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.MatchTrackerEnabled = false
+_G.AutoGatlingSettings = {gui_hidden = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Freezer", "Brawler", "Gatling Gun", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Rocket Arena", {})
+TDS:Ready()
+TDS:Place("Brawler", 12.229515075683594, 2, -2.839350700378418)
+TDS:Place("Brawler", 12.213706970214844, 2, 3.649146795272827)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", 10.189515113830566, 2, -2.839350700378418)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", 10.128826141357422, 2, 3.1682019233703613)
+TDS:Upgrade(4)
+TDS:Place("Brawler", 8.149515151977539, 2, -2.839350700378418)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+TDS:Place("Brawler", 8.088826179504395, 2, 3.1682019233703613)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Place("Freezer", 6.258196830749512, 2, -6.5343337059021)
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", 2.8259034156799316, 2, -3.265711784362793)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 2.855161428451538, 2, 3.2258853912353516)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", -3.2728261947631836, 2, -2.864551305770874)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -3.2306203842163086, 2, 3.1996617317199707)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", -38.957157135009766, 7.021500587463379, 0.10762166976928711)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
