@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 2 | [Open](U-Turn/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 101 | [Open](Gilded%20Path/README.md) |
@@ -40,6 +40,7 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
+| U-Turn | 2 | [Open](U-Turn/README.md) |
 | Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
