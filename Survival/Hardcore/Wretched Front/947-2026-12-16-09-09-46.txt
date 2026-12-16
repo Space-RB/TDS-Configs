@@ -1,0 +1,77 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Crook Boss", "Minigunner", "Brawler", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Electroshocker", -1.6493401527404785, 0.9796543121337891, -30.72557830810547)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", -4.217649459838867, 0.9703100323677063, -29.131820678710938)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Brawler", -11.143109321594238, 1.0460004806518555, -35.65808868408203)
+
+-- [ Wave 7 ] --
+TDS:Place("Brawler", -11.182519912719727, 0.9675991535186768, -27.736902236938477)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Place("Brawler", -11.143109321594238, 1.0251953601837158, -33.61808776855469)
+TDS:Place("Brawler", -11.182519912719727, 0.9855774641036987, -29.776901245117188)
+TDS:Place("Brawler", -10.47544002532959, 0.9983570575714111, -31.690441131591797)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Crook Boss", -1.0841093063354492, 0.86380535364151, -25.031009674072266)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Crook Boss", -3.0231642723083496, 0.6946969628334045, -22.6928768157959)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Place("Minigunner", 0.8019938468933105, 0.6869152784347534, -22.68134117126465)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+TDS:Place("Brawler", -7.384387016296387, -0.106548011302948, -12.531270980834961)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Place("Minigunner", -1.1177113056182861, 0.5788497924804688, -20.324153900146484)
+TDS:Upgrade(12)
+
+-- [ Wave 21 ] --
+TDS:Place("Minigunner", -4.121811866760254, 0.4718732237815857, -19.85834503173828)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
