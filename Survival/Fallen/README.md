@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
+| Lighthaos | 2 | [Open](Lighthaos/README.md) |
 
 | Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -34,6 +34,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
+| Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
@@ -53,7 +54,6 @@ Choose one of the categories below to continue.
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
-| Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
