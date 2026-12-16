@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
+| Simplicity | 57 | [Open](Simplicity/README.md) |
 
-| Simplicity | 56 | [Open](Simplicity/README.md) |
 | Dead Ahead | 43 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -40,6 +39,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
+| Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
