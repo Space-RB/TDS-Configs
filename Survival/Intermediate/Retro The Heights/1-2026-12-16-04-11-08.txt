@@ -1,0 +1,67 @@
+_G.AutoMoonPuzzle = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Demoman", "Slime Trooper", "Boomerang", "None")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Retro The Heights", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Demoman", -2.0380351543426514, 1.0625, -0.5022258758544922)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Boomerang", 1.0019621849060059, 1.0625, -0.5060601234436035)
+
+-- [ Wave 6 ] --
+TDS:Place("Demoman", -4.140734672546387, 0.5625, 1.693281888961792)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Demoman", -2.9444022178649902, 0.5625, 4.4879889488220215)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Demoman", -0.6365900039672852, 0.5625, 6.430300235748291)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Boomerang", -5.962855815887451, 0.5625, 4.126689910888672)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Demoman", -7.126213550567627, 0.5625, 1.3180961608886719)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
