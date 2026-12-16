@@ -1,0 +1,21 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Minigunner", "Farm", "Tesla", "Rocketeer", "Electroshocker")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+TDS:Place("Farm", 18.277271270751953, 0.9999974370002747, 22.556867599487305)
+TDS:Place("Farm", 16.2170467376709, 0.9999979138374329, 18.41551971435547)
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [[ END OF STRATEGY ]]
