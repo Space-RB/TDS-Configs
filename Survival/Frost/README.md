@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
+| U-Turn | 23 | [Open](U-Turn/README.md) |
 
 | Simplicity | 151 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 64 | [Open](Lay%20By/README.md) |
-| U-Turn | 22 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
@@ -46,6 +45,7 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
+| Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
