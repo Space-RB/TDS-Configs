@@ -1,0 +1,83 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedJuggernaut", "Military Base", "Engineer", "Golden Crook Boss")
+TDS:Mode("Fallen")
+TDS:GameInfo("Four Seasons", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", 17.512062072753906, 0.7499786019325256, 12.450224876403809)
+TDS:Place("Farm", 0.8332653045654297, 0.7499988079071045, 2.755218505859375)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -0.797572135925293, 0.749998152256012, 6.5961151123046875)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Place("Farm", 0.5571269989013672, 0.7499976754188538, 9.866649627685547)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", 0.600980281829834, 0.7499966621398926, 13.565887451171875)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Place("Farm", 1.4864006042480469, 0.7499960660934448, 16.993370056152344)
+TDS:Upgrade(6)
+TDS:Place("Farm", 5.649941444396973, 0.7499964237213135, 17.339101791381836)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 14.671027183532715, 0.7499974966049194, 10.710599899291992)
+TDS:Upgrade(8)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", 1.5002164840698242, 0.7499994039535522, -0.9260411262512207)
+TDS:Place("Farm", 3.563486099243164, 0.75, -4.455331802368164)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Place("Crook Boss", 18.141460418701172, 0.7499980330467224, 7.382394790649414)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Place("Engineer", -14.105708122253418, 0.7500023245811462, -21.45196533203125)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 11 ] --
+TDS:Place("Engineer", -22.520122528076172, 0.7499845027923584, -1.2917289733886719)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Farm", 4.550693511962891, 0.7500007152557373, -8.951349258422852)
+TDS:Upgrade(14)
+TDS:Place("Farm", 5.1375885009765625, 0.7500016093254089, -14.509481430053711)
+TDS:Upgrade(15)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
