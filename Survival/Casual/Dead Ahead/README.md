@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 21 recorded strategies available for this map**
+**📦 22 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -40,6 +40,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-12-16 08:14 UTC | Casual | — | Minigunner, Farm, Tesla, Rocketeer, Electroshocker | [Open](19-2026-12-16-08-14-37.txt) |
 | 20 | 2026-12-16 08:28 UTC | Casual | — | Minigunner, Farm, Tesla, Rocketeer, Electroshocker | [Open](20-2026-12-16-08-28-31.txt) |
 | 21 | 2026-12-16 17:07 UTC | Casual | ExplodingEnemies, Glass | EvolvedOperator, Farm, EvolvedMechaBase, Cowboy, EvolvedKingpin | [Open](21-2026-12-16-17-07-34.txt) |
+| 22 | 2026-12-16 17:34 UTC | Casual | Glass | EvolvedOperator, Cowboy, EvolvedKingpin, DJ Booth, Commander | [Open](22-2026-12-16-17-34-09.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
