@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 4 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Dead Ahead | 42 | [Open](Dead%20Ahead/README.md) |
 
 | Simplicity | 53 | [Open](Simplicity/README.md) |
-| Dead Ahead | 41 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
@@ -34,6 +33,7 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
+| Wrecked Battlefield II | 4 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
