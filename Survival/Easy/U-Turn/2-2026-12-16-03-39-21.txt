@@ -1,0 +1,96 @@
+_G.AutoMoonPuzzle = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Demoman", "Slime Trooper", "Boomerang", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("U-Turn", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Demoman", 15.72793960571289, 1.0000064373016357, 12.089160919189453)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Demoman", 15.72793960571289, 1.0000064373016357, 9.049160957336426)
+TDS:Upgrade(2)
+TDS:Place("Demoman", 15.72793960571289, 1.0000064373016357, 15.129161834716797)
+
+-- [ Wave 5 ] --
+TDS:Place("Demoman", 15.72793960571289, 1.0000064373016357, 18.16916275024414)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Demoman", 13.095222473144531, 1.0000064373016357, 10.569160461425781)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Place("Demoman", 13.095223426818848, 1.0000064373016357, 13.609161376953125)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Place("Demoman", 10.945618629455566, 1.0000064373016357, 15.758766174316406)
+TDS:Place("Soldier", 3.8020498752593994, 1.0000064373016357, -4.38183069229126)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Soldier", 3.8020498752593994, 1.0000064373016357, -1.3418307304382324)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Soldier", 1.1693326234817505, 1.0000064373016357, -2.861830711364746)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
