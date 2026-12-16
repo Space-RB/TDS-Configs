@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
+| Simplicity | 149 | [Open](Simplicity/README.md) |
 
-| Simplicity | 148 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -46,6 +45,7 @@ Choose one of the categories below to continue.
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
+| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
