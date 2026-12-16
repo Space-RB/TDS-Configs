@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 56 recorded strategies available for this map**
+**📦 57 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -75,6 +75,7 @@ Select a strategy below and open its config file.
 | 54 | 2026-12-16 16:31 UTC | Molten | — | Assassin, Shotgunner, EvolvedOperator, None | [Open](54-2026-12-16-16-31-39.txt) |
 | 55 | 2026-12-16 17:13 UTC | Molten | — | Assassin, Shotgunner, EvolvedOperator, None | [Open](55-2026-12-16-17-13-03.txt) |
 | 56 | 2026-12-16 19:44 UTC | Molten | — | Engineer, DJ Booth, Commander, Turret, EvolvedMechaBase | [Open](56-2026-12-16-19-44-36.txt) |
+| 57 | 2026-12-16 22:23 UTC | Molten | — | Minigunner, Farm, Electroshocker, Commander, DJ Booth | [Open](57-2026-12-16-22-23-07.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
