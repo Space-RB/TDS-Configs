@@ -1,0 +1,57 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Time Dilator", "Engineer", "EvolvedJuggernaut", "Military Base")
+TDS:Mode("Fallen")
+TDS:GameInfo("Sacred Mountains", {})
+TDS:Ready()
+TDS:Place("Engineer", -4.39080810546875, 0.40000593662261963, -16.83930778503418)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", -7.288273811340332, 0.4000062048435211, -15.919365882873535)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -3.55096173286438, 0.40000471472740173, -28.36214828491211)
+TDS:Place("Farm", 1.0866286754608154, 0.4000074863433838, -26.23157501220703)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", -6.780705451965332, 0.40000253915786743, -26.912887573242188)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", 4.406094551086426, 0.4000059962272644, -24.450706481933594)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", 8.370979309082031, 0.40000563859939575, -21.90300941467285)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", 15.714588165283203, 0.40000078082084656, 28.527799606323242)
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
