@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 25 recorded strategies available for this map**
+**📦 26 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -44,6 +44,7 @@ Select a strategy below and open its config file.
 | 23 | 2026-12-16 21:39 UTC | Frost | ExplodingEnemies, Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedOperator, DJ Booth, Accelerator | [Open](23-2026-12-16-21-39-21.txt) |
 | 24 | 2026-12-16 21:47 UTC | Frost | ExplodingEnemies, Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedOperator, DJ Booth, Accelerator | [Open](24-2026-12-16-21-47-20.txt) |
 | 25 | 2026-12-16 22:01 UTC | Frost | ExplodingEnemies, Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedOperator, DJ Booth, Accelerator | [Open](25-2026-12-16-22-01-32.txt) |
+| 26 | 2026-12-17 20:03 UTC | Frost | — | EvolvedOperator, DJ Booth, Engineer, EvolvedEnforcer, EvolvedJuggernaut | [Open](26-2026-12-17-20-03-28.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
