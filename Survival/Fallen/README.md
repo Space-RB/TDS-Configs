@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
+| Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 
 | Simplicity | 150 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -49,6 +49,7 @@ Choose one of the categories below to continue.
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
+| Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
