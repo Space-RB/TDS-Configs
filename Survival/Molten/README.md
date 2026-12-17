@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 11 | [Open](U-Turn/README.md) |
+| Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 
 | Simplicity | 57 | [Open](Simplicity/README.md) |
 | Dead Ahead | 45 | [Open](Dead%20Ahead/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 17 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 11 | [Open](Retro%20Crossroads/README.md) |
+| U-Turn | 11 | [Open](U-Turn/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Crossroads | 8 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
@@ -36,7 +37,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield II | 4 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
-| Grass Isle | 3 | [Open](Grass%20Isle/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
