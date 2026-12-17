@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
+| Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
 
 | Simplicity | 150 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -31,13 +31,13 @@ Choose one of the categories below to continue.
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
+| Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
-| Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
