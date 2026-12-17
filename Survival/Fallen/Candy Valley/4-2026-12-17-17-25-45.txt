@@ -1,0 +1,58 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedJuggernaut", "Golden Pyromancer", "Brawler", "Golden Crook Boss")
+TDS:Mode("Fallen")
+TDS:GameInfo("Candy Valley", {})
+TDS:Ready()
+TDS:Place("Brawler", -4.233087539672852, 0.6267964839935303, -10.838508605957031)
+TDS:Place("Brawler", -12.034065246582031, 0.6267588138580322, -11.59310531616211)
+
+-- [ Wave 3 ] --
+TDS:Place("Pyromancer", 8.616645812988281, 0.6269972324371338, -5.436737060546875)
+TDS:Place("Farm", -14.301582336425781, 0.6264519691467285, -19.38890838623047)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -2.9554176330566406, 0.6265866756439209, -18.614429473876953)
+TDS:Place("Farm", 2.6227264404296875, 0.6266746520996094, -16.972537994384766)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Place("Farm", -0.1913013458251953, 0.6264865398406982, -23.023344039916992)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Pyromancer", -37.481201171875, 0.6263723373413086, -0.8853111267089844)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Place("Farm", 7.320840835571289, 0.6267006397247314, -16.889244079589844)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
