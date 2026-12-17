@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 957 recorded strategies available for this map**
+**📦 958 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -976,6 +976,7 @@ Select a strategy below and open its config file.
 | 955 | 2026-12-16 17:34 UTC | Hardcore | — | Scout, Ace Pilot, None | [Open](955-2026-12-16-17-34-19.txt) |
 | 956 | 2026-12-16 17:45 UTC | Hardcore | Glass, HiddenEnemies, Limitation | Scout, None | [Open](956-2026-12-16-17-45-49.txt) |
 | 957 | 2026-12-16 19:25 UTC | Hardcore | — | Pyromancer, Hunter, Shotgunner, EvolvedMechaBase, Militant | [Open](957-2026-12-16-19-25-58.txt) |
+| 958 | 2026-12-17 03:31 UTC | Hardcore | — | Crook Boss, Farm, Engineer, Turret, DJ Booth | [Open](958-2026-12-17-03-31-00.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
