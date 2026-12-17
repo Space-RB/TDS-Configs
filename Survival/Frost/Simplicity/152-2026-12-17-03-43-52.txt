@@ -1,0 +1,203 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "DJ Booth", "Crook Boss", "Commander", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Place("Assassin", -18.090789794921875, 1.0000003576278687, -1.8447532653808594)
+TDS:Place("Assassin", -18.090789794921875, 1.0000007152557373, -3.8847532272338867)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -17.72123146057129, 0.9999834895133972, -5.963033676147461)
+
+-- [ Wave 2 ] --
+TDS:Place("Assassin", -17.72123146057129, 0.9999871253967285, -8.003033638000488)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("DJ Booth", -5.381686210632324, 0.9999887347221375, -2.8123183250427246)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:SetOption(5, "Track", "Green")
+
+-- [ Wave 11 ] --
+TDS:Place("Assassin", -12.299342155456543, 1.0000005960464478, -3.3310775756835938)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Assassin", -10.219155311584473, 0.9999831914901733, -3.774425745010376)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Assassin", -8.875082969665527, 1.0000004768371582, -2.239802360534668)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Assassin", -12.638877868652344, 1.000000238418579, -1.3237509727478027)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Place("Crook Boss", -1.383566975593567, 0.9999831914901733, -3.7816336154937744)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", 1.6564329862594604, 0.9999831914901733, -3.7816336154937744)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 16 ] --
+TDS:Place("Crook Boss", -5.919471740722656, 0.9999961853027344, -8.807759284973145)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 17 ] --
+TDS:Place("Crook Boss", -2.879471778869629, 1.0000014305114746, -8.807759284973145)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Crook Boss", 0.16052818298339844, 0.9999831914901733, -8.807759284973145)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Place("Commander", -10.36838150024414, 1.0000001192092896, -0.1851348876953125)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Commander", -7.724985122680664, 0.9999998807907104, 1.272395133972168)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 20 ] --
+TDS:Place("Commander", -12.517986297607422, 0.9999997615814209, 1.9644696712493896)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Assassin", 1.2336413860321045, 0.9999831914901733, 9.232007026672363)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Place("Turret", -2.4707937240600586, 0.9999831914901733, 2.2049689292907715)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 23 ] --
+TDS:Place("Turret", 1.5692062377929688, 0.9999831914901733, 2.2049689292907715)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 24 ] --
+TDS:Place("Turret", 5.609206199645996, 0.9999831914901733, 2.2049689292907715)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(16)
+TDS:SetOption(5, "Track", "Purple")
+TDS:Upgrade(15)
+TDS:Upgrade(17)
+
+-- [ Wave 26 ] --
+TDS:SetOption(5, "Track", "Green")
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 28 ] --
+TDS:SetOption(5, "Track", "Red")
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(19)
+
+-- [ Wave 30 ] --
+TDS:SetOption(5, "Track", "Green")
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(19)
+TDS:SetOption(5, "Track", "Red")
+TDS:Upgrade(20)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+TDS:Upgrade(17)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(14)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(13)
+TDS:VoteSkip(36)
+TDS:WaitForWave(36)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+TDS:Sell(19)
+TDS:Sell(20)
+TDS:Sell(21)
+
+-- [[ END OF STRATEGY ]]
