@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 153 | [Open](Simplicity/README.md) |
+| Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
 
+| Simplicity | 153 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 64 | [Open](Lay%20By/README.md) |
 | U-Turn | 25 | [Open](U-Turn/README.md) |
@@ -45,7 +46,6 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
-| Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
