@@ -1,0 +1,78 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Shotgunner", "EvolvedJuggernaut", "EvolvedEnforcer", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Gilded Path", {"HiddenEnemies"})
+TDS:Ready()
+TDS:Place("Soldier", -0.8693718910217285, 0.96699059009552, 19.032909393310547)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", -3.9080307483673096, 1.0126028060913086, 19.123233795166016)
+TDS:Upgrade(2)
+TDS:Place("Soldier", -2.310479164123535, 0.9740628004074097, 21.709625244140625)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -12.018378257751465, 1.0080713033676147, 25.278593063354492)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Place("Shotgunner", 7.4024577140808105, 0.9604523181915283, 27.64301872253418)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Place("Shotgunner", 5.959959983825684, 0.9526715278625488, 29.08551597595215)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -12.600715637207031, 1.004913330078125, 23.323474884033203)
+TDS:Upgrade(7)
+TDS:Place("Shotgunner", -9.886784553527832, 0.9907031059265137, 25.253019332885742)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -10.438435554504395, 0.9873017072677612, 23.28902244567871)
+TDS:Upgrade(9)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 5.946732044219971, 0.9591166973114014, 26.031038284301758)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", 12.691245079040527, 0.9725005626678467, 28.671388626098633)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", 12.223443031311035, 0.9730178117752075, 26.68231964111328)
+TDS:Upgrade(12)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Place("Soldier", 0.728177547454834, 0.9699850082397461, 21.61930274963379)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
