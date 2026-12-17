@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
+| U-Turn | 26 | [Open](U-Turn/README.md) |
 
 | Simplicity | 153 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 64 | [Open](Lay%20By/README.md) |
-| U-Turn | 25 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
@@ -39,6 +38,7 @@ Choose one of the categories below to continue.
 | Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Atlas Colosseum | 2 | [Open](Atlas%20Colosseum/README.md) |
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
