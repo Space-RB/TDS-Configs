@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
+| Gilded Path | 102 | [Open](Gilded%20Path/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
-| Gilded Path | 101 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 81 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -55,6 +54,7 @@ Choose one of the categories below to continue.
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
+| Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
 </div>
