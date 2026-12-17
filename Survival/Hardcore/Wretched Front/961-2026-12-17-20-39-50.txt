@@ -1,0 +1,84 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.GUISnow = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Scout", "Shotgunner", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Scout", -7.125743865966797, 0.9655823707580566, -31.957313537597656)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -4.494885444641113, 0.9560647010803223, -29.87162208557129)
+TDS:Place("Scout", -4.254601955413818, 0.9787405729293823, -33.003170013427734)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Scout", -7.397022247314453, 0.938551664352417, -28.96652603149414)
+
+-- [ Wave 6 ] --
+TDS:Place("Shotgunner", 6.14061164855957, 0.5008078813552856, -13.882339477539062)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:Place("Scout", -10.158498764038086, 1.0000529289245605, -32.16707229614258)
+TDS:Place("Scout", -10.43210220336914, 0.9714512228965759, -29.1394100189209)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 8.18023681640625, 0.4868167042732239, -13.921467781066895)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Shotgunner", 7.100927829742432, 0.5556854009628296, -15.682170867919922)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
