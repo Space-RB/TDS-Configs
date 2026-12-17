@@ -1,0 +1,293 @@
+_G.AntiLag = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Military Base", "Golden Crook Boss", "Golden Scout", "Shotgunner")
+TDS:Mode("Molten")
+TDS:GameInfo("U-Turn", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", 8.874866485595703, 1.0000064373016357, 1.2845954895019531)
+TDS:Place("Scout", 8.89259147644043, 1.0000064373016357, -1.7433815002441406)
+TDS:Place("Scout", 8.89259147644043, 1.0000064373016357, -4.783381462097168)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", 11.910713195800781, 1.0000064373016357, 1.4434552192687988)
+TDS:Upgrade(4)
+TDS:Place("Scout", 11.910713195800781, 1.0000064373016357, -1.5965447425842285)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+TDS:Place("Scout", 11.968031883239746, 1.0000064373016357, -4.68462610244751)
+TDS:Upgrade(6)
+TDS:Place("Scout", 15.061246871948242, 1.0000064373016357, 1.9031105041503906)
+TDS:Upgrade(7)
+
+-- [ Wave 5 ] --
+TDS:Place("Scout", 14.88110637664795, 1.0000064373016357, -1.1536951065063477)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(8)
+TDS:Place("Scout", 14.986352920532227, 1.0000064373016357, -4.322221279144287)
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", 15.61529541015625, 1.0000064373016357, -7.177572727203369)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", 13.583389282226562, 1.0000064373016357, -6.996026515960693)
+TDS:Place("Shotgunner", 11.561362266540527, 1.0000064373016357, -7.266222953796387)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 9.521479606628418, 1.0000064373016357, -7.244296073913574)
+TDS:Place("Shotgunner", 15.561066627502441, 1.0000064373016357, -9.18156623840332)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", 13.52950382232666, 1.0000064373016357, -8.996223449707031)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", 11.535256385803223, 1.0000064373016357, -9.306056022644043)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", 9.292020797729492, 1.0000064373016357, -9.436387062072754)
+TDS:Upgrade(17)
+TDS:Upgrade(13)
+TDS:Upgrade(16)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(15)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(14)
+TDS:Place("Shotgunner", 12.425378799438477, 1.0000064373016357, -17.97264862060547)
+TDS:Upgrade(18)
+
+-- [ Wave 17 ] --
+TDS:Place("Crook Boss", 3.8458335399627686, 1.0000064373016357, -2.1495420932769775)
+TDS:Place("Crook Boss", 3.8458335399627686, 1.0000064373016357, -5.189541816711426)
+TDS:Place("Crook Boss", 3.841280221939087, 1.0000064373016357, -8.229537963867188)
+TDS:Place("Crook Boss", 1.2268052101135254, 1.0000064373016357, -3.693009376525879)
+
+-- [ Wave 18 ] --
+TDS:Place("Crook Boss", 1.2268054485321045, 1.0000064373016357, -6.733009338378906)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedJuggernaut", 0.7088117599487305, 1.0000064373016357, 0.3961787223815918)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(24)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(24, 2)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 26 ] --
+TDS:Place("Military Base", 3.4201979637145996, 1.0000064373016357, -12.264734268188477)
+TDS:Place("Military Base", -1.1096339225769043, 1.0000064373016357, -11.961054801940918)
+TDS:Place("Military Base", 3.624859571456909, 1.0000064373016357, -16.800119400024414)
+TDS:Place("Military Base", -0.9049727916717529, 1.0000064373016357, -16.49643898010254)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Military Base", -5.335509777069092, 1.0000064373016357, -17.44644546508789)
+TDS:Upgrade(29)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(29)
+TDS:Place("Scout", 8.962089538574219, 1.0000064373016357, 4.3233442306518555)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Scout", 11.997936248779297, 1.0000064373016357, 4.482203483581543)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Scout", 15.062518119812012, 1.0000064373016357, 4.943109512329102)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Scout", 8.971010208129883, 1.0000064373016357, 7.363330841064453)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+
+-- [ Wave 28 ] --
+TDS:Place("Scout", 11.997936248779297, 1.0000064373016357, 7.52220344543457)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Scout", 15.002882957458496, 1.0000064373016357, 7.982524871826172)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Scout", 9.072251319885254, 1.0000064373016357, 10.401644706726074)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Place("Scout", 12.108113288879395, 1.0000064373016357, 10.56020736694336)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Place("Scout", 15.113059997558594, 1.0000064373016357, 11.020526885986328)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("Scout", 14.850372314453125, 1.0000064373016357, -11.620113372802734)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Place("Scout", 15.230854034423828, 1.0000064373016357, -14.596725463867188)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Place("Scout", 9.195029258728027, 1.0000064373016357, -11.972550392150879)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Place("Scout", 9.195029258728027, 1.0000064373016357, -15.012550354003906)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(22)
+TDS:Upgrade(23)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(22)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(27)
+TDS:Upgrade(28)
+TDS:Upgrade(25)
+TDS:Upgrade(27)
+TDS:Upgrade(26)
+TDS:Upgrade(28)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(27)
+TDS:Upgrade(25)
+TDS:Upgrade(28)
+TDS:Upgrade(26)
+TDS:Upgrade(29)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(30)
+TDS:Upgrade(31)
+TDS:Upgrade(32)
+TDS:Upgrade(33)
+TDS:Upgrade(34)
+TDS:Upgrade(35)
+TDS:Upgrade(36)
+TDS:Upgrade(37)
+TDS:Upgrade(38)
+TDS:Upgrade(39)
+TDS:Upgrade(40)
+TDS:Upgrade(41)
+TDS:Upgrade(42)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(30)
+TDS:Upgrade(33)
+TDS:Upgrade(34)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(31)
+TDS:Upgrade(32)
+TDS:Upgrade(35)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(36)
+TDS:Upgrade(37)
+TDS:Upgrade(38)
+TDS:Upgrade(39)
+TDS:Upgrade(41)
+TDS:Upgrade(42)
+TDS:Upgrade(40)
+
+-- [[ END OF STRATEGY ]]
