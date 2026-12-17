@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 150 | [Open](Simplicity/README.md) |
+| Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 
+| Simplicity | 150 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
 | Unknown | 86 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -32,7 +33,6 @@ Choose one of the categories below to continue.
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
-| Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
