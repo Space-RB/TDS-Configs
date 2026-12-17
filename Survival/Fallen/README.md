@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
+| Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 
 | Simplicity | 150 | [Open](Simplicity/README.md) |
 | Lay By | 86 | [Open](Lay%20By/README.md) |
@@ -33,6 +33,7 @@ Choose one of the categories below to continue.
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
+| Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
@@ -56,7 +57,6 @@ Choose one of the categories below to continue.
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
-| Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 </div>
