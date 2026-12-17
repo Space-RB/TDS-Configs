@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 72 recorded strategies available for this map**
+**📦 73 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -90,6 +90,7 @@ Select a strategy below and open its config file.
 | 70 | 2026-12-13 09:56 UTC | Badlands | — | Assassin, None | [Open](70-2026-12-13-09-56-22.txt) |
 | 71 | 2026-12-13 09:57 UTC | Badlands | — | Assassin, None | [Open](71-2026-12-13-09-57-52.txt) |
 | 72 | 2026-12-15 12:28 UTC | Polluted Wasteland | — | Golden Scout, Hacker, EvolvedMechaBase, EvolvedJuggernaut, Necromancer | [Open](72-2026-12-15-12-28-50.txt) |
+| 73 | 2026-12-17 07:28 UTC | Polluted Wasteland | — | EvolvedJuggernaut, EvolvedMechaBase, EvolvedKingpin, Engineer, Accelerator | [Open](73-2026-12-17-07-28-01.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
