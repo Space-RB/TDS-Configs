@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Harbor | 1 | [Open](Harbor/README.md) |
-| Simplicity | 155 | [Open](Simplicity/README.md) |
+| Simplicity | 156 | [Open](Simplicity/README.md) |
 | Lay By | 87 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -55,6 +54,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
+| Harbor | 1 | [Open](Harbor/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
