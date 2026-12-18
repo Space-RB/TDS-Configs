@@ -1,0 +1,74 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoTrials = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StartHubStrategy = "0d3da64b-b672-4ab5-bfa2-3accaf8a4d78"
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Hacker", "Golden Scout", "DJ Booth", "Accelerator")
+TDS:Mode("Trial")
+TDS:Ready()
+TDS:Place("Scout", -58.97999954223633, 30.361268997192383, -49.959999084472656)
+TDS:Place("Scout", -66.5, 30.861265182495117, -23.690000534057617)
+TDS:Place("Scout", -59.189998626708984, 30.36127281188965, -53.470001220703125)
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -62.2400016784668, 30.371307373046875, -50.029998779296875)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Scout", -60.560001373291016, 30.366514205932617, -47.22999954223633)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", -63.20000076293945, 30.861265182495117, -23.280000686645508)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", -61.849998474121094, 30.861268997192383, -40.31999969482422)
+
+-- [ Wave 9 ] --
+TDS:Place("DJ Booth", -66.70999908447266, 30.861268997192383, -39.849998474121094)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+TDS:Place("Scout", -58.97999954223633, 30.361268997192383, -49.959999084472656)
+TDS:Place("Scout", -66.5, 30.861265182495117, -23.690000534057617)
+TDS:Place("Scout", -59.189998626708984, 30.36127281188965, -53.470001220703125)
+
+-- [[ END OF STRATEGY ]]
