@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Wretched Front | 1 | [Open](Wretched%20Front/README.md) |
+| Lay By | 16 | [Open](Lay%20By/README.md) |
 
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Gilded Path | 102 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 81 | [Open](Dead%20Ahead/README.md) |
-| Lay By | 15 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
@@ -58,6 +57,7 @@ Choose one of the categories below to continue.
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
+| Wretched Front | 1 | [Open](Wretched%20Front/README.md) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>
