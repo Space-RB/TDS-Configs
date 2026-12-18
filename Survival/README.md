@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Winter | 1 | [Open](Winter/README.md) |
+| Winter | 2 | [Open](Winter/README.md) |
 
 | Hardcore | 1240 | [Open](Hardcore/README.md) |
 | Frost | 508 | [Open](Frost/README.md) |
