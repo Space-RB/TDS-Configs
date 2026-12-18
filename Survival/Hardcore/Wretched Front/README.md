@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 967 recorded strategies available for this map**
+**📦 968 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -985,6 +985,7 @@ Select a strategy below and open its config file.
 | 965 | 2026-12-18 09:47 UTC | Hardcore | Committed, SpeedyEnemies | Golden Scout, DJ Booth, EvolvedEnforcer, Time Dilator, Firework Technician | [Open](965-2026-12-18-09-47-26.txt) |
 | 966 | 2026-12-18 09:58 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Golden Scout, DJ Booth, EvolvedEnforcer, Executioner, Farm | [Open](966-2026-12-18-09-58-09.txt) |
 | 967 | 2026-12-18 15:12 UTC | Hardcore | — | Pyromancer, Soldier, Military Base, Minigunner, Crook Boss | [Open](967-2026-12-18-15-12-38.txt) |
+| 968 | 2026-12-18 19:12 UTC | Hardcore | — | Golden Pyromancer, EvolvedKingpin, EvolvedMechaBase, Engineer, Farm | [Open](968-2026-12-18-19-12-33.txt) |
 
 </div>
 
