@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 9 | [Open](Crossroads/README.md) |
+| Winter Abyss | 8 | [Open](Winter%20Abyss/README.md) |
 | Simplicity | 60 | [Open](Simplicity/README.md) |
 | Dead Ahead | 45 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -25,8 +25,8 @@ Choose one of the categories below to continue.
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | U-Turn | 12 | [Open](U-Turn/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
+| Crossroads | 9 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
-| Winter Abyss | 7 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 5 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
