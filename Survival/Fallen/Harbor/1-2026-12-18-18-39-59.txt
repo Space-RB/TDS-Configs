@@ -1,0 +1,98 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Shotgunner", "None", "None", "None")
+TDS:Mode("Fallen")
+TDS:GameInfo("Harbor", {})
+TDS:Ready()
+TDS:Place("Assassin", 22.277008056640625, -2.3498833179473877, 71.66903686523438)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", 22.08527946472168, -2.3498833179473877, 73.70000457763672)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", 24.111234664916992, -2.3498833179473877, 73.93898010253906)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 26.10759162902832, -2.3498833179473877, 73.5192642211914)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", 26.945158004760742, -2.350008010864258, 63.532100677490234)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 27.34763526916504, -2.3500280380249023, 65.5320053100586)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", 25.390872955322266, -2.350022315979004, 64.95521545410156)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", 26.444520950317383, -2.3498833179473877, 75.53125)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", 24.448163986206055, -2.3498833179473877, 75.95096588134766)
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", 28.05879020690918, -2.3498833179473877, 74.1146011352539)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", 34.571372985839844, -2.350029945373535, 95.9604721069336)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
