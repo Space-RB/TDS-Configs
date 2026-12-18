@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-12-14 15:30 UTC | Molten | Committed, ExplodingEnemies, Glass, HiddenEnemies | Golden Scout, Shotgunner, EvolvedMechaBase, Commander, EvolvedJuggernaut | [Open](9-2026-12-14-15-30-57.txt) |
 | 10 | 2026-12-17 10:14 UTC | Molten | — | EvolvedJuggernaut, Military Base, Golden Crook Boss, Golden Scout, Shotgunner | [Open](10-2026-12-17-10-14-25.txt) |
 | 11 | 2026-12-17 16:54 UTC | Molten | — | Hacker, Accelerator, Engineer, DJ Booth, Farm | [Open](11-2026-12-17-16-54-36.txt) |
+| 12 | 2026-12-18 13:52 UTC | Molten | — | Engineer, EvolvedJuggernaut, Accelerator, Crook Boss, DJ Booth | [Open](12-2026-12-18-13-52-46.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
