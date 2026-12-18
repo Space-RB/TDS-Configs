@@ -14,16 +14,14 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter | 2 | [Open](Winter/README.md) |
-
-| Hardcore | 1240 | [Open](Hardcore/README.md) |
-| Frost | 508 | [Open](Frost/README.md) |
-| Fallen | 506 | [Open](Fallen/README.md) |
-| Easy | 389 | [Open](Easy/README.md) |
+| Hardcore | 1241 | [Open](Hardcore/README.md) |
+| Frost | 514 | [Open](Frost/README.md) |
+| Fallen | 509 | [Open](Fallen/README.md) |
+| Easy | 390 | [Open](Easy/README.md) |
 | Molten | 307 | [Open](Molten/README.md) |
-| Unknown | 258 | [Open](Unknown/README.md) |
+| Unknown | 259 | [Open](Unknown/README.md) |
 | Casual | 106 | [Open](Casual/README.md) |
 | Intermediate | 87 | [Open](Intermediate/README.md) |
 | Voidcore | 19 | [Open](Voidcore/README.md) |
@@ -35,6 +33,7 @@ Choose one of the categories below to continue.
 | Chapter1Mission4 | 1 | [Open](Chapter1Mission4/README.md) |
 | Chapter1Mission5 | 1 | [Open](Chapter1Mission5/README.md) |
 | Hardcore Hard | 1 | [Open](Hardcore%20Hard/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

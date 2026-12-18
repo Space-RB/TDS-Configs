@@ -14,12 +14,12 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Wretched Front | 15 | [Open](Wretched%20Front/README.md) |
-
 | Wrecked Battlefield | 3 | [Open](Wrecked%20Battlefield/README.md) |
 | Unknown | 1 | [Open](Unknown/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

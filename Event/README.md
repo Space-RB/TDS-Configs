@@ -14,9 +14,10 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
-| Solar Requiem | 482 | [Open](Solar%20Requiem/README.md) |
+| Winter | 2 | [Open](Winter/README.md) |
+| Solar Requiem | 483 | [Open](Solar%20Requiem/README.md) |
 
 </div>
 

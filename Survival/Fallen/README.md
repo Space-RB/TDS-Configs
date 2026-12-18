@@ -14,12 +14,11 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 154 | [Open](Simplicity/README.md) |
-
-| Lay By | 86 | [Open](Lay%20By/README.md) |
-| Unknown | 86 | [Open](Unknown/README.md) |
+| Simplicity | 155 | [Open](Simplicity/README.md) |
+| Lay By | 87 | [Open](Lay%20By/README.md) |
+| Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 14 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
@@ -60,6 +59,7 @@ Choose one of the categories below to continue.
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

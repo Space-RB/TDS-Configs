@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗺️ Survival / Winter
+# 🗺️ Event / Winter
 
 [← Back to the previous catalog](../README.md)
 
@@ -14,7 +14,7 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Krampus Frosthold | 2 | [Open](Krampus%20Frosthold/README.md) |
 

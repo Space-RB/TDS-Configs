@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-03 13:56 UTC | Frost | — | Star Cannon, Scout, Tesla, Pulse Trooper, Shotgunner | [Open](1-2026-11-03-13-56-59.txt) |
-
 | 2 | 2026-11-03 15:11 UTC | Frost | — | Brawler, Commander, Crook Boss, Shotgunner, EvolvedOperator | [Open](2-2026-11-03-15-11-38.txt) |
 | 3 | 2026-11-07 18:14 UTC | Frost | — | EvolvedOperator, Hacker, Commander, Pyromancer, Crook Boss | [Open](3-2026-11-07-18-14-15.txt) |
 | 4 | 2026-11-07 23:46 UTC | Frost | — | Engineer, Time Dilator, EvolvedOperator, Elf Camp, EvolvedKingpin | [Open](4-2026-11-07-23-46-24.txt) |
@@ -45,6 +44,7 @@ Select a strategy below and open its config file.
 | 24 | 2026-12-16 21:47 UTC | Frost | ExplodingEnemies, Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedOperator, DJ Booth, Accelerator | [Open](24-2026-12-16-21-47-20.txt) |
 | 25 | 2026-12-16 22:01 UTC | Frost | ExplodingEnemies, Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedOperator, DJ Booth, Accelerator | [Open](25-2026-12-16-22-01-32.txt) |
 | 26 | 2026-12-17 20:03 UTC | Frost | — | EvolvedOperator, DJ Booth, Engineer, EvolvedEnforcer, EvolvedJuggernaut | [Open](26-2026-12-17-20-03-28.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

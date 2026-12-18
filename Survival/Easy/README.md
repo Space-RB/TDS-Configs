@@ -14,10 +14,9 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
-
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 82 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 16 | [Open](Lay%20By/README.md) |
@@ -58,6 +57,7 @@ Choose one of the categories below to continue.
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
 | Wretched Front | 1 | [Open](Wretched%20Front/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

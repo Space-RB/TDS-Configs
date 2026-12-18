@@ -19,11 +19,11 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-22 03:13 UTC | Fallen | — | Brawler, Crook Boss, None | [Open](1-2026-10-22-03-13-52.txt) |
-
 | 2 | 2026-11-25 00:34 UTC | Fallen | — | Farm, Engineer, Accelerator, EvolvedKingpin, EvolvedJuggernaut | [Open](2-2026-11-25-00-34-56.txt) |
 | 3 | 2026-11-29 19:28 UTC | Fallen | — | EvolvedMechaBase, EvolvedOperator, DJ Booth, Engineer, Electroshocker | [Open](3-2026-11-29-19-28-12.txt) |
 | 4 | 2026-12-13 02:02 UTC | Fallen | — | Cowboy, Commander, Scout, Shotgunner, Crook Boss | [Open](4-2026-12-13-02-02-09.txt) |
 | 5 | 2026-12-17 17:19 UTC | Fallen | — | EvolvedJuggernaut, Gatling Gun, EvolvedMechaBase, EvolvedOperator, Farm | [Open](5-2026-12-17-17-19-43.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-23 22:11 UTC | Act3 | — | Medic, EvolvedEnforcer, DJ Booth, Gatling Gun, EvolvedOperator | [Open](1-2026-10-23-22-11-45.txt) |
-
 | 2 | 2026-10-23 22:12 UTC | Act3 | — | Medic, EvolvedEnforcer, DJ Booth, Gatling Gun, EvolvedOperator | [Open](2-2026-10-23-22-12-22.txt) |
 | 3 | 2026-10-23 22:17 UTC | Act3 | — | Medic, EvolvedEnforcer, DJ Booth, Gatling Gun, EvolvedOperator | [Open](3-2026-10-23-22-17-04.txt) |
 | 4 | 2026-10-24 01:04 UTC | Act3 | — | EvolvedKingpin, EvolvedJuggernaut, DJ Booth, Golden Scout, Gatling Gun | [Open](4-2026-10-24-01-04-34.txt) |
@@ -166,6 +165,7 @@ Select a strategy below and open its config file.
 | 145 | 2026-11-18 20:47 UTC | Act3 | — | DJ Booth, Gatling Gun, Mercenary Base, Mortar, Assassin | [Open](145-2026-11-18-20-47-18.txt) |
 | 146 | 2026-11-18 20:47 UTC | Act3 | — | DJ Booth, Gatling Gun, Mercenary Base, Mortar, Assassin | [Open](146-2026-11-18-20-47-28.txt) |
 | 147 | 2026-11-19 01:47 UTC | Act3 | — | Assassin, Golden Crook Boss, Gatling Gun, Commander, DJ Booth | [Open](147-2026-11-19-01-47-28.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

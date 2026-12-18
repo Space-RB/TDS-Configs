@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-01 15:58 UTC | Easy | — | Soldier, Shotgunner, None | [Open](1-2026-11-01-15-58-28.txt) |
-
 | 2 | 2026-12-15 16:21 UTC | Easy | — | Militant, None | [Open](2-2026-12-15-16-21-06.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

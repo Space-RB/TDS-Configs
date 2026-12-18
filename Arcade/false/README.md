@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 18:59 UTC | Pizza Party | — | Assassin, Trapper, None | [Open](1-2026-10-14-18-59-45.txt) |
-
 | 2 | 2026-10-14 18:59 UTC | Pizza Party | — | Assassin, Trapper, None | [Open](2-2026-10-14-18-59-53.txt) |
 | 3 | 2026-10-14 19:00 UTC | Pizza Party | — | Assassin, Trapper, None | [Open](3-2026-10-14-19-00-42.txt) |
 | 4 | 2026-10-14 20:00 UTC | Pizza Party | — | Trapper, Crook Boss, None | [Open](4-2026-10-14-20-00-18.txt) |
@@ -92,6 +91,8 @@ Select a strategy below and open its config file.
 | 72 | 2026-12-15 12:28 UTC | Polluted Wasteland | — | Golden Scout, Hacker, EvolvedMechaBase, EvolvedJuggernaut, Necromancer | [Open](72-2026-12-15-12-28-50.txt) |
 | 73 | 2026-12-17 07:28 UTC | Polluted Wasteland | — | EvolvedJuggernaut, EvolvedMechaBase, EvolvedKingpin, Engineer, Accelerator | [Open](73-2026-12-17-07-28-01.txt) |
 | 74 | 2026-12-18 14:53 UTC | Pizza Party | — | Trapper, Shotgunner, Farm, None | [Open](74-2026-12-18-14-53-27.txt) |
+| 24 | 2026-11-05 16:21 UTC | Polluted Wasteland | — | Engineer, Hacker, Gatling Gun, EvolvedKingpin, EvolvedJuggernaut | [Open](24-2026-11-05-16-21-12.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

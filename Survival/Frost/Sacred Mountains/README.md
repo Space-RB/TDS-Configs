@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-28 19:56 UTC | Frost | — | Military Base, Commander, Accelerator, Crook Boss, Militant | [Open](1-2026-11-28-19-56-08.txt) |
-
 | 2 | 2026-11-28 20:04 UTC | Frost | — | Military Base, Commander, Accelerator, Crook Boss, Militant | [Open](2-2026-11-28-20-04-15.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

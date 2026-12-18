@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 18:08 UTC | Casual | — | Demoman, Hunter, Farm, Shotgunner, Assassin | [Open](1-2026-10-14-18-08-22.txt) |
-
 | 2 | 2026-10-15 04:50 UTC | Casual | — | Demoman, Sniper, Soldier, Militant, Assassin | [Open](2-2026-10-15-04-50-40.txt) |
 | 3 | 2026-10-17 09:00 UTC | Casual | — | Hunter, Rocketeer, Soldier, Shotgunner, Pulse Trooper | [Open](3-2026-10-17-09-00-47.txt) |
 | 4 | 2026-10-17 11:51 UTC | Casual | — | Golden Soldier, Pyromancer, EvolvedKingpin, None | [Open](4-2026-10-17-11-51-42.txt) |
@@ -35,6 +34,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-11-09 17:07 UTC | Casual | — | Sniper, Demoman, Soldier, None | [Open](14-2026-11-09-17-07-17.txt) |
 | 15 | 2026-11-09 17:08 UTC | Casual | — | Sniper, Demoman, Soldier, None | [Open](15-2026-11-09-17-08-51.txt) |
 | 16 | 2026-11-12 09:44 UTC | Casual | — | Pyromancer, Militant, Farm, Demoman, Shotgunner | [Open](16-2026-11-12-09-44-53.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

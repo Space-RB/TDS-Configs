@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-13 03:36 UTC | Sandbox | — | Trapper, Mercenary Base, DJ Booth, Gatling Gun, EvolvedEnforcer | [Open](1-2026-10-13-03-36-15.txt) |
-
 | 2 | 2026-10-13 03:37 UTC | Sandbox | — | Trapper, Mercenary Base, DJ Booth, Gatling Gun, EvolvedEnforcer | [Open](2-2026-10-13-03-37-08.txt) |
 | 3 | 2026-10-13 03:37 UTC | Sandbox | — | Trapper, Mercenary Base, DJ Booth, Gatling Gun, EvolvedEnforcer | [Open](3-2026-10-13-03-37-58.txt) |
 | 4 | 2026-10-13 03:39 UTC | Sandbox | — | Trapper, Mercenary Base, DJ Booth, Gatling Gun, EvolvedEnforcer | [Open](4-2026-10-13-03-39-59.txt) |
@@ -34,6 +33,7 @@ Select a strategy below and open its config file.
 | 13 | 2026-10-25 06:21 UTC | Sandbox | — | EvolvedEnforcer, None | [Open](13-2026-10-25-06-21-05.txt) |
 | 14 | 2026-11-06 17:31 UTC | Sandbox | — | Trapper, DJ Booth, Hacker, Assassin, Time Dilator | [Open](14-2026-11-06-17-31-02.txt) |
 | 15 | 2026-11-27 21:21 UTC | Sandbox | — | Trapper, DJ Booth, Time Dilator, Mercenary Base, Gatling Gun | [Open](15-2026-11-27-21-21-51.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

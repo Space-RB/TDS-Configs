@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-17 00:18 UTC | Hardcore | — | Mortar, Elf Camp, Minigunner, Farm, Mercenary Base | [Open](1-2026-10-17-00-18-29.txt) |
-
 | 2 | 2026-10-17 16:46 UTC | Hardcore | — | Sniper, Electroshocker, Soldier, None | [Open](2-2026-10-17-16-46-35.txt) |
 | 3 | 2026-10-19 16:48 UTC | Hardcore | — | Saboteur, None | [Open](3-2026-10-19-16-48-37.txt) |
 | 4 | 2026-11-07 03:05 UTC | Hardcore | — | EvolvedKingpin, Pursuit, Commander, DJ Booth, Militant | [Open](4-2026-11-07-03-05-21.txt) |
@@ -40,6 +39,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-11-30 19:25 UTC | Hardcore | — | Gatling Gun, Ranger, Golden Scout, Farm, Medic | [Open](19-2026-11-30-19-25-03.txt) |
 | 20 | 2026-12-08 18:00 UTC | Hardcore | — | Electroshocker, EvolvedEnforcer, EvolvedMechaBase, Time Dilator, Hunter | [Open](20-2026-12-08-18-00-56.txt) |
 | 21 | 2026-12-13 08:04 UTC | Hardcore | — | Minigunner, Cowboy, Turret, Ranger, Commander | [Open](21-2026-12-13-08-04-11.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

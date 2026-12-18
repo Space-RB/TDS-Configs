@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-09 14:10 UTC | Casual | — | Scout, Sniper, Demoman, Boomerang, None | [Open](1-2026-11-09-14-10-37.txt) |
-
 | 2 | 2026-11-09 14:19 UTC | Casual | — | Scout, Sniper, Demoman, Boomerang, None | [Open](2-2026-11-09-14-19-36.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

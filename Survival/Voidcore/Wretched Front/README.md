@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-05 03:06 UTC | Voidcore | — | Golden Pyromancer, Hunter, EvolvedJuggernaut, EvolvedKingpin, Shotgunner | [Open](1-2026-11-05-03-06-31.txt) |
-
 | 2 | 2026-11-05 03:14 UTC | Voidcore | — | Golden Pyromancer, Hunter, EvolvedJuggernaut, EvolvedKingpin, Shotgunner | [Open](2-2026-11-05-03-14-14.txt) |
 | 3 | 2026-11-05 03:19 UTC | Voidcore | — | Golden Pyromancer, Hunter, EvolvedJuggernaut, EvolvedKingpin, Shotgunner | [Open](3-2026-11-05-03-19-40.txt) |
 | 4 | 2026-11-05 03:30 UTC | Voidcore | — | Golden Soldier, EvolvedJuggernaut, EvolvedKingpin, Golden Scout, Shotgunner | [Open](4-2026-11-05-03-30-57.txt) |
@@ -34,6 +33,7 @@ Select a strategy below and open its config file.
 | 13 | 2026-11-28 05:57 UTC | Voidcore | — | Golden Pyromancer, EvolvedKingpin, Golden Scout, Military Base, Gatling Gun | [Open](13-2026-11-28-05-57-07.txt) |
 | 14 | 2026-12-05 02:07 UTC | Voidcore | — | Golden Cowboy, Commander, Gatling Gun, Hacker, Saboteur | [Open](14-2026-12-05-02-07-55.txt) |
 | 15 | 2026-12-05 02:24 UTC | Voidcore | — | Golden Cowboy, Commander, Gatling Gun, Hacker, Saboteur | [Open](15-2026-12-05-02-24-25.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

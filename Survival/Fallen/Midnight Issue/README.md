@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-26 14:36 UTC | Fallen | Fog, Glass | DJ Booth, Turret, Tesla, Golden Soldier, Minigunner | [Open](1-2026-11-26-14-36-07.txt) |
-
 | 2 | 2026-11-26 14:36 UTC | Fallen | Fog, Glass | Gatling Gun, Hacker, Farm, Golden Minigunner, Accelerator | [Open](2-2026-11-26-14-36-17.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

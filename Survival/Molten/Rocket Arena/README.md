@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 13:33 UTC | Molten | — | Accelerator, Engineer, Farm, Electroshocker, Minigunner | [Open](1-2026-10-15-13-33-26.txt) |
-
 | 2 | 2026-10-15 13:33 UTC | Molten | — | Accelerator, Engineer, Farm, Electroshocker, Minigunner | [Open](2-2026-10-15-13-33-57.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

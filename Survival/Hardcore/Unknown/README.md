@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 16:10 UTC | Hardcore | — | Hunter, Pyromancer, None | [Open](1-2026-10-14-16-10-07.txt) |
-
 | 2 | 2026-10-14 16:34 UTC | Hardcore | — | Boomerang, Golden Crook Boss, Farm, Freezer, None | [Open](2-2026-10-14-16-34-11.txt) |
 | 3 | 2026-10-14 17:05 UTC | Hardcore | — | Golden Crook Boss, Hacker, Farm, EvolvedJuggernaut, DJ Booth | [Open](3-2026-10-14-17-05-58.txt) |
 | 4 | 2026-10-14 21:14 UTC | Hardcore | — | Gatling Gun, Hacker, Firework Technician, Golden Minigunner, Farm | [Open](4-2026-10-14-21-14-02.txt) |
@@ -201,6 +200,7 @@ Select a strategy below and open its config file.
 | 180 | 2026-11-13 10:28 UTC | Hardcore | — | Pyromancer, EvolvedEnforcer, Golden Soldier, None | [Open](180-2026-11-13-10-28-58.txt) |
 | 181 | 2026-11-13 12:57 UTC | Hardcore | — | EvolvedKingpin, Farm, Pyromancer, Boomerang, None | [Open](181-2026-11-13-12-57-52.txt) |
 | 182 | 2026-11-13 16:07 UTC | Hardcore | — | Farm, Boomerang, Crook Boss, Scout, Minigunner | [Open](182-2026-11-13-16-07-11.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

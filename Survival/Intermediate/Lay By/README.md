@@ -19,13 +19,13 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 20:29 UTC | Intermediate | — | Necromancer, Soldier, Crook Boss, Cowboy, Commander | [Open](1-2026-10-14-20-29-09.txt) |
-
 | 2 | 2026-10-14 20:34 UTC | Intermediate | — | Necromancer, Soldier, Crook Boss, Cowboy, Commander | [Open](2-2026-10-14-20-34-38.txt) |
 | 3 | 2026-11-12 02:18 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](3-2026-11-12-02-18-10.txt) |
 | 4 | 2026-11-12 02:24 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](4-2026-11-12-02-24-11.txt) |
 | 5 | 2026-11-12 02:38 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](5-2026-11-12-02-38-40.txt) |
 | 6 | 2026-11-12 02:44 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](6-2026-11-12-02-44-27.txt) |
 | 7 | 2026-12-10 23:03 UTC | Intermediate | — | Scout, Shotgunner, None | [Open](7-2026-12-10-23-03-56.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

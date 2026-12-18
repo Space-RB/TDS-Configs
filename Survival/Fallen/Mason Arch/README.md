@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-07 00:53 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](1-2026-12-07-00-53-24.txt) |
-
 | 2 | 2026-12-07 00:57 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](2-2026-12-07-00-57-05.txt) |
 | 3 | 2026-12-07 01:01 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](3-2026-12-07-01-01-31.txt) |
 | 4 | 2026-12-07 01:05 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](4-2026-12-07-01-05-32.txt) |
@@ -32,6 +31,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-12-07 19:07 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](11-2026-12-07-19-07-29.txt) |
 | 12 | 2026-12-07 19:07 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](12-2026-12-07-19-07-49.txt) |
 | 13 | 2026-12-07 19:11 UTC | Fallen | — | Crook Boss, Electroshocker, Trapper, Shotgunner, Boomerang | [Open](13-2026-12-07-19-11-56.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

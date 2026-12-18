@@ -19,9 +19,9 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-14 10:52 UTC | Casual | — | Assassin, None | [Open](1-2026-11-14-10-52-43.txt) |
-
 | 2 | 2026-11-17 17:25 UTC | Casual | — | Assassin, None | [Open](2-2026-11-17-17-25-21.txt) |
 | 3 | 2026-11-29 06:54 UTC | Casual | — | EvolvedMechaBase, EvolvedKingpin, Farm, Elf Camp, Engineer | [Open](3-2026-11-29-06-54-33.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

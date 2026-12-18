@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-13 10:29 UTC | Easy | HiddenEnemies, Glass, ExplodingEnemies, SpeedyEnemies, FlyingEnemies, Inflation, Fog, Limitation | EvolvedOperator, Commander, None | [Open](1-2026-10-13-10-29-34.txt) |
-
 | 2 | 2026-10-14 13:16 UTC | Easy | HiddenEnemies, Glass, ExplodingEnemies, Limitation, Committed, Fog | Scout, DJ Booth, None | [Open](2-2026-10-14-13-16-50.txt) |
 | 3 | 2026-10-14 13:31 UTC | Easy | HiddenEnemies, Glass, ExplodingEnemies, Limitation, Committed, Quarantine, Fog | Scout, DJ Booth, None | [Open](3-2026-10-14-13-31-59.txt) |
 | 4 | 2026-10-16 16:26 UTC | Easy | — | Militant, Scout, Crook Boss, Minigunner, None | [Open](4-2026-10-16-16-26-02.txt) |
@@ -101,6 +100,7 @@ Select a strategy below and open its config file.
 | 80 | 2026-12-14 00:47 UTC | Easy | — | Shotgunner, Militant, Military Base, Crook Boss, Scout | [Open](80-2026-12-14-00-47-50.txt) |
 | 81 | 2026-12-14 19:16 UTC | Easy | Fog, Glass, HiddenEnemies | Militant, Farm, EvolvedMechaBase, Golden Scout, Shotgunner | [Open](81-2026-12-14-19-16-30.txt) |
 | 82 | 2026-12-18 06:11 UTC | Easy | — | Militant, None | [Open](82-2026-12-18-06-11-06.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

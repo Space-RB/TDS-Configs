@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-13 20:35 UTC | Fallen | — | Cowboy, Minigunner, Ranger, Hacker, Commander | [Open](1-2026-10-13-20-35-45.txt) |
-
 | 2 | 2026-10-15 04:43 UTC | Fallen | — | Shotgunner, Brawler, Minigunner, DJ Booth, Commander | [Open](2-2026-10-15-04-43-39.txt) |
 | 3 | 2026-11-03 18:18 UTC | Fallen | — | Trapper, None | [Open](3-2026-11-03-18-18-17.txt) |
 | 4 | 2026-11-03 19:44 UTC | Fallen | — | Trapper, Shotgunner, Commander, DJ Booth, Minigunner | [Open](4-2026-11-03-19-44-29.txt) |
@@ -33,6 +32,7 @@ Select a strategy below and open its config file.
 | 12 | 2026-12-01 16:54 UTC | Fallen | — | Shotgunner, Trapper, Commander, DJ Booth, Minigunner | [Open](12-2026-12-01-16-54-02.txt) |
 | 13 | 2026-12-06 07:01 UTC | Fallen | — | Accelerator, Hacker, DJ Booth, Engineer, Farm | [Open](13-2026-12-06-07-01-54.txt) |
 | 14 | 2026-12-14 05:02 UTC | Fallen | — | Engineer, Shotgunner, EvolvedMechaBase, None | [Open](14-2026-12-14-05-02-15.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

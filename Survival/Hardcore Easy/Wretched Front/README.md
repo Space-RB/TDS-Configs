@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-12 09:15 UTC | Hardcore Easy | — | Pyromancer, Crook Boss, None | [Open](1-2026-10-12-09-15-00.txt) |
-
 | 2 | 2026-10-12 11:02 UTC | Hardcore Easy | — | EvolvedEnforcer, EvolvedKingpin, None | [Open](2-2026-10-12-11-02-28.txt) |
 | 3 | 2026-10-12 11:02 UTC | Hardcore Easy | — | EvolvedEnforcer, EvolvedKingpin, None | [Open](3-2026-10-12-11-02-35.txt) |
 | 4 | 2026-10-12 16:08 UTC | Hardcore Easy | — | Pyromancer, Crook Boss, Minigunner, None | [Open](4-2026-10-12-16-08-52.txt) |
@@ -32,6 +31,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-10-14 01:39 UTC | Hardcore Easy | — | Pyromancer, Hunter, None | [Open](11-2026-10-14-01-39-30.txt) |
 | 12 | 2026-10-14 01:40 UTC | Hardcore Easy | — | Pyromancer, Hunter, None | [Open](12-2026-10-14-01-40-24.txt) |
 | 13 | 2026-10-14 01:47 UTC | Hardcore Easy | — | Pyromancer, Hunter, None | [Open](13-2026-10-14-01-47-05.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

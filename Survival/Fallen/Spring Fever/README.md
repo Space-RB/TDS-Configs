@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-27 14:02 UTC | Fallen | — | Minigunner, DJ Booth, Crook Boss, Assassin, None | [Open](1-2026-11-27-14-02-47.txt) |
-
 | 2 | 2026-12-17 17:38 UTC | Fallen | — | Farm, EvolvedJuggernaut, Brawler, Golden Crook Boss, Commander | [Open](2-2026-12-17-17-38-18.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

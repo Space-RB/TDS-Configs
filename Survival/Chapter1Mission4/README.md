@@ -14,7 +14,7 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Severing Connection | 1 | [Open](Severing%20Connection/README.md) |
 

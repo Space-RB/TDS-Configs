@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 16:28 UTC | Chapter1Mission1 | — | Slime Trooper, Demoman, Hunter, Farm, Shotgunner | [Open](1-2026-10-14-16-28-58.txt) |
-
 | 2 | 2026-10-18 08:28 UTC | Chapter1Mission1 | — | Pyromancer, Minigunner, Crook Boss, Scout, Shotgunner | [Open](2-2026-10-18-08-28-15.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 10:47 UTC | Act1Easy | — | Brawler, Gatling Gun, None | [Open](1-2026-10-15-10-47-28.txt) |
-
 | 2 | 2026-10-16 10:12 UTC | Act1Easy | — | None | [Open](2-2026-10-16-10-12-07.txt) |
 | 3 | 2026-10-17 08:16 UTC | Act1Easy | — | Brawler, Commander, DJ Booth, None | [Open](3-2026-10-17-08-16-11.txt) |
 | 4 | 2026-10-17 17:30 UTC | Act1Easy | — | Brawler, Commander, DJ Booth, None | [Open](4-2026-10-17-17-30-35.txt) |
@@ -46,6 +45,7 @@ Select a strategy below and open its config file.
 | 25 | 2026-11-15 09:29 UTC | Act1Easy | — | None | [Open](25-2026-11-15-09-29-48.txt) |
 | 26 | 2026-11-16 16:49 UTC | Act1Easy | — | Brawler, Commander, DJ Booth, None | [Open](26-2026-11-16-16-49-47.txt) |
 | 27 | 2026-11-17 22:51 UTC | Act1Easy | — | Golden Scout, None | [Open](27-2026-11-17-22-51-40.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

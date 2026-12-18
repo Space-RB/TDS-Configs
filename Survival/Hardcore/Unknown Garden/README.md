@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-27 12:40 UTC | Hardcore | — | Scout, Militant, Golden Pyromancer, None | [Open](1-2026-10-27-12-40-02.txt) |
-
 | 2 | 2026-10-30 10:16 UTC | Hardcore | — | Golden Pyromancer, Militant, EvolvedJuggernaut, None | [Open](2-2026-10-30-10-16-38.txt) |
 | 3 | 2026-11-01 11:09 UTC | Hardcore | — | Shotgunner, Brawler, Golden Pyromancer, Golden Soldier, Electroshocker | [Open](3-2026-11-01-11-09-49.txt) |
 | 4 | 2026-11-03 00:43 UTC | Hardcore | — | Scout, Minigunner, Pyromancer, Hunter, Crook Boss | [Open](4-2026-11-03-00-43-23.txt) |
@@ -31,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-12-10 06:44 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](10-2026-12-10-06-44-53.txt) |
 | 11 | 2026-12-13 05:30 UTC | Hardcore | — | Militant, Farm, Pyromancer, Hunter, Minigunner | [Open](11-2026-12-13-05-30-14.txt) |
 | 12 | 2026-12-13 11:18 UTC | Hardcore | — | Crook Boss, Pyromancer, Hunter, Military Base, None | [Open](12-2026-12-13-11-18-09.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

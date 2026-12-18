@@ -14,7 +14,7 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 

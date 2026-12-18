@@ -19,10 +19,10 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-19 15:35 UTC | Casual | — | Pyromancer, Crook Boss, None | [Open](1-2026-10-19-15-35-48.txt) |
-
 | 2 | 2026-11-08 12:13 UTC | Casual | — | Shotgunner, EvolvedKingpin, Soldier, Engineer, None | [Open](2-2026-11-08-12-13-35.txt) |
 | 3 | 2026-11-18 08:54 UTC | Casual | — | Assassin, None | [Open](3-2026-11-18-08-54-06.txt) |
 | 4 | 2026-11-19 23:10 UTC | Casual | — | Militant, Crook Boss, Minigunner, Pyromancer, None | [Open](4-2026-11-19-23-10-13.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

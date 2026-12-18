@@ -14,10 +14,9 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Cataclysm | 18 | [Open](Cataclysm/README.md) |
-
 | Simplicity | 60 | [Open](Simplicity/README.md) |
 | Dead Ahead | 45 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -62,6 +61,7 @@ Choose one of the categories below to continue.
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

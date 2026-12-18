@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-30 07:07 UTC | Frost | — | Brawler, Ranger, Farm, Commander, Minigunner | [Open](1-2026-10-30-07-07-07.txt) |
-
 | 2 | 2026-11-07 21:46 UTC | Frost | — | Brawler, Sniper, None | [Open](2-2026-11-07-21-46-10.txt) |
 | 3 | 2026-11-07 21:46 UTC | Frost | — | Brawler, Sniper, None | [Open](3-2026-11-07-21-46-18.txt) |
 | 4 | 2026-11-07 21:46 UTC | Frost | — | Brawler, Sniper, None | [Open](4-2026-11-07-21-46-27.txt) |
@@ -28,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-11-20 20:17 UTC | Frost | — | Hacker, Turret, Military Base, Militant, Gatling Gun | [Open](7-2026-11-20-20-17-59.txt) |
 | 8 | 2026-11-27 13:27 UTC | Frost | HiddenEnemies | Gatling Gun, Mercenary Base, DJ Booth, Trapper, Military Base | [Open](8-2026-11-27-13-27-07.txt) |
 | 9 | 2026-11-27 13:35 UTC | Frost | HiddenEnemies | Gatling Gun, Mercenary Base, DJ Booth, Trapper, Military Base | [Open](9-2026-11-27-13-35-26.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

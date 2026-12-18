@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-01 12:29 UTC | Molten | — | Hunter, Freezer, Assassin, Militant, Farm | [Open](1-2026-11-01-12-29-43.txt) |
-
 | 2 | 2026-11-01 12:53 UTC | Molten | — | Hunter, Freezer, Assassin, Militant, Farm | [Open](2-2026-11-01-12-53-22.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

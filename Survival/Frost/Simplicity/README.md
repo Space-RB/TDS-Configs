@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 02:47 UTC | Frost | — | Crook Boss, Engineer, Brawler, DJ Booth, Hacker | [Open](1-2026-10-14-02-47-59.txt) |
-
 | 2 | 2026-10-14 02:55 UTC | Frost | — | EvolvedJuggernaut, Engineer, Brawler, DJ Booth, Hacker | [Open](2-2026-10-14-02-55-03.txt) |
 | 3 | 2026-10-16 19:41 UTC | Frost | Glass | Soldier, Shotgunner, Scout, Minigunner, None | [Open](3-2026-10-16-19-41-21.txt) |
 | 4 | 2026-10-18 19:40 UTC | Frost | — | Pyromancer, Militant, Shotgunner, Commander, EvolvedJuggernaut | [Open](4-2026-10-18-19-40-42.txt) |
@@ -173,6 +172,7 @@ Select a strategy below and open its config file.
 | 152 | 2026-12-17 03:43 UTC | Frost | — | Assassin, DJ Booth, Crook Boss, Commander, Turret | [Open](152-2026-12-17-03-43-52.txt) |
 | 153 | 2026-12-17 13:41 UTC | Frost | — | Shotgunner, Soldier, None | [Open](153-2026-12-17-13-41-00.txt) |
 | 154 | 2026-12-18 12:18 UTC | Frost | — | Hacker, Commander, Assassin, EvolvedKingpin, EvolvedJuggernaut | [Open](154-2026-12-18-12-18-10.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

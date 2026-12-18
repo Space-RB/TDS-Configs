@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 00:17 UTC | Frost | — | Trapper, None | [Open](1-2026-10-14-00-17-23.txt) |
-
 | 2 | 2026-10-14 17:35 UTC | Frost | — | Trapper, Mercenary Base, Military Base, DJ Booth, Gatling Gun | [Open](2-2026-10-14-17-35-54.txt) |
 | 3 | 2026-10-14 17:44 UTC | Frost | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Trapper, Mercenary Base, Military Base, DJ Booth, Gatling Gun | [Open](3-2026-10-14-17-44-25.txt) |
 | 4 | 2026-10-15 22:06 UTC | Frost | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | DJ Booth, Gatling Gun, Mercenary Base, Military Base, Trapper | [Open](4-2026-10-15-22-06-16.txt) |
@@ -84,6 +83,7 @@ Select a strategy below and open its config file.
 | 63 | 2026-12-13 10:39 UTC | Frost | HiddenEnemies | Gatling Gun, EvolvedEnforcer, EvolvedJuggernaut, Engineer, Farm | [Open](63-2026-12-13-10-39-07.txt) |
 | 64 | 2026-12-15 20:37 UTC | Frost | — | Soldier, Shotgunner, None | [Open](64-2026-12-15-20-37-34.txt) |
 | 65 | 2026-12-18 16:21 UTC | Frost | HiddenEnemies | Golden Soldier, Golden Pyromancer, Hacker, EvolvedJuggernaut, Gatling Gun | [Open](65-2026-12-18-16-21-52.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

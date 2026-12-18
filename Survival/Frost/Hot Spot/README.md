@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-01 17:25 UTC | Frost | — | Golden Scout, Golden Pyromancer, Commander, Turret, Necromancer | [Open](1-2026-11-01-17-25-39.txt) |
-
 | 2 | 2026-11-21 21:51 UTC | Frost | — | Minigunner, Trapper, None | [Open](2-2026-11-21-21-51-29.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

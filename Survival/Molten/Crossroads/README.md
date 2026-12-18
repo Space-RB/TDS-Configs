@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-17 18:55 UTC | Molten | — | DJ Booth, Engineer, Golden Cowboy, Hacker, Commander | [Open](1-2026-11-17-18-55-49.txt) |
-
 | 2 | 2026-11-22 07:38 UTC | Molten | — | Farm, Engineer, Golden Minigunner, Commander, Crook Boss | [Open](2-2026-11-22-07-38-07.txt) |
 | 3 | 2026-11-24 07:44 UTC | Molten | — | EvolvedJuggernaut, Accelerator, Engineer, Farm, EvolvedEnforcer | [Open](3-2026-11-24-07-44-11.txt) |
 | 4 | 2026-12-04 12:09 UTC | Molten | Limitation | EvolvedJuggernaut, Commander, Gatling Gun, Cowboy, Pyromancer | [Open](4-2026-12-04-12-09-51.txt) |
@@ -27,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-10 14:16 UTC | Molten | — | Archer, Minigunner, Farm, Military Base, None | [Open](6-2026-12-10-14-16-53.txt) |
 | 7 | 2026-12-10 23:36 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, DJ Booth | [Open](7-2026-12-10-23-36-50.txt) |
 | 8 | 2026-12-15 20:37 UTC | Molten | — | Farm, Military Base, None | [Open](8-2026-12-15-20-37-42.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

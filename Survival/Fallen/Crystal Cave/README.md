@@ -19,9 +19,9 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-30 14:37 UTC | Fallen | — | Commander, Militant, Pyromancer, Shotgunner, None | [Open](1-2026-10-30-14-37-42.txt) |
-
 | 2 | 2026-12-14 17:12 UTC | Fallen | — | Farm, Cowboy, Electroshocker, Sniper, Minigunner | [Open](2-2026-12-14-17-12-28.txt) |
 | 3 | 2026-12-14 17:21 UTC | Fallen | — | Farm, Cowboy, Electroshocker, Sniper, Minigunner | [Open](3-2026-12-14-17-21-27.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-09 02:30 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies | Golden Scout, None | [Open](1-2026-11-09-02-30-29.txt) |
-
 | 2 | 2026-12-01 19:18 UTC | Molten | HiddenEnemies | Warlock, Slasher, EvolvedEnforcer, Farm, Golden Soldier | [Open](2-2026-12-01-19-18-33.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-30 20:38 UTC | Act4 | — | Golden Demoman, Engineer, Golden Soldier, Golden Pyromancer, Snowballer | [Open](1-2026-10-30-20-38-00.txt) |
-
 | 2 | 2026-10-30 21:33 UTC | Act4 | — | Gatling Gun, Ranger, EvolvedKingpin, Engineer, EvolvedOperator | [Open](2-2026-10-30-21-33-38.txt) |
 | 3 | 2026-10-30 21:37 UTC | Act4 | — | Gatling Gun, Ranger, EvolvedKingpin, Engineer, EvolvedOperator | [Open](3-2026-10-30-21-37-20.txt) |
 | 4 | 2026-10-30 21:58 UTC | Act4 | — | Golden Demoman, Engineer, Golden Soldier, Golden Pyromancer, Crook Boss | [Open](4-2026-10-30-21-58-33.txt) |
@@ -116,6 +115,7 @@ Select a strategy below and open its config file.
 | 95 | 2026-11-18 14:06 UTC | Act4 | — | EvolvedKingpin, Hacker, Engineer, DJ Booth, EvolvedJuggernaut | [Open](95-2026-11-18-14-06-55.txt) |
 | 96 | 2026-11-18 15:44 UTC | Act4 | — | Engineer, Commander, Star Cannon, Pursuit, Necromancer | [Open](96-2026-11-18-15-44-02.txt) |
 | 97 | 2026-11-19 10:40 UTC | Act4 | — | EvolvedJuggernaut, EvolvedKingpin, Engineer, Gatling Gun, Hacker | [Open](97-2026-11-19-10-40-55.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

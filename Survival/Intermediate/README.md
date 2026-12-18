@@ -14,10 +14,9 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
-
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -51,6 +50,7 @@ Choose one of the categories below to continue.
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

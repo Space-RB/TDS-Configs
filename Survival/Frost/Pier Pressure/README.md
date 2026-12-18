@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 15:36 UTC | Frost | — | Trapper, None | [Open](1-2026-10-15-15-36-55.txt) |
-
 | 2 | 2026-10-15 15:37 UTC | Frost | — | Trapper, None | [Open](2-2026-10-15-15-37-22.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

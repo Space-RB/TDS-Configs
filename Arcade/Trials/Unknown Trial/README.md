@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-19 00:56 UTC | Trial | — | Trapper, Mercenary Base, Military Base, DJ Booth, Gatling Gun | [Open](1-2026-10-19-00-56-42.txt) |
-
 | 2 | 2026-10-19 02:25 UTC | Trial | — | Gatling Gun, Turret, Mercenary Base, Trapper, None | [Open](2-2026-10-19-02-25-57.txt) |
 | 3 | 2026-11-04 11:06 UTC | Trial | — | Trapper, DJ Booth, Gatling Gun, Mercenary Base, None | [Open](3-2026-11-04-11-06-55.txt) |
 | 4 | 2026-11-08 08:54 UTC | Trial | — | Trapper, None | [Open](4-2026-11-08-08-54-04.txt) |
@@ -33,6 +32,7 @@ Select a strategy below and open its config file.
 | 12 | 2026-11-30 05:03 UTC | Trial | — | Gatling Gun, Trapper, DJ Booth, None | [Open](12-2026-11-30-05-03-45.txt) |
 | 13 | 2026-12-14 17:55 UTC | Trial | — | EvolvedOperator, EvolvedKingpin, Farm, Gatling Gun, Mortar | [Open](13-2026-12-14-17-55-44.txt) |
 | 14 | 2026-12-18 11:17 UTC | Trial | — | Gatling Gun, Hacker, Golden Scout, DJ Booth, Accelerator | [Open](14-2026-12-18-11-17-44.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

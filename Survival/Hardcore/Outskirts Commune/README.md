@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 16:12 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](1-2026-10-14-16-12-18.txt) |
-
 | 2 | 2026-10-15 14:41 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](2-2026-10-15-14-41-19.txt) |
 | 3 | 2026-10-15 14:41 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](3-2026-10-15-14-41-29.txt) |
 | 4 | 2026-10-15 23:04 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](4-2026-10-15-23-04-15.txt) |
@@ -78,6 +77,7 @@ Select a strategy below and open its config file.
 | 57 | 2026-12-14 09:03 UTC | Hardcore | — | Pyromancer, Crook Boss, EvolvedJuggernaut, None | [Open](57-2026-12-14-09-03-36.txt) |
 | 58 | 2026-12-14 15:31 UTC | Hardcore | — | EvolvedMechaBase, Pyromancer, Crook Boss, None | [Open](58-2026-12-14-15-31-12.txt) |
 | 59 | 2026-12-14 15:34 UTC | Hardcore | — | EvolvedMechaBase, Pyromancer, Crook Boss, None | [Open](59-2026-12-14-15-34-03.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

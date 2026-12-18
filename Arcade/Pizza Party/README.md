@@ -19,13 +19,13 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-13 17:59 UTC | PizzaParty | — | Trapper, Hunter, None | [Open](1-2026-10-13-17-59-41.txt) |
-
 | 2 | 2026-10-13 18:00 UTC | PizzaParty | — | Trapper, Hunter, None | [Open](2-2026-10-13-18-00-17.txt) |
 | 3 | 2026-10-13 18:00 UTC | PizzaParty | — | Trapper, Hunter, None | [Open](3-2026-10-13-18-00-36.txt) |
 | 4 | 2026-10-13 18:00 UTC | PizzaParty | — | Trapper, Hunter, None | [Open](4-2026-10-13-18-00-45.txt) |
 | 5 | 2026-10-13 18:25 UTC | PizzaParty | — | Engineer, None | [Open](5-2026-10-13-18-25-29.txt) |
 | 6 | 2026-10-13 22:16 UTC | PizzaParty | — | Trapper, Hunter, None | [Open](6-2026-10-13-22-16-47.txt) |
 | 7 | 2026-10-14 10:20 UTC | PizzaParty | — | Pyromancer, Crook Boss, None | [Open](7-2026-10-14-10-20-32.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

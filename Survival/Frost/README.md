@@ -14,15 +14,14 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Lay By | 65 | [Open](Lay%20By/README.md) |
-
 | Simplicity | 154 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
-| Midnight Issue | 12 | [Open](Midnight%20Issue/README.md) |
+| Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | Crossroads | 10 | [Open](Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -35,7 +34,7 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
-| Honey Valley | 4 | [Open](Honey%20Valley/README.md) |
+| Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
@@ -65,6 +64,7 @@ Choose one of the categories below to continue.
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

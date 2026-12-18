@@ -14,7 +14,7 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Sorrowful Remains | 4 | [Open](Sorrowful%20Remains/README.md) |
 

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 18:21 UTC | Frost | Limitation | EvolvedOperator, EvolvedKingpin, Gatling Gun, Hacker, Firework Technician | [Open](1-2026-10-14-18-21-57.txt) |
-
 | 2 | 2026-10-26 03:53 UTC | Frost | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, DJ Booth, Freezer, Electroshocker, None | [Open](2-2026-10-26-03-53-39.txt) |
 | 3 | 2026-12-07 13:49 UTC | Frost | — | Gatling Gun, Hacker, Military Base, DJ Booth, Engineer | [Open](3-2026-12-07-13-49-51.txt) |
 | 4 | 2026-12-11 17:40 UTC | Frost | — | EvolvedMechaBase, Gatling Gun, Engineer, Hacker, Tesla | [Open](4-2026-12-11-17-40-46.txt) |
@@ -39,6 +38,7 @@ Select a strategy below and open its config file.
 | 18 | 2026-12-11 22:48 UTC | Frost | — | Gatling Gun, Engineer, Hacker, EvolvedJuggernaut, Turret | [Open](18-2026-12-11-22-48-10.txt) |
 | 19 | 2026-12-11 23:25 UTC | Frost | — | Gatling Gun, Engineer, Hacker, EvolvedJuggernaut, Turret | [Open](19-2026-12-11-23-25-35.txt) |
 | 20 | 2026-12-12 20:33 UTC | Frost | — | EvolvedOperator, EvolvedEnforcer, EvolvedJuggernaut, Hacker, Gatling Gun | [Open](20-2026-12-12-20-33-51.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

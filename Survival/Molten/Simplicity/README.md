@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-17 12:39 UTC | Molten | — | Brawler, Shotgunner, Hacker, DJ Booth, EvolvedKingpin | [Open](1-2026-10-17-12-39-30.txt) |
-
 | 2 | 2026-10-17 13:03 UTC | Molten | — | Assassin, Shotgunner, Hacker, DJ Booth, EvolvedKingpin | [Open](2-2026-10-17-13-03-23.txt) |
 | 3 | 2026-10-17 13:54 UTC | Molten | — | Assassin, Shotgunner, Hacker, DJ Booth, EvolvedKingpin | [Open](3-2026-10-17-13-54-30.txt) |
 | 4 | 2026-10-18 00:49 UTC | Molten | — | EvolvedKingpin, Farm, Shotgunner, Engineer, Crook Boss | [Open](4-2026-10-18-00-49-58.txt) |
@@ -79,6 +78,7 @@ Select a strategy below and open its config file.
 | 58 | 2026-12-17 19:11 UTC | Molten | ExplodingEnemies, HiddenEnemies, Limitation | Brawler, Hacker, Shotgunner, EvolvedJuggernaut, DJ Booth | [Open](58-2026-12-17-19-11-06.txt) |
 | 59 | 2026-12-18 11:26 UTC | Molten | ExplodingEnemies, Limitation | Brawler, Hacker, Shotgunner, EvolvedJuggernaut, DJ Booth | [Open](59-2026-12-18-11-26-58.txt) |
 | 60 | 2026-12-18 11:34 UTC | Molten | ExplodingEnemies, Limitation | Brawler, Hacker, Shotgunner, EvolvedJuggernaut, DJ Booth | [Open](60-2026-12-18-11-34-23.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

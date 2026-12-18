@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-12 16:48 UTC | Easy | — | EvolvedOperator, Gatling Gun, DJ Booth, EvolvedEnforcer, None | [Open](1-2026-10-12-16-48-35.txt) |
-
 | 2 | 2026-10-16 18:39 UTC | Easy | — | Militant, None | [Open](2-2026-10-16-18-39-35.txt) |
 | 3 | 2026-10-25 02:29 UTC | Easy | — | None | [Open](3-2026-10-25-02-29-30.txt) |
 | 4 | 2026-10-27 00:05 UTC | Easy | — | Sniper, Assassin, Boomerang, Demoman, None | [Open](4-2026-10-27-00-05-15.txt) |
@@ -35,6 +34,7 @@ Select a strategy below and open its config file.
 | 14 | 2026-12-14 01:34 UTC | Easy | — | Shotgunner, Minigunner, Military Base, Scout, Militant | [Open](14-2026-12-14-01-34-41.txt) |
 | 15 | 2026-12-14 11:50 UTC | Easy | HiddenEnemies | Militant, EvolvedMechaBase, Ranger, None | [Open](15-2026-12-14-11-50-41.txt) |
 | 16 | 2026-12-18 03:36 UTC | Easy | — | Farm, Electroshocker, Crook Boss, EvolvedMechaBase, Boomerang | [Open](16-2026-12-18-03-36-31.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

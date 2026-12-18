@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-19 10:14 UTC | Casual | — | Minigunner, Necromancer, Electroshocker, Demoman, Commander | [Open](1-2026-10-19-10-14-10.txt) |
-
 | 2 | 2026-10-19 12:54 UTC | Casual | — | Minigunner, Necromancer, Electroshocker, Turret, Military Base | [Open](2-2026-10-19-12-54-30.txt) |
 | 3 | 2026-10-24 22:27 UTC | Casual | — | Golden Soldier, None | [Open](3-2026-10-24-22-27-38.txt) |
 | 4 | 2026-10-27 18:58 UTC | Casual | — | Accelerator, Scout, Commander, DJ Booth, Saboteur | [Open](4-2026-10-27-18-58-58.txt) |
@@ -41,6 +40,7 @@ Select a strategy below and open its config file.
 | 20 | 2026-12-16 08:28 UTC | Casual | — | Minigunner, Farm, Tesla, Rocketeer, Electroshocker | [Open](20-2026-12-16-08-28-31.txt) |
 | 21 | 2026-12-16 17:07 UTC | Casual | ExplodingEnemies, Glass | EvolvedOperator, Farm, EvolvedMechaBase, Cowboy, EvolvedKingpin | [Open](21-2026-12-16-17-07-34.txt) |
 | 22 | 2026-12-16 17:34 UTC | Casual | Glass | EvolvedOperator, Cowboy, EvolvedKingpin, DJ Booth, Commander | [Open](22-2026-12-16-17-34-09.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

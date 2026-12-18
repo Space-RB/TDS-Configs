@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-12 23:19 UTC | Unknown | — | Commander, DJ Booth, Minigunner, Militant, None | [Open](1-2026-10-12-23-19-24.txt) |
-
 | 2 | 2026-10-14 16:03 UTC | Unknown | — | Trapper, Mercenary Base, Military Base, DJ Booth, Gatling Gun | [Open](2-2026-10-14-16-03-47.txt) |
 | 3 | 2026-10-14 16:22 UTC | Unknown | — | Trapper, DJ Booth, Gatling Gun, Hacker, Mercenary Base | [Open](3-2026-10-14-16-22-25.txt) |
 | 4 | 2026-10-14 17:11 UTC | Unknown | — | Warlock, Commander, Golden Scout, Medic, Spotlight Tech | [Open](4-2026-10-14-17-11-08.txt) |
@@ -278,6 +277,7 @@ Select a strategy below and open its config file.
 | 257 | 2026-11-12 17:26 UTC | Unknown | — | EvolvedKingpin, DJ Booth, Mortar, Farm, Scout | [Open](257-2026-11-12-17-26-25.txt) |
 | 258 | 2026-11-13 02:36 UTC | Unknown | — | Soldier, Shotgunner, None | [Open](258-2026-11-13-02-36-48.txt) |
 | 259 | 2026-11-13 13:14 UTC | Unknown | — | Gatling Gun, Necromancer, Engineer, Turret, Commander | [Open](259-2026-11-13-13-14-30.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

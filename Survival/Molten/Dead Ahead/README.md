@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-12 13:22 UTC | Molten | — | Soldier, None | [Open](1-2026-10-12-13-22-21.txt) |
-
 | 2 | 2026-10-25 11:26 UTC | Molten | — | EvolvedOperator, DJ Booth, Commander, Hacker, EvolvedJuggernaut | [Open](2-2026-10-25-11-26-31.txt) |
 | 3 | 2026-11-05 02:22 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, Gatling Gun, DJ Booth, Commander, EvolvedJuggernaut | [Open](3-2026-11-05-02-22-17.txt) |
 | 4 | 2026-11-05 02:22 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, Gatling Gun, DJ Booth, Commander, EvolvedJuggernaut | [Open](4-2026-11-05-02-22-47.txt) |
@@ -64,6 +63,7 @@ Select a strategy below and open its config file.
 | 43 | 2026-12-16 14:27 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies | DJ Booth, EvolvedOperator, Hacker, Commander, EvolvedMechaBase | [Open](43-2026-12-16-14-27-59.txt) |
 | 44 | 2026-12-17 13:24 UTC | Molten | ExplodingEnemies, Glass, Limitation | EvolvedOperator, Commander, DJ Booth, Hacker, EvolvedMechaBase | [Open](44-2026-12-17-13-24-12.txt) |
 | 45 | 2026-12-17 13:32 UTC | Molten | ExplodingEnemies, Glass, Limitation | EvolvedOperator, Commander, DJ Booth, Hacker, EvolvedMechaBase | [Open](45-2026-12-17-13-32-58.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

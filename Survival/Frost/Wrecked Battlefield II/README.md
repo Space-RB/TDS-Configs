@@ -19,11 +19,11 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-18 09:46 UTC | Frost | — | Electroshocker, Trapper, None | [Open](1-2026-10-18-09-46-38.txt) |
-
 | 2 | 2026-10-18 09:53 UTC | Frost | — | Electroshocker, Trapper, None | [Open](2-2026-10-18-09-53-29.txt) |
 | 3 | 2026-10-29 22:32 UTC | Frost | Glass, Limitation | Gatling Gun, EvolvedJuggernaut, Golden Cowboy, Hacker, Electroshocker | [Open](3-2026-10-29-22-32-15.txt) |
 | 4 | 2026-12-06 04:30 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](4-2026-12-06-04-30-37.txt) |
 | 5 | 2026-12-06 04:56 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](5-2026-12-06-04-56-56.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-17 10:55 UTC | Intermediate | — | EvolvedOperator, Farm, Pyromancer, Engineer, Minigunner | [Open](1-2026-10-17-10-55-47.txt) |
-
 | 2 | 2026-10-17 11:02 UTC | Intermediate | — | EvolvedOperator, Farm, Pyromancer, Engineer, Minigunner | [Open](2-2026-10-17-11-02-01.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

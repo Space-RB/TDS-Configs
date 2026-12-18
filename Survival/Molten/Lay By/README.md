@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-06 09:24 UTC | Molten | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Trapper, DJ Booth, Hacker, Gatling Gun, Assassin | [Open](1-2026-11-06-09-24-09.txt) |
-
 | 2 | 2026-11-06 09:28 UTC | Molten | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Trapper, DJ Booth, Hacker, Gatling Gun, Assassin | [Open](2-2026-11-06-09-28-14.txt) |
 | 3 | 2026-11-06 09:31 UTC | Molten | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Trapper, DJ Booth, Hacker, Gatling Gun, Assassin | [Open](3-2026-11-06-09-31-54.txt) |
 | 4 | 2026-11-06 09:34 UTC | Molten | Broke, Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Trapper, DJ Booth, Hacker, Gatling Gun, Assassin | [Open](4-2026-11-06-09-34-25.txt) |
@@ -29,6 +28,7 @@ Select a strategy below and open its config file.
 | 8 | 2026-12-07 22:03 UTC | Molten | — | Crook Boss, Tesla, Turret, Scout, Shotgunner | [Open](8-2026-12-07-22-03-04.txt) |
 | 9 | 2026-12-08 18:33 UTC | Molten | — | Farm, DJ Booth, EvolvedMechaBase, Turret, Militant | [Open](9-2026-12-08-18-33-48.txt) |
 | 10 | 2026-12-08 18:57 UTC | Molten | — | Farm, DJ Booth, EvolvedMechaBase, Turret, Militant | [Open](10-2026-12-08-18-57-11.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

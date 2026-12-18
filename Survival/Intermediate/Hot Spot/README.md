@@ -19,9 +19,9 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-21 15:10 UTC | Intermediate | — | Assassin, Shotgunner, Crook Boss, Ace Pilot, None | [Open](1-2026-11-21-15-10-49.txt) |
-
 | 2 | 2026-11-21 15:15 UTC | Intermediate | — | Assassin, Shotgunner, Crook Boss, Ace Pilot, None | [Open](2-2026-11-21-15-15-22.txt) |
 | 3 | 2026-11-21 15:21 UTC | Intermediate | — | Assassin, Shotgunner, Crook Boss, Ace Pilot, None | [Open](3-2026-11-21-15-21-20.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

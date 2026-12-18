@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-24 22:09 UTC | Act3Easy | — | Assassin, Golden Crook Boss, Commander, Gatling Gun, Toxic Gunner | [Open](1-2026-10-24-22-09-06.txt) |
-
 | 2 | 2026-10-25 19:52 UTC | Act3Easy | — | None | [Open](2-2026-10-25-19-52-52.txt) |
 | 3 | 2026-10-25 22:25 UTC | Act3Easy | — | Assassin, Golden Crook Boss, EvolvedJuggernaut, Commander, DJ Booth | [Open](3-2026-10-25-22-25-19.txt) |
 | 4 | 2026-10-26 17:45 UTC | Act3Easy | — | Assassin, Golden Crook Boss, EvolvedJuggernaut, Commander, DJ Booth | [Open](4-2026-10-26-17-45-36.txt) |
@@ -41,6 +40,7 @@ Select a strategy below and open its config file.
 | 20 | 2026-11-18 00:26 UTC | Act3Easy | — | Assassin, Golden Crook Boss, Gatling Gun, Commander, DJ Booth | [Open](20-2026-11-18-00-26-48.txt) |
 | 21 | 2026-11-18 00:38 UTC | Act3Easy | — | Assassin, Golden Crook Boss, Gatling Gun, Commander, DJ Booth | [Open](21-2026-11-18-00-38-39.txt) |
 | 22 | 2026-11-20 15:59 UTC | Act3Easy | — | Assassin, DJ Booth, EvolvedJuggernaut, Crook Boss, Star Cannon | [Open](22-2026-11-20-15-59-03.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-27 08:40 UTC | Molten | — | Shotgunner, Engineer, Farm, Boomerang, EvolvedJuggernaut | [Open](1-2026-11-27-08-40-45.txt) |
-
 | 2 | 2026-11-27 08:42 UTC | Molten | — | Shotgunner, Engineer, Farm, Boomerang, EvolvedJuggernaut | [Open](2-2026-11-27-08-42-18.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

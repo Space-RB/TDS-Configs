@@ -14,10 +14,9 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
-
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -49,6 +48,7 @@ Choose one of the categories below to continue.
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to quickly find the required map or category.</p>

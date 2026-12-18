@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-17 16:02 UTC | Molten | — | Demoman, Hunter, Soldier, Shotgunner, Trapper | [Open](1-2026-10-17-16-02-40.txt) |
-
 | 2 | 2026-10-22 00:33 UTC | Molten | — | EvolvedOperator, EvolvedKingpin, EvolvedJuggernaut, Shotgunner, DJ Booth | [Open](2-2026-10-22-00-33-09.txt) |
 | 3 | 2026-10-22 00:50 UTC | Molten | — | EvolvedOperator, EvolvedKingpin, EvolvedJuggernaut, Shotgunner, DJ Booth | [Open](3-2026-10-22-00-50-16.txt) |
 | 4 | 2026-10-22 01:11 UTC | Molten | — | EvolvedOperator, EvolvedKingpin, EvolvedJuggernaut, Shotgunner, DJ Booth | [Open](4-2026-10-22-01-11-12.txt) |
@@ -31,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-11-28 13:29 UTC | Molten | — | Slime Trooper, Ace Pilot, Medic, Military Base, DJ Booth | [Open](10-2026-11-28-13-29-22.txt) |
 | 11 | 2026-12-13 06:17 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](11-2026-12-13-06-17-15.txt) |
 | 12 | 2026-12-17 18:36 UTC | Molten | — | Farm, EvolvedJuggernaut, Commander, Golden Minigunner, Golden Pyromancer | [Open](12-2026-12-17-18-36-13.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

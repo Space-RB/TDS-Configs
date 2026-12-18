@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-25 04:05 UTC | Molten | ExplodingEnemies, Glass, Limitation | Commander, EvolvedOperator, EvolvedJuggernaut, Hacker, Engineer | [Open](1-2026-10-25-04-05-43.txt) |
-
 | 2 | 2026-10-25 04:59 UTC | Molten | ExplodingEnemies, Glass, Limitation | Commander, EvolvedOperator, EvolvedJuggernaut, Hacker, Engineer | [Open](2-2026-10-25-04-59-04.txt) |
 | 3 | 2026-10-26 08:22 UTC | Molten | — | Gatling Gun, Medic, Commander, Shotgunner, EvolvedOperator | [Open](3-2026-10-26-08-22-25.txt) |
 | 4 | 2026-11-01 22:25 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | Golden Scout, Hacker, Commander, Engineer, EvolvedJuggernaut | [Open](4-2026-11-01-22-25-29.txt) |
@@ -36,6 +35,7 @@ Select a strategy below and open its config file.
 | 15 | 2026-11-30 08:53 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedJuggernaut, Golden Scout, Commander, Engineer, Hacker | [Open](15-2026-11-30-08-53-22.txt) |
 | 16 | 2026-11-30 09:13 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedJuggernaut, Golden Scout, Commander, Engineer, Hacker | [Open](16-2026-11-30-09-13-08.txt) |
 | 17 | 2026-12-03 18:18 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | Golden Scout, Hacker, Commander, Engineer, EvolvedJuggernaut | [Open](17-2026-12-03-18-18-02.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

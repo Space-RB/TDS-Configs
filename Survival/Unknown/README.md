@@ -14,9 +14,9 @@ Choose one of the categories below to continue.
 
 <div align="center">
 
-| Categorie | Strategies | Open |
+| Category | Strategies | Open |
 |:---:|---:|:---:|
-| Unknown | 258 | [Open](Unknown/README.md) |
+| Unknown | 259 | [Open](Unknown/README.md) |
 
 </div>
 

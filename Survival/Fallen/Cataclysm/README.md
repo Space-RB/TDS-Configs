@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 07:41 UTC | Fallen | — | Brawler, Hacker, DJ Booth, Turret, Crook Boss | [Open](1-2026-10-15-07-41-49.txt) |
-
 | 2 | 2026-10-15 07:45 UTC | Fallen | — | Brawler, Hacker, DJ Booth, Turret, Crook Boss | [Open](2-2026-10-15-07-45-21.txt) |
 | 3 | 2026-10-21 08:21 UTC | Fallen | — | Minigunner, Crook Boss, Commander, Golden Cowboy, DJ Booth | [Open](3-2026-10-21-08-21-57.txt) |
 | 4 | 2026-10-24 08:01 UTC | Fallen | — | DJ Booth, EvolvedOperator, EvolvedJuggernaut, Shotgunner, Commander | [Open](4-2026-10-24-08-01-24.txt) |
@@ -43,6 +42,7 @@ Select a strategy below and open its config file.
 | 22 | 2026-11-14 17:53 UTC | Fallen | — | EvolvedOperator, Freezer, None | [Open](22-2026-11-14-17-53-54.txt) |
 | 23 | 2026-11-26 11:42 UTC | Fallen | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies, Limitation | Gatling Gun, Commander, Medic, EvolvedOperator, EvolvedJuggernaut | [Open](23-2026-11-26-11-42-03.txt) |
 | 24 | 2026-12-07 04:19 UTC | Fallen | — | Farm, Gatling Gun, Military Base, DJ Booth, Engineer | [Open](24-2026-12-07-04-19-13.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-03 08:31 UTC | Act4Easy | — | None | [Open](1-2026-11-03-08-31-08.txt) |
-
 | 2 | 2026-11-03 10:44 UTC | Act4Easy | — | Golden Scout, Hacker, Mercenary Base, DJ Booth, Gatling Gun | [Open](2-2026-11-03-10-44-26.txt) |
 | 3 | 2026-11-04 13:25 UTC | Act4Easy | — | Engineer, Gatling Gun, EvolvedKingpin, Hacker, EvolvedJuggernaut | [Open](3-2026-11-04-13-25-41.txt) |
 | 4 | 2026-11-05 10:51 UTC | Act4Easy | — | DJ Booth, Gatling Gun, Engineer, Hacker, EvolvedKingpin | [Open](4-2026-11-05-10-51-37.txt) |
@@ -36,6 +35,7 @@ Select a strategy below and open its config file.
 | 15 | 2026-11-14 09:34 UTC | Act4Easy | — | Hacker, Engineer, EvolvedKingpin, Gatling Gun, EvolvedJuggernaut | [Open](15-2026-11-14-09-34-30.txt) |
 | 16 | 2026-11-18 17:29 UTC | Act4Easy | — | DJ Booth, Engineer, EvolvedKingpin, EvolvedJuggernaut, Commander | [Open](16-2026-11-18-17-29-36.txt) |
 | 17 | 2026-11-20 06:59 UTC | Act4Easy | — | DJ Booth, Engineer, Hacker, EvolvedKingpin, EvolvedJuggernaut | [Open](17-2026-11-20-06-59-25.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

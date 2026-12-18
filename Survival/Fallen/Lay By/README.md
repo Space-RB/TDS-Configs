@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 08:32 UTC | Fallen | ExplodingEnemies, Glass, HiddenEnemies, Quarantine | Trapper, DJ Booth, Hacker, Mercenary Base, Gatling Gun | [Open](1-2026-10-14-08-32-09.txt) |
-
 | 2 | 2026-10-14 11:30 UTC | Fallen | Committed, ExplodingEnemies, Glass, HiddenEnemies, Quarantine | DJ Booth, Gatling Gun, Hacker, Mercenary Base, Trapper | [Open](2-2026-10-14-11-30-17.txt) |
 | 3 | 2026-10-15 12:44 UTC | Fallen | Committed, ExplodingEnemies, FlyingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine, SpeedyEnemies | Gatling Gun, DJ Booth, Hacker, Mercenary Base, Soldier | [Open](3-2026-10-15-12-44-31.txt) |
 | 4 | 2026-10-19 13:28 UTC | Fallen | Broke, Committed, ExplodingEnemies, Fog, HiddenEnemies, Limitation, Quarantine | Trapper, Hacker, Mercenary Base, Gatling Gun, DJ Booth | [Open](4-2026-10-19-13-28-45.txt) |
@@ -106,6 +105,7 @@ Select a strategy below and open its config file.
 | 85 | 2026-12-13 02:09 UTC | Fallen | Committed, ExplodingEnemies, Fog, HiddenEnemies, Limitation | Gatling Gun, EvolvedMechaBase, Trapper, DJ Booth, Time Dilator | [Open](85-2026-12-13-02-09-42.txt) |
 | 86 | 2026-12-14 13:43 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, SpeedyEnemies | Gatling Gun, EvolvedMechaBase, Star Cannon, Mercenary Base, Trapper | [Open](86-2026-12-14-13-43-48.txt) |
 | 87 | 2026-12-15 23:33 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Gatling Gun, EvolvedMechaBase, Trapper, DJ Booth, Hacker | [Open](87-2026-12-15-23-33-05.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

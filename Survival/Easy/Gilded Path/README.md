@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-14 20:07 UTC | Easy | — | Commander, Militant, Pyromancer, Shotgunner, None | [Open](1-2026-10-14-20-07-14.txt) |
-
 | 2 | 2026-10-17 06:43 UTC | Easy | — | Soldier, Shotgunner, Scout, Minigunner, Crook Boss | [Open](2-2026-10-17-06-43-14.txt) |
 | 3 | 2026-10-17 06:52 UTC | Easy | ExplodingEnemies, Limitation | Soldier, Shotgunner, Scout, Minigunner, Crook Boss | [Open](3-2026-10-17-06-52-48.txt) |
 | 4 | 2026-10-17 07:03 UTC | Easy | ExplodingEnemies, Limitation | Soldier, Shotgunner, Scout, Minigunner, Crook Boss | [Open](4-2026-10-17-07-03-26.txt) |
@@ -122,6 +121,7 @@ Select a strategy below and open its config file.
 | 101 | 2026-12-15 23:19 UTC | Easy | — | EvolvedOperator, Commander, DJ Booth, Hacker, Shotgunner | [Open](101-2026-12-15-23-19-24.txt) |
 | 102 | 2026-12-17 03:11 UTC | Easy | HiddenEnemies | Golden Soldier, Shotgunner, EvolvedJuggernaut, EvolvedEnforcer, None | [Open](102-2026-12-17-03-11-02.txt) |
 | 103 | 2026-12-18 15:59 UTC | Easy | HiddenEnemies | Golden Soldier, Shotgunner, EvolvedOperator, Executioner, Electroshocker | [Open](103-2026-12-18-15-59-28.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

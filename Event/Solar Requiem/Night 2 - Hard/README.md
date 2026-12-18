@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-16 20:52 UTC | Act2 | — | Gatling Gun, Hacker, EvolvedKingpin, EvolvedJuggernaut, Golden Scout | [Open](1-2026-10-16-20-52-24.txt) |
-
 | 2 | 2026-10-16 21:12 UTC | Act2 | — | Gatling Gun, Hacker, EvolvedKingpin, EvolvedJuggernaut, Snowballer | [Open](2-2026-10-16-21-12-55.txt) |
 | 3 | 2026-10-16 21:22 UTC | Act2 | — | Gatling Gun, Hacker, EvolvedKingpin, EvolvedJuggernaut, Snowballer | [Open](3-2026-10-16-21-22-57.txt) |
 | 4 | 2026-10-16 21:23 UTC | Act2 | — | Gatling Gun, Hacker, EvolvedKingpin, EvolvedJuggernaut, Snowballer | [Open](4-2026-10-16-21-23-13.txt) |
@@ -66,6 +65,7 @@ Select a strategy below and open its config file.
 | 45 | 2026-11-17 22:07 UTC | Act2 | — | Gatling Gun, Star Cannon, EvolvedJuggernaut, EvolvedKingpin, Engineer | [Open](45-2026-11-17-22-07-57.txt) |
 | 46 | 2026-11-19 06:12 UTC | Act2 | — | Engineer, Hacker, DJ Booth, EvolvedKingpin, EvolvedJuggernaut | [Open](46-2026-11-19-06-12-22.txt) |
 | 47 | 2026-11-19 06:22 UTC | Act2 | — | Engineer, Hacker, DJ Booth, EvolvedKingpin, EvolvedJuggernaut | [Open](47-2026-11-19-06-22-25.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

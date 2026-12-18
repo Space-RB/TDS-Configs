@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 Survival / Winter / Krampus Frosthold
+# 🎯 Event / Winter / Krampus Frosthold
 
 [← Back to the previous catalog](../README.md)
 
@@ -19,8 +19,8 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-18 18:07 UTC | Winter | — | Golden Soldier, Gatling Gun, Hacker, EvolvedKingpin, EvolvedMechaBase | [Open](1-2026-12-18-18-07-13.txt) |
-
 | 2 | 2026-12-18 18:13 UTC | Winter | — | Golden Pyromancer, DJ Booth, Gatling Gun, EvolvedKingpin, Electroshocker | [Open](2-2026-12-18-18-13-09.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>

@@ -19,7 +19,6 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-19 08:59 UTC | Casual | — | Sniper, Minigunner, Necromancer, Electroshocker, Demoman | [Open](1-2026-10-19-08-59-40.txt) |
-
 | 2 | 2026-10-19 09:41 UTC | Casual | — | Sniper, Minigunner, Necromancer, Electroshocker, Demoman | [Open](2-2026-10-19-09-41-23.txt) |
 | 3 | 2026-10-22 16:21 UTC | Casual | — | Trapper, None | [Open](3-2026-10-22-16-21-50.txt) |
 | 4 | 2026-10-25 06:29 UTC | Casual | — | Assassin, Commander, Militant, None | [Open](4-2026-10-25-06-29-20.txt) |
@@ -28,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-10-31 13:07 UTC | Casual | — | Farm, Brawler, Engineer, Pyromancer, Crook Boss | [Open](7-2026-10-31-13-07-42.txt) |
 | 8 | 2026-11-02 15:18 UTC | Casual | — | Farm, Brawler, Engineer, Pyromancer, Minigunner | [Open](8-2026-11-02-15-18-07.txt) |
 | 9 | 2026-11-26 21:49 UTC | Casual | — | Militant, None | [Open](9-2026-11-26-21-49-26.txt) |
+
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
