@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 13 recorded strategies available for this map**
+**📦 14 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -32,6 +32,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-11-29 03:43 UTC | Trial | — | Gatling Gun, DJ Booth, Golden Scout, EvolvedMechaBase, Turret | [Open](11-2026-11-29-03-43-07.txt) |
 | 12 | 2026-11-30 05:03 UTC | Trial | — | Gatling Gun, Trapper, DJ Booth, None | [Open](12-2026-11-30-05-03-45.txt) |
 | 13 | 2026-12-14 17:55 UTC | Trial | — | EvolvedOperator, EvolvedKingpin, Farm, Gatling Gun, Mortar | [Open](13-2026-12-14-17-55-44.txt) |
+| 14 | 2026-12-18 11:17 UTC | Trial | — | Gatling Gun, Hacker, Golden Scout, DJ Booth, Accelerator | [Open](14-2026-12-18-11-17-44.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
