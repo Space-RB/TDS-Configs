@@ -1,0 +1,63 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.GUICardTransparency = 0
+_G.GUISectionTransparency = 0
+_G.GUIWallpaperTransparency = 10
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Golden Pyromancer", "Hacker", "EvolvedJuggernaut", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {"HiddenEnemies"})
+TDS:Place("Soldier", 2.51412296295166, 242.99998474121094, 266.2068176269531)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -2.502204418182373, 242.99998474121094, 266.1990661621094)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", 2.5157127380371094, 242.99996948242188, 235.88031005859375)
+TDS:Upgrade(3)
+TDS:VoteSkip(3)
+TDS:Place("Soldier", 2.7030811309814453, 243, 176)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Pyromancer", 2.5093164443969727, 242.99998474121094, 276.89044189453125)
+TDS:Upgrade(5)
+TDS:VoteSkip(5)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Soldier", -2.957134246826172, 242.99996948242188, 235.94302368164062)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", 2.5157127380371094, 242.99998474121094, 232.84031677246094)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
