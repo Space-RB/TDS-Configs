@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 964 recorded strategies available for this map**
+**📦 965 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -983,6 +983,7 @@ Select a strategy below and open its config file.
 | 962 | 2026-12-17 20:41 UTC | Hardcore | — | Farm, Electroshocker, Crook Boss, EvolvedMechaBase, EvolvedEnforcer | [Open](962-2026-12-17-20-41-11.txt) |
 | 963 | 2026-12-18 05:49 UTC | Hardcore | — | Golden Pyromancer, Engineer, Farm, EvolvedKingpin, EvolvedMechaBase | [Open](963-2026-12-18-05-49-21.txt) |
 | 964 | 2026-12-18 06:32 UTC | Hardcore | — | Hacker, EvolvedMechaBase, Gatling Gun, Accelerator, Farm | [Open](964-2026-12-18-06-32-50.txt) |
+| 965 | 2026-12-18 09:47 UTC | Hardcore | Committed, SpeedyEnemies | Golden Scout, DJ Booth, EvolvedEnforcer, Time Dilator, Firework Technician | [Open](965-2026-12-18-09-47-26.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
