@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Categorie | Strategies | Open |
 |:---:|---:|:---:|
-| Unknown Trial | 13 | [Open](Unknown%20Trial/README.md) |
+| Unknown Trial | 14 | [Open](Unknown%20Trial/README.md) |
 
 </div>
 
