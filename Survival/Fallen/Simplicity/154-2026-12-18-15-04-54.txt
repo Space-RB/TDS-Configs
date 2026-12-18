@@ -1,0 +1,65 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Militant", "Hacker", "Commander", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {"HiddenEnemies"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -12.247188568115234, 1.0000005960464478, -3.3964920043945312)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -9.207188606262207, 1.0000005960464478, -3.3964920043945312)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -12.49901294708252, 1.0000001192092896, -0.3669400215148926)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Commander", -6.209166526794434, 0.9999879598617554, -3.670086622238159)
+TDS:Place("DJ Booth", -8.397205352783203, 0.9999831914901733, 4.830284595489502)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Place("Hacker", -17.72383689880371, 0.9999834895133972, -4.6688151359558105)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedJuggernaut", -8.214162826538086, 1, 0.5195646286010742)
+TDS:Place("DJ Booth", -8.66968059539795, 0.9999991655349731, 5.538937568664551)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
