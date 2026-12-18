@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 154 recorded strategies available for this map**
+**📦 155 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -172,6 +172,7 @@ Select a strategy below and open its config file.
 | 152 | 2026-12-18 07:58 UTC | Fallen | — | Assassin, Shotgunner, Commander, Crook Boss, Golden Minigunner | [Open](152-2026-12-18-07-58-03.txt) |
 | 153 | 2026-12-18 08:21 UTC | Fallen | — | Assassin, Shotgunner, Commander, Crook Boss, Golden Minigunner | [Open](153-2026-12-18-08-21-14.txt) |
 | 154 | 2026-12-18 15:04 UTC | Fallen | HiddenEnemies | EvolvedJuggernaut, Militant, Hacker, Commander, DJ Booth | [Open](154-2026-12-18-15-04-54.txt) |
+| 155 | 2026-12-18 15:38 UTC | Fallen | HiddenEnemies | Assassin, EvolvedKingpin, Military Base, Turret, DJ Booth | [Open](155-2026-12-18-15-38-49.txt) |
 </div>
 
 <p align="center">💡 Use <b>Ctrl+F</b> to find a date, tower, modifier, or mode.</p>
