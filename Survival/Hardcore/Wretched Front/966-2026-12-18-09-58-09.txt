@@ -1,0 +1,90 @@
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Scout", "DJ Booth", "EvolvedEnforcer", "Executioner", "Farm")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"Committed", "Limitation", "SpeedyEnemies"})
+TDS:Ready()
+TDS:Place("Farm", 22.022415161132812, 1.5727617740631104, -22.843839645385742)
+TDS:Place("Farm", 18.484451293945312, 1.5252811908721924, -22.963895797729492)
+TDS:Place("Farm", 22.50792694091797, 1.6351654529571533, -19.291854858398438)
+TDS:Place("Farm", 18.45864486694336, 1.2499353885650635, -19.42399024963379)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Executioner", 5.2014923095703125, 1.4006826877593994, 27.721281051635742)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedEnforcer", 13.06651782989502, 1.1936044692993164, 23.969593048095703)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedEnforcer", 13.061321258544922, 1.1416188478469849, 21.92959976196289)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+TDS:Place("DJ Booth", 13.658003807067871, 1.211852788925171, 27.841190338134766)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+TDS:SetOption(8, "Track", "Red")
+
+-- [ Wave 21 ] --
+TDS:WaitForWave(21)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+
+-- [[ END OF STRATEGY ]]
