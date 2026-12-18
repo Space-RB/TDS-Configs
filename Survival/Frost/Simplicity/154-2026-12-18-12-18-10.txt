@@ -1,0 +1,62 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hacker", "Commander", "Assassin", "EvolvedKingpin", "EvolvedJuggernaut")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Assassin", -18.09495735168457, 1.0000003576278687, -2.001187324523926)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -17.707630157470703, 1.0000007152557373, -3.974637985229492)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Assassin", -17.707630157470703, 0.9999834895133972, -6.0146379470825195)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", -12.226079940795898, 1.0000005960464478, -3.4209532737731934)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -10.09937572479248, 1.0000007152557373, -3.7954139709472656)
+TDS:Upgrade(5)
+TDS:Place("Assassin", -12.664144515991211, 1.0000003576278687, -1.4594697952270508)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedKingpin", -2.6137237548828125, 0.9999831914901733, 2.2134273052215576)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", -7.559375762939453, 0.9999864101409912, -3.7954139709472656)
+
+-- [[ END OF STRATEGY ]]
