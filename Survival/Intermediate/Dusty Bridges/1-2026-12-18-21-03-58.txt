@@ -1,0 +1,62 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "DJ Booth", "Assassin", "Minigunner")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Dusty Bridges", {})
+TDS:Ready()
+TDS:Place("Assassin", 30.207468032836914, 28.456254959106445, -167.8545379638672)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", 31.34011459350586, 28.45912742614746, -169.55120849609375)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 63.15874099731445, 26.636117935180664, -180.59681701660156)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Minigunner", 45.925079345703125, 28.909732818603516, -162.69766235351562)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", 59.68149185180664, 27.03644371032715, -179.93324279785156)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", 42.90157699584961, 28.98709487915039, -162.38137817382812)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Place("DJ Booth", 37.56398010253906, 28.92898941040039, -159.5195770263672)
+
+-- [[ END OF STRATEGY ]]
