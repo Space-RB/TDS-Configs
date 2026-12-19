@@ -1,0 +1,111 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.StarCannonMin = 100
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Star Cannon", "Mercenary Base", "DJ Booth", "Golden Pyromancer")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("Pyromancer", -99.94869995117188, 25.200000762939453, -2.766071319580078)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -99.81395721435547, 25.200002670288086, -12.264418601989746)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Gatling Gun", -108.51457214355469, 30.46750831604004, 18.871639251708984)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Pyromancer", -98.07450103759766, 25.244491577148438, -3.433098793029785)
+TDS:Upgrade(4)
+TDS:Place("Gatling Gun", -106.92732238769531, 32.75886535644531, 17.27360725402832)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Pyromancer", -98.7997055053711, 25.3271484375, -11.067869186401367)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Mercenary Base", -53.955596923828125, 25.350374221801758, 3.569000244140625)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Place("Gatling Gun", -96.9112319946289, 31.04207420349121, 18.04796600341797)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Pyromancer", -97.86529541015625, 25.503402709960938, -3.9777698516845703)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Mercenary Base", -88.50617218017578, 25.503400802612305, 12.165428161621094)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Mercenary Base", -61.85401916503906, 25.503177642822266, 3.0331172943115234)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Star Cannon", -80.0926513671875, 30.013961791992188, 6.894501686096191)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
