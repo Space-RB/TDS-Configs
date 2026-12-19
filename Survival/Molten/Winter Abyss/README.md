@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-06 20:55 UTC | Molten | Glass | EvolvedMechaBase, Farm, DJ Booth, Electroshocker, Military Base | [Open](6-2026-12-06-20-55-08.txt) |
 | 7 | 2026-12-07 19:29 UTC | Molten | — | Golden Cowboy, Military Base, EvolvedMechaBase, Spotlight Tech, Golden Crook Boss | [Open](7-2026-12-07-19-29-30.txt) |
 | 8 | 2026-12-18 23:55 UTC | Molten | Glass, Limitation | Golden Cowboy, Golden Crook Boss, Gatling Gun, EvolvedMechaBase, EvolvedJuggernaut | [Open](8-2026-12-18-23-55-44.txt) |
+| 9 | 2026-12-19 01:28 UTC | Molten | Glass, Limitation | Gatling Gun, Golden Cowboy, Military Base, None | [Open](9-2026-12-19-01-28-07.txt) |
 
 </div>
 
