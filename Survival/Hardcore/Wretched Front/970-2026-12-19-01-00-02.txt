@@ -1,0 +1,61 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Scout", "EvolvedEnforcer", "Farm", "Golden Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"Committed", "Limitation", "SpeedyEnemies"})
+TDS:Place("Farm", -30.86883544921875, -1.09456205368042, -13.55020523071289)
+TDS:Place("Farm", -34.40692138671875, -1.3607317209243774, -13.666559219360352)
+TDS:Place("Farm", -30.224441528320312, -1.0171819925308228, -17.03106117248535)
+TDS:Place("Farm", -31.42130470275879, -1.1878520250320435, -10.053581237792969)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(1)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(2)
+TDS:Place("Farm", 8.887663841247559, 0.4964008331298828, -14.52288818359375)
+
+-- [ Wave 3 ] --
+TDS:Place("Pyromancer", 5.616016864776611, 0.571755051612854, -14.869911193847656)
+TDS:VoteSkip(3)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(4)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(5)
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
