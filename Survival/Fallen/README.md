@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
+| Lay By | 88 | [Open](Lay%20By/README.md) |
 | Simplicity | 158 | [Open](Simplicity/README.md) |
-| Lay By | 87 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 16 | [Open](U-Turn/README.md) |
@@ -49,6 +48,7 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
+| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
