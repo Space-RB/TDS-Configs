@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-12-19 16:50 UTC | Xmas2023 | — | Gatling Gun, Star Cannon, Mercenary Base, DJ Booth, Golden Pyromancer | [Open](10-2026-12-19-16-50-43.txt) |
 | 11 | 2026-12-19 16:56 UTC | Xmas2023 | — | Gatling Gun, Star Cannon, Mercenary Base, DJ Booth, Golden Pyromancer | [Open](11-2026-12-19-16-56-58.txt) |
 | 12 | 2026-12-19 17:09 UTC | Xmas2023 | — | Gatling Gun, Star Cannon, Mercenary Base, DJ Booth, Golden Pyromancer | [Open](12-2026-12-19-17-09-10.txt) |
+| 13 | 2026-12-19 21:36 UTC | Xmas2023 | — | Commander, DJ Booth, Minigunner, Mortar, Pyromancer | [Open](13-2026-12-19-21-36-09.txt) |
 
 </div>
 
