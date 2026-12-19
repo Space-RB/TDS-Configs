@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 975 recorded strategies available for this map**
+**📦 976 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -993,6 +993,7 @@ Select a strategy below and open its config file.
 | 973 | 2026-12-19 01:48 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Gatling Gun, Golden Scout, EvolvedEnforcer, Farm, Electroshocker | [Open](973-2026-12-19-01-48-32.txt) |
 | 974 | 2026-12-19 07:39 UTC | Hardcore | — | Farm, Electroshocker, Golden Crook Boss, EvolvedMechaBase, None | [Open](974-2026-12-19-07-39-56.txt) |
 | 975 | 2026-12-19 07:51 UTC | Hardcore | — | Farm, Shotgunner, Gatling Gun, EvolvedMechaBase, Cryomancer | [Open](975-2026-12-19-07-51-03.txt) |
+| 976 | 2026-12-19 07:56 UTC | Hardcore | — | Farm, Shotgunner, Gatling Gun, EvolvedMechaBase, EvolvedKingpin | [Open](976-2026-12-19-07-56-17.txt) |
 
 </div>
 
