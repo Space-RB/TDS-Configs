@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 82 recorded strategies available for this map**
+**📦 83 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -100,6 +100,7 @@ Select a strategy below and open its config file.
 | 80 | 2026-12-14 00:47 UTC | Easy | — | Shotgunner, Militant, Military Base, Crook Boss, Scout | [Open](80-2026-12-14-00-47-50.txt) |
 | 81 | 2026-12-14 19:16 UTC | Easy | Fog, Glass, HiddenEnemies | Militant, Farm, EvolvedMechaBase, Golden Scout, Shotgunner | [Open](81-2026-12-14-19-16-30.txt) |
 | 82 | 2026-12-18 06:11 UTC | Easy | — | Militant, None | [Open](82-2026-12-18-06-11-06.txt) |
+| 83 | 2026-12-19 15:16 UTC | Easy | — | Military Base, Golden Scout, None | [Open](83-2026-12-19-15-16-41.txt) |
 
 </div>
 
