@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 8 | [Open](Winter%20Abyss/README.md) |
+| Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Simplicity | 60 | [Open](Simplicity/README.md) |
 | Dead Ahead | 45 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
