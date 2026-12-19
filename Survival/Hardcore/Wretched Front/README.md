@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 988 recorded strategies available for this map**
+**📦 989 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1006,6 +1006,7 @@ Select a strategy below and open its config file.
 | 986 | 2026-12-19 17:35 UTC | Hardcore | — | EvolvedEnforcer, Farm, Golden Soldier, Assassin, Golden Demoman | [Open](986-2026-12-19-17-35-13.txt) |
 | 987 | 2026-12-19 17:43 UTC | Hardcore | — | EvolvedEnforcer, Farm, Golden Soldier, Assassin, Golden Demoman | [Open](987-2026-12-19-17-43-29.txt) |
 | 988 | 2026-12-19 18:55 UTC | Hardcore | — | EvolvedOperator, None | [Open](988-2026-12-19-18-55-55.txt) |
+| 989 | 2026-12-19 18:59 UTC | Hardcore | — | EvolvedOperator, None | [Open](989-2026-12-19-18-59-12.txt) |
 
 </div>
 
