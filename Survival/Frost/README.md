@@ -16,9 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 65 | [Open](Lay%20By/README.md) |
-| Simplicity | 154 | [Open](Simplicity/README.md) |
+| Simplicity | 155 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
+| Lay By | 65 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
@@ -29,12 +29,12 @@ Choose one of the categories below to continue.
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
+| Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
-| Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
