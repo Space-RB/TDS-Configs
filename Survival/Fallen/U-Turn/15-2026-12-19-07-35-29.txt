@@ -1,0 +1,82 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Boomerang", "Crook Boss", "Military Base", "Minigunner", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("U-Turn", {})
+TDS:Ready()
+TDS:Place("Boomerang", 12.112176895141602, 1.0000064373016357, -7.294577598571777)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Military Base", -30.468534469604492, 1.0118863582611084, -14.978460311889648)
+
+-- [ Wave 5 ] --
+TDS:Place("Military Base", -30.540498733520508, 1.0118863582611084, -19.517871856689453)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Military Base", -30.67890739440918, 1.0099953413009644, -24.075626373291016)
+
+-- [ Wave 8 ] --
+TDS:Place("DJ Booth", -25.941089630126953, 1.00999915599823, -24.780742645263672)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", -25.90738296508789, 1.0099979639053345, -14.781274795532227)
+TDS:Place("Military Base", -25.575712203979492, 1.0099979639053345, -19.30914306640625)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("Minigunner", 11.885170936584473, 1.0000064373016357, -1.2243413925170898)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
