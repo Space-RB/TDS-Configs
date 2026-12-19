@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
+| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
 | Simplicity | 158 | [Open](Simplicity/README.md) |
 | Lay By | 87 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
