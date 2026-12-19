@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 986 recorded strategies available for this map**
+**📦 987 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1004,6 +1004,7 @@ Select a strategy below and open its config file.
 | 984 | 2026-12-19 17:14 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](984-2026-12-19-17-14-30.txt) |
 | 985 | 2026-12-19 17:28 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](985-2026-12-19-17-28-18.txt) |
 | 986 | 2026-12-19 17:35 UTC | Hardcore | — | EvolvedEnforcer, Farm, Golden Soldier, Assassin, Golden Demoman | [Open](986-2026-12-19-17-35-13.txt) |
+| 987 | 2026-12-19 17:43 UTC | Hardcore | — | EvolvedEnforcer, Farm, Golden Soldier, Assassin, Golden Demoman | [Open](987-2026-12-19-17-43-29.txt) |
 
 </div>
 
