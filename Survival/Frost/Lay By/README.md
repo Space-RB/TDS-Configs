@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 67 recorded strategies available for this map**
+**📦 68 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -85,6 +85,7 @@ Select a strategy below and open its config file.
 | 65 | 2026-12-18 16:21 UTC | Frost | HiddenEnemies | Golden Soldier, Golden Pyromancer, Hacker, EvolvedJuggernaut, Gatling Gun | [Open](65-2026-12-18-16-21-52.txt) |
 | 66 | 2026-12-19 21:26 UTC | Frost | — | Trapper, Commander, DJ Booth, Gatling Gun, Time Dilator | [Open](66-2026-12-19-21-26-14.txt) |
 | 67 | 2026-12-19 21:29 UTC | Frost | — | Trapper, Commander, DJ Booth, Gatling Gun, Time Dilator | [Open](67-2026-12-19-21-29-40.txt) |
+| 68 | 2026-12-19 21:32 UTC | Frost | — | Trapper, Commander, DJ Booth, Gatling Gun, Time Dilator | [Open](68-2026-12-19-21-32-12.txt) |
 
 </div>
 
