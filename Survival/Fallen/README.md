@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 15 | [Open](U-Turn/README.md) |
+| U-Turn | 16 | [Open](U-Turn/README.md) |
 | Simplicity | 158 | [Open](Simplicity/README.md) |
 | Lay By | 87 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
