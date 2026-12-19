@@ -1,0 +1,206 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Scout", "EvolvedEnforcer", "Farm", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"Committed", "Limitation", "SpeedyEnemies"})
+TDS:Place("Farm", -22.231121063232422, 0.7596873044967651, -31.763282775878906)
+TDS:Place("Farm", -18.730083465576172, 0.9402605295181274, -32.28704833984375)
+TDS:Place("Farm", -22.221954345703125, 0.818917453289032, -35.31228256225586)
+TDS:Place("Farm", -18.730083465576172, 0.9959652423858643, -35.827049255371094)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", 10.057851791381836, 1.297146201133728, 22.602794647216797)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Electroshocker", 7.017851829528809, 1.3355457782745361, 22.602794647216797)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", -8.965886116027832, 2.3312015533447266, -6.168995380401611)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -18.931697845458984, 0.9472533464431763, -28.75279426574707)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Farm", -22.669954299926758, 0.5581090450286865, -28.179767608642578)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", -25.50165557861328, 0.2311350405216217, -30.40858268737793)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(10)
+TDS:Place("Farm", -25.9703369140625, -0.04578351974487305, -26.899797439575195)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Electroshocker", -1.2440791130065918, 1.0220530033111572, -35.62755584716797)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Place("Farm", -18.763874053955078, 0.791432797908783, -25.216773986816406)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Farm", -22.260377883911133, 0.5112283229827881, -24.663541793823242)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(14)
+TDS:Place("Electroshocker", -4.25109338760376, 1.004790186882019, -35.652976989746094)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("Electroshocker", -0.8274177312850952, 0.9926631450653076, -32.61624526977539)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Electroshocker", -4.107893943786621, 0.973538875579834, -32.36609649658203)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Electroshocker", -7.291092872619629, 1.003684401512146, -35.652976989746094)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(18)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedEnforcer", -0.9867062568664551, 0.8660106658935547, -25.093299865722656)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(19)
+TDS:Place("EvolvedEnforcer", -2.8472635746002197, 0.8279086351394653, -23.96003532409668)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(6)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(20)
+TDS:Place("EvolvedEnforcer", -1.0512902736663818, 0.697347104549408, -23.054323196411133)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 33 ] --
+TDS:Ability(21, "Helicopter Reposition", {position = Vector3.new(-7.269091606140137, 0.9707688093185425, -32.325340270996094), towerModel = 6})
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(5)
+TDS:Place("EvolvedEnforcer", 6.517236709594727, 1.3882460594177246, 27.77413558959961)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Scout", 3.674825668334961, 1.4201724529266357, 30.07308006286621)
+TDS:WaitForWave(33)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+TDS:Sell(19)
+TDS:Sell(20)
+TDS:Sell(21)
+TDS:Sell(22)
+TDS:Sell(23)
+
+-- [[ END OF STRATEGY ]]
