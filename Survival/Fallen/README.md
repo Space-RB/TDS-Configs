@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
+| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Simplicity | 158 | [Open](Simplicity/README.md) |
 | Lay By | 87 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
 | Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
+| Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
