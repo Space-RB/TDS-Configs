@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
+| Simplicity | 5 | [Open](Simplicity/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
-| Simplicity | 4 | [Open](Simplicity/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
@@ -40,6 +39,7 @@ Choose one of the categories below to continue.
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
+| Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
