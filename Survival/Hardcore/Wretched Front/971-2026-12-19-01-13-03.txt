@@ -1,0 +1,218 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Scout", "EvolvedEnforcer", "Farm", "Golden Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {"Committed", "Limitation", "SpeedyEnemies"})
+TDS:Place("Farm", 16.47477912902832, 1.437974452972412, -26.31226921081543)
+TDS:Place("Farm", 17.688499450683594, 1.4225391149520874, -22.986839294433594)
+TDS:Place("Farm", 18.581256866455078, 1.2778154611587524, -19.561262130737305)
+TDS:Place("Farm", 15.325037956237793, 1.4924460649490356, -29.62386703491211)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(4)
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Pyromancer", 7.846535682678223, 0.5442425012588501, -14.634485244750977)
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(5)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", -9.288324356079102, 2.3395702838897705, -6.6423258781433105)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:VoteSkip(14)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+TDS:Place("EvolvedEnforcer", -1.0906834602355957, 0.8634744882583618, -25.02424430847168)
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:VoteSkip(16)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Place("Farm", 12.270156860351562, 1.0997475385665894, -27.67630958557129)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", 13.269205093383789, 0.9182315468788147, -24.195514678955078)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", 14.766864776611328, 0.8250387907028198, -20.98792839050293)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", 15.659622192382812, 0.7808301448822021, -17.562349319458008)
+TDS:Upgrade(11)
+TDS:Place("Farm", 19.961669921875, 1.5988107919692993, -25.70078468322754)
+TDS:Upgrade(12)
+TDS:Place("Farm", 21.17527961730957, 1.6798639297485352, -22.375314712524414)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(11)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(13)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedEnforcer", -2.9737205505371094, 0.8243001699447632, -23.868677139282227)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(14)
+TDS:Place("EvolvedEnforcer", -1.135178565979004, 0.6940082311630249, -22.984729766845703)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(3)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(8)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:VoteSkip(29)
+TDS:Upgrade(6)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(15)
+TDS:Place("EvolvedEnforcer", 0.8887968063354492, 0.6811763048171997, -22.550064086914062)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(11)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Place("Scout", 5.024084091186523, 1.4051482677459717, 29.026716232299805)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Scout", 1.4230961799621582, 1.438673496246338, 28.737573623657227)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Scout", 5.207154273986816, 1.3969264030456543, 32.06119918823242)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:WaitForWave(33)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+TDS:Sell(15)
+TDS:Sell(16)
+TDS:Sell(17)
+TDS:Sell(18)
+TDS:Sell(19)
+
+-- [[ END OF STRATEGY ]]
