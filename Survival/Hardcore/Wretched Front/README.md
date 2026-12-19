@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 984 recorded strategies available for this map**
+**📦 985 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1002,6 +1002,7 @@ Select a strategy below and open its config file.
 | 982 | 2026-12-19 13:16 UTC | Hardcore | — | Elf Camp, Minigunner, Crook Boss, Farm, Pyromancer | [Open](982-2026-12-19-13-16-19.txt) |
 | 983 | 2026-12-19 17:10 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](983-2026-12-19-17-10-31.txt) |
 | 984 | 2026-12-19 17:14 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](984-2026-12-19-17-14-30.txt) |
+| 985 | 2026-12-19 17:28 UTC | Hardcore | — | Farm, Crook Boss, Boomerang, None | [Open](985-2026-12-19-17-28-18.txt) |
 
 </div>
 
