@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 981 recorded strategies available for this map**
+**📦 982 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -999,6 +999,7 @@ Select a strategy below and open its config file.
 | 979 | 2026-12-19 08:25 UTC | Hardcore | — | Farm, Gatling Gun, EvolvedMechaBase, Accelerator, Engineer | [Open](979-2026-12-19-08-25-45.txt) |
 | 980 | 2026-12-19 08:43 UTC | Hardcore | — | Farm, Gatling Gun, EvolvedMechaBase, Accelerator, Engineer | [Open](980-2026-12-19-08-43-32.txt) |
 | 981 | 2026-12-19 10:42 UTC | Hardcore | — | Farm, Boomerang, Crook Boss, Military Base, Minigunner | [Open](981-2026-12-19-10-42-36.txt) |
+| 982 | 2026-12-19 13:16 UTC | Hardcore | — | Elf Camp, Minigunner, Crook Boss, Farm, Pyromancer | [Open](982-2026-12-19-13-16-19.txt) |
 
 </div>
 
