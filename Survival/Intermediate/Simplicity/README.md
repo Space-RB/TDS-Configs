@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-12 18:29 UTC | Intermediate | — | Cowboy, Turret, None | [Open](4-2026-12-12-18-29-37.txt) |
 | 5 | 2026-12-19 07:24 UTC | Intermediate | — | Farm, Crook Boss, DJ Booth, Assassin, Minigunner | [Open](5-2026-12-19-07-24-20.txt) |
 | 6 | 2026-12-19 07:25 UTC | Intermediate | — | Farm, Crook Boss, DJ Booth, Assassin, Minigunner | [Open](6-2026-12-19-07-25-02.txt) |
+| 7 | 2026-12-19 07:40 UTC | Intermediate | — | Farm, Crook Boss, DJ Booth, Assassin, Minigunner | [Open](7-2026-12-19-07-40-12.txt) |
 
 </div>
 
