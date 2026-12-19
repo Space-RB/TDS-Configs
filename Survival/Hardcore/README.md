@@ -16,9 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Outskirts Commune | 60 | [Open](Outskirts%20Commune/README.md) |
 | Wretched Front | 987 | [Open](Wretched%20Front/README.md) |
 | Unknown | 182 | [Open](Unknown/README.md) |
-| Outskirts Commune | 59 | [Open](Outskirts%20Commune/README.md) |
 | Wrecked Battlefield | 21 | [Open](Wrecked%20Battlefield/README.md) |
 | Unknown Garden | 12 | [Open](Unknown%20Garden/README.md) |
 
