@@ -1,0 +1,41 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, max_multi_targets = 2, prioritize_bosses = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Commander", "DJ Booth", "Gatling Gun", "Time Dilator")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", -3.0808849334716797, 242.99998474121094, 225.50538635253906)
+
+-- [ Wave 4 ] --
+TDS:Place("Trapper", -2.5531668663024902, 243.12159729003906, 222.51153564453125)
+TDS:Place("Trapper", -2.553166389465332, 243.12158203125, 219.47154235839844)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Trapper", -2.646608352661133, 242.99998474121094, 216.4329833984375)
+TDS:Place("Trapper", -2.532299041748047, 242.99998474121094, 212.7145538330078)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Place("Trapper", -3.4367752075195312, 242.99998474121094, 227.664306640625)
+
+-- [[ END OF STRATEGY ]]
