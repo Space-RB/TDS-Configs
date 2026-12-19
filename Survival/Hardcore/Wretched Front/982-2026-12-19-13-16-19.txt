@@ -1,0 +1,127 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Elf Camp", "Minigunner", "Crook Boss", "Farm", "Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Elf Camp", 23.273998260498047, 0.9039040803909302, 38.818145751953125)
+TDS:Place("Elf Camp", 18.82720947265625, 1.1083346605300903, 38.10795211791992)
+
+-- [ Wave 2 ] --
+TDS:Place("Elf Camp", 12.69587230682373, 1.258318305015564, 38.93788146972656)
+TDS:Place("Farm", 31.68380355834961, 0.28559255599975586, 24.183086395263672)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 32.4648551940918, -0.17071101069450378, 19.08334732055664)
+TDS:Place("Farm", 32.90665054321289, -0.47012636065483093, 15.137621879577637)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 32.81671142578125, -0.5547524690628052, 10.628434181213379)
+TDS:Place("Farm", 33.17182159423828, -0.5612320899963379, 5.55605936050415)
+TDS:Place("Farm", 32.864662170410156, -0.23669952154159546, 0.4853973388671875)
+TDS:Place("Farm", 31.483905792236328, 0.14357921481132507, -4.101177215576172)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Place("Pyromancer", -8.468969345092773, 0.9801344275474548, -31.938335418701172)
+TDS:Upgrade(11)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Elf Camp", 6.6650495529174805, 1.3840057849884033, 40.312400817871094)
+TDS:Upgrade(12)
+
+-- [ Wave 9 ] --
+TDS:Place("Crook Boss", -2.7362887859344482, 0.03787807375192642, -8.706639289855957)
+TDS:Upgrade(13)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", -7.549729347229004, -0.1620703935623169, -10.610523223876953)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("Minigunner", 1.2808170318603516, 0.1637566238641739, -7.04493522644043)
+TDS:Upgrade(15)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", -5.846220016479492, -0.2538025677204132, -1.3550238609313965)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 18 ] --
+TDS:Place("Minigunner", -2.8341856002807617, -0.07225731015205383, -2.15433406829834)
+TDS:Upgrade(17)
+
+-- [ Wave 19 ] --
+TDS:Place("Minigunner", -8.697282791137695, -0.3592676520347595, -0.3000164031982422)
+TDS:Upgrade(18)
+
+-- [ Wave 20 ] --
+TDS:Place("Pyromancer", 6.755148887634277, 0.5599983930587769, -14.394355773925781)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Minigunner", -4.928171634674072, 0.3962711691856384, -19.59026336669922)
+TDS:Upgrade(20)
+
+-- [ Wave 21 ] --
+TDS:Place("Minigunner", 0.5453531742095947, 0.07579644024372101, -0.7441654205322266)
+TDS:Upgrade(21)
+TDS:Place("Minigunner", 1.1185369491577148, 0.5612002015113831, -17.755582809448242)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Minigunner", 3.7907285690307617, 0.2067749798297882, 0.7412872314453125)
+TDS:Upgrade(23)
+
+-- [ Wave 23 ] --
+TDS:Place("Minigunner", -1.697561264038086, 0.5860316753387451, -20.541828155517578)
+TDS:Upgrade(24)
+TDS:Place("Minigunner", 4.979364395141602, 0.35727834701538086, -4.5514326095581055)
+
+-- [ Wave 24 ] --
+TDS:Place("Minigunner", -12.887808799743652, -0.5288802981376648, 0.4257173538208008)
+TDS:Upgrade(26)
+TDS:Upgrade(19)
+TDS:Upgrade(11)
+TDS:Upgrade(14)
+
+-- [ Wave 25 ] --
+TDS:Place("Minigunner", 3.020602226257324, 0.9835966229438782, 18.217113494873047)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(21)
+
+-- [[ END OF STRATEGY ]]
