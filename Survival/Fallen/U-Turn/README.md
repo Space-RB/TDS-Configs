@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 14 recorded strategies available for this map**
+**📦 15 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -32,6 +32,7 @@ Select a strategy below and open its config file.
 | 12 | 2026-12-01 16:54 UTC | Fallen | — | Shotgunner, Trapper, Commander, DJ Booth, Minigunner | [Open](12-2026-12-01-16-54-02.txt) |
 | 13 | 2026-12-06 07:01 UTC | Fallen | — | Accelerator, Hacker, DJ Booth, Engineer, Farm | [Open](13-2026-12-06-07-01-54.txt) |
 | 14 | 2026-12-14 05:02 UTC | Fallen | — | Engineer, Shotgunner, EvolvedMechaBase, None | [Open](14-2026-12-14-05-02-15.txt) |
+| 15 | 2026-12-19 07:35 UTC | Fallen | — | Boomerang, Crook Boss, Military Base, Minigunner, DJ Booth | [Open](15-2026-12-19-07-35-29.txt) |
 
 </div>
 
