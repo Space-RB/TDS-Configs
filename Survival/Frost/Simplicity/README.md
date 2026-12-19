@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 156 recorded strategies available for this map**
+**📦 157 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -174,6 +174,7 @@ Select a strategy below and open its config file.
 | 154 | 2026-12-18 12:18 UTC | Frost | — | Hacker, Commander, Assassin, EvolvedKingpin, EvolvedJuggernaut | [Open](154-2026-12-18-12-18-10.txt) |
 | 155 | 2026-12-19 14:40 UTC | Frost | — | Assassin, Militant, Freezer, None | [Open](155-2026-12-19-14-40-35.txt) |
 | 156 | 2026-12-19 14:45 UTC | Frost | — | Assassin, Militant, Freezer, None | [Open](156-2026-12-19-14-45-54.txt) |
+| 157 | 2026-12-19 14:57 UTC | Frost | — | Assassin, Militant, Freezer, None | [Open](157-2026-12-19-14-57-43.txt) |
 
 </div>
 
