@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 972 recorded strategies available for this map**
+**📦 973 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -990,6 +990,7 @@ Select a strategy below and open its config file.
 | 970 | 2026-12-19 01:00 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Gatling Gun, Golden Scout, EvolvedEnforcer, Farm, Golden Pyromancer | [Open](970-2026-12-19-01-00-02.txt) |
 | 971 | 2026-12-19 01:13 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Gatling Gun, Golden Scout, EvolvedEnforcer, Farm, Golden Pyromancer | [Open](971-2026-12-19-01-13-03.txt) |
 | 972 | 2026-12-19 01:39 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Gatling Gun, Golden Scout, EvolvedEnforcer, Farm, Electroshocker | [Open](972-2026-12-19-01-39-23.txt) |
+| 973 | 2026-12-19 01:48 UTC | Hardcore | Committed, Limitation, SpeedyEnemies | Gatling Gun, Golden Scout, EvolvedEnforcer, Farm, Electroshocker | [Open](973-2026-12-19-01-48-32.txt) |
 
 </div>
 
