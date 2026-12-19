@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 88 | [Open](Lay%20By/README.md) |
+| Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Simplicity | 158 | [Open](Simplicity/README.md) |
+| Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 16 | [Open](U-Turn/README.md) |
@@ -39,7 +40,6 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
-| Coral Deep | 2 | [Open](Coral%20Deep/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
