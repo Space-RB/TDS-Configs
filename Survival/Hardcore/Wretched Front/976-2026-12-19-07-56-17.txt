@@ -1,0 +1,88 @@
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Shotgunner", "Gatling Gun", "EvolvedMechaBase", "EvolvedKingpin")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -4.231076240539551, 1.2938705682754517, 44.402793884277344)
+TDS:Place("Farm", -4.205118179321289, 1.383850336074829, 40.29096221923828)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -7.794936180114746, 1.1898564100265503, 44.94902420043945)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Shotgunner", 0.8325748443603516, 1.4466121196746826, 29.968040466308594)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -7.970691680908203, 1.3062485456466675, 40.92261505126953)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -11.32163143157959, 1.1513121128082275, 43.333038330078125)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Farm", -11.259607315063477, 1.2750561237335205, 39.24702453613281)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Farm", -14.633127212524414, 1.1444478034973145, 41.73525619506836)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", -14.601590156555176, 1.2684589624404907, 38.079654693603516)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", -11.903144836425781, 1.3602416515350342, 35.76601028442383)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", -15.222809791564941, 1.4793508052825928, 34.59458923339844)
+TDS:Upgrade(11)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -7.302982330322266, 4.440163612365723, 11.836477279663086)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedKingpin", 5.853782653808594, 1.3748657703399658, 36.56935119628906)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
