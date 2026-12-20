@@ -1,0 +1,65 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Hunter", "Electroshocker", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -5.626619338989258, 0.9599230289459229, -32.09197998046875)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Place("Hunter", 6.513762474060059, 1.388195276260376, 27.73465919494629)
+
+-- [ Wave 11 ] --
+TDS:Place("Hunter", 3.4737472534179688, 1.4171894788742065, 27.734663009643555)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 0.4667794704437256, 1.4466171264648438, 28.181591033935547)
+
+-- [ Wave 14 ] --
+TDS:Place("Electroshocker", -7.3174543380737305, -0.27958521246910095, -3.3174784183502197)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Electroshocker", 13.600090980529785, 1.1508023738861084, 24.217958450317383)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
