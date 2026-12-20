@@ -1,0 +1,100 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Freezer", "Shotgunner", "Brawler", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", -20.453983306884766, 0.9999845027923584, -11.825552940368652)
+TDS:Place("Brawler", -23.702316284179688, 1.0000011920928955, -6.797109603881836)
+TDS:Place("Brawler", -23.77558708190918, 1.0000008344650269, -4.792634963989258)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", -18.66021156311035, 0.9999897480010986, -10.860095024108887)
+TDS:Place("Brawler", -18.66021156311035, 0.9999868869781494, -8.82009506225586)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Freezer", -18.51473617553711, 0.9999834895133972, -6.28426456451416)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -18.51473617553711, 1.0000007152557373, -3.744264602661133)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -17.836618423461914, 1.0000003576278687, -1.801300048828125)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -16.62021255493164, 0.9999895095825195, -8.82009506225586)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -23.77558708190918, 1.0000004768371582, -2.7526350021362305)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(9)
+TDS:Place("Freezer", -16.161901473999023, 0.9999927878379822, -11.318405151367188)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+TDS:Place("Shotgunner", -23.77558708190918, 1.000000238418579, -0.7126350402832031)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -25.514217376708984, 1.0000009536743164, -5.859764099121094)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(6)
+TDS:Place("Brawler", -11.899660110473633, 1.0000007152557373, -3.7713451385498047)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Place("Brawler", -14.580212593078613, 0.9999884963035583, -8.82009506225586)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
