@@ -1,0 +1,224 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "EvolvedKingpin", "EvolvedMechaBase", "EvolvedEnforcer")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("Pyromancer", -99.90701293945312, 25.19999885559082, 6.08702278137207)
+TDS:Place("Pyromancer", -108.48108673095703, 25.200000762939453, -7.43381404876709)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Place("Pyromancer", -101.65965270996094, 25.200002670288086, -14.273384094238281)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Gatling Gun", -59.199466705322266, 31.251066207885742, 4.324160099029541)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedKingpin", -96.92582702636719, 25.200000762939453, -5.365837574005127)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:WaitForWave(10)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Place("Pyromancer", -108.98657989501953, 25.274499893188477, -7.689825057983398)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", -98.74315643310547, 25.364356994628906, 5.1714043617248535)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Gatling Gun", -79.48902893066406, 33.120750427246094, -1.6003029346466064)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedKingpin", -96.904052734375, 25.289644241333008, -6.181448459625244)
+TDS:Upgrade(9)
+TDS:SetOption(9, "Unit 1", "Money Runner")
+TDS:Upgrade(9)
+TDS:SetOption(9, "Unit 2", "Money Runner")
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:WaitForWave(18)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Place("Pyromancer", -99.37849426269531, 25.503402709960938, -3.066840171813965)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Pyromancer", -108.69171142578125, 25.50340461730957, -9.244124412536621)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Gatling Gun", -81.8252944946289, 30.013961791992188, 5.554633140563965)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("EvolvedKingpin", -90.81696319580078, 25.503402709960938, -4.479650497436523)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13, 2)
+TDS:Upgrade(13, 2)
+TDS:Upgrade(13, 2)
+TDS:SetOption(13, "Unit 1", "Contractor")
+TDS:SetOption(13, "Unit 2", "Contractor")
+TDS:SetOption(13, "Unit 3", "Contractor")
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedKingpin", -88.79008483886719, 25.503402709960938, -2.2139549255371094)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:SetOption(14, "Unit 1", "Money Runner")
+TDS:SetOption(14, "Unit 2", "Money Runner")
+TDS:Place("EvolvedKingpin", -87.84137725830078, 25.503402709960938, -5.1021294593811035)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Unit 1", "Money Runner")
+TDS:SetOption(15, "Unit 2", "Money Runner")
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("EvolvedKingpin", -89.86825561523438, 25.502906799316406, -7.367824554443359)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(16, 2)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(16, 2)
+TDS:Place("EvolvedEnforcer", -88.00570678710938, 25.502967834472656, -9.094822883605957)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("EvolvedEnforcer", -87.71844482421875, 25.503320693969727, -11.534233093261719)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("EvolvedEnforcer", -86.89054870605469, 25.50324058532715, 1.8472251892089844)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("EvolvedEnforcer", -84.87410736083984, 25.503402709960938, 1.739842414855957)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("EvolvedEnforcer", -86.61090087890625, 25.50324058532715, -0.24582195281982422)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("EvolvedMechaBase", -72.39395904541016, 25.503307342529297, 0.9249544143676758)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil})
+TDS:Place("EvolvedMechaBase", -74.45433807373047, 25.503355026245117, -7.877115249633789)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("EvolvedMechaBase", -75.095703125, 25.5033016204834, -16.894332885742188)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Ability(23, "Shock Barrier", {pathDistance = 36.235946745171965, pathName = "3"})
+TDS:Ability(22, "Shock Barrier", {pathDistance = 34.96091085677743, pathName = "2"})
+TDS:Ability(24, "Shock Barrier", {pathDistance = 20.06544965732811, pathName = "1"})
+TDS:Upgrade(24)
+TDS:Ability(23, "Shock Barrier", {pathDistance = 52.894076643216614, pathName = "2"}, true)
+TDS:Ability(24, "Shock Barrier", {pathDistance = 57.129194188963574, pathName = "2"}, true)
+TDS:Ability(22, "Bliss of Finality")
+TDS:SetOption(16, "Unit 1", "Bouncer")
+TDS:SetOption(16, "Unit 1", "Contractor")
+TDS:SetOption(16, "Unit 2", "Contractor")
+TDS:SetOption(16, "Unit 3", "Contractor")
+
+-- [[ END OF STRATEGY ]]
