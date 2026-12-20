@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Krampus Frosthold | 15 | [Open](Krampus%20Frosthold/README.md) |
+| Krampus Frosthold | 16 | [Open](Krampus%20Frosthold/README.md) |
 
 </div>
 
