@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-03 15:14 UTC | Fallen | — | Soldier, Farm, Gatling Gun, Commander, EvolvedKingpin | [Open](1-2026-12-03-15-14-30.txt) |
+| 2 | 2026-12-20 05:43 UTC | Fallen | — | EvolvedMechaBase, Engineer, Farm, EvolvedJuggernaut, Golden Crook Boss | [Open](2-2026-12-20-05-43-01.txt) |
 
 </div>
 
