@@ -1,0 +1,114 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "EvolvedJuggernaut", "Gatling Gun", "Star Cannon", "Hacker")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("Pyromancer", -108.11311340332031, 25.200000762939453, -6.925044059753418)
+TDS:Place("Pyromancer", -90.64534759521484, 25.19999885559082, 9.627025604248047)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -84.34705352783203, 25.20000457763672, -28.194612503051758)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", -30.789047241210938, 25.19999885559082, 4.771844863891602)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", -28.068387985229492, 25.350374221801758, 2.3684349060058594)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Pyromancer", -91.51577758789062, 25.45062255859375, 6.0709662437438965)
+
+-- [ Wave 11 ] --
+TDS:Place("Pyromancer", -105.95397186279297, 25.231937408447266, 6.13013219833374)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("Star Cannon", -80.65872955322266, 33.120750427246094, -1.5490925312042236)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Place("Gatling Gun", -44.7259407043457, 33.601932525634766, 4.365906238555908)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Pyromancer", -100.76688385009766, 25.503402709960938, -4.2128424644470215)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Hacker", -99.60352325439453, 25.50326919555664, -7.0214362144470215)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11, 2)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedJuggernaut", -89.11337280273438, 25.503402709960938, -5.065138816833496)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12, 2)
+TDS:Upgrade(12, 2)
+TDS:Upgrade(12, 2)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(12, 2)
+TDS:Place("Star Cannon", -79.37696075439453, 30.013961791992188, 5.74509334564209)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Hacker", -97.65521240234375, 25.503402709960938, -3.836902618408203)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+
+-- [[ END OF STRATEGY ]]
