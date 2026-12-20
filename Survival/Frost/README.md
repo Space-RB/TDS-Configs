@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 6 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Wrecked Battlefield II | 7 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Simplicity | 160 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
