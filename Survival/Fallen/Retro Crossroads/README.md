@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 15 recorded strategies available for this map**
+**📦 16 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -33,6 +33,7 @@ Select a strategy below and open its config file.
 | 13 | 2026-12-20 07:40 UTC | Fallen | — | Farm, EvolvedKingpin, Brawler, Golden Crook Boss, Mortar | [Open](13-2026-12-20-07-40-51.txt) |
 | 14 | 2026-12-20 15:46 UTC | Fallen | — | Farm, Brawler, Golden Crook Boss, EvolvedJuggernaut, EvolvedMechaBase | [Open](14-2026-12-20-15-46-09.txt) |
 | 15 | 2026-12-20 16:03 UTC | Fallen | — | Farm, Golden Crook Boss, EvolvedJuggernaut, EvolvedMechaBase, Engineer | [Open](15-2026-12-20-16-03-11.txt) |
+| 16 | 2026-12-20 16:25 UTC | Fallen | — | Farm, Golden Crook Boss, EvolvedMechaBase, EvolvedKingpin, Assassin | [Open](16-2026-12-20-16-25-53.txt) |
 
 </div>
 
