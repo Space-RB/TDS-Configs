@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 159 recorded strategies available for this map**
+**📦 160 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -177,6 +177,7 @@ Select a strategy below and open its config file.
 | 157 | 2026-12-19 14:57 UTC | Frost | — | Assassin, Militant, Freezer, None | [Open](157-2026-12-19-14-57-43.txt) |
 | 158 | 2026-12-19 15:37 UTC | Frost | — | Saboteur, Farm, Gatling Gun, EvolvedMechaBase, Golden Scout | [Open](158-2026-12-19-15-37-24.txt) |
 | 159 | 2026-12-20 03:34 UTC | Frost | — | Golden Soldier, None | [Open](159-2026-12-20-03-34-13.txt) |
+| 160 | 2026-12-20 14:35 UTC | Frost | — | Freezer, Shotgunner, Brawler, None | [Open](160-2026-12-20-14-35-36.txt) |
 
 </div>
 
