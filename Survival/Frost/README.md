@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Crossroads | 11 | [Open](Crossroads/README.md) |
 | Simplicity | 160 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
@@ -23,7 +24,6 @@ Choose one of the categories below to continue.
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
-| Crossroads | 10 | [Open](Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 9 | [Open](Wrecked%20Battlefield/README.md) |
