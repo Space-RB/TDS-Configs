@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 73 | [Open](Lay%20By/README.md) |
+| Wrecked Battlefield | 6 | [Open](Wrecked%20Battlefield/README.md) |
 | Simplicity | 159 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
+| Lay By | 73 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
@@ -33,7 +34,6 @@ Choose one of the categories below to continue.
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
-| Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
