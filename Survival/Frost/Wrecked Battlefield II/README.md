@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-06 04:30 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](4-2026-12-06-04-30-37.txt) |
 | 5 | 2026-12-06 04:56 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](5-2026-12-06-04-56-56.txt) |
 | 6 | 2026-12-20 21:52 UTC | Frost | — | Militant, Hunter, Commander, DJ Booth, Turret | [Open](6-2026-12-20-21-52-55.txt) |
+| 7 | 2026-12-20 22:15 UTC | Frost | — | Militant, Hunter, Commander, DJ Booth, Turret | [Open](7-2026-12-20-22-15-20.txt) |
 
 </div>
 
