@@ -1,0 +1,183 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Golden Crook Boss", "EvolvedJuggernaut", "EvolvedMechaBase", "Engineer")
+TDS:Mode("Fallen")
+TDS:GameInfo("Retro Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -122.48934936523438, -44.53631591796875, 34.57932662963867)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -90.75883483886719, -44.53631591796875, 39.70246887207031)
+TDS:Place("Farm", -94.55191040039062, -44.53631591796875, 38.9656982421875)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Place("Farm", -95.0008773803711, -44.53631591796875, 35.4863395690918)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -91.52647399902344, -44.53631591796875, 36.16466522216797)
+TDS:Upgrade(5)
+TDS:Place("Farm", -96.11032104492188, -44.53631591796875, 31.919219970703125)
+TDS:Place("Farm", -91.9732894897461, -44.53631591796875, 32.099422454833984)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -122.70986938476562, -44.53631591796875, 31.547334671020508)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Place("Farm", -96.76838684082031, -44.41131591796875, 28.265737533569336)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(9)
+TDS:Place("Farm", -92.77975463867188, -44.41131591796875, 28.193294525146484)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Place("Farm", -96.69874572753906, -44.41131591796875, 24.67397689819336)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(11)
+TDS:Place("Farm", -92.48886108398438, -44.41131591796875, 24.148561477661133)
+TDS:Upgrade(12)
+TDS:Place("Engineer", -119.84004974365234, -44.53631591796875, 32.55020523071289)
+TDS:Upgrade(13)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(13)
+TDS:Place("Engineer", -117.27091979980469, -44.53631591796875, 41.06844711303711)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", -117.83189392089844, -44.53631591796875, 34.83251190185547)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 16 ] --
+TDS:Place("Crook Boss", -123.67485809326172, -44.486289978027344, 37.4395866394043)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(15)
+TDS:Place("Engineer", -115.43700408935547, -44.53631591796875, 36.99006652832031)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Engineer", -117.11467742919922, -44.53631591796875, 31.2033748626709)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Crook Boss", -123.11511993408203, -44.53631591796875, 40.4276123046875)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Place("Crook Boss", -114.75666046142578, -44.53631591796875, 33.1220588684082)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Crook Boss", -114.27404022216797, -44.53631591796875, 30.12061309814453)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(4)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedJuggernaut", -120.4770736694336, -44.53631591796875, 43.48503494262695)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedMechaBase", -120.62826538085938, -44.53631591796875, 61.15177536010742)
+TDS:Upgrade(23)
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(23)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Place("EvolvedMechaBase", -113.66101837158203, -44.53631591796875, 54.82102966308594)
+TDS:Upgrade(24)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedMechaBase", -124.00782012939453, -44.53631591796875, 52.767250061035156)
+TDS:Upgrade(25)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(25)
+
+-- [[ END OF STRATEGY ]]
