@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-20 09:11 UTC | Frost | — | Pyromancer, Shotgunner, Militant, Commander, None | [Open](6-2026-12-20-09-11-26.txt) |
 | 7 | 2026-12-20 09:17 UTC | Frost | — | Pyromancer, Shotgunner, Militant, Commander, None | [Open](7-2026-12-20-09-17-36.txt) |
 | 8 | 2026-12-20 09:21 UTC | Frost | — | Pyromancer, Shotgunner, Militant, Commander, None | [Open](8-2026-12-20-09-21-56.txt) |
+| 9 | 2026-12-20 09:26 UTC | Frost | — | Pyromancer, Shotgunner, Militant, Commander, None | [Open](9-2026-12-20-09-26-03.txt) |
 
 </div>
 
