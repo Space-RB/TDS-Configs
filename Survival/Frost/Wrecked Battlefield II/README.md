@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-10-29 22:32 UTC | Frost | Glass, Limitation | Gatling Gun, EvolvedJuggernaut, Golden Cowboy, Hacker, Electroshocker | [Open](3-2026-10-29-22-32-15.txt) |
 | 4 | 2026-12-06 04:30 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](4-2026-12-06-04-30-37.txt) |
 | 5 | 2026-12-06 04:56 UTC | Frost | — | Turret, Militant, Commander, DJ Booth, Hunter | [Open](5-2026-12-06-04-56-56.txt) |
+| 6 | 2026-12-20 21:52 UTC | Frost | — | Militant, Hunter, Commander, DJ Booth, Turret | [Open](6-2026-12-20-21-52-55.txt) |
 
 </div>
 
