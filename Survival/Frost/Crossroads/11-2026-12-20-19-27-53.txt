@@ -1,0 +1,235 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Gatling Gun", "EvolvedMechaBase", "Cryomancer", "Engineer")
+TDS:Mode("Frost")
+TDS:GameInfo("Crossroads", {})
+TDS:Place("Engineer", 11.455459594726562, 0.9999979138374329, 12.531431198120117)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", 8.446772575378418, 0.9999979734420776, 12.096226692199707)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 5.41439151763916, 0.9999980330467224, 11.881135940551758)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", 11.455459594726562, 0.9999974370002747, 15.571431159973145)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", 8.446772575378418, 0.9999974966049194, 15.136226654052734)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Engineer", 5.41439151763916, 0.9999975562095642, 14.921135902404785)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Cryomancer", 2.6568591594696045, 0.9999995827674866, 2.5225400924682617)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("Gatling Gun", 20.520055770874023, 12.663230895996094, 20.682132720947266)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 25 ] --
+TDS:Place("EvolvedKingpin", 5.8842453956604, 0.9999985098838806, 8.877664566040039)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedMechaBase", -36.678741455078125, 1.0000081062316895, -2.8493728637695312)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 28 ] --
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 29 ] --
+TDS:Ability(10, "Shock Barrier", {pathDistance = 43.836856937643574, pathName = "1"})
+TDS:Upgrade(10)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 32 ] --
+TDS:Ability(10, "Shock Barrier", {pathDistance = 43.21549355614282, pathName = "1"}, true)
+TDS:Place("Cryomancer", -2.508584976196289, 1.0000081062316895, -2.5941734313964844)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Cryomancer", -3.0125551223754883, 0.9999995827674866, 2.5339975357055664)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Cryomancer", 2.665860652923584, 1.0000003576278687, -2.5378894805908203)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("EvolvedMechaBase", -27.643077850341797, 1.0000081062316895, -2.5694122314453125)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Ability(14, "Shock Barrier", {pathDistance = 58.19093660025358, pathName = "1"})
+TDS:Upgrade(9)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(14, 2)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 34 ] --
+TDS:Place("EvolvedMechaBase", -18.61574363708496, 1.0000081062316895, -3.0477943420410156)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("EvolvedKingpin", 8.916626930236816, 0.9999985098838806, 9.092756271362305)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+TDS:SetOption(16, "Unit 3", "Bouncer")
+TDS:SetOption(16, "Unit 2", "Bouncer")
+TDS:SetOption(16, "Unit 1", "Bouncer")
+
+-- [ Wave 35 ] --
+TDS:Upgrade(15)
+TDS:Ability(15, "Shock Barrier", {pathDistance = 40.75107979699796, pathName = "1"})
+TDS:Upgrade(8)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(15, 2)
+TDS:Upgrade(15, 2)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(16, 2)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 39 ] --
+TDS:Ability(15, "Shock Barrier", {pathDistance = 45.78883447007124, pathName = "1"}, true)
+TDS:Upgrade(10)
+TDS:Upgrade(14, 2)
+TDS:Ability(9, "Bounty", {ReplicatorFolder = nil}, true)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(15, 2)
+TDS:Upgrade(16, 2)
+TDS:Ability(15, "Emergency Order", {pathDistance = 60.97386577748587, pathName = "1"})
+TDS:Ability(14, "Emergency Order", {pathDistance = 61.62875604833654, pathName = "1"})
+TDS:Place("EvolvedKingpin", 12.141460418701172, 0.9999983906745911, 9.569843292236328)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17, 2)
+TDS:Upgrade(17, 2)
+TDS:SetOption(17, "Unit 3", "Bouncer")
+TDS:SetOption(17, "Unit 2", "Bouncer")
+TDS:SetOption(17, "Unit 1", "Bouncer")
+TDS:Upgrade(17, 2)
+TDS:Place("EvolvedKingpin", 4.419435501098633, 0.999998927116394, 6.255935192108154)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18, 2)
+TDS:Upgrade(18, 2)
+TDS:Upgrade(18, 2)
+TDS:Ability(10, "Bliss of Finality")
+TDS:Upgrade(8)
+
+-- [[ END OF STRATEGY ]]
