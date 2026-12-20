@@ -1,0 +1,46 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 40
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Shotgunner", "Militant", "Commander", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Ready()
+TDS:Place("Militant", 12.510498046875, 3.599982976913452, 17.114696502685547)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", 9.971506118774414, 3.5999794006347656, 18.786558151245117)
+TDS:Upgrade(2)
+TDS:Place("Militant", 9.79312801361084, 3.599990129470825, 15.751795768737793)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", 2.042895793914795, 0.9999390244483948, 33.59825897216797)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", 12.332119941711426, 3.599987268447876, 14.079934120178223)
+TDS:Upgrade(5)
+TDS:Place("Militant", 15.230138778686523, 3.59997820854187, 15.756333351135254)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
