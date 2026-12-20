@@ -1,0 +1,226 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Golden Pyromancer", "DJ Booth", "Gatling Gun", "Electroshocker")
+TDS:Mode("Xmas2023")
+TDS:Place("Pyromancer", -101.3041000366211, 25.200000762939453, -2.2572550773620605)
+TDS:Place("Pyromancer", -107.7568130493164, 25.200000762939453, -6.762540340423584)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Gatling Gun", -96.31295776367188, 25.200002670288086, -21.547924041748047)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:WaitForWave(10)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Place("EvolvedKingpin", -102.28824615478516, 25.450620651245117, 5.93994140625)
+TDS:Sell(4)
+TDS:Place("Pyromancer", -102.33545684814453, 25.364356994628906, 5.155388355255127)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Pyromancer", -109.00499725341797, 25.274503707885742, -7.675451278686523)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Gatling Gun", -81.12637329101562, 33.120750427246094, -2.5075442790985107)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("DJ Booth", -90.05338287353516, 25.038637161254883, -3.054563045501709)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:SetOption(8, "Track", "Green")
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Place("Electroshocker", -109.04985809326172, 25.275291442871094, -10.715120315551758)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("Electroshocker", -99.53483581542969, 25.450620651245117, 6.337813377380371)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+TDS:Place("Electroshocker", -92.9403305053711, 25.19934844970703, -24.333297729492188)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:WaitForWave(18)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Place("Pyromancer", -108.32444763183594, 25.50340461730957, -9.664497375488281)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Pyromancer", -101.13517761230469, 25.503402709960938, -3.9630484580993652)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Gatling Gun", -81.28400421142578, 30.013961791992188, 4.479083061218262)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("DJ Booth", -82.2853012084961, 25.503114700317383, 0.9502935409545898)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Track", "Green")
+TDS:SetOption(15, "Track", "Red")
+TDS:Place("Electroshocker", -89.59146118164062, 25.503400802612305, 8.461326599121094)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Electroshocker", -91.09856414794922, 25.50340461730957, -16.016559600830078)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Electroshocker", -92.61685943603516, 25.503406524658203, -26.603666305541992)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:SetOption(15, "Track", "Red")
+TDS:Place("EvolvedKingpin", -89.61427307128906, 25.503402709960938, -6.03969144821167)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("EvolvedKingpin", -88.83918762207031, 25.503402709960938, -2.88808012008667)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20, 2)
+TDS:Upgrade(20, 2)
+TDS:SetOption(20, "Unit 3", "Bouncer")
+TDS:SetOption(20, "Unit 2", "Bouncer")
+TDS:SetOption(20, "Unit 1", "Bouncer")
+TDS:Upgrade(20, 2)
+TDS:Place("EvolvedKingpin", -86.28401184082031, 25.503402709960938, -1.0196595191955566)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(21, 2)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(14)
+TDS:Upgrade(21, 2)
+TDS:Place("EvolvedKingpin", -86.02926635742188, 25.503402709960938, -5.210660934448242)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22, 2)
+TDS:SetOption(22, "Unit 3", "Bouncer")
+TDS:SetOption(22, "Unit 2", "Bouncer")
+TDS:SetOption(22, "Unit 1", "Bouncer")
+TDS:Upgrade(22, 2)
+TDS:Upgrade(22, 2)
+TDS:Upgrade(14)
+
+-- [ Wave 20 ] --
+TDS:Place("Electroshocker", -96.71769714355469, 25.503402709960938, -1.9658448696136475)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Electroshocker", -86.5903091430664, 25.503400802612305, 9.475320816040039)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Electroshocker", -89.36318969726562, 25.50340461730957, -18.987674713134766)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("Electroshocker", -86.75863647460938, 25.503143310546875, -16.495567321777344)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [[ END OF STRATEGY ]]
