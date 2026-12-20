@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 167 recorded strategies available for this map**
+**📦 168 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -185,6 +185,7 @@ Select a strategy below and open its config file.
 | 165 | 2026-12-20 13:30 UTC | Fallen | — | Assassin, Turret, DJ Booth, Crook Boss, Commander | [Open](165-2026-12-20-13-30-16.txt) |
 | 166 | 2026-12-20 13:36 UTC | Fallen | — | Assassin, Turret, DJ Booth, Crook Boss, Commander | [Open](166-2026-12-20-13-36-50.txt) |
 | 167 | 2026-12-20 13:42 UTC | Fallen | — | Assassin, Turret, DJ Booth, Crook Boss, Commander | [Open](167-2026-12-20-13-42-56.txt) |
+| 168 | 2026-12-20 13:48 UTC | Fallen | — | Assassin, Turret, DJ Booth, Crook Boss, Commander | [Open](168-2026-12-20-13-48-51.txt) |
 
 </div>
 
