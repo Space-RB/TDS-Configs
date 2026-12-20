@@ -1,0 +1,69 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Turret", "DJ Booth", "Crook Boss", "Commander")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Place("Assassin", -18.28093910217285, 0.9999914765357971, -11.649860382080078)
+TDS:Place("Assassin", -18.556406021118164, 0.9999881982803345, -9.654446601867676)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -18.41937828063965, 0.9999834895133972, -7.505080223083496)
+TDS:Place("Assassin", -18.49441146850586, 0.9999834895133972, -5.214162826538086)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Commander", -16.151010513305664, 0.9999895691871643, -8.934617042541504)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("DJ Booth", -12.100988388061523, 0.9999834895133972, -8.830669403076172)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Assassin", -2.4098567962646484, 0.9999831914901733, 3.125807762145996)
+
+-- [[ END OF STRATEGY ]]
