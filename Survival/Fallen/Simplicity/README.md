@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 161 recorded strategies available for this map**
+**📦 162 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -179,6 +179,7 @@ Select a strategy below and open its config file.
 | 159 | 2026-12-20 03:00 UTC | Fallen | — | Assassin, Crook Boss, DJ Booth, EvolvedMechaBase, None | [Open](159-2026-12-20-03-00-02.txt) |
 | 160 | 2026-12-20 03:11 UTC | Fallen | — | Assassin, Crook Boss, DJ Booth, EvolvedMechaBase, None | [Open](160-2026-12-20-03-11-07.txt) |
 | 161 | 2026-12-20 03:34 UTC | Fallen | — | Assassin, Crook Boss, DJ Booth, EvolvedMechaBase, Hacker | [Open](161-2026-12-20-03-34-59.txt) |
+| 162 | 2026-12-20 05:57 UTC | Fallen | — | Assassin, Crook Boss, DJ Booth, EvolvedMechaBase, Hacker | [Open](162-2026-12-20-05-57-22.txt) |
 
 </div>
 
