@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 9 | [Open](Wrecked%20Battlefield/README.md) |
-| Simplicity | 159 | [Open](Simplicity/README.md) |
+| Simplicity | 160 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
@@ -27,6 +26,7 @@ Choose one of the categories below to continue.
 | Crossroads | 10 | [Open](Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
+| Wrecked Battlefield | 9 | [Open](Wrecked%20Battlefield/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
