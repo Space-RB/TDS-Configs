@@ -1,0 +1,89 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Turret", "DJ Booth", "Crook Boss", "Commander")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -20.389636993408203, 0.9999846816062927, -11.829737663269043)
+TDS:Upgrade(1)
+TDS:Place("Assassin", -20.749561309814453, 1.000002384185791, -13.847606658935547)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Place("Assassin", -18.664121627807617, 0.999988317489624, -9.8446626663208)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -18.664121627807617, 0.9999834895133972, -7.804662704467773)
+TDS:Place("Assassin", -18.664121627807617, 0.9999834895133972, -5.764662742614746)
+TDS:Place("Assassin", -18.552413940429688, 1.0000007152557373, -3.716313362121582)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Place("Commander", -16.337923049926758, 0.9999891519546509, -8.824663162231445)
+TDS:Upgrade(7)
+TDS:Place("DJ Booth", -12.29792308807373, 0.9999834895133972, -8.824663162231445)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Place("Assassin", -1.7429661750793457, 0.9999831914901733, 3.8123464584350586)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("Assassin", -12.147895812988281, 1.0000005960464478, -3.476565361022949)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
