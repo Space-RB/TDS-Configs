@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Simplicity | 161 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -50,7 +51,6 @@ Choose one of the categories below to continue.
 | Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 | Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
-| Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
