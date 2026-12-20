@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 993 recorded strategies available for this map**
+**📦 994 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1011,6 +1011,7 @@ Select a strategy below and open its config file.
 | 991 | 2026-12-19 22:34 UTC | Hardcore | — | Farm, Boomerang, Crook Boss, Freezer, None | [Open](991-2026-12-19-22-34-52.txt) |
 | 992 | 2026-12-20 02:50 UTC | Hardcore | — | Pyromancer, Hunter, None | [Open](992-2026-12-20-02-50-53.txt) |
 | 993 | 2026-12-20 03:00 UTC | Hardcore | — | Pyromancer, Hunter, None | [Open](993-2026-12-20-03-00-46.txt) |
+| 994 | 2026-12-20 05:36 UTC | Hardcore | — | Golden Pyromancer, Hunter, Electroshocker, None | [Open](994-2026-12-20-05-36-54.txt) |
 
 </div>
 
