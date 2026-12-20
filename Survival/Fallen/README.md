@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 2 | [Open](Chess%20Board/README.md) |
+| Retro Crossroads | 11 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 161 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -24,7 +24,6 @@ Choose one of the categories below to continue.
 | U-Turn | 16 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
-| Retro Crossroads | 10 | [Open](Retro%20Crossroads/README.md) |
 | Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
@@ -41,6 +40,7 @@ Choose one of the categories below to continue.
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
+| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
