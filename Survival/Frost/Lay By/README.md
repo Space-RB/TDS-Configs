@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 71 recorded strategies available for this map**
+**📦 72 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -89,6 +89,7 @@ Select a strategy below and open its config file.
 | 69 | 2026-12-20 06:35 UTC | Frost | Broke, HiddenEnemies, Limitation | EvolvedOperator, Golden Pyromancer, EvolvedEnforcer, EvolvedJuggernaut, Gatling Gun | [Open](69-2026-12-20-06-35-12.txt) |
 | 70 | 2026-12-20 06:48 UTC | Frost | Broke, HiddenEnemies, Limitation | EvolvedOperator, Golden Pyromancer, EvolvedEnforcer, EvolvedJuggernaut, Gatling Gun | [Open](70-2026-12-20-06-48-01.txt) |
 | 71 | 2026-12-20 06:49 UTC | Frost | Broke, HiddenEnemies, Limitation | EvolvedOperator, Golden Pyromancer, EvolvedEnforcer, EvolvedJuggernaut, Gatling Gun | [Open](71-2026-12-20-06-49-39.txt) |
+| 72 | 2026-12-20 06:53 UTC | Frost | Broke, HiddenEnemies, Limitation | EvolvedOperator, Golden Pyromancer, EvolvedEnforcer, EvolvedJuggernaut, Gatling Gun | [Open](72-2026-12-20-06-53-55.txt) |
 
 </div>
 
