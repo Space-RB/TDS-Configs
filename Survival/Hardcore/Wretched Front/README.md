@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1007 recorded strategies available for this map**
+**📦 1008 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1025,6 +1025,7 @@ Select a strategy below and open its config file.
 | 1005 | 2026-12-20 15:59 UTC | Hardcore | — | Crook Boss, Farm, EvolvedKingpin, None | [Open](1005-2026-12-20-15-59-18.txt) |
 | 1006 | 2026-12-20 19:35 UTC | Hardcore | — | Farm, Pyromancer, Brawler, Crook Boss, DJ Booth | [Open](1006-2026-12-20-19-35-20.txt) |
 | 1007 | 2026-12-20 23:18 UTC | Hardcore | — | Pyromancer, Shotgunner, Minigunner, None | [Open](1007-2026-12-20-23-18-46.txt) |
+| 1008 | 2026-12-20 23:26 UTC | Hardcore | — | Pyromancer, Shotgunner, Minigunner, None | [Open](1008-2026-12-20-23-26-51.txt) |
 
 </div>
 
