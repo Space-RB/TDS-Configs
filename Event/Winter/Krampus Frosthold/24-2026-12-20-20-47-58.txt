@@ -1,0 +1,88 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoStarCannon = true
+_G.StarCannonMin = 100
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "Mortar", "EvolvedKingpin", "EvolvedJuggernaut")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -108.2268295288086, 25.200000762939453, -6.569875717163086)
+TDS:Place("Pyromancer", -90.33641815185547, 25.19999885559082, 8.243155479431152)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -80.6824722290039, 25.20000457763672, -23.222702026367188)
+TDS:Place("Pyromancer", -74.49317169189453, 25.20000457763672, -27.790021896362305)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Gatling Gun", -92.93759155273438, 29.982465744018555, -24.660717010498047)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedJuggernaut", -87.80476379394531, 25.200000762939453, -2.2743630409240723)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", -81.3170394897461, 33.120750427246094, -0.2214062213897705)
+TDS:Place("Pyromancer", -99.07854461669922, 25.320648193359375, -3.647047519683838)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedJuggernaut", -88.60399627685547, 25.397314071655273, -6.62598991394043)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Place("Pyromancer", -100.86921691894531, 25.503402709960938, -3.7442145347595215)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Gatling Gun", -74.8645248413086, 25.503402709960938, -1.9209442138671875)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
