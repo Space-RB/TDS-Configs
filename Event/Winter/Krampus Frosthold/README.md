@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 22 recorded strategies available for this map**
+**📦 23 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -40,6 +40,7 @@ Select a strategy below and open its config file.
 | 20 | 2026-12-20 15:03 UTC | Xmas2023 | — | Commander, Gatling Gun, Ranger, Turret, Pyromancer | [Open](20-2026-12-20-15-03-28.txt) |
 | 21 | 2026-12-20 17:10 UTC | Xmas2023 | — | Commander, Gatling Gun, Ranger, Turret, Pyromancer | [Open](21-2026-12-20-17-10-28.txt) |
 | 22 | 2026-12-20 17:15 UTC | Xmas2023 | — | Commander, Gatling Gun, Ranger, Turret, Pyromancer | [Open](22-2026-12-20-17-15-09.txt) |
+| 23 | 2026-12-20 17:24 UTC | Xmas2023 | — | Commander, Gatling Gun, Ranger, Turret, Pyromancer | [Open](23-2026-12-20-17-24-40.txt) |
 
 </div>
 
