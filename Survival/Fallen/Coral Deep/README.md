@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-10-27 16:59 UTC | Fallen | — | DJ Booth, Gatling Gun, Trapper, Crook Boss, None | [Open](1-2026-10-27-16-59-22.txt) |
 | 2 | 2026-11-19 04:18 UTC | Fallen | — | EvolvedKingpin, Star Cannon, Farm, Engineer, Gatling Gun | [Open](2-2026-11-19-04-18-22.txt) |
 | 3 | 2026-12-19 16:32 UTC | Fallen | ExplodingEnemies, Fog, Glass, HiddenEnemies | Gatling Gun, EvolvedMechaBase, Commander, Farm, Golden Scout | [Open](3-2026-12-19-16-32-52.txt) |
+| 4 | 2026-12-21 03:55 UTC | Fallen | Fog, Glass, HiddenEnemies | Gatling Gun, EvolvedKingpin, Golden Soldier, Golden Pyromancer, Commander | [Open](4-2026-12-21-03-55-25.txt) |
 
 </div>
 
