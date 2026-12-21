@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1013 recorded strategies available for this map**
+**📦 1014 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1031,6 +1031,7 @@ Select a strategy below and open its config file.
 | 1011 | 2026-12-21 00:16 UTC | Hardcore | — | Farm, Boomerang, EvolvedKingpin, Crook Boss, None | [Open](1011-2026-12-21-00-16-11.txt) |
 | 1012 | 2026-12-21 00:23 UTC | Hardcore | — | Farm, Boomerang, EvolvedKingpin, Crook Boss, None | [Open](1012-2026-12-21-00-23-18.txt) |
 | 1013 | 2026-12-21 01:28 UTC | Hardcore | — | Electroshocker, Military Base, Warden, Mortar, Crook Boss | [Open](1013-2026-12-21-01-28-13.txt) |
+| 1014 | 2026-12-21 01:30 UTC | Hardcore | — | Electroshocker, Military Base, Warden, Mortar, Crook Boss | [Open](1014-2026-12-21-01-30-39.txt) |
 
 </div>
 
