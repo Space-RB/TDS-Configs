@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 15 recorded strategies available for this map**
+**📦 16 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -33,6 +33,7 @@ Select a strategy below and open its config file.
 | 13 | 2026-12-19 02:36 UTC | Molten | Glass | Engineer, Golden Cowboy, Commander, Accelerator, Military Base | [Open](13-2026-12-19-02-36-55.txt) |
 | 14 | 2026-12-19 05:25 UTC | Molten | — | Cowboy, Turret, Minigunner, DJ Booth, Farm | [Open](14-2026-12-19-05-25-25.txt) |
 | 15 | 2026-12-20 21:40 UTC | Molten | Glass | Commander, EvolvedJuggernaut, Accelerator, Engineer, Golden Cowboy | [Open](15-2026-12-20-21-40-17.txt) |
+| 16 | 2026-12-21 16:52 UTC | Molten | — | Engineer, Accelerator, EvolvedJuggernaut, DJ Booth, Military Base | [Open](16-2026-12-21-16-52-33.txt) |
 
 </div>
 
