@@ -1,0 +1,49 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Accelerator", "Engineer", "DJ Booth", "Scout", "Farm")
+TDS:Mode("Molten")
+TDS:GameInfo("Four Seasons", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", 38.374629974365234, 0.7499992847442627, -1.8258013725280762)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", 34.76707458496094, 0.7499994039535522, -2.3625340461730957)
+TDS:Place("Scout", 35.554969787597656, 0.749998927116394, 0.5735888481140137)
+TDS:Place("Scout", 36.43089294433594, 0.7499984502792358, 3.536473274230957)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -6.594110488891602, 0.7499735951423645, 42.3413200378418)
+TDS:Place("Farm", -2.3443593978881836, 0.7499842643737793, 40.97373580932617)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -6.743770599365234, 0.7499737739562988, 38.295284271240234)
+TDS:Place("Farm", -2.320012092590332, 0.749993085861206, 36.696468353271484)
+TDS:Place("Farm", 1.9235739707946777, 0.749977707862854, 39.413082122802734)
+TDS:Place("Farm", 2.0331497192382812, 0.7499818205833435, 35.200096130371094)
+TDS:Place("Engineer", 39.338462829589844, 0.7499988675117493, 1.0573616027832031)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
