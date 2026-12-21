@@ -1,0 +1,234 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "DJ Booth", "Golden Scout", "Accelerator")
+TDS:Mode("Xmas2023")
+TDS:Place("Pyromancer", -98.82760620117188, 25.19999885559082, 5.522802352905273)
+TDS:Place("Pyromancer", -107.79044342041016, 25.200000762939453, -6.686115741729736)
+TDS:Upgrade(2)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", -101.64753723144531, 25.200000762939453, -2.294325590133667)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Gatling Gun", -59.14683151245117, 25.200000762939453, 2.5218076705932617)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:WaitForWave(10)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Place("Pyromancer", -102.91035461425781, 25.364356994628906, 5.173043251037598)
+TDS:Place("Pyromancer", -108.57535552978516, 25.274213790893555, -8.129950523376465)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Place("Gatling Gun", -81.33487701416016, 33.120750427246094, -1.3306466341018677)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+TDS:Place("DJ Booth", -90.37744140625, 25.332651138305664, -5.2812724113464355)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:SetOption(8, "Track", "Red")
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:WaitForWave(18)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Place("Pyromancer", -97.85276794433594, 25.503402709960938, -1.0211095809936523)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Pyromancer", -108.26246643066406, 25.50340461730957, -12.670907974243164)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Gatling Gun", -81.50032043457031, 30.013961791992188, 4.584844589233398)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("DJ Booth", -80.85262298583984, 25.503114700317383, -0.4078493118286133)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:SetOption(12, "Track", "Red")
+TDS:Place("Accelerator", -83.58765411376953, 25.503402709960938, -3.7130227088928223)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Accelerator", -85.39411926269531, 25.503402709960938, -0.6686372756958008)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Accelerator", -87.12765502929688, 25.503402709960938, -3.7130227088928223)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Accelerator", -85.35765075683594, 25.50310707092285, -6.778752326965332)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Accelerator", -81.8176498413086, 25.502931594848633, -6.778750896453857)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Scout", -85.0739517211914, 25.50309944152832, -10.056497573852539)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Scout", -81.8176498413086, 25.50313377380371, -10.318750381469727)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Scout", -79.20718383789062, 25.502975463867188, -8.781145095825195)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Scout", -73.88697052001953, 25.50338363647461, 2.497687339782715)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Scout", -74.62445068359375, 25.503402709960938, -0.45150184631347656)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Scout", -71.2028579711914, 25.503217697143555, 3.853729248046875)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Place("Scout", -71.5527572631836, 25.503267288208008, 0.5501117706298828)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Scout", -72.29023742675781, 25.503339767456055, -2.399078369140625)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:WaitForWave(20)
+TDS:Sell(15)
+TDS:Place("Scout", -68.65282440185547, 25.50331687927246, -0.3620262145996094)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Accelerator", -68.06197357177734, 25.50313377380371, 2.874483108520508)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Sell(16)
+TDS:Place("Accelerator", -65.4684829711914, 25.503244400024414, 0.4650459289550781)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Sell(14)
+TDS:Place("Accelerator", -67.22825622558594, 25.502857208251953, 6.314906120300293)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Sell(17)
+TDS:Place("Accelerator", -64.6785888671875, 25.50308609008789, 3.91579532623291)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Sell(13)
+TDS:Place("Accelerator", -62.59634017944336, 25.503210067749023, 6.77147102355957)
+TDS:Sell(31)
+TDS:Place("Accelerator", -70.343505859375, 25.503402709960938, -5.062444686889648)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+
+-- [[ END OF STRATEGY ]]
