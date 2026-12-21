@@ -1,0 +1,74 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Elf Camp", "Assassin", "DJ Booth", "EvolvedKingpin", "Trapper")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+TDS:Place("Assassin", 9.114294052124023, 0.9533476829528809, 17.073646545410156)
+TDS:Place("Assassin", -12.796684265136719, 1.0162276029586792, 25.88713836669922)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Place("Trapper", 7.431055545806885, 0.9594951868057251, 28.072114944458008)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", -7.799261093139648, 0.991016149520874, 26.787425994873047)
+TDS:Place("Trapper", 16.13100814819336, 0.9281342029571533, 7.579624176025391)
+
+-- [ Wave 6 ] --
+TDS:Place("Trapper", -11.622175216674805, 0.960319995880127, 12.477884292602539)
+TDS:Place("Elf Camp", -30.72867774963379, 2.7434332370758057, 27.974151611328125)
+
+-- [ Wave 7 ] --
+TDS:Place("Elf Camp", -29.744840621948242, 2.71328067779541, 23.74373435974121)
+TDS:Place("Elf Camp", -28.88384437561035, 2.908722400665283, 19.652950286865234)
+TDS:Place("Elf Camp", -25.211841583251953, 2.1612281799316406, 22.497543334960938)
+TDS:Place("Assassin", 6.346803665161133, 0.9736958742141724, -34.3229866027832)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 8 ] --
+TDS:Place("Trapper", 13.078500747680664, 0.966220498085022, -13.901910781860352)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(12)
+TDS:Place("DJ Booth", 12.143991470336914, 0.9860777854919434, -17.826601028442383)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Assassin", 11.115861892700195, 0.9399943351745605, -8.056748390197754)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
