@@ -1,0 +1,107 @@
+_G.AutoChain = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, max_multi_targets = 2}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedKingpin", "Golden Soldier", "Golden Pyromancer", "Commander")
+TDS:Mode("Fallen")
+TDS:GameInfo("Coral Deep", {"Fog", "Glass", "HiddenEnemies"})
+TDS:Ready()
+TDS:Place("Soldier", 393.6932067871094, 54.286033630371094, -108.66840362548828)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", 399.7682800292969, 52.888458251953125, -103.87300109863281)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Soldier", 393.1065368652344, 54.565120697021484, -105.685546875)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Pyromancer", 395.87335205078125, 53.81423568725586, -106.58876037597656)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Place("Soldier", 396.6058349609375, 53.50228500366211, -109.53919982910156)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Soldier", 395.3182373046875, 54.56084442138672, -103.5998764038086)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", 398.9683837890625, 52.950096130371094, -107.74893188476562)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("Pyromancer", 439.1579895019531, 49.442344665527344, -149.5650634765625)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Soldier", 434.7596435546875, 49.460105895996094, -145.9728546142578)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", 415.5425109863281, 55.747615814208984, -131.2865753173828)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Place("Pyromancer", 359.8719787597656, 54.57862091064453, -103.71785736083984)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Place("Pyromancer", 378.8748779296875, 54.7155647277832, -103.54511260986328)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedKingpin", 437.7558898925781, 49.454986572265625, -146.34439086914062)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
