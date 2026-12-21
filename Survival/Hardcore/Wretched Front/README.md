@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1019 recorded strategies available for this map**
+**📦 1020 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1037,6 +1037,7 @@ Select a strategy below and open its config file.
 | 1017 | 2026-12-21 02:04 UTC | Hardcore | — | Ranger, Military Base, Mortar, Militant, Electroshocker | [Open](1017-2026-12-21-02-04-11.txt) |
 | 1018 | 2026-12-21 02:09 UTC | Hardcore | — | Ranger, Military Base, Mortar, Militant, Electroshocker | [Open](1018-2026-12-21-02-09-02.txt) |
 | 1019 | 2026-12-21 02:23 UTC | Hardcore | — | Ranger, Militant, Electroshocker, Hunter, Commander | [Open](1019-2026-12-21-02-23-06.txt) |
+| 1020 | 2026-12-21 03:53 UTC | Hardcore | — | Shotgunner, Minigunner, Military Base, Farm, Pyromancer | [Open](1020-2026-12-21-03-53-38.txt) |
 
 </div>
 
