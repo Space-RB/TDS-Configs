@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Forgetten Docks | 1 | [Open](Forgetten%20Docks/README.md) |
+| Winter Stronghold | 4 | [Open](Winter%20Stronghold/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -32,7 +32,6 @@ Choose one of the categories below to continue.
 | Night Station | 3 | [Open](Night%20Station/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Simplicity | 3 | [Open](Simplicity/README.md) |
-| Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
@@ -50,6 +49,7 @@ Choose one of the categories below to continue.
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
+| Forgetten Docks | 1 | [Open](Forgetten%20Docks/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
