@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Coral Deep | 4 | [Open](Coral%20Deep/README.md) |
+| Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Simplicity | 173 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -33,7 +33,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
-| Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
+| Coral Deep | 4 | [Open](Coral%20Deep/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
