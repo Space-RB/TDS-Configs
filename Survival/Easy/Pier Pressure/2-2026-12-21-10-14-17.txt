@@ -1,0 +1,110 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Sniper", "Demoman", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Pier Pressure", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", 20.230731964111328, 1.0183100700378418, -14.712358474731445)
+TDS:Place("Scout", 17.21092987060547, 1.018628716468811, -14.362509727478027)
+
+-- [ Wave 3 ] --
+TDS:Place("Demoman", 5.492363929748535, 1.018691897392273, -17.07731056213379)
+
+-- [ Wave 4 ] --
+TDS:Place("Demoman", 13.911336898803711, 1.0181665420532227, -16.793109893798828)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Demoman", 7.219196319580078, 1.0190616846084595, -11.305886268615723)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("Demoman", 9.659019470214844, 1.0192216634750366, -6.9503068923950195)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Place("Demoman", 13.051961898803711, 1.019534945487976, -6.53774356842041)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(7)
+TDS:Place("Demoman", 16.103914260864258, 1.0197854042053223, -6.393803596496582)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Place("Demoman", 6.9960832595825195, 1.0190472602844238, -14.428984642028809)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("Demoman", 6.772553443908691, 1.0189579725265503, -7.904201507568359)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Place("Demoman", 13.937232971191406, 1.0190309286117554, -13.786494255065918)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+TDS:Upgrade(6)
+TDS:Place("Demoman", -18.427213668823242, 1.2000011205673218, -7.1358747482299805)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Demoman", -17.824256896972656, 1.016390085220337, -0.13313105702400208)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Demoman", -18.268470764160156, 1.2000004053115845, -3.140500783920288)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
