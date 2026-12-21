@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
+| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -46,6 +46,7 @@ Choose one of the categories below to continue.
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
+| Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
