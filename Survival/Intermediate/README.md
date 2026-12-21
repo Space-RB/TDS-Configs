@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
+| Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
