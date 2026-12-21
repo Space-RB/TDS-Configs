@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1016 recorded strategies available for this map**
+**📦 1017 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1034,6 +1034,7 @@ Select a strategy below and open its config file.
 | 1014 | 2026-12-21 01:30 UTC | Hardcore | — | Electroshocker, Military Base, Warden, Mortar, Crook Boss | [Open](1014-2026-12-21-01-30-39.txt) |
 | 1015 | 2026-12-21 01:44 UTC | Hardcore | — | Warden, Electroshocker, Ranger, Military Base, Mortar | [Open](1015-2026-12-21-01-44-15.txt) |
 | 1016 | 2026-12-21 01:44 UTC | Hardcore | — | Warden, Electroshocker, Ranger, Military Base, Mortar | [Open](1016-2026-12-21-01-44-24.txt) |
+| 1017 | 2026-12-21 02:04 UTC | Hardcore | — | Ranger, Military Base, Mortar, Militant, Electroshocker | [Open](1017-2026-12-21-02-04-11.txt) |
 
 </div>
 
