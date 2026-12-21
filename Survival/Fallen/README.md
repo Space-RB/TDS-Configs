@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Coral Deep | 4 | [Open](Coral%20Deep/README.md) |
 | Simplicity | 173 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -37,7 +38,6 @@ Choose one of the categories below to continue.
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield | 4 | [Open](Wrecked%20Battlefield/README.md) |
-| Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
