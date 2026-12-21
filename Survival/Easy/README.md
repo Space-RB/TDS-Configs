@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
+| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -26,7 +26,6 @@ Choose one of the categories below to continue.
 | Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
-| Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Night Station | 3 | [Open](Night%20Station/README.md) |
@@ -42,6 +41,7 @@ Choose one of the categories below to continue.
 | U-Turn | 2 | [Open](U-Turn/README.md) |
 | Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
+| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
 | Chess Board | 1 | [Open](Chess%20Board/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Cyber City | 1 | [Open](Cyber%20City/README.md) |
