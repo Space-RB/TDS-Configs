@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
+| Meltdown | 2 | [Open](Meltdown/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -39,6 +39,7 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
+| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
 | Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
@@ -50,7 +51,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
-| Meltdown | 1 | [Open](Meltdown/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
