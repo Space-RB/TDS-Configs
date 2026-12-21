@@ -1,0 +1,33 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Gatling Gun", "Commander", "Mercenary Base", "Star Cannon")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -100.8430404663086, 25.200000762939453, -2.204108953475952)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -100.63320922851562, 25.200002670288086, -13.322200775146484)
+
+-- [[ END OF STRATEGY ]]
