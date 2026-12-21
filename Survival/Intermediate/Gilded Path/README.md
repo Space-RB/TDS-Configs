@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-12 17:49 UTC | Intermediate | — | Soldier, Shotgunner, None | [Open](1-2026-12-12-17-49-26.txt) |
 | 2 | 2026-12-12 17:54 UTC | Intermediate | — | Soldier, Shotgunner, None | [Open](2-2026-12-12-17-54-18.txt) |
+| 3 | 2026-12-21 18:30 UTC | Intermediate | — | Elf Camp, Commander, Ranger, Trapper, EvolvedKingpin | [Open](3-2026-12-21-18-30-02.txt) |
 
 </div>
 
