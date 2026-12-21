@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Meltdown | 2 | [Open](Meltdown/README.md) |
+| Forgetten Docks | 1 | [Open](Forgetten%20Docks/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -38,6 +38,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
+| Meltdown | 2 | [Open](Meltdown/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | U-Turn | 2 | [Open](U-Turn/README.md) |
