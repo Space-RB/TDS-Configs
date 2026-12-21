@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 103 recorded strategies available for this map**
+**📦 104 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -121,6 +121,7 @@ Select a strategy below and open its config file.
 | 101 | 2026-12-15 23:19 UTC | Easy | — | EvolvedOperator, Commander, DJ Booth, Hacker, Shotgunner | [Open](101-2026-12-15-23-19-24.txt) |
 | 102 | 2026-12-17 03:11 UTC | Easy | HiddenEnemies | Golden Soldier, Shotgunner, EvolvedJuggernaut, EvolvedEnforcer, None | [Open](102-2026-12-17-03-11-02.txt) |
 | 103 | 2026-12-18 15:59 UTC | Easy | HiddenEnemies | Golden Soldier, Shotgunner, EvolvedOperator, Executioner, Electroshocker | [Open](103-2026-12-18-15-59-28.txt) |
+| 104 | 2026-12-21 20:57 UTC | Easy | — | Shotgunner, Soldier, None | [Open](104-2026-12-21-20-57-13.txt) |
 
 </div>
 
