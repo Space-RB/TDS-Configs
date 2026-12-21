@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
-| Simplicity | 160 | [Open](Simplicity/README.md) |
+| Simplicity | 161 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
@@ -49,6 +48,7 @@ Choose one of the categories below to continue.
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
+| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Iceville | 1 | [Open](Iceville/README.md) |
