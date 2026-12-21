@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 2 | [Open](Chess%20Board/README.md) |
+| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
@@ -29,6 +29,7 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
+| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
