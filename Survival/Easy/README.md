@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
+| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Gilded Path | 103 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 85 | [Open](Dead%20Ahead/README.md) |
@@ -25,6 +25,7 @@ Choose one of the categories below to continue.
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
+| Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
@@ -51,7 +52,6 @@ Choose one of the categories below to continue.
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
-| Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
