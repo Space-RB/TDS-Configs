@@ -16,13 +16,12 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
+| U-Turn | 18 | [Open](U-Turn/README.md) |
 | Simplicity | 60 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Cataclysm | 18 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 17 | [Open](Black%20Spot%20Exchange/README.md) |
-| U-Turn | 17 | [Open](U-Turn/README.md) |
 | Retro Crossroads | 12 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
@@ -40,6 +39,7 @@ Choose one of the categories below to continue.
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
