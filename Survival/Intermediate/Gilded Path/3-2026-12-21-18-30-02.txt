@@ -1,0 +1,36 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Elf Camp", "Commander", "Ranger", "Trapper", "EvolvedKingpin")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+TDS:Place("Elf Camp", 25.890050888061523, 0.9245885610580444, 36.76282501220703)
+TDS:Place("Elf Camp", 26.171401977539062, 0.8832358121871948, 40.65554428100586)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", 13.5078125, 0.9694894552230835, -14.766351699829102)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("Elf Camp", 25.901403427124023, 0.9419122934341431, 33.64208221435547)
+TDS:Place("Elf Camp", 25.747520446777344, 0.9661738872528076, 30.216411590576172)
+
+-- [ Wave 6 ] --
+TDS:Place("Commander", 12.001659393310547, 0.98710036277771, -18.01300621032715)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Trapper", 8.969398498535156, 0.9814218282699585, -18.229734420776367)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
