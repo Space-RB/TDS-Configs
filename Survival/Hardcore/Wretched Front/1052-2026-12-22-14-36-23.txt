@@ -1,0 +1,78 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StarCannonMin = 100
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Ranger", "Mortar", "Military Base", "Trapper")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Trapper", 11.209210395812988, 0.5189825892448425, -14.350552558898926)
+TDS:Place("Trapper", 7.859869956970215, 0.45062434673309326, -12.044517517089844)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", -7.056340217590332, -0.10004997253417969, -11.73549747467041)
+
+-- [ Wave 4 ] --
+TDS:Place("Trapper", -0.9509375095367432, 0.1145016998052597, -8.749855995178223)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", -0.5233349800109863, 0.3273185193538666, -15.541349411010742)
+TDS:Place("Trapper", -9.08298110961914, 0.20141661167144775, -18.11103057861328)
+
+-- [ Wave 6 ] --
+TDS:Place("Trapper", -13.631193161010742, -0.4364304542541504, -7.375251293182373)
+
+-- [ Wave 10 ] --
+TDS:Place("Mortar", 6.9042205810546875, 2.860041618347168, -0.8390073776245117)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -6.480474472045898, 4.636651992797852, 14.77946662902832)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Place("Mortar", 9.988656997680664, 3.1532535552978516, -0.9575889110565186)
+TDS:Upgrade(10)
+
+-- [ Wave 21 ] --
+TDS:Place("Mortar", 8.672285079956055, 3.3030691146850586, 2.0033862590789795)
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
