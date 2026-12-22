@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
-| Simplicity | 164 | [Open](Simplicity/README.md) |
+| Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield II | 7 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
+| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
