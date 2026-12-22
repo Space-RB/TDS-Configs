@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 61 recorded strategies available for this map**
+**📦 62 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -79,6 +79,7 @@ Select a strategy below and open its config file.
 | 59 | 2026-12-18 11:26 UTC | Molten | ExplodingEnemies, Limitation | Brawler, Hacker, Shotgunner, EvolvedJuggernaut, DJ Booth | [Open](59-2026-12-18-11-26-58.txt) |
 | 60 | 2026-12-18 11:34 UTC | Molten | ExplodingEnemies, Limitation | Brawler, Hacker, Shotgunner, EvolvedJuggernaut, DJ Booth | [Open](60-2026-12-18-11-34-23.txt) |
 | 61 | 2026-12-22 21:49 UTC | Molten | — | Farm, Commander, Assassin, Ranger, Minigunner | [Open](61-2026-12-22-21-49-17.txt) |
+| 63 | 2026-12-22 22:08 UTC | Molten | — | Farm, Commander, Assassin, Ranger, Minigunner | [Open](63-2026-12-22-22-08-36.txt) |
 
 </div>
 
