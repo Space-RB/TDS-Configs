@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-09 02:30 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies | Golden Scout, None | [Open](1-2026-11-09-02-30-29.txt) |
 | 2 | 2026-12-01 19:18 UTC | Molten | HiddenEnemies | Warlock, Slasher, EvolvedEnforcer, Farm, Golden Soldier | [Open](2-2026-12-01-19-18-33.txt) |
+| 3 | 2026-12-22 18:56 UTC | Molten | — | Cowboy, Commander, Crook Boss, Military Base, Scout | [Open](3-2026-12-22-18-56-26.txt) |
 
 </div>
 
