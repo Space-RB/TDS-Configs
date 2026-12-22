@@ -1,0 +1,99 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ranger", "Militant", "Electroshocker", "Military Base", "Brawler")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Brawler", -3.1891446113586426, 1.0058748722076416, -34.985687255859375)
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", -9.322010040283203, 1.0083775520324707, -33.86146926879883)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", -5.994575500488281, 0.979644775390625, -34.369529724121094)
+TDS:Upgrade(3)
+TDS:Place("Electroshocker", -9.800174713134766, 0.9828150868415833, -30.859310150146484)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Brawler", -4.898496627807617, 1.0787123441696167, -41.6577262878418)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", -6.440001487731934, 0.9467247724533081, -30.80309295654297)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Military Base", 13.800960540771484, 1.4399535655975342, -31.068397521972656)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Electroshocker", -3.8369808197021484, 0.9770458936691284, -32.5247688293457)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Brawler", -1.350630283355713, 0.9753756523132324, -31.709781646728516)
+TDS:Upgrade(9)
+TDS:Place("Brawler", -7.436020374298096, 0.9441123604774475, -27.996315002441406)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", -7.710051536560059, -0.13556629419326782, -11.860237121582031)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("Militant", 2.3182132244110107, 0.14247828722000122, 1.579749584197998)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Place("Militant", -3.7320382595062256, 0.9727550148963928, -29.421594619750977)
+TDS:Upgrade(13)
+TDS:Place("Militant", 0.048989295959472656, 1.0153889656066895, -33.82937240600586)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", -10.251136779785156, 0.9695909023284912, -27.85294532775879)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 18 ] --
+TDS:Place("Brawler", 1.0641403198242188, 1.1273123025894165, -39.10686111450195)
+TDS:Upgrade(16)
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+TDS:Place("Electroshocker", -1.2308235168457031, 0.7451863288879395, -23.994667053222656)
+TDS:Upgrade(17)
+
+-- [ Wave 20 ] --
+TDS:Place("Electroshocker", -4.616300582885742, -0.01054585725069046, -10.447549819946289)
+TDS:Upgrade(18)
+
+-- [[ END OF STRATEGY ]]
