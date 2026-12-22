@@ -1,0 +1,94 @@
+_G.AutoChain = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Turret", "DJ Booth", "Engineer", "Farm")
+TDS:Mode("Fallen")
+TDS:GameInfo("Wrecked Battlefield II", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -2.690589427947998, -0.02595198154449463, 9.219792366027832)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 13.599875450134277, -0.7432087659835815, 11.390822410583496)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Engineer", -1.9394702911376953, 0.18216544389724731, 3.358513832092285)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", 13.772258758544922, -0.7803981900215149, 15.1424560546875)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", -8.106229782104492, 0.27909183502197266, 2.6540298461914062)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Engineer", -7.694995880126953, 0.6597038507461548, -0.30467700958251953)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", 13.897473335266113, -0.9351941347122192, 19.219650268554688)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Engineer", -7.930515289306641, 0.06034243106842041, 8.783527374267578)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", 14.451940536499023, -0.8916112184524536, 7.954896926879883)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("DJ Booth", 1.713707447052002, 0.056216657161712646, 1.6334362030029297)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Place("Engineer", 0.547954797744751, -0.19318383932113647, 9.135543823242188)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Place("Farm", 14.179777145385742, -1.2277870178222656, 22.951492309570312)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("Farm", 19.038423538208008, -0.13529235124588013, 0.7822284698486328)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Farm", 22.813213348388672, -0.04130595922470093, 0.5191612243652344)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
