@@ -1,0 +1,338 @@
+_G.AutoChain = true
+_G.AutoMilitary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Cowboy", "Commander", "Crook Boss", "Military Base", "Scout")
+TDS:Mode("Molten")
+TDS:GameInfo("Abyssal Trench", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", -3.765026092529297, 0.4474799633026123, -11.803474426269531)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -3.7381362915039062, 0.4474790692329407, -9.281706809997559)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", -3.7533111572265625, 0.44748085737228394, -14.321683883666992)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Cowboy", -3.8271484375, 0.4474816918373108, -16.831533432006836)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Cowboy", -3.5028610229492188, 0.44747820496559143, -6.750731468200684)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Cowboy", -3.7691307067871094, 0.44747743010520935, -4.243236541748047)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Place("Commander", 2.940877914428711, 0.4474807679653168, -14.42214584350586)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", 2.6142311096191406, 0.44747981429100037, -11.345256805419922)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Commander", 5.939023971557617, 0.4474809169769287, -14.830488204956055)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Commander", 5.732521057128906, 0.4474799633026123, -11.815317153930664)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Place("Crook Boss", 2.5282211303710938, 0.44747886061668396, -8.329771041870117)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Crook Boss", 2.507303237915039, 0.44747787714004517, -5.265345096588135)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Crook Boss", 5.689540863037109, 0.4474790096282959, -8.798468589782715)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 19 ] --
+TDS:Place("Crook Boss", 5.776317596435547, 0.4474782645702362, -5.744009017944336)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+
+-- [ Wave 27 ] --
+TDS:Place("Military Base", -4.563056945800781, 0.44748347997665405, -22.26631736755371)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Military Base", -0.05426025390625, 0.4474833011627197, -22.132020950317383)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Military Base", 4.405143737792969, 0.4474834203720093, -22.759729385375977)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Military Base", 8.91154670715332, 0.4474836587905884, -22.910192489624023)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Military Base", -2.7432708740234375, 0.4474846124649048, -26.480501174926758)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 28 ] --
+TDS:Place("Cowboy", -6.3274688720703125, 0.44748127460479736, -15.27276611328125)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Cowboy", -6.249767303466797, 0.4474804103374481, -12.611705780029297)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Cowboy", -6.325885772705078, 0.4474794864654541, -9.918206214904785)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Cowboy", -5.953876495361328, 0.4474785625934601, -7.358225345611572)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 29 ] --
+TDS:Place("Cowboy", -6.582389831542969, 0.44747769832611084, -4.75905704498291)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(19)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(15)
+TDS:Upgrade(19)
+
+-- [ Wave 32 ] --
+TDS:Place("Cowboy", 8.710622787475586, 0.4474812150001526, -14.826836585998535)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("Cowboy", 8.52117919921875, 0.44747936725616455, -8.90060806274414)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+TDS:Upgrade(18)
+
+-- [ Wave 33 ] --
+TDS:Place("Cowboy", 8.590570449829102, 0.4474782645702362, -5.559206962585449)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Cowboy", 8.515962600708008, 0.44748038053512573, -12.183101654052734)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Scout", 2.5050430297851562, 0.44747692346572876, -2.1668567657470703)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+
+-- [ Wave 34 ] --
+TDS:Place("Scout", 5.550138473510742, 0.44747722148895264, -2.4325881004333496)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Scout", 8.699466705322266, 0.44747716188430786, -2.2669897079467773)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Scout", 3.595804214477539, 0.4474761486053467, 0.6658504009246826)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Scout", 6.599773406982422, 0.44747617840766907, 0.6716063022613525)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("Scout", -4.110328674316406, 0.4474773108959198, -3.933713912963867)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+
+-- [ Wave 35 ] --
+TDS:Place("Scout", -7.831340789794922, 0.44747793674468994, -5.194880962371826)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Scout", -9.258010864257812, 0.4474793076515198, -8.869417190551758)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Place("Scout", -9.01865005493164, 0.44748079776763916, -13.525099754333496)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Place("Scout", 10.081594467163086, 0.4474811851978302, -14.467886924743652)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("Scout", 16.796878814697266, 0.4474792182445526, -8.602727890014648)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Place("Scout", 17.18532943725586, 0.44747814536094666, -5.440185546875)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Place("Scout", 16.938026428222656, 0.44748061895370483, -12.640449523925781)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Place("Scout", 16.93265151977539, 0.44748201966285706, -16.617528915405273)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Place("Scout", -0.3367347717285156, 0.4474753737449646, 2.545658588409424)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Place("Crook Boss", 59.665618896484375, 0.4415932595729828, -0.8463807106018066)
+TDS:Upgrade(44)
+TDS:Place("Crook Boss", 58.99620056152344, 0.4415919780731201, 2.717911720275879)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Place("Crook Boss", 68.44143676757812, 0.47396478056907654, -2.553985595703125)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Place("Crook Boss", 68.86174011230469, 0.5466601252555847, -6.05824089050293)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Upgrade(47)
+TDS:Place("Crook Boss", 72.31526184082031, 0.48815953731536865, -2.998196601867676)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+TDS:Upgrade(48)
+
+-- [[ END OF STRATEGY ]]
