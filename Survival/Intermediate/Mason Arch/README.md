@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-12 02:08 UTC | Intermediate | — | Brawler, Commander, DJ Booth, Crook Boss, Minigunner | [Open](1-2026-11-12-02-08-43.txt) |
+| 2 | 2026-12-22 14:27 UTC | Intermediate | — | EvolvedMechaBase, Farm, EvolvedKingpin, Cowboy, Commander | [Open](2-2026-12-22-14-27-23.txt) |
 
 </div>
 
