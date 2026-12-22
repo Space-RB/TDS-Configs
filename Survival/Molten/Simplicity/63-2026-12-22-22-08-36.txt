@@ -1,0 +1,76 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Commander", "Assassin", "Ranger", "Minigunner")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -18.05582046508789, 1.0000005960464478, -3.030923843383789)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 2.077322006225586, 1.866214632987976, -28.162296295166016)
+TDS:Upgrade(2)
+TDS:Place("Farm", 5.907377243041992, 1.8662145137786865, -28.000377655029297)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -18.40300750732422, 0.9999834895133972, -5.292415618896484)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Assassin", -11.933494567871094, 1.0000005960464478, -3.594785690307617)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Assassin", -1.2051677703857422, 0.9999831914901733, 3.5107593536376953)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Farm", 9.81106948852539, 1.557557225227356, -27.926353454589844)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Farm", 9.970908164978027, 1.8662152290344238, -32.128971099853516)
+TDS:Place("Farm", 5.528353214263916, 1.8662152290344238, -32.303627014160156)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Place("Assassin", 12.137067794799805, 0.9999932050704956, -10.046893119812012)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", 13.993284225463867, 1.8662152290344238, -31.96393394470215)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+TDS:Place("Assassin", 19.317367553710938, 0.9999979734420776, 12.744149208068848)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
