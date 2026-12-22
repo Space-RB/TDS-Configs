@@ -1,0 +1,101 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Accelerator", "Pyromancer", "EvolvedKingpin", "Militant")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", 5.947632789611816, 0.5947241187095642, -15.127117156982422)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -23.070941925048828, 0.6246910095214844, -30.66434669494629)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -21.679445266723633, 0.5159571766853333, -24.191482543945312)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -24.425640106201172, 0.59156334400177, -33.934879302978516)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Place("Farm", -25.302303314208984, 0.550258457660675, -37.6065559387207)
+TDS:Upgrade(5)
+TDS:Place("Farm", -23.17987060546875, 0.6949054002761841, -40.44772720336914)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Farm", -20.282451629638672, 0.9040277004241943, -38.41387176513672)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", 2.6050806045532227, 0.5241701602935791, -16.243228912353516)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Militant", -0.09861254692077637, 0.48463302850723267, -17.63306427001953)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(3)
+TDS:Place("Farm", -20.111648559570312, 0.9190420508384705, -34.87800216674805)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Place("Militant", -5.938457012176514, -0.15348589420318604, -8.611186981201172)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Militant", 12.42303466796875, 1.0457392930984497, 20.353328704833984)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedKingpin", -0.16360735893249512, 0.12244123220443726, -8.227191925048828)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Place("Pyromancer", 2.0796375274658203, 1.437016248703003, 30.78392219543457)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
