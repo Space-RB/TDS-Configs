@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Simplicity | 164 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 73 | [Open](Lay%20By/README.md) |
@@ -33,7 +34,6 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
-| Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
