@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 3 | [Open](Chess%20Board/README.md) |
+| Chess Board | 4 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
