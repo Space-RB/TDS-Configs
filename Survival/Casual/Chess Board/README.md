@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-13 06:15 UTC | Casual | — | Crook Boss, Minigunner, Cowboy, Turret, Ranger | [Open](1-2026-12-13-06-15-12.txt) |
 | 2 | 2026-12-18 22:12 UTC | Casual | — | Military Base, Farm, Electroshocker, Crook Boss, None | [Open](2-2026-12-18-22-12-46.txt) |
+| 3 | 2026-12-22 20:06 UTC | Casual | ExplodingEnemies, HiddenEnemies, Limitation, SpeedyEnemies | Golden Scout, Accelerator, DJ Booth, Turret, EvolvedEnforcer | [Open](3-2026-12-22-20-06-35.txt) |
 
 </div>
 
