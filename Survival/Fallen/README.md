@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
-| Simplicity | 173 | [Open](Simplicity/README.md) |
+| Simplicity | 174 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
@@ -41,6 +40,7 @@ Choose one of the categories below to continue.
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
+| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
