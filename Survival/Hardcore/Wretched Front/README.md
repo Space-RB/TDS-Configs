@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1046 recorded strategies available for this map**
+**📦 1047 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1064,6 +1064,7 @@ Select a strategy below and open its config file.
 | 1044 | 2026-12-22 09:45 UTC | Hardcore | — | Farm, EvolvedMechaBase, Pyromancer, Crook Boss, None | [Open](1044-2026-12-22-09-45-45.txt) |
 | 1045 | 2026-12-22 10:32 UTC | Hardcore | — | Farm, Boomerang, Freezer, Crook Boss, EvolvedMechaBase | [Open](1045-2026-12-22-10-32-37.txt) |
 | 1046 | 2026-12-22 10:43 UTC | Hardcore | — | Pyromancer, Shotgunner, None | [Open](1046-2026-12-22-10-43-55.txt) |
+| 1047 | 2026-12-22 10:58 UTC | Hardcore | — | Pyromancer, Shotgunner, None | [Open](1047-2026-12-22-10-58-51.txt) |
 
 </div>
 
