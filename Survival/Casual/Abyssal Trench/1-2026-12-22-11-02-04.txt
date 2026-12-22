@@ -1,0 +1,86 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Accelerator", "Golden Scout", "Medic", "Commander")
+TDS:Mode("Casual")
+TDS:GameInfo("Abyssal Trench", {"ExplodingEnemies", "Glass", "HealthyEnemies", "HiddenEnemies", "Limitation", "SpeedyEnemies"})
+TDS:Ready()
+TDS:Place("Scout", -3.5274314880371094, 0.44747960567474365, -10.840472221374512)
+TDS:Place("Scout", -3.5274314880371094, 0.4474806785583496, -13.880472183227539)
+TDS:Place("Scout", -3.5274314880371094, 0.4474785327911377, -7.800472259521484)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Commander", 2.5488357543945312, 0.4474789500236511, -8.655935287475586)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("DJ Booth", 2.602872848510742, 0.4474809169769287, -14.901026725769043)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Scout", -6.160148620605469, 0.44748032093048096, -12.360471725463867)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Scout", -6.160148620605469, 0.447479248046875, -9.320472717285156)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Medic", -3.7559967041015625, 0.4474817216396332, -16.911867141723633)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Medic", -6.388713836669922, 0.44748130440711975, -15.391866683959961)
+TDS:Upgrade(9)
+TDS:Place("Scout", -8.792865753173828, 0.44747990369796753, -10.840472221374512)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Commander", 2.602872848510742, 0.4474796652793884, -10.861026763916016)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", 2.602872848510742, 0.4474796652793884, -10.861026763916016)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 14 ] --
+TDS:Place("Accelerator", 2.5602378845214844, 0.44747862219810486, -7.607240676879883)
+
+-- [[ END OF STRATEGY ]]
