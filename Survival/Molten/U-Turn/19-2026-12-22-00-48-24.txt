@@ -1,0 +1,211 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Cowboy", "Engineer", "EvolvedJuggernaut", "Commander")
+TDS:Mode("Molten")
+TDS:GameInfo("U-Turn", {"Committed", "Glass"})
+TDS:Ready()
+TDS:Place("Cowboy", 15.160563468933105, 1.0000064373016357, -9.521743774414062)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", 12.622276306152344, 1.0000064373016357, -9.428479194641113)
+
+-- [ Wave 3 ] --
+TDS:Place("Cowboy", 10.082688331604004, 1.0000064373016357, -9.474223136901855)
+TDS:Place("Cowboy", 10.005487442016602, 1.0000064373016357, -6.935396671295166)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", 12.561260223388672, 1.0000064373016357, -6.889212131500244)
+
+-- [ Wave 5 ] --
+TDS:Place("Cowboy", 15.099547386169434, 1.0000064373016357, -6.982476711273193)
+
+-- [ Wave 6 ] --
+TDS:Place("Cowboy", 9.95633602142334, 1.0000064373016357, -4.395872116088867)
+TDS:Place("Cowboy", 12.495923042297363, 1.0000064373016357, -4.350052356719971)
+TDS:Place("Cowboy", 15.080160140991211, 1.0000064373016357, -4.366901874542236)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("Engineer", 8.888648986816406, 1.0000064373016357, -1.8182482719421387)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Engineer", 3.854753017425537, 1.0000064373016357, -1.5308339595794678)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Engineer", 3.3050713539123535, 1.0000064373016357, -4.520725250244141)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Place("Engineer", 8.888648986816406, 1.0000064373016357, 1.2217516899108887)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Engineer", 3.793818473815918, 1.0000064373016357, -7.494409084320068)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Engineer", 3.005826950073242, 1.0000064373016357, 1.388228416442871)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(15)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(10)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(15)
+TDS:Place("Commander", 11.922157287597656, 1.0000064373016357, -1.619687557220459)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Commander", 11.911887168884277, 1.0000064373016357, 1.4202947616577148)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Commander", 10.056869506835938, 1.0000064373016357, 4.028326034545898)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+
+-- [ Wave 25 ] --
+TDS:Place("Gatling Gun", 3.300806999206543, 1.0000064373016357, 5.133464813232422)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Place("EvolvedJuggernaut", -0.15686607360839844, 1.0000064373016357, -2.0088632106781006)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(10)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
