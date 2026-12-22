@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 8 | [Open](Lay%20By/README.md) |
+| Lay By | 9 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
