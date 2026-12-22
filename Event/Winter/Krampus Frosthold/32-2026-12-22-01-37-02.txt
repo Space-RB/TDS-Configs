@@ -1,0 +1,29 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Minigunner", "Gatling Gun", "Pyromancer", "Mercenary Base", "Military Base")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -101.32108306884766, 25.200000762939453, -2.2520384788513184)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Military Base", -104.22859191894531, 25.19999885559082, 16.088294982910156)
+
+-- [[ END OF STRATEGY ]]
