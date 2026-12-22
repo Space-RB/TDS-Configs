@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 18 recorded strategies available for this map**
+**📦 19 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -36,6 +36,7 @@ Select a strategy below and open its config file.
 | 16 | 2026-12-10 02:12 UTC | Molten | — | Cowboy, Crook Boss, Militant, Military Base, Electroshocker | [Open](16-2026-12-10-02-12-51.txt) |
 | 17 | 2026-12-10 02:19 UTC | Molten | — | Cowboy, Crook Boss, Militant, Military Base, Electroshocker | [Open](17-2026-12-10-02-19-24.txt) |
 | 18 | 2026-12-18 14:40 UTC | Molten | Glass, HiddenEnemies, Limitation | DJ Booth, EvolvedOperator, EvolvedEnforcer, EvolvedJuggernaut, Commander | [Open](18-2026-12-18-14-40-31.txt) |
+| 19 | 2026-12-22 09:08 UTC | Molten | — | EvolvedOperator, EvolvedJuggernaut, DJ Booth, Hacker, Slasher | [Open](19-2026-12-22-09-08-18.txt) |
 
 </div>
 
