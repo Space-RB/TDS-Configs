@@ -1,0 +1,68 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Shotgunner", "None", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Summer Castle", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", 11.222856521606445, 0.9261596202850342, 13.741681098937988)
+TDS:Upgrade(1)
+TDS:Place("Soldier", 8.145870208740234, 0.9125745296478271, 13.461748123168945)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Soldier", 14.376529693603516, 0.9424493312835693, 13.332709312438965)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Soldier", 4.600863456726074, 0.9156102538108826, 13.916431427001953)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Soldier", 8.992128372192383, 0.9267585277557373, 10.465740203857422)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Soldier", 5.51025390625, 0.9099798202514648, 10.562549591064453)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+TDS:Place("Soldier", 12.846233367919922, 0.9440422058105469, 10.737720489501953)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Place("Soldier", 3.0082740783691406, 0.9092507362365723, 8.815686225891113)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
