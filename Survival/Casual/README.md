@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
+| Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
