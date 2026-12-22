@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
+| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
@@ -27,6 +27,7 @@ Choose one of the categories below to continue.
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
+| Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
@@ -39,7 +40,6 @@ Choose one of the categories below to continue.
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
 | Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
-| Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Moon Base | 1 | [Open](Moon%20Base/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
