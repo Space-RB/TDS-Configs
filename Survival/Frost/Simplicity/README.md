@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 162 recorded strategies available for this map**
+**📦 163 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -180,6 +180,7 @@ Select a strategy below and open its config file.
 | 160 | 2026-12-20 14:35 UTC | Frost | — | Freezer, Shotgunner, Brawler, None | [Open](160-2026-12-20-14-35-36.txt) |
 | 161 | 2026-12-21 09:13 UTC | Frost | — | Farm, Engineer, EvolvedKingpin, Commander, Assassin | [Open](161-2026-12-21-09-13-21.txt) |
 | 162 | 2026-12-22 02:20 UTC | Frost | — | Brawler, Shotgunner, Freezer, None | [Open](162-2026-12-22-02-20-04.txt) |
+| 163 | 2026-12-22 02:27 UTC | Frost | — | Brawler, Shotgunner, Freezer, None | [Open](163-2026-12-22-02-27-23.txt) |
 
 </div>
 
