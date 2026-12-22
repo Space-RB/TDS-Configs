@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
+| Lay By | 8 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
-| Lay By | 7 | [Open](Lay%20By/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -36,6 +35,7 @@ Choose one of the categories below to continue.
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
+| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
