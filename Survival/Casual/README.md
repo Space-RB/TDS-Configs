@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
+| Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
@@ -47,6 +47,7 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
+| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
 
