@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 61 | [Open](Simplicity/README.md) |
+| Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
