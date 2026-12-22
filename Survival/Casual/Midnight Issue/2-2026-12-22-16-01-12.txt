@@ -1,0 +1,64 @@
+_G.AntiLag = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Sniper", "Demoman", "Soldier", "Ace Pilot")
+TDS:Mode("Casual")
+TDS:GameInfo("Midnight Issue", {})
+TDS:Ready()
+TDS:Place("Ace Pilot", 24.79545021057129, 49.927284240722656, -5.8830718994140625)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Ace Pilot", 27.65060043334961, 49.927791595458984, -20.117597579956055)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Demoman", 22.549633026123047, 49.92741394042969, -14.753067970275879)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Ace Pilot", 14.923121452331543, 49.92730712890625, -7.472901344299316)
+
+-- [ Wave 9 ] --
+TDS:Place("Ace Pilot", 11.82917594909668, 49.92729949951172, -7.022983551025391)
+TDS:Place("Ace Pilot", 8.660553932189941, 49.927303314208984, -7.3167924880981445)
+TDS:Place("Ace Pilot", 15.341852188110352, 49.92744064331055, -16.408462524414062)
+TDS:Place("Ace Pilot", 12.320718765258789, 49.927433013916016, -15.858415603637695)
+TDS:Place("Ace Pilot", 9.28890323638916, 49.92743682861328, -16.083824157714844)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
