@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 85 recorded strategies available for this map**
+**📦 86 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -103,6 +103,7 @@ Select a strategy below and open its config file.
 | 83 | 2026-12-19 15:16 UTC | Easy | — | Military Base, Golden Scout, None | [Open](83-2026-12-19-15-16-41.txt) |
 | 84 | 2026-12-19 21:06 UTC | Easy | — | Trapper, Gatling Gun, Medic, EvolvedMechaBase, None | [Open](84-2026-12-19-21-06-30.txt) |
 | 85 | 2026-12-20 19:49 UTC | Easy | — | Militant, Farm, None | [Open](85-2026-12-20-19-49-16.txt) |
+| 86 | 2026-12-22 16:34 UTC | Easy | — | Soldier, None | [Open](86-2026-12-22-16-34-43.txt) |
 
 </div>
 
