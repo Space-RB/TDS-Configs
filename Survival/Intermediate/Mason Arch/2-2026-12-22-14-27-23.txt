@@ -1,0 +1,49 @@
+_G.AutoChain = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Farm", "EvolvedKingpin", "Cowboy", "Commander")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cowboy", -3.186356544494629, 1.3999929428100586, 43.411399841308594)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", 3.046973705291748, 1.399992823600769, 43.66488265991211)
+
+-- [ Wave 3 ] --
+TDS:Place("Cowboy", 3.0015358924865723, 1.3999933004379272, 41.12528991699219)
+TDS:Place("Cowboy", -2.8705339431762695, 1.3999934196472168, 40.89262390136719)
+
+-- [ Wave 4 ] --
+TDS:Place("Cowboy", -5.206820487976074, 1.3999931812286377, 41.83247756958008)
+TDS:Place("Cowboy", 5.246683120727539, 1.3999930620193481, 42.3155632019043)
+
+-- [ Wave 5 ] --
+TDS:Place("Commander", 2.8724172115325928, 1.3999937772750854, 38.338279724121094)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
