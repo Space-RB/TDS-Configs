@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
+| Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
@@ -31,7 +32,6 @@ Choose one of the categories below to continue.
 | Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
 | U-Turn | 3 | [Open](U-Turn/README.md) |
 | Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
-| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
