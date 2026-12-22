@@ -16,11 +16,12 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 19 | [Open](Retro%20Crossroads/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Simplicity | 175 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
+| Retro Crossroads | 19 | [Open](Retro%20Crossroads/README.md) |
 | U-Turn | 16 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
@@ -54,7 +55,6 @@ Choose one of the categories below to continue.
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
-| Four Seasons | 1 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 1 | [Open](Gilded%20Path/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
