@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-12-10 23:03 UTC | Intermediate | — | Scout, Shotgunner, None | [Open](7-2026-12-10-23-03-56.txt) |
 | 8 | 2026-12-22 14:29 UTC | Intermediate | — | EvolvedMechaBase, Farm, EvolvedKingpin, Cowboy, Commander | [Open](8-2026-12-22-14-29-49.txt) |
 | 9 | 2026-12-22 14:38 UTC | Intermediate | — | EvolvedMechaBase, Farm, EvolvedKingpin, Cowboy, Commander | [Open](9-2026-12-22-14-38-17.txt) |
+| 10 | 2026-12-22 14:38 UTC | Intermediate | — | EvolvedMechaBase, Farm, EvolvedKingpin, Cowboy, Commander | [Open](10-2026-12-22-14-38-41.txt) |
 
 </div>
 
