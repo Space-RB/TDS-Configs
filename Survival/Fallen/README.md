@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Simplicity | 173 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -47,10 +47,10 @@ Choose one of the categories below to continue.
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
-| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 | Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
+| Wrecked Battlefield II | 2 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
