@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
+| Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
@@ -27,10 +27,10 @@ Choose one of the categories below to continue.
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
+| Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
-| Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
