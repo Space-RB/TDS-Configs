@@ -1,0 +1,114 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ranger", "Militant", "Electroshocker", "Military Base", "Pyromancer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -11.199760437011719, 1.042675495147705, -35.25615692138672)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", -8.548416137695312, 0.9989803433418274, -33.76888656616211)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", -5.3356194496154785, 0.9785696864128113, -33.7774658203125)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", -2.296355962753296, 1.0010873079299927, -33.8443717956543)
+
+-- [ Wave 6 ] --
+TDS:Place("Electroshocker", -8.088624000549316, 0.9646570086479187, -30.79987335205078)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Pyromancer", -11.13432788848877, 1.0100901126861572, -32.170555114746094)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("Pyromancer", -10.755810737609863, 0.9742841124534607, -29.092674255371094)
+TDS:Place("Militant", -7.050077438354492, 0.9412950277328491, -27.942773818969727)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", 4.595738410949707, 0.5227086544036865, -14.918594360351562)
+TDS:Upgrade(9)
+TDS:Place("Militant", -3.875171661376953, -0.06240992993116379, 5.470949172973633)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Electroshocker", -5.419258117675781, 1.5016937255859375, 28.082605361938477)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Place("Militant", -4.531505584716797, 1.3968486785888672, 39.44758987426758)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Place("Militant", -4.526097297668457, 0.948585033416748, -30.131568908691406)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", -1.5820894241333008, 0.9752916693687439, -30.88947296142578)
+TDS:Upgrade(14)
+TDS:Place("Militant", 3.0610263347625732, 1.0014100074768066, -29.37839698791504)
+
+-- [ Wave 18 ] --
+TDS:Place("Pyromancer", -6.920133590698242, -0.1005740761756897, -12.116842269897461)
+TDS:Upgrade(16)
+TDS:Place("Electroshocker", -1.9398393630981445, 0.6830784678459167, -22.804306030273438)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 19 ] --
+TDS:Place("Militant", 8.7122220993042, 0.4722360372543335, -14.044139862060547)
+TDS:Upgrade(18)
+TDS:Place("Electroshocker", -4.34743070602417, -0.0016202852129936218, -10.025884628295898)
+
+-- [ Wave 20 ] --
+TDS:Place("Militant", -2.393134593963623, 1.472745418548584, 27.7924747467041)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 21 ] --
+TDS:Place("Pyromancer", 0.5365395545959473, 1.4473799467086792, 28.931062698364258)
+TDS:Place("Pyromancer", 3.7682628631591797, 1.4171385765075684, 29.032791137695312)
+TDS:Upgrade(22)
+TDS:Upgrade(21)
+TDS:Place("Militant", 4.78144645690918, 1.401162028312683, 33.26573944091797)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(23)
+TDS:Place("Militant", 0.21598386764526367, 1.45987868309021, 32.83702850341797)
+TDS:Upgrade(24)
+
+-- [ Wave 23 ] --
+TDS:Place("Pyromancer", 1.5929012298583984, 1.4455196857452393, 37.16425704956055)
+TDS:Place("Pyromancer", -4.477495193481445, 1.2929418087005615, 44.25078582763672)
+TDS:Place("Militant", -10.067481994628906, 1.0253528356552124, -34.757240295410156)
+TDS:Upgrade(27)
+
+-- [[ END OF STRATEGY ]]
