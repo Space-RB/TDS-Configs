@@ -1,0 +1,92 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedMechaBase", "Pyromancer", "Crook Boss", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -12.738618850708008, 1.5418490171432495, 29.943111419677734)
+TDS:Place("Farm", -12.992656707763672, 1.410507082939148, 33.588111877441406)
+TDS:Place("Farm", -13.610859870910645, 1.2847588062286377, 37.618019104003906)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -13.414013862609863, 1.1652367115020752, 41.71273422241211)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -18.041074752807617, 1.104762315750122, 41.025482177734375)
+TDS:Upgrade(5)
+TDS:Place("Farm", -9.085184097290039, 1.2265007495880127, 42.66166687011719)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -4.826201438903809, 1.3536334037780762, 41.209224700927734)
+TDS:Upgrade(7)
+TDS:Place("Farm", 3.5720620155334473, 1.4363336563110352, 43.95148468017578)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", 3.6099023818969727, 1.4303303956985474, 39.92498779296875)
+TDS:Upgrade(9)
+TDS:Place("Farm", 3.396358013153076, 1.4193791151046753, 35.38578414916992)
+TDS:Upgrade(10)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Place("Pyromancer", -3.468294143676758, 1.4929237365722656, 33.071067810058594)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(11)
+TDS:Place("Pyromancer", 13.210253715515137, 1.2208900451660156, 28.016204833984375)
+TDS:Upgrade(12)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(12)
+TDS:Place("Pyromancer", 13.837822914123535, 1.1429845094680786, 24.96607208251953)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedMechaBase", 2.4334959983825684, 1.4300029277801514, 29.169918060302734)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", -3.544661521911621, 1.4878227710723877, 30.032026290893555)
+
+-- [[ END OF STRATEGY ]]
