@@ -16,12 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
+| Retro Crossroads | 19 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 175 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
-| Retro Crossroads | 18 | [Open](Retro%20Crossroads/README.md) |
 | U-Turn | 16 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 10 | [Open](Dusty%20Bridges/README.md) |
@@ -42,6 +41,7 @@ Choose one of the categories below to continue.
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
+| Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
