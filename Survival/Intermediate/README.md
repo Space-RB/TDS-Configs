@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 4 | [Open](Chess%20Board/README.md) |
+| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 7 | [Open](Lay%20By/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
+| Chess Board | 4 | [Open](Chess%20Board/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
@@ -42,7 +43,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
-| Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
