@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 76 recorded strategies available for this map**
+**📦 77 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -94,6 +94,7 @@ Select a strategy below and open its config file.
 | 74 | 2026-12-22 19:44 UTC | Frost | Fog | Trapper, EvolvedMechaBase, Time Dilator, DJ Booth, Gatling Gun | [Open](74-2026-12-22-19-44-01.txt) |
 | 75 | 2026-12-22 20:14 UTC | Frost | — | Trapper, EvolvedMechaBase, DJ Booth, Gatling Gun, None | [Open](75-2026-12-22-20-14-56.txt) |
 | 76 | 2026-12-22 20:20 UTC | Frost | — | Trapper, EvolvedMechaBase, DJ Booth, Gatling Gun, None | [Open](76-2026-12-22-20-20-00.txt) |
+| 77 | 2026-12-22 20:21 UTC | Frost | — | Trapper, EvolvedMechaBase, DJ Booth, Gatling Gun, None | [Open](77-2026-12-22-20-21-20.txt) |
 
 </div>
 
