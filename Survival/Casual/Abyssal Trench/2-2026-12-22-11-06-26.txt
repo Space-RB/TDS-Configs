@@ -1,0 +1,78 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Accelerator", "Golden Scout", "Medic", "Commander")
+TDS:Mode("Casual")
+TDS:GameInfo("Abyssal Trench", {"ExplodingEnemies", "Glass", "HealthyEnemies", "HiddenEnemies", "Limitation", "SpeedyEnemies"})
+TDS:Ready()
+TDS:Place("Scout", -3.5464401245117188, 0.44747889041900635, -8.777571678161621)
+TDS:Place("Scout", -3.5464401245117188, 0.4474799633026123, -11.817571640014648)
+TDS:Place("Scout", -3.5464401245117188, 0.44748103618621826, -14.857571601867676)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("DJ Booth", 2.502317428588867, 0.4474809169769287, -14.880614280700684)
+
+-- [ Wave 6 ] --
+TDS:Place("Commander", 2.579030990600586, 0.44747963547706604, -10.84134292602539)
+TDS:Upgrade(5)
+TDS:Place("Scout", -6.179157257080078, 0.4474806487560272, -13.33757209777832)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+TDS:Place("Scout", -6.179157257080078, 0.44747960567474365, -10.297572135925293)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Accelerator", 2.579030990600586, 0.44747859239578247, -7.551342964172363)
+TDS:Upgrade(8)
+TDS:Place("Scout", 67.50452423095703, 0.441588819026947, 12.336076736450195)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Scout", 70.06063079833984, 0.5555295348167419, -14.982325553894043)
+TDS:Place("Scout", -3.562267303466797, 0.4474787712097168, -8.394452095031738)
+
+-- [[ END OF STRATEGY ]]
