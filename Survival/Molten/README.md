@@ -16,13 +16,14 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 14 | [Open](Retro%20Crossroads/README.md) |
+| The Heights | 2 | [Open](The%20Heights/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 21 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
+| Retro Crossroads | 14 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -61,7 +62,6 @@ Choose one of the categories below to continue.
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
-| The Heights | 1 | [Open](The%20Heights/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
 
 </div>
