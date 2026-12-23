@@ -1,0 +1,31 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "Accelerator", "EvolvedOperator", "EvolvedMechaBase")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -98.562744140625, 25.200000762939453, -6.205594062805176)
+TDS:Place("EvolvedOperator", -97.88090515136719, 25.200000762939453, -8.652366638183594)
+TDS:Place("EvolvedOperator", -96.10285949707031, 25.200000762939453, -6.8384904861450195)
+TDS:Place("EvolvedOperator", -96.76669311523438, 25.200000762939453, -4.409543037414551)
+TDS:Place("EvolvedOperator", -95.4210205078125, 25.200002670288086, -9.285262107849121)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
