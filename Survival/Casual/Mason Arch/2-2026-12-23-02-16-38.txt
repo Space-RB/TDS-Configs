@@ -1,0 +1,69 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "EvolvedOperator", "EvolvedJuggernaut", "Engineer", "Mortar")
+TDS:Mode("Casual")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -6.8149261474609375, 1.399959683418274, 47.02239227294922)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", 6.587719917297363, 1.3999593257904053, 47.301212310791016)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Mortar", 12.317523956298828, 7.193044185638428, 22.561683654785156)
+TDS:Upgrade(3)
+TDS:Place("Mortar", -12.364606857299805, 7.193044185638428, 21.456642150878906)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Mortar", -15.363987922668457, 7.193044185638428, 21.769119262695312)
+TDS:Place("Mortar", 15.262384414672852, 7.193044185638428, 21.807100296020508)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Engineer", -6.220159530639648, 1.399965763092041, 41.134979248046875)
+TDS:Place("Engineer", -6.610153675079346, 1.3999627828598022, 43.989295959472656)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Engineer", 6.264155864715576, 1.3999625444412231, 44.278480529785156)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Engineer", -0.20660734176635742, 1.0500080585479736, -40.990047454833984)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
