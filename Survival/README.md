@@ -16,13 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Casual | 114 | [Open](Casual/README.md) |
 | Hardcore | 1334 | [Open](Hardcore/README.md) |
 | Fallen | 555 | [Open](Fallen/README.md) |
 | Frost | 547 | [Open](Frost/README.md) |
 | Easy | 410 | [Open](Easy/README.md) |
 | Molten | 330 | [Open](Molten/README.md) |
 | Unknown | 259 | [Open](Unknown/README.md) |
-| Casual | 113 | [Open](Casual/README.md) |
 | Intermediate | 100 | [Open](Intermediate/README.md) |
 | Voidcore | 19 | [Open](Voidcore/README.md) |
 | Hardcore Easy | 13 | [Open](Hardcore%20Easy/README.md) |
