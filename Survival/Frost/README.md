@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 77 | [Open](Lay%20By/README.md) |
+| Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
+| Lay By | 77 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
@@ -58,7 +59,6 @@ Choose one of the categories below to continue.
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
-| Retro Rocket Arena | 1 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
