@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 19 | [Open](Lay%20By/README.md) |
+| Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Gilded Path | 110 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 88 | [Open](Dead%20Ahead/README.md) |
+| Lay By | 19 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
@@ -36,7 +37,6 @@ Choose one of the categories below to continue.
 | Cataclysm | 2 | [Open](Cataclysm/README.md) |
 | Forest Camp | 2 | [Open](Forest%20Camp/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
-| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
