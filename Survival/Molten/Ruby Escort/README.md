@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-19 20:01 UTC | Molten | — | Shotgunner, Pyromancer, Minigunner, Rocketeer, Boomerang | [Open](1-2026-11-19-20-01-46.txt) |
+| 2 | 2026-12-23 13:42 UTC | Molten | — | Pyromancer, Shotgunner, Engineer, Minigunner, Crook Boss | [Open](2-2026-12-23-13-42-45.txt) |
 
 </div>
 
