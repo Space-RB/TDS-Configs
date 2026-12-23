@@ -1,0 +1,105 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "DJ Booth", "Gatling Gun", "EvolvedKingpin", "EvolvedMechaBase")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("Pyromancer", -108.85953521728516, 25.200000762939453, -7.252959728240967)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -99.3393783569336, 25.19999885559082, 6.063824653625488)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Gatling Gun", -96.7710952758789, 25.20000457763672, -26.002031326293945)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", -81.04451751708984, 33.120750427246094, -0.3612551689147949)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Pyromancer", -95.86376190185547, 25.110212326049805, -3.543494701385498)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Pyromancer", -102.75724029541016, 25.450620651245117, 5.915362358093262)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Place("DJ Booth", -90.15843963623047, 25.155540466308594, -3.2034530639648438)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedMechaBase", -65.25545501708984, 25.503070831298828, 1.4572153091430664)
+TDS:Place("EvolvedMechaBase", -71.94927215576172, 25.503402709960938, -4.5670576095581055)
+TDS:Place("EvolvedMechaBase", -72.02040100097656, 25.50339126586914, -13.606778144836426)
+TDS:Place("Gatling Gun", -81.98753356933594, 30.013961791992188, 4.662079811096191)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("DJ Booth", -86.23274230957031, 25.503402709960938, 1.5244159698486328)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("EvolvedKingpin", -91.06748962402344, 25.503402709960938, -5.137986183166504)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("EvolvedKingpin", -89.56222534179688, 25.50291633605957, -7.7791547775268555)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("EvolvedKingpin", -88.03407287597656, 25.503402709960938, -4.674770355224609)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
