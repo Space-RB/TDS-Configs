@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-23 22:23 UTC | Fallen | — | Cryomancer, Boomerang, Hunter, Trapper, EvolvedOperator | [Open](1-2026-12-23-22-23-55.txt) |
+| 2 | 2026-12-23 22:34 UTC | Fallen | — | Cryomancer, Farm, Cowboy, Commander, Saboteur | [Open](2-2026-12-23-22-34-16.txt) |
 
 </div>
 
