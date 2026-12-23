@@ -16,13 +16,12 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
+| Black Spot Exchange | 6 | [Open](Black%20Spot%20Exchange/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
 | Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
-| Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Chess Board | 4 | [Open](Chess%20Board/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
@@ -37,6 +36,7 @@ Choose one of the categories below to continue.
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
+| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
