@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 17 recorded strategies available for this map**
+**📦 18 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -35,6 +35,7 @@ Select a strategy below and open its config file.
 | 15 | 2026-12-14 11:50 UTC | Easy | HiddenEnemies | Militant, EvolvedMechaBase, Ranger, None | [Open](15-2026-12-14-11-50-41.txt) |
 | 16 | 2026-12-18 03:36 UTC | Easy | — | Farm, Electroshocker, Crook Boss, EvolvedMechaBase, Boomerang | [Open](16-2026-12-18-03-36-31.txt) |
 | 17 | 2026-12-19 18:00 UTC | Easy | — | Militant, Shotgunner, None | [Open](17-2026-12-19-18-00-52.txt) |
+| 18 | 2026-12-23 15:05 UTC | Easy | — | Soldier, Shotgunner, None | [Open](18-2026-12-23-15-05-41.txt) |
 
 </div>
 
