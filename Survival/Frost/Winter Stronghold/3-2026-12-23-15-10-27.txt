@@ -1,0 +1,25 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Shotgunner", "Assassin", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Winter Stronghold", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Assassin", 34.54314422607422, -0.9999935626983643, -7.304746627807617)
+
+-- [ Wave 3 ] --
+TDS:Place("Assassin", 36.505340576171875, -0.9999935626983643, -4.706731796264648)
+
+-- [[ END OF STRATEGY ]]
