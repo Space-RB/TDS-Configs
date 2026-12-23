@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1074 recorded strategies available for this map**
+**📦 1075 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1092,6 +1092,7 @@ Select a strategy below and open its config file.
 | 1072 | 2026-12-23 19:55 UTC | Hardcore | — | Ace Pilot, Military Base, Freezer, EvolvedKingpin, Golden Scout | [Open](1072-2026-12-23-19-55-53.txt) |
 | 1073 | 2026-12-23 20:27 UTC | Hardcore | — | Farm, EvolvedMechaBase, Electroshocker, Golden Crook Boss, None | [Open](1073-2026-12-23-20-27-05.txt) |
 | 1074 | 2026-12-23 21:22 UTC | Hardcore | — | Farm, Electroshocker, Golden Crook Boss, EvolvedMechaBase, None | [Open](1074-2026-12-23-21-22-39.txt) |
+| 1075 | 2026-12-23 21:26 UTC | Hardcore | — | Farm, Electroshocker, Golden Crook Boss, EvolvedMechaBase, None | [Open](1075-2026-12-23-21-26-22.txt) |
 
 </div>
 
