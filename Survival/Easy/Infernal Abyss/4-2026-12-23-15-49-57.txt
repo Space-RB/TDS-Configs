@@ -1,0 +1,26 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Demoman", "Trapper", "Farm", "Ace Pilot", "Militant")
+TDS:Mode("Easy")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -22.39242935180664, 1.42697012424469, 22.825345993041992)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -21.404449462890625, 1.42697012424469, 25.705312728881836)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
