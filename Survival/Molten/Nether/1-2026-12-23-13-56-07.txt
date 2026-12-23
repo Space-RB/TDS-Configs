@@ -1,0 +1,115 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Shotgunner", "Engineer", "Minigunner", "Crook Boss")
+TDS:Mode("Molten")
+TDS:GameInfo("Nether", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", 5.371851921081543, 0.9147253036499023, 10.46249008178711)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", 11.24228572845459, 0.9147205352783203, 9.463850975036621)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Minigunner", 2.2037553787231445, 0.9223232269287109, 10.23965835571289)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -9.973152160644531, 0.9142189025878906, -3.116382598876953)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Place("Minigunner", 3.9673500061035156, 0.9149169921875, 7.763503551483154)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Crook Boss", -7.717376232147217, 0.9142179489135742, -4.283890724182129)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+TDS:Place("Engineer", 8.520828247070312, 0.9143352508544922, 5.3090410232543945)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Engineer", 1.0438594818115234, 0.9180917739868164, 4.679181098937988)
+TDS:Place("Engineer", -1.954599380493164, 0.9254179000854492, 4.178354740142822)
+TDS:Place("Engineer", 2.1658935546875, 0.9135551452636719, -2.9053211212158203)
+TDS:Place("Engineer", 6.296361923217773, 0.9137420654296875, -2.475731372833252)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Place("Crook Boss", -4.980998992919922, 0.9221954345703125, 4.012080192565918)
+TDS:Place("Crook Boss", -8.02099895477295, 0.914219856262207, 4.012080192565918)
+TDS:Place("Crook Boss", -12.255645751953125, 0.914219856262207, 4.319779396057129)
+TDS:Place("Crook Boss", -16.073314666748047, 0.9134531021118164, 2.2080936431884766)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(15)
+TDS:Place("Minigunner", -3.0592174530029297, 0.9142179489135742, -3.581721782684326)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Minigunner", -0.23721885681152344, 0.9142179489135742, -4.712175369262695)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
