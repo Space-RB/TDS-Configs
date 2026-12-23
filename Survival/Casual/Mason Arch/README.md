@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-23 14:24 UTC | Casual | — | Sniper, Demoman, Farm, Freezer, Soldier | [Open](1-2026-11-23-14-24-43.txt) |
 | 2 | 2026-12-23 02:16 UTC | Casual | — | DJ Booth, EvolvedOperator, EvolvedJuggernaut, Engineer, Mortar | [Open](2-2026-12-23-02-16-38.txt) |
+| 3 | 2026-12-23 12:11 UTC | Casual | — | DJ Booth, Engineer, EvolvedJuggernaut, EvolvedOperator, Mortar | [Open](3-2026-12-23-12-11-20.txt) |
 
 </div>
 
