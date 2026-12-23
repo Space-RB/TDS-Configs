@@ -16,15 +16,15 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chess Board | 3 | [Open](Chess%20Board/README.md) |
+| Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
-| Black Spot Exchange | 8 | [Open](Black%20Spot%20Exchange/README.md) |
 | Simplicity | 5 | [Open](Simplicity/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
+| Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
