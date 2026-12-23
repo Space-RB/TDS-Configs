@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Cyber City | 1 | [Open](Cyber%20City/README.md) |
+| Cyber City | 2 | [Open](Cyber%20City/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
