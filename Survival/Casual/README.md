@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
+| Infernal Abyss | 4 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -27,7 +27,7 @@ Choose one of the categories below to continue.
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
-| Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
+| Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
