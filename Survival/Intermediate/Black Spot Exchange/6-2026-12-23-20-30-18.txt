@@ -1,0 +1,59 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Farm", "Ace Pilot", "Militant", "Military Base")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -0.7921137809753418, 1.999135136604309, 3.9530863761901855)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -0.4414045810699463, 1.9991356134414673, 0.9693112373352051)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", 2.2457733154296875, 1.9991350173950195, 4.19970703125)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Place("Militant", -3.8247287273406982, 1.999135136604309, 3.7413153648376465)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Military Base", -2.35361385345459, 3.3596978187561035, 23.086021423339844)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 2.5913267135620117, 1.9991354942321777, 1.1794099807739258)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
