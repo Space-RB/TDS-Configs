@@ -1,0 +1,17 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Crook Boss", "Minigunner", "Boomerang", "Military Base")
+TDS:Mode("Sandbox")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Military Base", -14.329436302185059, 1.5182819366455078, 32.662296295166016)
+
+-- [[ END OF STRATEGY ]]
