@@ -1,0 +1,61 @@
+_G.AutoMoney = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.StartHubStrategy = "9806a1c7-2f52-4623-a974-02992076e37d"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Demoman", "Trapper", "Farm", "Ace Pilot", "Militant")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Autumn Falling", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", -0.16231441497802734, 0.9999662637710571, -31.00271987915039)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", 1.4533662796020508, 1.0000054836273193, -33.57782745361328)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -1.5901172161102295, 0.9999890923500061, -33.68655776977539)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 3.769534111022949, 0.9999877214431763, -35.54682922363281)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", -0.24373292922973633, 0.9999978542327881, -36.412147521972656)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 2.2355079650878906, 1.0000044107437134, -38.1713981628418)
+TDS:Place("Militant", 5.2304277420043945, 0.9999943971633911, -38.692989349365234)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
