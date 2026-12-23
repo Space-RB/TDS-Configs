@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
+| Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
@@ -46,9 +46,9 @@ Choose one of the categories below to continue.
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
+| Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
-| Winter Stronghold | 2 | [Open](Winter%20Stronghold/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
