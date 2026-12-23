@@ -1,0 +1,70 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, gui_hidden = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, rgb_speed = 2, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "DJ Booth", "Gatling Gun", "EvolvedKingpin", "Electroshocker")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("Pyromancer", -108.21165466308594, 25.200000762939453, -7.182060718536377)
+TDS:Place("Pyromancer", -86.60408782958984, 25.19999885559082, 16.045398712158203)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", -100.07569885253906, 25.200000762939453, -2.1028575897216797)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Electroshocker", -100.0743179321289, 25.200000762939453, -5.142857551574707)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", -96.95210266113281, 25.200000762939453, -1.7518349885940552)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Electroshocker", -97.05485534667969, 25.200000762939453, -4.790098190307617)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("Electroshocker", -93.95407104492188, 25.200000762939453, -1.3431894779205322)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Electroshocker", -100.03726196289062, 25.200000762939453, -8.182631492614746)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Electroshocker", -75.39557647705078, 25.20000457763672, -26.821149826049805)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
