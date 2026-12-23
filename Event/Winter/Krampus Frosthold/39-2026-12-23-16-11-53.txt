@@ -1,0 +1,57 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Minigunner", "Mortar", "Commander", "DJ Booth")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Place("Minigunner", -90.70487213134766, 25.200000762939453, -5.539626121520996)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Place("Minigunner", -93.75911712646484, 25.200000762939453, -5.493945121765137)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Place("Minigunner", -94.50935363769531, 25.200000762939453, -8.472846031188965)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Commander", -99.06478881835938, 25.200000762939453, -3.2662572860717773)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Place("Mortar", -58.70558166503906, 30.96834373474121, 5.14132022857666)
+TDS:Place("Mortar", -55.905113220214844, 29.876266479492188, 5.107949256896973)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
