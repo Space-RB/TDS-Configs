@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
+| Nether | 1 | [Open](Nether/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -48,6 +48,7 @@ Choose one of the categories below to continue.
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
+| Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
