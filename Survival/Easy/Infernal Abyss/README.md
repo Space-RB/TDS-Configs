@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-11-11 08:53 UTC | Easy | — | Soldier, Shotgunner, None | [Open](1-2026-11-11-08-53-05.txt) |
 | 2 | 2026-11-30 07:57 UTC | Easy | — | Militant, Crook Boss, Scout, Military Base, Minigunner | [Open](2-2026-11-30-07-57-03.txt) |
 | 3 | 2026-12-23 15:45 UTC | Easy | — | Demoman, Trapper, Farm, Ace Pilot, Militant | [Open](3-2026-12-23-15-45-24.txt) |
+| 4 | 2026-12-23 15:49 UTC | Easy | — | Demoman, Trapper, Farm, Ace Pilot, Militant | [Open](4-2026-12-23-15-49-57.txt) |
 
 </div>
 
