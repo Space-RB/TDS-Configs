@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-13 06:08 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](1-2026-12-13-06-08-37.txt) |
 | 2 | 2026-12-23 11:44 UTC | Molten | — | Farm, Brawler, EvolvedKingpin, EvolvedMechaBase, Golden Crook Boss | [Open](2-2026-12-23-11-44-47.txt) |
+| 3 | 2026-12-23 12:02 UTC | Molten | — | Farm, Brawler, EvolvedKingpin, EvolvedMechaBase, Golden Crook Boss | [Open](3-2026-12-23-12-02-02.txt) |
 
 </div>
 
