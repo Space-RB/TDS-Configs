@@ -1,0 +1,79 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ace Pilot", "Military Base", "Freezer", "EvolvedKingpin", "Golden Scout")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Ace Pilot", -2.515641689300537, 0.5234043598175049, -19.525190353393555)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Scout", -1.1432201862335205, 0.703203558921814, -23.197769165039062)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Ace Pilot", 0.5238549709320068, 0.6027768850326538, -19.480152130126953)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("Military Base", -21.57071876525879, -0.5303871631622314, 4.270534515380859)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", -23.74774742126465, -0.39377105236053467, 8.254520416259766)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -26.692930221557617, -0.5070303678512573, 4.097363471984863)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -27.171306610107422, -0.3292279541492462, 11.236271858215332)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+TDS:Place("Military Base", -27.463390350341797, -0.6725829839706421, -0.3767838478088379)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+TDS:Place("Freezer", -13.011397361755371, -0.5338383913040161, 1.1974637508392334)
+TDS:Upgrade(9)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedKingpin", -7.237947463989258, -0.08285772055387497, 6.45563268661499)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("Freezer", -2.370743751525879, -0.06249099224805832, 5.241477012634277)
+
+-- [[ END OF STRATEGY ]]
