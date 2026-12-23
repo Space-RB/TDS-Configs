@@ -1,0 +1,96 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Crook Boss", "Farm", "Brawler", "DJ Booth", "Golden Minigunner")
+TDS:Mode("Fallen")
+TDS:GameInfo("Retro Crossroads", {})
+TDS:Ready()
+TDS:Place("Brawler", -126.19476318359375, -44.53631591796875, 29.008216857910156)
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", -126.20588684082031, -44.53631591796875, 23.995471954345703)
+TDS:Place("Brawler", -131.27981567382812, -44.53631591796875, 29.066017150878906)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", -131.2969970703125, -44.53631591796875, 23.927885055541992)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -97.47004699707031, -44.53631591796875, 35.84014129638672)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -101.23885345458984, -44.53631591796875, 36.047607421875)
+TDS:Place("Farm", -101.39947509765625, -44.53631591796875, 32.511253356933594)
+TDS:Place("Farm", -97.8162841796875, -44.53631591796875, 32.317115783691406)
+TDS:Upgrade(8)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(7)
+TDS:Place("Farm", -100.96324920654297, -44.41131591796875, 28.998233795166016)
+TDS:Upgrade(9)
+TDS:Place("Farm", -97.42935180664062, -44.41131591796875, 28.790422439575195)
+TDS:Upgrade(10)
+TDS:Place("Farm", -101.130615234375, -44.41131591796875, 25.46219253540039)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(11)
+TDS:Place("Farm", -97.64495086669922, -44.41131591796875, 24.84434700012207)
+TDS:Upgrade(12)
+TDS:Place("Farm", -96.74765014648438, -44.53631591796875, 21.347633361816406)
+TDS:Upgrade(13)
+TDS:Place("Farm", -101.45610046386719, -44.53631591796875, 21.909713745117188)
+TDS:Upgrade(14)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Place("Brawler", -125.32682800292969, -44.53631591796875, 30.854372024536133)
+TDS:Upgrade(15)
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("DJ Booth", -120.19127655029297, -44.53631591796875, 32.629974365234375)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
