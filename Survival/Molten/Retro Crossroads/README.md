@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-11-28 13:29 UTC | Molten | — | Slime Trooper, Ace Pilot, Medic, Military Base, DJ Booth | [Open](10-2026-11-28-13-29-22.txt) |
 | 11 | 2026-12-13 06:17 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](11-2026-12-13-06-17-15.txt) |
 | 12 | 2026-12-17 18:36 UTC | Molten | — | Farm, EvolvedJuggernaut, Commander, Golden Minigunner, Golden Pyromancer | [Open](12-2026-12-17-18-36-13.txt) |
+| 13 | 2026-12-23 11:32 UTC | Molten | — | Farm, Brawler, Golden Minigunner, EvolvedJuggernaut, Commander | [Open](13-2026-12-23-11-32-06.txt) |
 
 </div>
 
