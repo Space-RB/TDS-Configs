@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
+| Pier Pressure | 3 | [Open](Pier%20Pressure/README.md) |
 | Simplicity | 175 | [Open](Simplicity/README.md) |
 | Lay By | 88 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -45,10 +45,10 @@ Choose one of the categories below to continue.
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
+| Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 2 | [Open](Night%20Station/README.md) |
-| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 | Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
