@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 89 | [Open](Lay%20By/README.md) |
+| Portland | 4 | [Open](Portland/README.md) |
 | Simplicity | 175 | [Open](Simplicity/README.md) |
+| Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 23 | [Open](Retro%20Crossroads/README.md) |
@@ -40,7 +41,6 @@ Choose one of the categories below to continue.
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
-| Portland | 3 | [Open](Portland/README.md) |
 | Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
