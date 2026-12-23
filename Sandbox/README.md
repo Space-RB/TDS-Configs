@@ -16,11 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Polluted Wasteland II | 3 | [Open](Polluted%20Wasteland%20II/README.md) |
+| Wretched Front | 9 | [Open](Wretched%20Front/README.md) |
 | Lay By | 19 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
-| Wretched Front | 8 | [Open](Wretched%20Front/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
+| Polluted Wasteland II | 3 | [Open](Polluted%20Wasteland%20II/README.md) |
 | Simplicity | 1 | [Open](Simplicity/README.md) |
 
 </div>
