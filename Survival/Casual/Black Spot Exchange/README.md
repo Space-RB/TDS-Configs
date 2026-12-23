@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-12-03 07:28 UTC | Casual | — | Militant, Trapper, Assassin, Commander, None | [Open](7-2026-12-03-07-28-04.txt) |
 | 8 | 2026-12-03 07:43 UTC | Casual | — | Militant, Trapper, Assassin, Commander, None | [Open](8-2026-12-03-07-43-32.txt) |
 | 9 | 2026-12-23 01:09 UTC | Casual | — | EvolvedKingpin, DJ Booth, Farm, EvolvedOperator, Golden Cowboy | [Open](9-2026-12-23-01-09-11.txt) |
+| 10 | 2026-12-23 02:04 UTC | Casual | — | EvolvedKingpin, DJ Booth, Farm, EvolvedOperator, Golden Cowboy | [Open](10-2026-12-23-02-04-39.txt) |
 
 </div>
 
