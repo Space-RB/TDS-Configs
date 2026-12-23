@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| The Heights | 2 | [Open](The%20Heights/README.md) |
+| Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 21 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
-| Retro Crossroads | 14 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -51,6 +50,7 @@ Choose one of the categories below to continue.
 | Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | The Heavens | 2 | [Open](The%20Heavens/README.md) |
+| The Heights | 2 | [Open](The%20Heights/README.md) |
 | Tropical Isles | 2 | [Open](Tropical%20Isles/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
