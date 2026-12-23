@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
+| Infernal Abyss | 4 | [Open](Infernal%20Abyss/README.md) |
 | Gilded Path | 110 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 88 | [Open](Dead%20Ahead/README.md) |
