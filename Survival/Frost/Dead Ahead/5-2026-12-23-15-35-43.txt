@@ -1,0 +1,61 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Assassin", "None", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Dead Ahead", {})
+TDS:Ready()
+TDS:Place("Assassin", -0.14830169081687927, 1.020005702972412, -35.90176010131836)
+TDS:Place("Assassin", -0.14969585835933685, 1.0200049877166748, -33.380584716796875)
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -5.006853103637695, 0.9999993443489075, -35.502174377441406)
+
+-- [ Wave 2 ] --
+TDS:Place("Assassin", -5.006853103637695, 0.9999986886978149, -33.46217346191406)
+TDS:Place("Assassin", -5.006853103637695, 1.0000051259994507, -31.42217254638672)
+
+-- [ Wave 3 ] --
+TDS:Place("Assassin", -5.006853103637695, 1.000004768371582, -29.382171630859375)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", -0.15388265252113342, 1.020004391670227, -31.158119201660156)
+TDS:Place("Assassin", 0.15277385711669922, 1.0200037956237793, -29.14389419555664)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -0.11982166022062302, 1.0200031995773315, -26.765722274780273)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Place("Shotgunner", -5.006853103637695, 1.0000044107437134, -27.34217071533203)
+
+-- [[ END OF STRATEGY ]]
