@@ -1,0 +1,101 @@
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Cryomancer", "Boomerang", "Hunter", "Trapper", "EvolvedOperator")
+TDS:Mode("Fallen")
+TDS:GameInfo("Cyber City", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Boomerang", -0.5005533695220947, 1.0000041723251343, -25.606475830078125)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Cryomancer", 10.1314115524292, 1.0449907779693604, -22.5538330078125)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", -13.963722229003906, 1.0449873208999634, -4.005512237548828)
+
+-- [ Wave 6 ] --
+TDS:Place("EvolvedOperator", 3.8798604011535645, 1.0260754823684692, -30.527801513671875)
+TDS:Place("EvolvedOperator", 1.401667594909668, 1.0260767936706543, -30.971723556518555)
+TDS:Place("EvolvedOperator", 3.8798604011535645, 1.026067852973938, -27.98780059814453)
+TDS:Place("EvolvedOperator", 1.401667594909668, 1.026068925857544, -28.431724548339844)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Hunter", 2.5387473106384277, 1.0260599851608276, -25.54126739501953)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Place("Cryomancer", 3.265986442565918, 1.044983148574829, 36.670291900634766)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
