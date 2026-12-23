@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Iceville | 2 | [Open](Iceville/README.md) |
+| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
@@ -35,7 +35,6 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
 | Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
-| Dead Ahead | 4 | [Open](Dead%20Ahead/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
@@ -45,6 +44,7 @@ Choose one of the categories below to continue.
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
 | Gilded Path | 2 | [Open](Gilded%20Path/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
+| Iceville | 2 | [Open](Iceville/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
