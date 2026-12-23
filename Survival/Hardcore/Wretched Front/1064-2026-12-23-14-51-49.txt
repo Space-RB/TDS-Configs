@@ -1,0 +1,35 @@
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoXP = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StartHubStrategy = "906fcb5a-e58e-4d17-8e97-e599951f3115"
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Military Base", "Electroshocker", "Crook Boss", "Shotgunner")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Upgrade(1)
+TDS:Place("Farm", -11.815409660339355, 1.4133926630020142, 33.68622589111328)
+TDS:Upgrade(2)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -11.503252983093262, 1.494039535522461, 29.87180519104004)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
