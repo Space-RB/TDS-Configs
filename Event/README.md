@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter | 35 | [Open](Winter/README.md) |
+| Winter | 36 | [Open](Winter/README.md) |
 | Solar Requiem | 483 | [Open](Solar%20Requiem/README.md) |
 
 </div>
