@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-13 06:08 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](1-2026-12-13-06-08-37.txt) |
+| 2 | 2026-12-23 11:44 UTC | Molten | — | Farm, Brawler, EvolvedKingpin, EvolvedMechaBase, Golden Crook Boss | [Open](2-2026-12-23-11-44-47.txt) |
 
 </div>
 
