@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
+| Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
+| Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Simplicity | 5 | [Open](Simplicity/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
@@ -39,7 +40,6 @@ Choose one of the categories below to continue.
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Farm Lands | 1 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
-| Mason Arch | 1 | [Open](Mason%20Arch/README.md) |
 | Moon Base | 1 | [Open](Moon%20Base/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
