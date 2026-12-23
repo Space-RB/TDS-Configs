@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-11-11 07:35 UTC | Intermediate | — | EvolvedJuggernaut, Militant, Shotgunner, Commander, EvolvedKingpin | [Open](4-2026-11-11-07-35-22.txt) |
 | 5 | 2026-12-04 11:44 UTC | Intermediate | — | EvolvedJuggernaut, Commander, Gatling Gun, Trapper, Brawler | [Open](5-2026-12-04-11-44-01.txt) |
 | 6 | 2026-12-23 20:30 UTC | Intermediate | — | Trapper, Farm, Ace Pilot, Militant, Military Base | [Open](6-2026-12-23-20-30-18.txt) |
+| 7 | 2026-12-23 20:38 UTC | Intermediate | — | Trapper, Farm, Ace Pilot, Militant, Military Base | [Open](7-2026-12-23-20-38-50.txt) |
 
 </div>
 
