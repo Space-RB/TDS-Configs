@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -38,6 +38,7 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
+| Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
@@ -57,7 +58,6 @@ Choose one of the categories below to continue.
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
-| Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
