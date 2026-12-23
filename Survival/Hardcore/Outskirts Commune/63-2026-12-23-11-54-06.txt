@@ -1,0 +1,83 @@
+_G.AutoGems = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.StartHubStrategy = "259c3557-fa13-4377-9290-9fc8a95188e9"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Boomerang", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+
+-- [ Wave 7 ] --
+TDS:Place("Pyromancer", -7.817604064941406, 502.4064025878906, -7.002434730529785)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Boomerang", -5.406914234161377, 502.192626953125, 9.027539253234863)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("Boomerang", 0.3253812789916992, 503.7736511230469, -25.224769592285156)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Pyromancer", -12.534053802490234, 501.3094787597656, 27.083492279052734)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Boomerang", 7.492276191711426, 501.24224853515625, 20.47995376586914)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", -7.061236381530762, 501.31195068359375, 23.18229103088379)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Boomerang", 16.148313522338867, 501.2795715332031, 20.648944854736328)
+TDS:Upgrade(8)
+TDS:Place("Pyromancer", 13.73138427734375, 501.70294189453125, 0.7601062655448914)
+TDS:Upgrade(9)
+TDS:Place("Boomerang", -13.651483535766602, 502.9693908691406, -18.072616577148438)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Place("Boomerang", -18.961559295654297, 503.0679016113281, -18.629121780395508)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 21 ] --
+TDS:Place("Pyromancer", -0.5644807815551758, 503.9897155761719, -30.20832633972168)
+TDS:Upgrade(12)
+TDS:Place("Pyromancer", -10.511026382446289, 501.30902099609375, 27.126689910888672)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Boomerang", 6.335599422454834, 501.2563171386719, 21.45081329345703)
+TDS:Upgrade(14)
+TDS:Place("Boomerang", 11.708308219909668, 501.84796142578125, 0.7889402508735657)
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
