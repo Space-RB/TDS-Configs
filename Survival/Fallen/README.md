@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
+| Cyber City | 1 | [Open](Cyber%20City/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
+| Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 24 | [Open](Cataclysm/README.md) |
 | U-Turn | 18 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
