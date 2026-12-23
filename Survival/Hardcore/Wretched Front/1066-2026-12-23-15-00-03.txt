@@ -1,0 +1,91 @@
+_G.AutoChain = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Minigunner", "Farm", "Boomerang", "EvolvedKingpin")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -11.225975036621094, 1.5522329807281494, 25.969114303588867)
+TDS:Place("Farm", -12.480283737182617, 1.5323346853256226, 29.279447555541992)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -12.130979537963867, 1.4300225973129272, 32.80217361450195)
+TDS:Upgrade(6)
+
+-- [ Wave 2 ] --
+TDS:Place("Boomerang", 13.677939414978027, 1.1612707376480103, 23.680877685546875)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Place("Boomerang", 10.709177017211914, 0.97862708568573, 20.07027244567871)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Minigunner", 6.194782257080078, 1.3920767307281494, 28.129640579223633)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("Minigunner", 3.2218103408813477, 1.4217804670333862, 28.764568328857422)
+TDS:Upgrade(10)
+TDS:Place("Minigunner", 5.270927429199219, 1.3984384536743164, 31.010168075561523)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+TDS:Place("Boomerang", 8.559572219848633, 1.2817177772521973, 22.219877243041992)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Farm", -12.345182418823242, 1.338606834411621, 36.33568572998047)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Minigunner", 0.1846017837524414, 1.4501197338104248, 28.634294509887695)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(10)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedJuggernaut", -3.8461127281188965, 1.4874372482299805, 28.360532760620117)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
