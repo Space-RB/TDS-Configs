@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-12-08 17:28 UTC | Intermediate | — | Scout, None | [Open](3-2026-12-08-17-28-53.txt) |
 | 4 | 2026-12-11 21:20 UTC | Intermediate | — | Farm, Pyromancer, Turret, EvolvedMechaBase, Crook Boss | [Open](4-2026-12-11-21-20-53.txt) |
 | 5 | 2026-12-11 21:42 UTC | Intermediate | — | Farm, Pyromancer, Turret, EvolvedMechaBase, Crook Boss | [Open](5-2026-12-11-21-42-10.txt) |
+| 6 | 2026-12-23 16:29 UTC | Intermediate | — | Demoman, Trapper, Farm, Ace Pilot, Militant | [Open](6-2026-12-23-16-29-58.txt) |
 
 </div>
 
