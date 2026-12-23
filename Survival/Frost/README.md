@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
+| Iceville | 2 | [Open](Iceville/README.md) |
 | Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
@@ -39,6 +39,7 @@ Choose one of the categories below to continue.
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
+| Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Atlas Colosseum | 2 | [Open](Atlas%20Colosseum/README.md) |
 | Crystal Cave | 2 | [Open](Crystal%20Cave/README.md) |
@@ -52,7 +53,6 @@ Choose one of the categories below to continue.
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
-| Iceville | 1 | [Open](Iceville/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Lighthaos | 1 | [Open](Lighthaos/README.md) |
 | Necropolis | 1 | [Open](Necropolis/README.md) |
