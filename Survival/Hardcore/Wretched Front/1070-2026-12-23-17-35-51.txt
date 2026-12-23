@@ -1,0 +1,75 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ace Pilot", "Military Base", "Freezer", "EvolvedKingpin", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", -3.565464973449707, 0.47672832012176514, -19.584991455078125)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Freezer", -1.0875110626220703, 0.7755533456802368, -24.286958694458008)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Place("Military Base", -32.91105270385742, -1.2585052251815796, -14.254871368408203)
+TDS:Upgrade(3)
+TDS:Place("Military Base", -36.5544319152832, -1.4998843669891357, -10.879786491394043)
+TDS:Upgrade(4)
+TDS:Place("Military Base", -36.653099060058594, -1.488889217376709, -5.803555488586426)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -30.73719024658203, -1.1410638093948364, -18.240585327148438)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("Ace Pilot", -0.6857864856719971, 0.5318162441253662, -18.611530303955078)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Place("Military Base", -31.159896850585938, -0.9238330125808716, -2.948000431060791)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedKingpin", -6.270998954772949, -0.26769766211509705, -0.7767348289489746)
+TDS:Place("Freezer", -3.198683738708496, -0.06589766591787338, 4.839413166046143)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
