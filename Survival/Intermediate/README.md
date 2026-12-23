@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
+| Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
-| Retro Crossroads | 5 | [Open](Retro%20Crossroads/README.md) |
 | Chess Board | 4 | [Open](Chess%20Board/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
@@ -40,6 +39,7 @@ Choose one of the categories below to continue.
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
