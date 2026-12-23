@@ -1,0 +1,36 @@
+_G.AntiLag = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Military Base", "Minigunner", "Shotgunner", "Crook Boss")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.4154720306396484, 501.3739318847656, 49.38646697998047)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Place("Military Base", -5.49187707901001, 501.3433532714844, 31.344470977783203)
+
+-- [ Wave 12 ] --
+TDS:Place("Minigunner", -7.378874778747559, 501.3214416503906, 26.673490524291992)
+TDS:Place("Shotgunner", 1.9898529052734375, 501.30328369140625, 23.235851287841797)
+TDS:Place("Crook Boss", 1.0223147869110107, 501.2660217285156, 20.2165584564209)
+
+-- [[ END OF STRATEGY ]]
