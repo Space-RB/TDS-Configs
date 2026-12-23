@@ -1,0 +1,63 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "Shotgunner", "Assassin", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Iceville", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Assassin", -15.056432723999023, 2.9999938011169434, 38.51520538330078)
+TDS:Place("Assassin", -17.096431732177734, 2.9999938011169434, 38.51520538330078)
+TDS:Place("Assassin", -11.720019340515137, 2.9999947547912598, 33.49810028076172)
+
+-- [ Wave 2 ] --
+TDS:Place("Assassin", -13.760019302368164, 2.9999947547912598, 33.49810028076172)
+
+-- [ Wave 3 ] --
+TDS:Place("Assassin", -15.800019264221191, 2.9999947547912598, 33.49810028076172)
+TDS:Place("Assassin", -17.84001922607422, 2.9999947547912598, 33.49810028076172)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", -19.880020141601562, 2.9999947547912598, 33.49810028076172)
+TDS:Place("Assassin", -19.136428833007812, 2.9999938011169434, 38.51881790161133)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", -21.130313873291016, 2.9999938011169434, 38.75034713745117)
+TDS:Place("Assassin", -23.126602172851562, 2.9999938011169434, 38.580413818359375)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
