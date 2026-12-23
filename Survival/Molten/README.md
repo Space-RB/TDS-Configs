@@ -16,14 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Nether | 1 | [Open](Nether/README.md) |
+| Retro Crossroads | 14 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 49 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 21 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
-| Retro Crossroads | 13 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Crossroads | 9 | [Open](Crossroads/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
@@ -58,6 +57,7 @@ Choose one of the categories below to continue.
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
 | Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
+| Nether | 1 | [Open](Nether/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
 | Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
