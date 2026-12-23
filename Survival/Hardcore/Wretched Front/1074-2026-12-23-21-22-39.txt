@@ -1,0 +1,83 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Electroshocker", "Golden Crook Boss", "EvolvedMechaBase", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -10.435639381408691, 1.3372362852096558, 37.724876403808594)
+TDS:Place("Farm", -10.435646057128906, 1.4243624210357666, 34.18488693237305)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -10.435647010803223, 1.494687795639038, 30.644886016845703)
+TDS:Upgrade(4)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -10.435647010803223, 1.5469802618026733, 27.10488510131836)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Place("Electroshocker", 10.07170295715332, 1.2974276542663574, 22.607620239257812)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", -13.927847862243652, 1.2589470148086548, 38.30448532104492)
+TDS:Upgrade(7)
+TDS:Place("Farm", -13.927855491638184, 1.423326849937439, 34.76449966430664)
+TDS:Upgrade(8)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Place("Electroshocker", 7.031702995300293, 1.3356003761291504, 22.607620239257812)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:Place("Crook Boss", 3.9917030334472656, 1.3689069747924805, 22.607620239257812)
+TDS:Place("Farm", -10.435639381408691, 1.3372362852096558, 37.724876403808594)
+TDS:Place("Farm", -10.435646057128906, 1.4243624210357666, 34.18488693237305)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
