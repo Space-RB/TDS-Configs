@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 13 recorded strategies available for this map**
+**📦 14 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -31,6 +31,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-12-13 06:17 UTC | Molten | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](11-2026-12-13-06-17-15.txt) |
 | 12 | 2026-12-17 18:36 UTC | Molten | — | Farm, EvolvedJuggernaut, Commander, Golden Minigunner, Golden Pyromancer | [Open](12-2026-12-17-18-36-13.txt) |
 | 13 | 2026-12-23 11:32 UTC | Molten | — | Farm, Brawler, Golden Minigunner, EvolvedJuggernaut, Commander | [Open](13-2026-12-23-11-32-06.txt) |
+| 14 | 2026-12-23 18:28 UTC | Molten | — | Farm, EvolvedMechaBase, Brawler, Engineer, Golden Minigunner | [Open](14-2026-12-23-18-28-24.txt) |
 
 </div>
 
