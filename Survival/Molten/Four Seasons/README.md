@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-21 16:58 UTC | Molten | — | Accelerator, Golden Demoman, Military Base, DJ Booth, Farm | [Open](1-2026-12-21-16-58-05.txt) |
 | 2 | 2026-12-21 17:12 UTC | Molten | — | Accelerator, Engineer, DJ Booth, Scout, Farm | [Open](2-2026-12-21-17-12-31.txt) |
+| 3 | 2026-12-23 23:08 UTC | Molten | — | Engineer, DJ Booth, Minigunner, None | [Open](3-2026-12-23-23-08-48.txt) |
 
 </div>
 
