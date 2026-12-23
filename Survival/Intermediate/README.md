@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
+| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 7 | [Open](Simplicity/README.md) |
+| Retro Crossroads | 6 | [Open](Retro%20Crossroads/README.md) |
 | Unknown | 6 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 5 | [Open](Black%20Spot%20Exchange/README.md) |
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
@@ -44,7 +45,6 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
-| Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
