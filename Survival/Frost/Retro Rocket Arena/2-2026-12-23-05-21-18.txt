@@ -1,0 +1,98 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Crook Boss", "Engineer", "Mercenary Base", "Minigunner")
+TDS:Mode("Frost")
+TDS:GameInfo("Retro Rocket Arena", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -7.333470821380615, 0.5004997253417969, -7.229803562164307)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", 7.4968085289001465, 0.5004997253417969, -7.594784736633301)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Shotgunner", -2.515545606613159, 0.5004997253417969, 3.1303367614746094)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 2.503058433532715, 0.5004997253417969, 3.3173704147338867)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Place("Mercenary Base", -25.87097930908203, 0.5004997253417969, -22.205156326293945)
+
+-- [ Wave 12 ] --
+TDS:Place("Mercenary Base", -25.87788200378418, 0.5004997253417969, -26.84926986694336)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+TDS:Place("Mercenary Base", -31.634994506835938, 0.5004997253417969, -24.231590270996094)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", -2.5691542625427246, 0.5004997253417969, -2.699502944946289)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", 2.666635513305664, 0.5004997253417969, -2.544368267059326)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Place("Engineer", 7.379580497741699, 0.5004997253417969, -4.590989112854004)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Engineer", 4.663779258728027, 0.5004997253417969, -6.600857734680176)
+TDS:Upgrade(11)
+TDS:Place("Engineer", -2.5034093856811523, 0.5004997253417969, -7.002289772033691)
+
+-- [ Wave 18 ] --
+TDS:Place("Engineer", -4.554425239562988, 0.5004997253417969, -4.611215591430664)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 20 ] --
+TDS:Place("Shotgunner", 2.586278200149536, 0.5004997253417969, 5.316919326782227)
+TDS:Place("Shotgunner", -2.5135931968688965, 0.5004997253417969, 5.338482856750488)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
