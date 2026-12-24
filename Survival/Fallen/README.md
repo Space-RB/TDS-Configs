@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
+| Retro Stained Temple | 4 | [Open](Retro%20Stained%20Temple/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -42,7 +42,6 @@ Choose one of the categories below to continue.
 | Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
-| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
 | Cyber City | 2 | [Open](Cyber%20City/README.md) |
@@ -61,6 +60,7 @@ Choose one of the categories below to continue.
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
+| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
