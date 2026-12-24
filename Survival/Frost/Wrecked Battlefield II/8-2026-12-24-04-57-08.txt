@@ -1,0 +1,177 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "EvolvedJuggernaut", "Gatling Gun", "Golden Soldier", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Wrecked Battlefield II", {"Committed", "ExplodingEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Soldier", -2.20697021484375, 0.17692184448242188, 3.6883201599121094)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", 0.8330297470092773, 0.09017783403396606, 3.6883201599121094)
+TDS:Place("Soldier", 3.8730297088623047, -0.06856483221054077, 3.6883201599121094)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", 30.805763244628906, 0.39247244596481323, 0.4272432327270508)
+
+-- [ Wave 10 ] --
+TDS:Place("DJ Booth", -0.7130107879638672, 0.3177148401737213, -0.04415321350097656)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Turret", 3.822770118713379, -0.2936909794807434, 0.14853858947753906)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Turret", 1.8964977264404297, 0.6300365328788757, -3.7592668533325195)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("Turret", -6.721076965332031, 0.976021409034729, -3.0164260864257812)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(8)
+TDS:Place("EvolvedJuggernaut", 7.910506248474121, -0.40846431255340576, -2.4702444076538086)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9, 2)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(9, 2)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(9, 2)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(9, 2)
+TDS:Place("Soldier", -7.934717178344727, 0.25097763538360596, 3.4298629760742188)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Soldier", -11.167798042297363, 0.39457064867019653, 3.2917232513427734)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Soldier", -23.399524688720703, 1.6934471130371094, -4.925893783569336)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Soldier", -14.960563659667969, 0.541980504989624, 2.4364795684814453)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Soldier", -8.334010124206543, 0.029249966144561768, 9.670953750610352)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Soldier", -11.51812744140625, 0.18157392740249634, 8.729936599731445)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Soldier", -15.186487197875977, 0.22019529342651367, 8.970836639404297)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Soldier", -9.739715576171875, -0.06679904460906982, 12.371866226196289)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Soldier", -9.424251556396484, -0.13623768091201782, 16.153350830078125)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [[ END OF STRATEGY ]]
