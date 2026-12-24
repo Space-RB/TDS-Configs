@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
+| Lay By | 11 | [Open](Lay%20By/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -25,7 +25,6 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
 | Crossroads | 10 | [Open](Crossroads/README.md) |
-| Lay By | 10 | [Open](Lay%20By/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
@@ -44,6 +43,7 @@ Choose one of the categories below to continue.
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
+| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
