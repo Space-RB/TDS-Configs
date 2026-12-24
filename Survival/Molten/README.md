@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 10 | [Open](Crossroads/README.md) |
+| Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -24,6 +24,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
+| Crossroads | 10 | [Open](Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
@@ -57,7 +58,6 @@ Choose one of the categories below to continue.
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Meltdown | 1 | [Open](Meltdown/README.md) |
-| Midnight Issue | 1 | [Open](Midnight%20Issue/README.md) |
 | Nether | 1 | [Open](Nether/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
