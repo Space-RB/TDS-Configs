@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Farm Lands | 3 | [Open](Farm%20Lands/README.md) |
+| Crossroads | 10 | [Open](Crossroads/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
 | Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -25,7 +25,6 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
-| Crossroads | 9 | [Open](Crossroads/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
@@ -36,6 +35,7 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
+| Farm Lands | 3 | [Open](Farm%20Lands/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
