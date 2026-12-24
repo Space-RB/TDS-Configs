@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 88 recorded strategies available for this map**
+**📦 89 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -106,6 +106,7 @@ Select a strategy below and open its config file.
 | 86 | 2026-12-22 16:34 UTC | Easy | — | Soldier, None | [Open](86-2026-12-22-16-34-43.txt) |
 | 87 | 2026-12-23 00:55 UTC | Easy | — | Shotgunner, None | [Open](87-2026-12-23-00-55-58.txt) |
 | 88 | 2026-12-23 01:23 UTC | Easy | — | Shotgunner, Scout, None | [Open](88-2026-12-23-01-23-15.txt) |
+| 89 | 2026-12-24 00:13 UTC | Easy | — | Militant, None | [Open](89-2026-12-24-00-13-44.txt) |
 
 </div>
 
