@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-12-22 05:58 UTC | Fallen | — | EvolvedMechaBase, Turret, DJ Booth, Engineer, Farm | [Open](3-2026-12-22-05-58-09.txt) |
 | 4 | 2026-12-24 13:13 UTC | Fallen | — | EvolvedMechaBase, DJ Booth, Engineer, Farm, EvolvedJuggernaut | [Open](4-2026-12-24-13-13-43.txt) |
 | 5 | 2026-12-24 13:23 UTC | Fallen | — | EvolvedMechaBase, DJ Booth, Engineer, Farm, EvolvedJuggernaut | [Open](5-2026-12-24-13-23-57.txt) |
+| 6 | 2026-12-24 14:12 UTC | Fallen | — | EvolvedMechaBase, DJ Booth, Engineer, EvolvedJuggernaut, Cowboy | [Open](6-2026-12-24-14-12-40.txt) |
 
 </div>
 
