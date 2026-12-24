@@ -1,0 +1,49 @@
+_G.AntiLag = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Assassin", "EvolvedKingpin", "DJ Booth", "Engineer")
+TDS:Mode("Badlands")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", -7.5662431716918945, 4.6000075340271, -2.088510274887085)
+TDS:Place("DJ Booth", -5.797229766845703, 0.9999865293502808, -5.157436370849609)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Assassin", -4.566201686859131, 1.0000022649765015, 6.845347881317139)
+TDS:Place("Assassin", -4.566201686859131, 1.0000022649765015, 4.805347442626953)
+TDS:Place("Assassin", -6.582767486572266, 1.0000022649765015, 7.189908027648926)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
