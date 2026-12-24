@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1083 recorded strategies available for this map**
+**📦 1084 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1101,6 +1101,7 @@ Select a strategy below and open its config file.
 | 1081 | 2026-12-24 16:28 UTC | Hardcore | — | Scout, None | [Open](1081-2026-12-24-16-28-24.txt) |
 | 1082 | 2026-12-24 16:57 UTC | Hardcore | — | Electroshocker, EvolvedJuggernaut, None | [Open](1082-2026-12-24-16-57-48.txt) |
 | 1083 | 2026-12-24 17:01 UTC | Hardcore | — | Electroshocker, EvolvedJuggernaut, None | [Open](1083-2026-12-24-17-01-25.txt) |
+| 1084 | 2026-12-24 17:10 UTC | Hardcore | — | EvolvedJuggernaut, Farm, Minigunner, None | [Open](1084-2026-12-24-17-10-15.txt) |
 
 </div>
 
