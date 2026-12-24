@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-12 14:43 UTC | Casual | — | Minigunner, Crook Boss, Farm, Medic, Militant | [Open](1-2026-12-12-14-43-20.txt) |
 | 2 | 2026-12-12 14:54 UTC | Casual | — | Minigunner, Crook Boss, Farm, Medic, Militant | [Open](2-2026-12-12-14-54-45.txt) |
+| 3 | 2026-12-24 02:52 UTC | Casual | — | Minigunner, Militant, Commander, Farm, None | [Open](3-2026-12-24-02-52-00.txt) |
 
 </div>
 
