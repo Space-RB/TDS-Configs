@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 4 | [Open](Retro%20Stained%20Temple/README.md) |
+| Retro Stained Temple | 5 | [Open](Retro%20Stained%20Temple/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
