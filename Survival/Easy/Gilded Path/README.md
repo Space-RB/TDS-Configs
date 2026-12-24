@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 110 recorded strategies available for this map**
+**📦 111 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -128,6 +128,7 @@ Select a strategy below and open its config file.
 | 108 | 2026-12-22 08:56 UTC | Easy | — | Pyromancer, Shotgunner, None | [Open](108-2026-12-22-08-56-49.txt) |
 | 109 | 2026-12-22 09:22 UTC | Easy | — | Pyromancer, Shotgunner, None | [Open](109-2026-12-22-09-22-51.txt) |
 | 110 | 2026-12-22 10:42 UTC | Easy | — | Shotgunner, Soldier, None | [Open](110-2026-12-22-10-42-27.txt) |
+| 111 | 2026-12-24 12:46 UTC | Easy | — | Soldier, Shotgunner, None | [Open](111-2026-12-24-12-46-47.txt) |
 
 </div>
 
