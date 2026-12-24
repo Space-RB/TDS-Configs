@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-12-08 18:57 UTC | Molten | — | Farm, DJ Booth, EvolvedMechaBase, Turret, Militant | [Open](10-2026-12-08-18-57-11.txt) |
 | 11 | 2026-12-24 14:07 UTC | Molten | Glass, HiddenEnemies | EvolvedOperator, DJ Booth, Turret, Commander, Minigunner | [Open](11-2026-12-24-14-07-40.txt) |
 | 12 | 2026-12-24 14:08 UTC | Molten | Glass, HiddenEnemies | EvolvedOperator, DJ Booth, Turret, Commander, Minigunner | [Open](12-2026-12-24-14-08-11.txt) |
+| 13 | 2026-12-24 14:30 UTC | Molten | Glass, HiddenEnemies | EvolvedOperator, DJ Booth, Turret, Commander, Minigunner | [Open](13-2026-12-24-14-30-40.txt) |
 
 </div>
 
