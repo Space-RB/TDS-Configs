@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
+| Farm Lands | 3 | [Open](Farm%20Lands/README.md) |
 | Simplicity | 62 | [Open](Simplicity/README.md) |
+| Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 21 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
@@ -40,7 +41,6 @@ Choose one of the categories below to continue.
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
-| Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
