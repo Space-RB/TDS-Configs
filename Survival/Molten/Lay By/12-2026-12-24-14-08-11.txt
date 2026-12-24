@@ -1,0 +1,24 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "DJ Booth", "Turret", "Commander", "Minigunner")
+TDS:Mode("Molten")
+TDS:GameInfo("Lay By", {"Glass", "HiddenEnemies"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", 3.4454240798950195, 243.00001525878906, 218.1962127685547)
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
