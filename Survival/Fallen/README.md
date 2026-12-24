@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Cyber City | 2 | [Open](Cyber%20City/README.md) |
+| Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -45,6 +45,7 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Chess Board | 2 | [Open](Chess%20Board/README.md) |
+| Cyber City | 2 | [Open](Cyber%20City/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Lighthaos | 2 | [Open](Lighthaos/README.md) |
