@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
+| Wrecked Battlefield II | 8 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Simplicity | 165 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
@@ -28,11 +28,11 @@ Choose one of the categories below to continue.
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield | 9 | [Open](Wrecked%20Battlefield/README.md) |
-| Wrecked Battlefield II | 7 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
+| Dead Ahead | 5 | [Open](Dead%20Ahead/README.md) |
 | Honey Valley | 5 | [Open](Honey%20Valley/README.md) |
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
