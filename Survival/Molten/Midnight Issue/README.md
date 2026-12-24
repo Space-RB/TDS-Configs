@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 12:55 UTC | Molten | — | Golden Cowboy, Minigunner, Ranger, Hacker, Commander | [Open](1-2026-10-15-12-55-37.txt) |
+| 2 | 2026-12-24 10:08 UTC | Molten | — | Minigunner, Militant, Commander, Farm, None | [Open](2-2026-12-24-10-08-59.txt) |
 
 </div>
 
