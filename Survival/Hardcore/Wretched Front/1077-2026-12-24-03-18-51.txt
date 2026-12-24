@@ -1,0 +1,74 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Engineer", "Pyromancer", "Shotgunner", "EvolvedKingpin", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -5.012024879455566, 0.9606901407241821, -31.719980239868164)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -9.41604995727539, 0.9974114894866943, -32.64600372314453)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -7.386690139770508, 0.9808083176612854, -33.21637725830078)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Engineer", -8.29080581665039, 0.9622582197189331, -30.368850708007812)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Place("Engineer", -11.19310188293457, 0.9816213846206665, -29.42424964904785)
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedKingpin", -5.710595607757568, 0.9253326654434204, -28.76133155822754)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Pyromancer", -4.931910037994385, -0.1952180564403534, -2.1505496501922607)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedKingpin", 7.264526844024658, 0.7881451845169067, 18.25092315673828)
+TDS:Place("Pyromancer", 4.944640159606934, 1.4051556587219238, 30.525806427001953)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("Engineer", 0.6499738693237305, 1.4505622386932373, 30.825855255126953)
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
