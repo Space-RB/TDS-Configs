@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
-| Simplicity | 176 | [Open](Simplicity/README.md) |
+| Simplicity | 177 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
@@ -30,6 +29,7 @@ Choose one of the categories below to continue.
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
+| Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
