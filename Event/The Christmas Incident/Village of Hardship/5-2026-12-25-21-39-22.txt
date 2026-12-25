@@ -1,0 +1,35 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, max_multi_targets = 2}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Minigunner", "DJ Booth", "Golden Soldier", "EvolvedEnforcer")
+TDS:Mode("Hard")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", 2.9198174476623535, 1.2250031232833862, -14.005452156066895)
+TDS:Place("Campfire", 6.016089916229248, 1.2249770164489746, -14.90280532836914)
+TDS:Place("Soldier", -0.12018251419067383, 1.2250031232833862, -14.005452156066895)
+TDS:Place("Soldier", 2.9198174476623535, 1.225003957748413, -17.045452117919922)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
