@@ -16,16 +16,16 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 3 | [Open](Cataclysm/README.md) |
+| Gilded Path | 5 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
 | Lay By | 9 | [Open](Lay%20By/README.md) |
 | Simplicity | 5 | [Open](Simplicity/README.md) |
-| Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
 | Infernal Abyss | 4 | [Open](Infernal%20Abyss/README.md) |
 | Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
+| Cataclysm | 3 | [Open](Cataclysm/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
