@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Gilded Path | 5 | [Open](Gilded%20Path/README.md) |
+| Gilded Path | 6 | [Open](Gilded%20Path/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
