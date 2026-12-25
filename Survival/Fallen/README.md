@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Northern Lights | 6 | [Open](Northern%20Lights/README.md) |
 | Simplicity | 177 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -32,7 +33,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
-| Northern Lights | 5 | [Open](Northern%20Lights/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
 | Coral Deep | 4 | [Open](Coral%20Deep/README.md) |
