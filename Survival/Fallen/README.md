@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Northern Lights | 8 | [Open](Northern%20Lights/README.md) |
+| Northern Lights | 9 | [Open](Northern%20Lights/README.md) |
 | Simplicity | 177 | [Open](Simplicity/README.md) |
 | Lay By | 89 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
