@@ -1,0 +1,89 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Farm", "Pyromancer", "Turret", "Crook Boss")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -33.323612213134766, -2.022688627243042, 9.975890159606934)
+TDS:Place("Farm", -33.486454010009766, -2.1335675716400146, 6.40471076965332)
+TDS:Place("Farm", -34.15443420410156, -1.9266754388809204, 2.7897043228149414)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -38.011905670166016, -2.2158353328704834, 3.2174081802368164)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -34.382080078125, -1.575440526008606, -1.8705368041992188)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -37.83525848388672, -1.862626075744629, -1.0913358926773071)
+TDS:Place("Farm", -34.43020248413086, -1.415050983428955, -5.410209655761719)
+TDS:Place("Farm", -38.00083541870117, -1.5810022354125977, -4.900389671325684)
+TDS:Place("Farm", -34.650856018066406, -1.3303879499435425, -8.943325996398926)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -38.17824172973633, -1.4691903591156006, -8.644752502441406)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Place("Farm", -33.49821472167969, -2.103848934173584, 9.083694458007812)
+TDS:Place("Farm", -33.58784484863281, -2.076699733734131, 5.544825553894043)
+TDS:Place("Farm", -37.33322525024414, -2.4744362831115723, 6.060239791870117)
+TDS:Place("Farm", -33.533050537109375, -1.7872414588928223, 1.9251899719238281)
+TDS:Place("Pyromancer", -6.476657867431641, 0.942221462726593, -27.732481002807617)
+TDS:Upgrade(15)
+TDS:Upgrade(11)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", -29.370084762573242, -1.0003809928894043, -9.54592227935791)
+TDS:Upgrade(16)
+TDS:Place("Farm", -37.070213317871094, -2.056809186935425, 1.5787410736083984)
+TDS:Upgrade(17)
+
+-- [ Wave 13 ] --
+TDS:Place("Farm", -34.39918518066406, -1.4917473793029785, -3.443357467651367)
+TDS:Upgrade(18)
+TDS:Place("Farm", -37.90458679199219, -1.6173291206359863, -3.937067747116089)
+TDS:Upgrade(19)
+TDS:Place("Farm", -34.79079818725586, -1.372939944267273, -7.230159759521484)
+TDS:Upgrade(20)
+TDS:Place("Farm", -37.334896087646484, -1.4938538074493408, -9.76209831237793)
+TDS:Upgrade(21)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+
+-- [[ END OF STRATEGY ]]
