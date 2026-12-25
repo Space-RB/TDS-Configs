@@ -1,0 +1,121 @@
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Militant", "EvolvedMechaBase", "EvolvedJuggernaut", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Lay By", {"ExplodingEnemies", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", 2.773141860961914, 242.99998474121094, 267.5262145996094)
+
+-- [ Wave 2 ] --
+TDS:Place("Militant", -2.545213222503662, 242.99998474121094, 267.17388916015625)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Place("Militant", 2.773141860961914, 242.99998474121094, 270.56622314453125)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Militant", -2.545213222503662, 242.99998474121094, 270.2138977050781)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -5.580350875854492, 242.99998474121094, 267.00201416015625)
+TDS:Upgrade(5)
+TDS:Place("Militant", -5.580350399017334, 242.99998474121094, 270.0420227050781)
+TDS:Upgrade(6)
+TDS:Place("Militant", 5.813141822814941, 242.99998474121094, 270.56622314453125)
+TDS:Upgrade(7)
+TDS:Place("Militant", 5.813141822814941, 242.99998474121094, 267.5262145996094)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", -2.516369342803955, 242.99998474121094, 273.2547607421875)
+TDS:Upgrade(9)
+TDS:Place("Militant", 2.773141860961914, 242.99998474121094, 273.6062316894531)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 2.571207046508789, 242.99998474121094, 276.60626220703125)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", -2.516369342803955, 242.99998474121094, 276.2947692871094)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Militant", -5.556369304656982, 242.99998474121094, 276.2947692871094)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Militant", 5.3231096267700195, 242.99998474121094, 275.26129150390625)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(14)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
