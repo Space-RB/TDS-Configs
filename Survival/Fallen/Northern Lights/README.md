@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-12-25 10:05 UTC | Fallen | Committed, ExplodingEnemies, HiddenEnemies, Limitation, SpeedyEnemies | Electroshocker, Farm, Commander, Crook Boss, Military Base | [Open](7-2026-12-25-10-05-28.txt) |
 | 8 | 2026-12-25 10:23 UTC | Fallen | Committed, ExplodingEnemies, HiddenEnemies, Limitation, SpeedyEnemies | Farm, Gatling Gun, EvolvedJuggernaut, Mercenary Base, DJ Booth | [Open](8-2026-12-25-10-23-15.txt) |
 | 9 | 2026-12-25 10:53 UTC | Fallen | — | Farm, Commander, Crook Boss, DJ Booth, Electroshocker | [Open](9-2026-12-25-10-53-56.txt) |
+| 10 | 2026-12-25 10:54 UTC | Fallen | — | Farm, Gatling Gun, EvolvedJuggernaut, Mercenary Base, Engineer | [Open](10-2026-12-25-10-54-03.txt) |
 
 </div>
 
