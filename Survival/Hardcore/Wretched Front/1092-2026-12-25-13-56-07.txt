@@ -1,0 +1,71 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.MatchTrackerEnabled = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Crook Boss", "EvolvedOperator", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.453493595123291, 0.9625116586685181, -32.39580154418945)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", -0.9925236701965332, 0.867475152015686, -25.112035751342773)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", 0.7764460444450378, 0.6854967474937439, -22.64768409729004)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Place("Crook Boss", -2.95438551902771, 0.7077556252479553, -22.83545684814453)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedOperator", -1.1963818073272705, 0.5937336087226868, -20.674856185913086)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Place("EvolvedOperator", -3.67972993850708, 0.5176808834075928, -20.141393661499023)
+TDS:Place("EvolvedOperator", 1.2203627824783325, 0.6215807199478149, -19.893226623535156)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedOperator", -1.9760637283325195, 0.44452351331710815, -18.257482528686523)
+TDS:Place("EvolvedOperator", 0.44068098068237305, 0.5042666792869568, -17.475852966308594)
+TDS:Place("EvolvedOperator", -4.45941162109375, 0.2552098333835602, -17.72402000427246)
+TDS:Place("EvolvedOperator", -5.78775691986084, 0.5674746632575989, -21.5726261138916)
+TDS:Place("EvolvedOperator", -6.559516906738281, 0.25513672828674316, -19.152711868286133)
+TDS:Place("EvolvedOperator", 3.5670166015625, 0.6221181750297546, -18.92121124267578)
+TDS:Place("EvolvedOperator", 2.787335157394409, 0.5615153908729553, -16.50383758544922)
+
+-- [[ END OF STRATEGY ]]
