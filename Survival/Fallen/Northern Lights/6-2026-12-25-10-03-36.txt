@@ -1,0 +1,62 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "EvolvedJuggernaut", "Mercenary Base", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Northern Lights", {"Committed", "ExplodingEnemies", "HiddenEnemies", "Limitation", "SpeedyEnemies"})
+TDS:Ready()
+TDS:Place("Farm", 4.997175216674805, 1.595454454421997, -17.107681274414062)
+TDS:Place("Farm", 1.4571418762207031, 1.7251818180084229, -17.10757827758789)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -2.082858085632324, 1.8527055978775024, -17.10757827758789)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "386EF902-1491-4698-A756-00D26C7D0297")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.10627030581235886, -0.6564953923225403, 0.7468067407608032), pathName = 1, pathToEnd = 160.0141657292843, position = Vector3.new(-4.307392597198486, 3.5955655574798584, 15.659567832946777)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "386EF902-1491-4698-A756-00D26C7D0297")
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -5.622858047485352, 1.9916644096374512, -17.10757827758789)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Farm", -9.151595115661621, 2.0102169513702393, -17.38973617553711)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", 4.997175216674805, 1.2256786823272705, -20.647682189941406)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
