@@ -1,0 +1,72 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Shotgunner", "Golden Soldier", "Pyromancer", "Sniper")
+TDS:Mode("Casual")
+TDS:GameInfo("Gilded Path", {"FlyingEnemies", "Glass", "HiddenEnemies"})
+TDS:Ready()
+TDS:Place("Soldier", -1.976854681968689, 1.0188809633255005, 20.5183162689209)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Soldier", -1.6568872928619385, 1.0109528303146362, 17.495201110839844)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Soldier", 0.8012218475341797, 0.9653352499008179, 19.283859252929688)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Soldier", -4.43496561050415, 1.0128188133239746, 18.729658126831055)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Sniper", 2.4751601219177246, 9.423568725585938, 15.527883529663086)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Sniper", -0.5205984115600586, 9.66314697265625, 15.736810684204102)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Sniper", 6.480510711669922, 10.522963523864746, 1.6954102516174316)
+TDS:Place("Sniper", 3.569871187210083, 11.1602783203125, 0.7009134292602539)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Soldier", 7.558455467224121, 1.0149141550064087, -22.379240036010742)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
