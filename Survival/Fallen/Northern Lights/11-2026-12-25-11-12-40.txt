@@ -1,0 +1,184 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "EvolvedJuggernaut", "Mercenary Base", "Engineer")
+TDS:Mode("Fallen")
+TDS:GameInfo("Northern Lights", {"Committed", "ExplodingEnemies", "HiddenEnemies", "Limitation", "SpeedyEnemies"})
+TDS:Place("Farm", 4.948526382446289, 1.60507071018219, -17.027652740478516)
+TDS:Place("Farm", 1.4084930419921875, 1.7351855039596558, -17.027549743652344)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -2.7222585678100586, 1.88325035572052, -17.07221221923828)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -6.262258529663086, 2.0200605392456055, -17.07221221923828)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Engineer", -13.970824241638184, 2.40510630607605, -4.060051918029785)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", -9.801312446594238, 2.0048766136169434, -16.99036979675293)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", -13.341217041015625, 1.7833000421524048, -16.964296340942383)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Place("Farm", 4.948526382446289, 1.2362838983535767, -20.56765365600586)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", -10.930824279785156, 2.3457958698272705, -4.060051918029785)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Place("Farm", 1.4085264205932617, 1.3638434410095215, -20.567550659179688)
+TDS:Upgrade(10)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(10)
+TDS:Place("Engineer", -7.890824317932129, 2.137606143951416, -4.060051918029785)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Farm", -2.1314659118652344, 1.3828563690185547, -20.56252098083496)
+TDS:Upgrade(12)
+TDS:Place("Farm", -5.67147159576416, 1.3177039623260498, -20.562517166137695)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", 8.860031127929688, 5.5899858474731445, 0.4384313225746155)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(14)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(14)
+TDS:Place("Mercenary Base", 8.221243858337402, 1.5844265222549438, -3.6108531951904297)
+TDS:Upgrade(15)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Unit 1", "Riot Guard")
+TDS:SetOption(15, "Unit 2", "Riot Guard")
+TDS:SetOption(15, "Unit 3", "Riot Guard")
+
+-- [ Wave 30 ] --
+TDS:Upgrade(15)
+TDS:Place("EvolvedJuggernaut", 3.76967716217041, 1.864203691482544, -0.415679931640625)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16, 2)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(16, 2)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(16, 2)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(16, 2)
+
+-- [[ END OF STRATEGY ]]
