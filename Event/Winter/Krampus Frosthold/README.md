@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 43 recorded strategies available for this map**
+**📦 44 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -61,6 +61,7 @@ Select a strategy below and open its config file.
 | 41 | 2026-12-23 21:06 UTC | Xmas2023 | — | Golden Pyromancer, DJ Booth, Gatling Gun, EvolvedKingpin, Electroshocker | [Open](41-2026-12-23-21-06-29.txt) |
 | 42 | 2026-12-24 00:19 UTC | Xmas2023 | — | Gatling Gun, EvolvedJuggernaut, DJ Booth, Commander, Pyromancer | [Open](42-2026-12-24-00-19-12.txt) |
 | 43 | 2026-12-24 06:07 UTC | Xmas2023 | — | Assassin, Mercenary Base, Pulse Trooper, Gatling Gun, Mortar | [Open](43-2026-12-24-06-07-17.txt) |
+| 44 | 2026-12-25 12:34 UTC | Xmas2023 | — | Electroshocker, Pyromancer, DJ Booth, Gatling Gun, EvolvedKingpin | [Open](44-2026-12-25-12-34-24.txt) |
 
 </div>
 
