@@ -16,10 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 22 | [Open](U-Turn/README.md) |
+| Dead Ahead | 51 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 63 | [Open](Simplicity/README.md) |
-| Dead Ahead | 50 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
+| U-Turn | 22 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
