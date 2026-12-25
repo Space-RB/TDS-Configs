@@ -1,0 +1,219 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "EvolvedJuggernaut", "Mercenary Base", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Northern Lights", {"Committed", "ExplodingEnemies", "HiddenEnemies", "Limitation", "SpeedyEnemies"})
+TDS:Ready()
+TDS:Place("Farm", 4.944212436676025, 1.6062452793121338, -17.017194747924805)
+TDS:Place("Farm", 1.4041790962219238, 1.7364225387573242, -17.017091751098633)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -2.1358203887939453, 1.8647758960723877, -17.017091751098633)
+
+-- [ Wave 2 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "1D9F1EEF-50B1-49F9-BBE0-7DE05BE07A4C")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.3337307572364807, -0.7670091390609741, 0.5480151772499084), pathName = 1, pathToEnd = 139.51949980854988, position = Vector3.new(-16.502655029296875, 3.1230504512786865, 7.772608757019043)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "1D9F1EEF-50B1-49F9-BBE0-7DE05BE07A4C")
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Farm", -5.675820350646973, 2.0031402111053467, -17.017091751098633)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Farm", -9.215819358825684, 2.0405287742614746, -17.014162063598633)
+TDS:Upgrade(5)
+TDS:Place("Farm", -12.747201919555664, 1.8055309057235718, -17.261016845703125)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "AA9F455A-62D2-437E-AE90-1F8349615038")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(0.1565135419368744, -0.9752244353294373, 0.15633536875247955), pathName = 1, pathToEnd = 59.0651014149189, position = Vector3.new(7.935801029205322, 1.5749778747558594, -14.486959457397461)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "AA9F455A-62D2-437E-AE90-1F8349615038")
+TDS:Upgrade(5)
+TDS:Place("Farm", 4.944212436676025, 1.2375963926315308, -20.557193756103516)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+TDS:Place("Farm", 1.4042129516601562, 1.3651559352874756, -20.557090759277344)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", -2.1357831954956055, 1.3841302394866943, -20.557044982910156)
+TDS:Upgrade(9)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(9)
+TDS:Place("Farm", -5.683740615844727, 1.3317158222198486, -20.461809158325195)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Napalm Strike", "8A943ADB-F80D-4CD0-AD76-2622AAC43309")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Napalm Strike", {direction = Vector3.new(-0.3608599603176117, -0.8352175951004028, 0.4149598479270935), position = Vector3.new(-16.390365600585938, 2.6294167041778564, 0.9576265811920166)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "8A943ADB-F80D-4CD0-AD76-2622AAC43309")
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "F64464CC-3445-4CBA-B0B2-5FD572247FAD")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.15552908182144165, -0.9624990820884705, -0.2222752720117569), pathName = 1, pathToEnd = 0, position = Vector3.new(0.4973430633544922, 1.1253284215927124, -32.80356979370117)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "F64464CC-3445-4CBA-B0B2-5FD572247FAD")
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", 8.172468185424805, 5.505064487457275, -0.10700565576553345)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(11)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+TDS:Place("DJ Booth", -1.7570629119873047, 2.0708956718444824, -0.7456004619598389)
+TDS:SetOption(12, "Track", "Green")
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(11)
+TDS:Place("Mercenary Base", 8.334718704223633, 1.5609112977981567, -3.940802574157715)
+TDS:Upgrade(13)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:SetOption(13, "Unit 1", "Riot Guard")
+TDS:SetOption(13, "Unit 2", "Riot Guard")
+TDS:SetOption(13, "Unit 3", "Riot Guard")
+
+-- [ Wave 29 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(13)
+TDS:Place("EvolvedJuggernaut", 3.9777183532714844, 1.850642204284668, -0.7602653503417969)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(14)
+TDS:Place("Mercenary Base", 4.089086055755615, 1.661916971206665, -5.548970699310303)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Unit 1", "Riot Guard")
+TDS:SetOption(15, "Unit 2", "Riot Guard")
+TDS:SetOption(15, "Unit 3", "Riot Guard")
+TDS:Place("Mercenary Base", 10.052751541137695, 1.4253302812576294, -9.8824462890625)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:SetOption(16, "Unit 1", "Field Medic")
+TDS:SetOption(16, "Unit 1", "Riot Guard")
+TDS:SetOption(16, "Unit 2", "Riot Guard")
+TDS:SetOption(16, "Unit 3", "Riot Guard")
+TDS:SetOption(16, "Unit 1", "Field Medic")
+
+-- [ Wave 40 ] --
+TDS:SetOption(12, "Track", "Red")
+
+-- [[ END OF STRATEGY ]]
