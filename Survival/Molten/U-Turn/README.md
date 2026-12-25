@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 21 recorded strategies available for this map**
+**📦 22 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -39,6 +39,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-12-22 00:48 UTC | Molten | Committed, Glass | Gatling Gun, Golden Cowboy, Engineer, EvolvedJuggernaut, Commander | [Open](19-2026-12-22-00-48-24.txt) |
 | 20 | 2026-12-22 22:40 UTC | Molten | — | Farm, Commander, Minigunner, Soldier, Ranger | [Open](20-2026-12-22-22-40-54.txt) |
 | 21 | 2026-12-23 09:47 UTC | Molten | — | EvolvedJuggernaut, Golden Minigunner, Elf Camp, EvolvedKingpin, Farm | [Open](21-2026-12-23-09-47-11.txt) |
+| 22 | 2026-12-25 15:40 UTC | Molten | — | Golden Demoman, Cowboy, Accelerator, DJ Booth, Farm | [Open](22-2026-12-25-15-40-20.txt) |
 
 </div>
 
