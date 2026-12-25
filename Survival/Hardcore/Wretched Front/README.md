@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1091 recorded strategies available for this map**
+**📦 1092 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1109,6 +1109,7 @@ Select a strategy below and open its config file.
 | 1089 | 2026-12-25 13:09 UTC | Hardcore | — | Farm, Golden Crook Boss, EvolvedMechaBase, Boomerang, Freezer | [Open](1089-2026-12-25-13-09-00.txt) |
 | 1090 | 2026-12-25 13:30 UTC | Hardcore | — | Farm, Golden Crook Boss, EvolvedMechaBase, Boomerang, Freezer | [Open](1090-2026-12-25-13-30-46.txt) |
 | 1091 | 2026-12-25 13:40 UTC | Hardcore | — | Farm, Golden Crook Boss, EvolvedMechaBase, Boomerang, Freezer | [Open](1091-2026-12-25-13-40-28.txt) |
+| 1092 | 2026-12-25 13:56 UTC | Hardcore | — | Pyromancer, Crook Boss, EvolvedOperator, None | [Open](1092-2026-12-25-13-56-07.txt) |
 
 </div>
 
