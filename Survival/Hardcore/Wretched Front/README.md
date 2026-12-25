@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1086 recorded strategies available for this map**
+**📦 1087 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1104,6 +1104,7 @@ Select a strategy below and open its config file.
 | 1084 | 2026-12-24 17:10 UTC | Hardcore | — | EvolvedJuggernaut, Farm, Minigunner, None | [Open](1084-2026-12-24-17-10-15.txt) |
 | 1085 | 2026-12-25 01:22 UTC | Hardcore | — | DJ Booth, Farm, Pyromancer, Turret, Crook Boss | [Open](1085-2026-12-25-01-22-48.txt) |
 | 1086 | 2026-12-25 02:39 UTC | Hardcore | — | EvolvedJuggernaut, Ace Pilot, Rocketeer, Minigunner, None | [Open](1086-2026-12-25-02-39-53.txt) |
+| 1087 | 2026-12-25 05:04 UTC | Hardcore | — | Military Base, Pyromancer, Shotgunner, Electroshocker, Engineer | [Open](1087-2026-12-25-05-04-44.txt) |
 
 </div>
 
