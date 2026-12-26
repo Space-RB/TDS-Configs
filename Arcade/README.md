@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| false | 75 | [Open](false/README.md) |
+| false | 76 | [Open](false/README.md) |
 | Trials | 14 | [Open](Trials/README.md) |
 | Pizza Party | 7 | [Open](Pizza%20Party/README.md) |
 | Badlands | 1 | [Open](Badlands/README.md) |
