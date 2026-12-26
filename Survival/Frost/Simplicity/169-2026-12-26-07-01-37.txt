@@ -1,0 +1,255 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedEnforcer", "EvolvedKingpin", "Commander", "Brawler")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", 7.234964847564697, 0.9999831914901733, -8.531829833984375)
+TDS:Place("Brawler", -7.198154449462891, 0.9999867081642151, -3.397566318511963)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("Gatling Gun", -7.682254791259766, 0.9999985694885254, 9.286794662475586)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Commander", -7.717210292816162, 0.9999831914901733, 5.763469219207764)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Place("Commander", -10.454660415649414, 0.999998927116394, 7.085575580596924)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Commander", -7.71721076965332, 0.9999996423721313, 2.7234692573547363)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Place("EvolvedEnforcer", -2.654909133911133, 0.9999831914901733, 2.2358264923095703)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedEnforcer", -2.174839735031128, 0.9999831914901733, 4.187516212463379)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 30 ] --
+TDS:Place("EvolvedEnforcer", -0.6149091720581055, 0.9999831914901733, 2.2358264923095703)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(9)
+TDS:Place("Brawler", -5.193879127502441, 0.9999892115592957, -3.6948184967041016)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Brawler", -3.1617746353149414, 0.9999916553497314, -3.5155091285705566)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(11)
+TDS:Place("EvolvedEnforcer", -0.13483977317810059, 0.9999831914901733, 4.187516212463379)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("EvolvedEnforcer", 1.4250907897949219, 0.9999831914901733, 2.2358264923095703)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+
+-- [ Wave 38 ] --
+TDS:Upgrade(13)
+TDS:Place("EvolvedKingpin", -4.142254829406738, 0.9999831914901733, 9.286794662475586)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(14, 2)
+TDS:Upgrade(14, 2)
+TDS:Place("Brawler", -0.8913918733596802, 0.9999831914901733, -3.360196113586426)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Brawler", -9.199638366699219, 1.0000007152557373, -3.797769546508789)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Brawler", -11.239638328552246, 1.0000007152557373, -3.797769546508789)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Brawler", -12.639729499816895, 1.0000004768371582, -2.3140764236450195)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Brawler", -10.654767990112305, 1.0000003576278687, -1.8434085845947266)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Brawler", -8.544943809509277, 1.0000003576278687, -1.865678310394287)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("EvolvedKingpin", -1.102254867553711, 0.9999831914901733, 9.286794662475586)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(21, 2)
+TDS:Upgrade(21, 2)
+TDS:Place("EvolvedKingpin", 1.9377450942993164, 0.9999831914901733, 9.286794662475586)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22, 2)
+TDS:Upgrade(22, 2)
+TDS:Upgrade(22, 2)
+TDS:Place("EvolvedKingpin", -2.9186513423919678, 0.9999831914901733, 12.069669723510742)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23, 2)
+TDS:Upgrade(23, 2)
+TDS:Upgrade(23, 2)
+TDS:Place("Commander", -10.454660415649414, 0.9999994039535522, 4.0455756187438965)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Commander", -10.1031494140625, 1, 0.6225175857543945)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Place("Commander", -13.397771835327148, 0.9999995231628418, 3.2009544372558594)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [[ END OF STRATEGY ]]
