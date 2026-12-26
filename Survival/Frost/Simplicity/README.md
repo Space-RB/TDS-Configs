@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 171 recorded strategies available for this map**
+**📦 172 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -189,6 +189,7 @@ Select a strategy below and open its config file.
 | 169 | 2026-12-26 07:01 UTC | Frost | — | Gatling Gun, EvolvedEnforcer, EvolvedKingpin, Commander, Brawler | [Open](169-2026-12-26-07-01-37.txt) |
 | 170 | 2026-12-26 10:51 UTC | Frost | — | Minigunner, Golden Scout, DJ Booth, Golden Crook Boss, Commander | [Open](170-2026-12-26-10-51-56.txt) |
 | 171 | 2026-12-26 19:35 UTC | Frost | — | Crook Boss, Hunter, Turret, Mercenary Base, Trapper | [Open](171-2026-12-26-19-35-02.txt) |
+| 172 | 2026-12-26 19:39 UTC | Frost | — | Crook Boss, Hunter, Turret, Mercenary Base, Trapper | [Open](172-2026-12-26-19-39-37.txt) |
 
 </div>
 
