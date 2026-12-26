@@ -1,0 +1,284 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "Turret", "Ranger", "Ace Pilot")
+TDS:Mode("Hard")
+TDS:Ready()
+TDS:Place("Ace Pilot", -3.127450942993164, 1.5562517642974854, 23.316495895385742)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Ability(1, "Toggle Reverse")
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Campfire", 0.7499375343322754, 1.3738865852355957, 24.184188842773438)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Ace Pilot", -6.032809257507324, 1.5518466234207153, 22.4210147857666)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Place("Ace Pilot", -0.6862406730651855, 1.4063526391983032, 21.504825592041016)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:SetOption(4, "Flight Path", "Figure8")
+TDS:SetOption(1, "Flight Path", "Figure8")
+TDS:SetOption(3, "Flight Path", "Figure8")
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", -7.702184677124023, 5.499997138977051, 19.04243278503418)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Place("DJ Booth", -1.1455800533294678, 1.4708755016326904, 17.432283401489258)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:SetOption(6, "Track", "Green")
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Ace Pilot", -0.9528717994689941, 1.5753991603851318, 26.702524185180664)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:SetOption(7, "Flight Path", "Figure8")
+TDS:Place("Ace Pilot", 2.6024692058563232, 1.2882524728775024, 21.77385139465332)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:SetOption(8, "Flight Path", "Figure8")
+TDS:Place("Ace Pilot", -7.4439191818237305, 1.5071567296981812, 17.554929733276367)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:SetOption(9, "Flight Path", "Figure8")
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Place("Ace Pilot", 2.0792899131774902, 1.2591180801391602, 26.918127059936523)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:SetOption(10, "Flight Path", "Figure8")
+
+-- [ Wave 22 ] --
+TDS:Place("Ace Pilot", -11.351692199707031, 1.5635700225830078, 17.602752685546875)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:SetOption(11, "Flight Path", "Figure8")
+TDS:Place("Ace Pilot", -11.881742477416992, 1.5672812461853027, 21.3140869140625)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:SetOption(12, "Flight Path", "Figure8")
+
+-- [ Wave 23 ] --
+TDS:Place("Ace Pilot", 4.327966690063477, 1.393613338470459, 17.329959869384766)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:SetOption(13, "Flight Path", "Figure8")
+TDS:Place("Ace Pilot", -1.5742111206054688, 1.478013515472412, 13.12479305267334)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:SetOption(14, "Flight Path", "Figure8")
+TDS:Place("Ace Pilot", -6.763750076293945, 1.4970325231552124, 12.984454154968262)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:SetOption(15, "Flight Path", "Figure8")
+
+-- [ Wave 26 ] --
+TDS:Place("Ranger", -11.645525932312012, 7.116458415985107, 10.117422103881836)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Ranger", -14.678604125976562, 7.1007771492004395, 9.912393569946289)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Ranger", -11.515790939331055, 7.132030010223389, 7.080187797546387)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Campfire", -16.708478927612305, 1.5116618871688843, 11.612123489379883)
+TDS:Place("Ranger", -14.548869132995605, 7.112532615661621, 6.8751630783081055)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Campfire", 14.441518783569336, 1.1292229890823364, 18.517444610595703)
+TDS:Place("Ranger", 12.11284065246582, 6.086572647094727, 16.64488983154297)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Ranger", 15.147172927856445, 6.11749792098999, 16.830442428588867)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 28 ] --
+TDS:Place("Ranger", 13.276198387145996, 5.618475437164307, 13.836296081542969)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Ranger", 17.147602081298828, 5.73598575592041, 14.541362762451172)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+
+-- [ Wave 29 ] --
+TDS:Place("Turret", 3.4038455486297607, 1.249488353729248, 13.912424087524414)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [ Wave 30 ] --
+TDS:Place("Turret", 7.230571746826172, 1.1115880012512207, 12.617137908935547)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Turret", 3.5566296577453613, 1.1690878868103027, 9.875314712524414)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:SetOption(6, "Track", "Red")
+TDS:WaitForWave(30)
+TDS:Sell(4)
+TDS:Sell(7)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(10)
+TDS:Sell(8)
+TDS:Sell(20)
+TDS:Sell(17)
+TDS:Sell(16)
+TDS:Sell(19)
+TDS:Place("Campfire", -0.6680769920349121, 1.2911889553070068, 10.22279167175293)
+TDS:Place("Campfire", -6.966388702392578, 1.1147997379302979, 7.816612243652344)
+TDS:Place("Ranger", -11.685873031616211, 7.116357326507568, 10.100113868713379)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Ranger", -10.969779968261719, 5.499997138977051, 22.43185043334961)
+TDS:Sell(23)
+TDS:Sell(21)
+TDS:Sell(25)
+TDS:Sell(24)
+TDS:Sell(22)
+TDS:Place("Ranger", -0.5682549476623535, 7.553977012634277, -18.873064041137695)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("Ranger", -3.558812379837036, 7.50390100479126, -19.419109344482422)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Ranger", 7.321154594421387, 6.17493200302124, -31.130783081054688)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:VoteSkip(30)
+
+-- [[ END OF STRATEGY ]]
