@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-10-23 12:58 UTC | Easy | — | Brawler, DJ Booth, None | [Open](1-2026-10-23-12-58-13.txt) |
 | 2 | 2026-11-10 13:06 UTC | Easy | — | Gatling Gun, DJ Booth, Militant, Golden Pyromancer, None | [Open](2-2026-11-10-13-06-15.txt) |
 | 3 | 2026-11-10 13:43 UTC | Easy | — | DJ Booth, Militant, Golden Pyromancer, Engineer, None | [Open](3-2026-11-10-13-43-07.txt) |
+| 4 | 2026-12-26 00:32 UTC | Easy | — | EvolvedKingpin, Brawler, DJ Booth, Farm, Minigunner | [Open](4-2026-12-26-00-32-48.txt) |
 
 </div>
 
