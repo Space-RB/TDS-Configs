@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Simplicity | 4 | [Open](Simplicity/README.md) |
-| Gilded Path | 117 | [Open](Gilded%20Path/README.md) |
+| Gilded Path | 118 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 92 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 20 | [Open](Lay%20By/README.md) |
@@ -28,6 +27,7 @@ Choose one of the categories below to continue.
 | Infernal Abyss | 5 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 5 | [Open](Mason%20Arch/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
+| Simplicity | 4 | [Open](Simplicity/README.md) |
 | Winter Stronghold | 4 | [Open](Winter%20Stronghold/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
