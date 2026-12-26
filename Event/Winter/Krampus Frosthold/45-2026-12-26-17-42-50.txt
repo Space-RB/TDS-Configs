@@ -1,0 +1,21 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "EvolvedOperator", "Hacker", "Militant", "None")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+TDS:Place("EvolvedOperator", -80.92725372314453, 25.19999885559082, 5.033186912536621)
+TDS:Place("EvolvedOperator", -104.02995300292969, 25.19999885559082, 8.950457572937012)
+
+-- [[ END OF STRATEGY ]]
