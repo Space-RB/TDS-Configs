@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 13 recorded strategies available for this map**
+**📦 14 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -31,6 +31,7 @@ Select a strategy below and open its config file.
 | 11 | 2026-12-20 19:27 UTC | Frost | — | EvolvedKingpin, Gatling Gun, EvolvedMechaBase, Cryomancer, Engineer | [Open](11-2026-12-20-19-27-53.txt) |
 | 12 | 2026-12-22 02:11 UTC | Frost | — | Gatling Gun, Necromancer, Militant, DJ Booth, Accelerator | [Open](12-2026-12-22-02-11-07.txt) |
 | 13 | 2026-12-26 21:22 UTC | Frost | — | EvolvedMechaBase, Golden Demoman, Farm, Engineer, None | [Open](13-2026-12-26-21-22-09.txt) |
+| 14 | 2026-12-26 21:26 UTC | Frost | — | EvolvedMechaBase, Golden Demoman, Farm, Engineer, None | [Open](14-2026-12-26-21-26-00.txt) |
 
 </div>
 
