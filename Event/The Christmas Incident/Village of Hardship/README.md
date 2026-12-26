@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-12-25 18:41 UTC | Hard | — | DJ Booth, EvolvedJuggernaut, EvolvedKingpin, Golden Demoman, EvolvedOperator | [Open](3-2026-12-25-18-41-32.txt) |
 | 4 | 2026-12-25 19:39 UTC | Hard | — | EvolvedJuggernaut, EvolvedKingpin, Golden Demoman, EvolvedOperator, Gatling Gun | [Open](4-2026-12-25-19-39-11.txt) |
 | 5 | 2026-12-25 21:39 UTC | Hard | — | Gatling Gun, Golden Minigunner, DJ Booth, Golden Soldier, EvolvedEnforcer | [Open](5-2026-12-25-21-39-22.txt) |
+| 6 | 2026-12-26 02:10 UTC | Hard | — | Gatling Gun, DJ Booth, Golden Pyromancer, Turret, Accelerator | [Open](6-2026-12-26-02-10-14.txt) |
 
 </div>
 
