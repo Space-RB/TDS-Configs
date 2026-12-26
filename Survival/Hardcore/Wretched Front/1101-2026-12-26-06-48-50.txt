@@ -1,0 +1,22 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Pyromancer", "Hunter", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -12.432989120483398, 1.334657907485962, 36.434810638427734)
+TDS:Place("Farm", -11.910710334777832, 1.4304873943328857, 32.93355178833008)
+TDS:Place("Farm", -11.830573081970215, 1.5038537979125977, 28.985240936279297)
+
+-- [[ END OF STRATEGY ]]
