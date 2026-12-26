@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Village of Hardship | 6 | [Open](Village%20of%20Hardship/README.md) |
+| Village of Hardship | 7 | [Open](Village%20of%20Hardship/README.md) |
 
 </div>
 
