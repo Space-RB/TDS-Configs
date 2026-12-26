@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 18 recorded strategies available for this map**
+**📦 19 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -36,6 +36,7 @@ Select a strategy below and open its config file.
 | 16 | 2026-12-19 08:20 UTC | Fallen | — | Boomerang, Crook Boss, Military Base, Minigunner, DJ Booth | [Open](16-2026-12-19-08-20-00.txt) |
 | 17 | 2026-12-23 15:13 UTC | Fallen | — | Cowboy, Ranger, Commander, DJ Booth, Minigunner | [Open](17-2026-12-23-15-13-05.txt) |
 | 18 | 2026-12-23 15:14 UTC | Fallen | — | Cowboy, Ranger, Commander, DJ Booth, Minigunner | [Open](18-2026-12-23-15-14-45.txt) |
+| 19 | 2026-12-26 13:19 UTC | Fallen | — | DJ Booth, EvolvedMechaBase, EvolvedKingpin, Farm, Engineer | [Open](19-2026-12-26-13-19-01.txt) |
 
 </div>
 
