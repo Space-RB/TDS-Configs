@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 75 recorded strategies available for this map**
+**📦 76 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -93,6 +93,7 @@ Select a strategy below and open its config file.
 | 74 | 2026-12-18 14:53 UTC | Pizza Party | — | Trapper, Shotgunner, Farm, None | [Open](74-2026-12-18-14-53-27.txt) |
 | 24 | 2026-11-05 16:21 UTC | Polluted Wasteland | — | Engineer, Hacker, Gatling Gun, EvolvedKingpin, EvolvedJuggernaut | [Open](24-2026-11-05-16-21-12.txt) |
 | 75 | 2026-12-24 11:59 UTC | Badlands | — | Gatling Gun, Assassin, EvolvedKingpin, DJ Booth, Engineer | [Open](75-2026-12-24-11-59-33.txt) |
+| 76 | 2026-12-26 07:17 UTC | Badlands | — | Militant, Scout, Electroshocker, None | [Open](76-2026-12-26-07-17-42.txt) |
 
 </div>
 
