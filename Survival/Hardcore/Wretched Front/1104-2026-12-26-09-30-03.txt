@@ -1,0 +1,72 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Golden Scout", "Ace Pilot", "Military Base", "Freezer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Ace Pilot", -0.11923789978027344, 0.5388315916061401, -18.280548095703125)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Scout", -0.871251106262207, 0.8513176441192627, -24.954015731811523)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", -25.621076583862305, -0.5930435657501221, -0.3555874824523926)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("Military Base", -23.853565216064453, -0.45031091570854187, 3.826218605041504)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -24.81987762451172, -0.3557354211807251, 8.262189865112305)
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Place("Military Base", -30.15366554260254, -1.490172028541565, 4.825106143951416)
+TDS:Upgrade(6)
+
+-- [ Wave 19 ] --
+TDS:Place("Military Base", -30.427364349365234, -0.7268877029418945, -0.8580536842346191)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Place("Freezer", -3.5966339111328125, -0.06590279191732407, 4.896046161651611)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 22 ] --
+TDS:Place("Freezer", 16.485937118530273, 0.6097564697265625, 17.33036994934082)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
