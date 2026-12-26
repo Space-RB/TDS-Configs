@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-25 17:57 UTC | Casual | — | Shotgunner, Scout, None | [Open](3-2026-11-25-17-57-52.txt) |
 | 4 | 2026-12-09 15:04 UTC | Casual | — | Farm, Crook Boss, Electroshocker, None | [Open](4-2026-12-09-15-04-58.txt) |
 | 5 | 2026-12-09 16:06 UTC | Casual | — | Farm, Crook Boss, Electroshocker, Commander, None | [Open](5-2026-12-09-16-06-15.txt) |
+| 6 | 2026-12-26 01:02 UTC | Casual | — | Brawler, Commander, Shotgunner, None | [Open](6-2026-12-26-01-02-40.txt) |
 
 </div>
 
