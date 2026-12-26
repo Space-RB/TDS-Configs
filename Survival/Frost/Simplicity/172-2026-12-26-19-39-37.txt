@@ -1,0 +1,62 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Crook Boss", "Hunter", "Turret", "Mercenary Base", "Trapper")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 12.306656837463379, 0.9999805092811584, -3.3765268325805664)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Trapper", 12.306656837463379, 0.9999942779541016, -0.33652687072753906)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Trapper", 15.335617065429688, 0.9999973773956299, -3.6353719234466553)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", 10.70479965209961, 0.9999914765357971, 2.2017650604248047)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Place("Trapper", 17.746814727783203, 0.9999982714653015, -5.486783027648926)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("Crook Boss", 7.255451202392578, 0.9999632835388184, -3.3282556533813477)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Trapper", 19.401309967041016, 0.9999979734420776, 12.966175079345703)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Crook Boss", 4.1770100593566895, 0.9999831914901733, -3.016402244567871)
+
+-- [ Wave 14 ] --
+TDS:Place("Trapper", 12.306656837463379, 0.9999805092811584, -3.3765268325805664)
+TDS:Place("Trapper", 12.306656837463379, 0.9999942779541016, -0.33652687072753906)
+TDS:Place("Trapper", 15.335617065429688, 0.9999973773956299, -3.6353719234466553)
+TDS:Place("Trapper", 10.70479965209961, 0.9999914765357971, 2.2017650604248047)
+TDS:Place("Trapper", 17.746814727783203, 0.9999982714653015, -5.486783027648926)
+TDS:Place("Crook Boss", 7.255451202392578, 0.9999632835388184, -3.3282556533813477)
+TDS:Place("Trapper", 19.401309967041016, 0.9999979734420776, 12.966175079345703)
+TDS:Place("Crook Boss", 4.1770100593566895, 0.9999831914901733, -3.016402244567871)
+
+-- [[ END OF STRATEGY ]]
