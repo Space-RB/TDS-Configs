@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 24 recorded strategies available for this map**
+**📦 25 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -42,6 +42,7 @@ Select a strategy below and open its config file.
 | 22 | 2026-11-14 17:53 UTC | Fallen | — | EvolvedOperator, Freezer, None | [Open](22-2026-11-14-17-53-54.txt) |
 | 23 | 2026-11-26 11:42 UTC | Fallen | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies, Limitation | Gatling Gun, Commander, Medic, EvolvedOperator, EvolvedJuggernaut | [Open](23-2026-11-26-11-42-03.txt) |
 | 24 | 2026-12-07 04:19 UTC | Fallen | — | Farm, Gatling Gun, Military Base, DJ Booth, Engineer | [Open](24-2026-12-07-04-19-13.txt) |
+| 25 | 2026-12-26 06:23 UTC | Fallen | Limitation | EvolvedOperator, Gatling Gun, DJ Booth, Ranger, Accelerator | [Open](25-2026-12-26-06-23-38.txt) |
 
 </div>
 
