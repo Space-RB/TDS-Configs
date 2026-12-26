@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
-| Simplicity | 165 | [Open](Simplicity/README.md) |
+| Simplicity | 166 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
@@ -66,6 +65,7 @@ Choose one of the categories below to continue.
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
+| Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
 
 </div>
 
