@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 118 recorded strategies available for this map**
+**📦 119 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -136,6 +136,7 @@ Select a strategy below and open its config file.
 | 116 | 2026-12-25 21:50 UTC | Easy | — | Soldier, Shotgunner, None | [Open](116-2026-12-25-21-50-21.txt) |
 | 117 | 2026-12-25 22:20 UTC | Easy | Committed, ExplodingEnemies, Glass, HiddenEnemies, Limitation | Golden Soldier, Shotgunner, None | [Open](117-2026-12-25-22-20-11.txt) |
 | 118 | 2026-12-26 01:45 UTC | Easy | — | Soldier, Shotgunner, None | [Open](118-2026-12-26-01-45-24.txt) |
+| 119 | 2026-12-26 10:34 UTC | Easy | — | Soldier, Shotgunner, None | [Open](119-2026-12-26-10-34-21.txt) |
 
 </div>
 
