@@ -1,0 +1,129 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.MatchTrackerEnabled = false
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "Hacker", "Golden Pyromancer", "Militant")
+TDS:Mode("Easy")
+TDS:Ready()
+TDS:Place("Pyromancer", -5.320296287536621, 1.4136285781860352, 21.869550704956055)
+TDS:Place("Militant", -0.8237695693969727, 1.3673484325408936, 21.00299835205078)
+TDS:Place("Campfire", -0.9050655364990234, 1.3212628364562988, 11.374881744384766)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Militant", 2.5674216747283936, 1.3632453680038452, 17.756284713745117)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", -7.166121959686279, 5.499997138977051, 18.00897789001465)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Place("DJ Booth", -0.7219507694244385, 1.4138354063034058, 15.41072940826416)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Militant", 5.604603290557861, 1.3179749250411987, 17.887107849121094)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Militant", 3.271456480026245, 1.269887924194336, 14.798932075500488)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Place("Hacker", -2.693603515625, 1.548017978668213, 23.399938583374023)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9, 2)
+
+-- [ Wave 27 ] --
+TDS:Place("Hacker", 2.2162303924560547, 1.3218634128570557, 21.00299835205078)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10, 2)
+
+-- [ Wave 30 ] --
+TDS:Place("Campfire", 4.940553665161133, 1.2761447429656982, 23.08550453186035)
+TDS:Place("Campfire", -11.071293830871582, 1.582897424697876, 16.240859985351562)
+
+-- [[ END OF STRATEGY ]]
