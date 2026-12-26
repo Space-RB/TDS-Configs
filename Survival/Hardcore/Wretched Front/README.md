@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1103 recorded strategies available for this map**
+**📦 1104 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1121,6 +1121,7 @@ Select a strategy below and open its config file.
 | 1101 | 2026-12-26 06:48 UTC | Hardcore | — | Farm, Pyromancer, Hunter, None | [Open](1101-2026-12-26-06-48-50.txt) |
 | 1102 | 2026-12-26 06:57 UTC | Hardcore | — | Farm, Pyromancer, Hunter, None | [Open](1102-2026-12-26-06-57-58.txt) |
 | 1103 | 2026-12-26 07:33 UTC | Hardcore | — | Minigunner, Elf Camp, Pyromancer, Farm, Engineer | [Open](1103-2026-12-26-07-33-56.txt) |
+| 1104 | 2026-12-26 09:30 UTC | Hardcore | — | EvolvedKingpin, Golden Scout, Ace Pilot, Military Base, Freezer | [Open](1104-2026-12-26-09-30-03.txt) |
 
 </div>
 
