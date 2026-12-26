@@ -1,0 +1,209 @@
+_G.AutoChain = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Ace Pilot", "Hunter", "None", "None")
+TDS:Mode("Hard")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", -1.5250520706176758, 1.37808096408844, 21.005407333374023)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Campfire", -5.009494781494141, 1.6464735269546509, 28.44394874572754)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Campfire", -8.054834365844727, 1.624993085861206, 28.00979232788086)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", -7.396304130554199, 5.499997138977051, 18.539302825927734)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Place("Campfire", -11.094834327697754, 1.624993085861206, 28.00979232788086)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Campfire", -14.134720802307129, 1.624993085861206, 28.036048889160156)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Hunter", 1.5147819519042969, 1.3318535089492798, 21.00516700744629)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Place("Campfire", -16.284324645996094, 1.6249936819076538, 25.886444091796875)
+TDS:Place("Hunter", 1.5012418031692505, 1.2826734781265259, 24.045137405395508)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Hunter", -1.5252180099487305, 1.4187153577804565, 17.965167999267578)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(10)
+TDS:Place("Hunter", 1.5147818326950073, 1.3752868175506592, 17.965167999267578)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Place("Hunter", -1.9919333457946777, 1.4315558671951294, 14.991742134094238)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Hunter", 1.0480666160583496, 1.3244560956954956, 14.991742134094238)
+TDS:Place("Hunter", 4.554781913757324, 1.3318569660186768, 17.965167999267578)
+TDS:Place("Hunter", 4.088066577911377, 1.2508506774902344, 14.991742134094238)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Place("Campfire", -16.05289077758789, 1.6249945163726807, 22.864782333374023)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Hunter", 4.554781913757324, 1.3076086044311523, 21.00516700744629)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Hunter", 4.541241645812988, 1.2475767135620117, 24.045137405395508)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Ace Pilot", -5.130792140960693, 1.4505106210708618, 16.047611236572266)
+
+-- [ Wave 26 ] --
+TDS:Place("Ace Pilot", -0.47193336486816406, 1.3264360427856445, 12.359025001525879)
+TDS:Place("Ace Pilot", 2.5679008960723877, 1.2433974742889404, 12.35912036895752)
+TDS:Place("Ace Pilot", -3.7123093605041504, 1.5045324563980103, 12.485368728637695)
+TDS:Place("Ace Pilot", -6.700498580932617, 1.4965863227844238, 12.914252281188965)
+TDS:Place("Ace Pilot", -8.170957565307617, 1.5168901681900024, 16.04737091064453)
+TDS:Place("Ace Pilot", -9.683629989624023, 1.5838983058929443, 12.509438514709473)
+TDS:Place("Ace Pilot", -12.674543380737305, 1.579078197479248, 12.933731079101562)
+TDS:Place("Campfire", -6.891476631164551, 1.6091811656951904, 30.81838607788086)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(1)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Ace Pilot", -11.511351585388184, 1.3469793796539307, 10.124897003173828)
+
+-- [ Wave 27 ] --
+TDS:Place("Ace Pilot", -1.3536653518676758, 1.2333605289459229, 9.429824829101562)
+TDS:Place("Ace Pilot", 7.391401767730713, 1.241957664489746, 16.87192153930664)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+
+-- [ Wave 28 ] --
+TDS:Place("Campfire", -1.9451007843017578, 1.6249922513961792, 30.872032165527344)
+
+-- [ Wave 30 ] --
+TDS:Place("Campfire", -9.931476593017578, 1.487837791442871, 30.81838607788086)
+TDS:Place("Campfire", -16.05289077758789, 1.6249953508377075, 19.824783325195312)
+TDS:Place("Campfire", 1.0922565460205078, 1.3861572742462158, 30.998760223388672)
+TDS:Place("Campfire", -16.05289077758789, 1.6249961853027344, 16.78478240966797)
+
+-- [[ END OF STRATEGY ]]
