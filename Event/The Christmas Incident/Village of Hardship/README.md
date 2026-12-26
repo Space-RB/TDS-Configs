@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 14 recorded strategies available for this map**
+**📦 15 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -32,6 +32,7 @@ Select a strategy below and open its config file.
 | 12 | 2026-12-26 08:45 UTC | Hard | — | Gatling Gun, Ace Pilot, Hunter, None | [Open](12-2026-12-26-08-45-43.txt) |
 | 13 | 2026-12-26 09:45 UTC | Hard | — | Gatling Gun, Ace Pilot, EvolvedMechaBase, None | [Open](13-2026-12-26-09-45-17.txt) |
 | 14 | 2026-12-26 10:49 UTC | Hard | — | Gatling Gun, Ace Pilot, Turret, Crook Boss, Accelerator | [Open](14-2026-12-26-10-49-27.txt) |
+| 15 | 2026-12-26 16:42 UTC | Easy | — | Gatling Gun, DJ Booth, Hacker, Golden Pyromancer, Militant | [Open](15-2026-12-26-16-42-06.txt) |
 
 </div>
 
