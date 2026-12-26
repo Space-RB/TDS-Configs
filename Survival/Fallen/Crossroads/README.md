@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-11-28 15:31 UTC | Fallen | — | Military Base, Engineer, Gatling Gun, EvolvedJuggernaut, DJ Booth | [Open](7-2026-11-28-15-31-44.txt) |
 | 8 | 2026-12-10 01:58 UTC | Fallen | — | Cowboy, Crook Boss, Militant, Military Base, Electroshocker | [Open](8-2026-12-10-01-58-30.txt) |
 | 9 | 2026-12-15 18:46 UTC | Fallen | — | Farm, Gatling Gun, EvolvedMechaBase, Minigunner, Saboteur | [Open](9-2026-12-15-18-46-14.txt) |
+| 10 | 2026-12-26 16:06 UTC | Fallen | — | Trapper, Pyromancer, Crook Boss, None | [Open](10-2026-12-26-16-06-30.txt) |
 
 </div>
 
