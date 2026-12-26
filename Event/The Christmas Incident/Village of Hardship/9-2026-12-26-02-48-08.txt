@@ -1,0 +1,30 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Demoman", "Golden Pyromancer", "Shotgunner", "None", "None")
+TDS:Mode("Hard")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -8.634648323059082, 1.5681054592132568, 23.30548095703125)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Demoman", -4.495817184448242, 1.461174726486206, 21.728242874145508)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Shotgunner", -5.258996963500977, 1.4499911069869995, 16.220426559448242)
+
+-- [ Wave 5 ] --
+TDS:Place("Campfire", -1.545804738998413, 1.33424973487854, 22.462427139282227)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
