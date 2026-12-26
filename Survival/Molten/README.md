@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Meltdown | 2 | [Open](Meltdown/README.md) |
 | Simplicity | 64 | [Open](Simplicity/README.md) |
 | Dead Ahead | 53 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -57,7 +58,6 @@ Choose one of the categories below to continue.
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
-| Meltdown | 1 | [Open](Meltdown/README.md) |
 | Nether | 1 | [Open](Nether/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
