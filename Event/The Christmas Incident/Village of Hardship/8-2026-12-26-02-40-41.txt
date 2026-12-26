@@ -1,0 +1,35 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, rainbow_bullet_lines = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "Hacker", "Pursuit", "Turret")
+TDS:Mode("Hard")
+TDS:Ready()
+TDS:Place("Pyromancer", -6.988529205322266, 1.4717127084732056, 20.222713470458984)
+TDS:Upgrade(4)
+
+-- [ Wave 1 ] --
+TDS:Place("Campfire", -6.4701385498046875, 1.5634453296661377, 23.267684936523438)
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", -9.510138511657715, 1.5703835487365723, 23.267684936523438)
+TDS:Upgrade(6)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
