@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 180 recorded strategies available for this map**
+**📦 181 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -198,6 +198,7 @@ Select a strategy below and open its config file.
 | 178 | 2026-12-26 18:47 UTC | Fallen | — | Brawler, Shotgunner, None | [Open](178-2026-12-26-18-47-40.txt) |
 | 179 | 2026-12-26 20:51 UTC | Fallen | — | Gatling Gun, Hacker, DJ Booth, Golden Soldier, Time Dilator | [Open](179-2026-12-26-20-51-38.txt) |
 | 180 | 2026-12-26 22:43 UTC | Fallen | — | Assassin, Shotgunner, None | [Open](180-2026-12-26-22-43-31.txt) |
+| 181 | 2026-12-26 23:10 UTC | Fallen | — | Assassin, Shotgunner, None | [Open](181-2026-12-26-23-10-09.txt) |
 
 </div>
 
