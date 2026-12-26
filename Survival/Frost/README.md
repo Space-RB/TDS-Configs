@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Crossroads | 13 | [Open](Crossroads/README.md) |
+| Crossroads | 14 | [Open](Crossroads/README.md) |
 | Simplicity | 172 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 77 | [Open](Lay%20By/README.md) |
