@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 166 recorded strategies available for this map**
+**📦 167 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -184,6 +184,7 @@ Select a strategy below and open its config file.
 | 164 | 2026-12-22 02:34 UTC | Frost | — | Brawler, Shotgunner, Freezer, None | [Open](164-2026-12-22-02-34-44.txt) |
 | 165 | 2026-12-22 15:02 UTC | Frost | — | DJ Booth, EvolvedJuggernaut, Commander, Farm, Medic | [Open](165-2026-12-22-15-02-28.txt) |
 | 166 | 2026-12-26 06:20 UTC | Frost | — | Soldier, Golden Scout, Shotgunner, Minigunner, Golden Crook Boss | [Open](166-2026-12-26-06-20-02.txt) |
+| 167 | 2026-12-26 06:32 UTC | Frost | — | Gatling Gun, EvolvedEnforcer, EvolvedKingpin, Trapper, Commander | [Open](167-2026-12-26-06-32-38.txt) |
 
 </div>
 
