@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| The Heights | 3 | [Open](The%20Heights/README.md) |
+| Lay By | 91 | [Open](Lay%20By/README.md) |
 | Simplicity | 183 | [Open](Simplicity/README.md) |
-| Lay By | 90 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 25 | [Open](Cataclysm/README.md) |
@@ -44,6 +43,7 @@ Choose one of the categories below to continue.
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
+| The Heights | 3 | [Open](The%20Heights/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Cyber City | 2 | [Open](Cyber%20City/README.md) |
 | Dead Ahead | 2 | [Open](Dead%20Ahead/README.md) |
