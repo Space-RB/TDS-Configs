@@ -1,0 +1,53 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "Turret", "Ranger", "Ace Pilot")
+TDS:Mode("Hard")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", -3.4860334396362305, 1.5692212581634521, 23.62569808959961)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Ability(1, "Toggle Reverse")
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Campfire", -0.6513862609863281, 1.315474510192871, 22.52753448486328)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Ace Pilot", -6.441740036010742, 1.5613296031951904, 22.91385269165039)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:SetOption(1, "Flight Path", "Figure8")
+
+-- [ Wave 7 ] --
+TDS:SetOption(3, "Flight Path", "Figure8")
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Ace Pilot", -1.036020040512085, 1.5755302906036377, 25.54310417175293)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Gatling Gun", -10.47445011138916, 5.499997138977051, 19.04993438720703)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
