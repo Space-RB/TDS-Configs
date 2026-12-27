@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1110 recorded strategies available for this map**
+**📦 1111 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1128,6 +1128,7 @@ Select a strategy below and open its config file.
 | 1108 | 2026-12-27 06:43 UTC | Hardcore | — | Shotgunner, Golden Pyromancer, None | [Open](1108-2026-12-27-06-43-04.txt) |
 | 1109 | 2026-12-27 10:02 UTC | Hardcore | — | Santa Claus, Accelerator, DJ Booth, Minigunner, Military Base | [Open](1109-2026-12-27-10-02-53.txt) |
 | 1110 | 2026-12-27 10:08 UTC | Hardcore | — | Santa Claus, Accelerator, DJ Booth, Minigunner, Military Base | [Open](1110-2026-12-27-10-08-26.txt) |
+| 1111 | 2026-12-27 10:08 UTC | Hardcore | — | Gatling Gun, EvolvedMechaBase, Santa Claus, EvolvedJuggernaut, DJ Booth | [Open](1111-2026-12-27-10-08-35.txt) |
 
 </div>
 
