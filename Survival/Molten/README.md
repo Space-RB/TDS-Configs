@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
+| Dead Ahead | 56 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 68 | [Open](Simplicity/README.md) |
-| Dead Ahead | 55 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 22 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
@@ -30,6 +29,7 @@ Choose one of the categories below to continue.
 | Dusty Bridges | 8 | [Open](Dusty%20Bridges/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 6 | [Open](Toyboard/README.md) |
+| Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
