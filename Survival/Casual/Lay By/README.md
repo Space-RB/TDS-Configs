@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 9 recorded strategies available for this map**
+**📦 10 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -27,6 +27,7 @@ Select a strategy below and open its config file.
 | 7 | 2026-10-31 13:07 UTC | Casual | — | Farm, Brawler, Engineer, Pyromancer, Crook Boss | [Open](7-2026-10-31-13-07-42.txt) |
 | 8 | 2026-11-02 15:18 UTC | Casual | — | Farm, Brawler, Engineer, Pyromancer, Minigunner | [Open](8-2026-11-02-15-18-07.txt) |
 | 9 | 2026-11-26 21:49 UTC | Casual | — | Militant, None | [Open](9-2026-11-26-21-49-26.txt) |
+| 10 | 2026-12-27 10:59 UTC | Casual | — | Commander, Pyromancer, Engineer, Minigunner, None | [Open](10-2026-12-27-10-59-00.txt) |
 
 </div>
 
