@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 65 recorded strategies available for this map**
+**📦 66 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -83,6 +83,7 @@ Select a strategy below and open its config file.
 | 64 | 2026-12-24 20:28 UTC | Molten | — | Shotgunner, Brawler, DJ Booth, Accelerator, Hacker | [Open](64-2026-12-24-20-28-19.txt) |
 | 65 | 2026-12-26 02:01 UTC | Molten | — | Crook Boss, Assassin, Military Base, Hacker, DJ Booth | [Open](65-2026-12-26-02-01-05.txt) |
 | 66 | 2026-12-26 17:08 UTC | Molten | — | Brawler, Shotgunner, None | [Open](66-2026-12-26-17-08-26.txt) |
+| 67 | 2026-12-27 04:27 UTC | Molten | — | Assassin, Crook Boss, Hacker, DJ Booth, EvolvedMechaBase | [Open](67-2026-12-27-04-27-36.txt) |
 
 </div>
 
