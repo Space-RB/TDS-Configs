@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chapter0Mission1 | 1 | [Open](Chapter0Mission1/README.md) |
-| Hardcore | 1391 | [Open](Hardcore/README.md) |
+| Hardcore | 1392 | [Open](Hardcore/README.md) |
 | Fallen | 595 | [Open](Fallen/README.md) |
 | Frost | 562 | [Open](Frost/README.md) |
 | Easy | 438 | [Open](Easy/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Act1Easy | 4 | [Open](Act1Easy/README.md) |
 | Chapter1Mission1 | 2 | [Open](Chapter1Mission1/README.md) |
 | Chapter1Mission3 | 2 | [Open](Chapter1Mission3/README.md) |
+| Chapter0Mission1 | 1 | [Open](Chapter0Mission1/README.md) |
 | Chapter1Mission4 | 1 | [Open](Chapter1Mission4/README.md) |
 | Chapter1Mission5 | 1 | [Open](Chapter1Mission5/README.md) |
 | Hardcore Hard | 1 | [Open](Hardcore%20Hard/README.md) |
