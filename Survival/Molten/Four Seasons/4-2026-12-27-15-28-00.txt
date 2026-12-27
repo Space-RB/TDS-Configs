@@ -1,0 +1,57 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "EvolvedMechaBase", "EvolvedKingpin", "DJ Booth", "Ace Pilot")
+TDS:Mode("Molten")
+TDS:GameInfo("Four Seasons", {})
+TDS:Ready()
+TDS:Place("Ace Pilot", 38.08347702026367, 0.7499986290931702, 2.2768659591674805)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Ace Pilot", 35.168373107910156, 0.7499988079071045, 1.413644790649414)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Ace Pilot", 35.8959846496582, 0.7499983310699463, 4.387831687927246)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Ace Pilot", 37.37325668334961, 0.7499991059303284, -0.6792864799499512)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("DJ Booth", 26.864360809326172, 0.7499982118606567, 5.03504753112793)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
