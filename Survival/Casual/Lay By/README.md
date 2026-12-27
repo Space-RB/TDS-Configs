@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -29,6 +29,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-11-26 21:49 UTC | Casual | — | Militant, None | [Open](9-2026-11-26-21-49-26.txt) |
 | 10 | 2026-12-27 10:59 UTC | Casual | — | Commander, Pyromancer, Engineer, Minigunner, None | [Open](10-2026-12-27-10-59-00.txt) |
 | 11 | 2026-12-27 11:10 UTC | Casual | — | Commander, Pyromancer, Engineer, Minigunner, None | [Open](11-2026-12-27-11-10-04.txt) |
+| 12 | 2026-12-27 12:18 UTC | Casual | — | Pyromancer, Minigunner, Engineer, None | [Open](12-2026-12-27-12-18-33.txt) |
 
 </div>
 
