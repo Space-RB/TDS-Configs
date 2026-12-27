@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 21 recorded strategies available for this map**
+**📦 22 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -39,6 +39,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-12-23 15:18 UTC | Easy | — | Golden Soldier, Shotgunner, None | [Open](19-2026-12-23-15-18-59.txt) |
 | 20 | 2026-12-25 19:37 UTC | Easy | ExplodingEnemies, Glass, HiddenEnemies, Limitation | Militant, EvolvedMechaBase, EvolvedJuggernaut, None | [Open](20-2026-12-25-19-37-42.txt) |
 | 21 | 2026-12-26 15:19 UTC | Easy | — | Shotgunner, Golden Soldier, None | [Open](21-2026-12-26-15-19-29.txt) |
+| 22 | 2026-12-27 12:46 UTC | Easy | — | Shotgunner, Militant, EvolvedJuggernaut, Golden Scout, None | [Open](22-2026-12-27-12-46-38.txt) |
 
 </div>
 
