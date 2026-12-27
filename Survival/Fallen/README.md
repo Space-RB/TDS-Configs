@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| The Heights | 2 | [Open](The%20Heights/README.md) |
+| The Heights | 3 | [Open](The%20Heights/README.md) |
 | Simplicity | 183 | [Open](Simplicity/README.md) |
 | Lay By | 90 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
