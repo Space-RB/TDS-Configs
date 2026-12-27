@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 11 | [Open](Lay%20By/README.md) |
+| Lay By | 12 | [Open](Lay%20By/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
