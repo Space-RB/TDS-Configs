@@ -16,8 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Dead Ahead | 54 | [Open](Dead%20Ahead/README.md) |
 | Simplicity | 66 | [Open](Simplicity/README.md) |
-| Dead Ahead | 53 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 22 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
