@@ -1,0 +1,20 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Brawler", "None", "None", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", 20.21170425415039, 1.4149950742721558, 59.49757385253906)
+TDS:Place("Brawler", -12.671886444091797, 1.3999766111373901, 43.2119026184082)
+
+-- [[ END OF STRATEGY ]]
