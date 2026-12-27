@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 69 recorded strategies available for this map**
+**📦 70 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -87,6 +87,7 @@ Select a strategy below and open its config file.
 | 68 | 2026-12-27 14:33 UTC | Molten | — | Brawler, Shotgunner, EvolvedJuggernaut, Santa Claus, DJ Booth | [Open](68-2026-12-27-14-33-58.txt) |
 | 69 | 2026-12-27 14:49 UTC | Molten | — | Brawler, Shotgunner, EvolvedJuggernaut, EvolvedEnforcer, Gatling Gun | [Open](69-2026-12-27-14-49-12.txt) |
 | 70 | 2026-12-27 18:54 UTC | Molten | — | Brawler, Shotgunner, None | [Open](70-2026-12-27-18-54-53.txt) |
+| 71 | 2026-12-27 18:57 UTC | Molten | — | Brawler, Shotgunner, None | [Open](71-2026-12-27-18-57-10.txt) |
 
 </div>
 
