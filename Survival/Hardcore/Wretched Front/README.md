@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1106 recorded strategies available for this map**
+**📦 1107 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1124,6 +1124,7 @@ Select a strategy below and open its config file.
 | 1104 | 2026-12-26 09:30 UTC | Hardcore | — | EvolvedKingpin, Golden Scout, Ace Pilot, Military Base, Freezer | [Open](1104-2026-12-26-09-30-03.txt) |
 | 1105 | 2026-12-26 11:04 UTC | Hardcore | — | Scout, Shotgunner, Military Base, Pyromancer, Hunter | [Open](1105-2026-12-26-11-04-11.txt) |
 | 1106 | 2026-12-27 05:50 UTC | Hardcore | — | Shotgunner, Scout, Farm, Pyromancer, None | [Open](1106-2026-12-27-05-50-02.txt) |
+| 1107 | 2026-12-27 06:28 UTC | Hardcore | — | Pyromancer, Shotgunner, Farm, Minigunner, Scout | [Open](1107-2026-12-27-06-28-43.txt) |
 
 </div>
 
