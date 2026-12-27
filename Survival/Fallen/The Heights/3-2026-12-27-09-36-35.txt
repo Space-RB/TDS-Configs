@@ -1,0 +1,23 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Hacker", "DJ Booth", "Commander", "EvolvedJuggernaut")
+TDS:Mode("Fallen")
+TDS:GameInfo("The Heights", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -7.426830291748047, 1.3999805450439453, 5.621307849884033)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
