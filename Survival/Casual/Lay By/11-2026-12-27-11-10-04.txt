@@ -1,0 +1,92 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Commander", "Pyromancer", "Engineer", "Minigunner", "None")
+TDS:Mode("Casual")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -4.4950408935546875, 242.99998474121094, 268.3478698730469)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Engineer", 4.291989326477051, 242.99998474121094, 267.3555908203125)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -3.7067103385925293, 242.99998474121094, 272.32513427734375)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Place("Engineer", 3.6932926177978516, 242.99998474121094, 270.6878967285156)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", -7.389988899230957, 242.99998474121094, 266.7782287597656)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", 7.466827392578125, 242.99998474121094, 266.66802978515625)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Minigunner", -6.3229451179504395, 242.99998474121094, 270.7769470214844)
+TDS:Upgrade(7)
+TDS:Place("Pyromancer", 2.9750709533691406, 242.99998474121094, 273.9469909667969)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Pyromancer", -3.5761356353759766, 242.99998474121094, 275.6706848144531)
+TDS:Upgrade(9)
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(8)
+TDS:Place("Minigunner", 6.47314453125, 242.99998474121094, 269.5109558105469)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
