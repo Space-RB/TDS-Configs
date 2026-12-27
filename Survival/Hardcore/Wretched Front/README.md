@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1113 recorded strategies available for this map**
+**📦 1114 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1131,6 +1131,7 @@ Select a strategy below and open its config file.
 | 1111 | 2026-12-27 10:08 UTC | Hardcore | — | Gatling Gun, EvolvedMechaBase, Santa Claus, EvolvedJuggernaut, DJ Booth | [Open](1111-2026-12-27-10-08-35.txt) |
 | 1112 | 2026-12-27 13:50 UTC | Hardcore | — | EvolvedJuggernaut, EvolvedKingpin, DJ Booth, Shotgunner, Golden Pyromancer | [Open](1112-2026-12-27-13-50-06.txt) |
 | 1113 | 2026-12-27 15:35 UTC | Hardcore | — | Boomerang, Farm, Crook Boss, None | [Open](1113-2026-12-27-15-35-20.txt) |
+| 1114 | 2026-12-27 15:36 UTC | Hardcore | — | Hacker, Ranger, Electroshocker, Gatling Gun, Mortar | [Open](1114-2026-12-27-15-36-41.txt) |
 
 </div>
 
