@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
-| Simplicity | 66 | [Open](Simplicity/README.md) |
+| Simplicity | 67 | [Open](Simplicity/README.md) |
 | Dead Ahead | 55 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 22 | [Open](U-Turn/README.md) |
@@ -32,6 +31,7 @@ Choose one of the categories below to continue.
 | Toyboard | 6 | [Open](Toyboard/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
+| Farm Lands | 4 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
