@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
+| Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
 | Simplicity | 68 | [Open](Simplicity/README.md) |
 | Dead Ahead | 55 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
