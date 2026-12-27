@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| The Heights | 2 | [Open](The%20Heights/README.md) |
 | Simplicity | 183 | [Open](Simplicity/README.md) |
 | Lay By | 90 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -63,7 +64,6 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
-| The Heights | 1 | [Open](The%20Heights/README.md) |
 
 </div>
 
