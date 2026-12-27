@@ -1,0 +1,28 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "None", "None", "None", "None")
+TDS:Mode("Chapter0Mission1")
+TDS:GameInfo("Tutorial", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -6.2663984298706055, 17.500001907348633, -20.907169342041016)
+
+-- [ Wave 2 ] --
+TDS:Place("Sniper", -3.1346426010131836, 22.529659271240234, 4.617291450500488)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [[ END OF STRATEGY ]]
