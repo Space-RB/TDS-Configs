@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
 | Simplicity | 68 | [Open](Simplicity/README.md) |
 | Dead Ahead | 55 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -37,7 +38,6 @@ Choose one of the categories below to continue.
 | Sugar Rush | 4 | [Open](Sugar%20Rush/README.md) |
 | Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
-| Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
