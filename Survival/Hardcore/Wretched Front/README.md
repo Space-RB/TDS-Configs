@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1108 recorded strategies available for this map**
+**📦 1109 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1126,6 +1126,7 @@ Select a strategy below and open its config file.
 | 1106 | 2026-12-27 05:50 UTC | Hardcore | — | Shotgunner, Scout, Farm, Pyromancer, None | [Open](1106-2026-12-27-05-50-02.txt) |
 | 1107 | 2026-12-27 06:28 UTC | Hardcore | — | Pyromancer, Shotgunner, Farm, Minigunner, Scout | [Open](1107-2026-12-27-06-28-43.txt) |
 | 1108 | 2026-12-27 06:43 UTC | Hardcore | — | Shotgunner, Golden Pyromancer, None | [Open](1108-2026-12-27-06-43-04.txt) |
+| 1109 | 2026-12-27 10:02 UTC | Hardcore | — | Santa Claus, Accelerator, DJ Booth, Minigunner, Military Base | [Open](1109-2026-12-27-10-02-53.txt) |
 
 </div>
 
