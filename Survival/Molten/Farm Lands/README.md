@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 3 recorded strategies available for this map**
+**📦 4 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -21,6 +21,7 @@ Select a strategy below and open its config file.
 | 1 | 2026-11-16 10:33 UTC | Molten | — | Gatling Gun, Farm, Slasher, Frost Blaster, Sledger | [Open](1-2026-11-16-10-33-55.txt) |
 | 2 | 2026-12-16 19:48 UTC | Molten | ExplodingEnemies, Glass | EvolvedMechaBase, Cowboy, Hunter, Engineer, Hacker | [Open](2-2026-12-16-19-48-43.txt) |
 | 3 | 2026-12-24 08:52 UTC | Molten | — | Golden Minigunner, Golden Crook Boss, Farm, Elf Camp, EvolvedJuggernaut | [Open](3-2026-12-24-08-52-43.txt) |
+| 4 | 2026-12-27 11:27 UTC | Molten | — | Elf Camp, EvolvedKingpin, EvolvedJuggernaut, Minigunner, Farm | [Open](4-2026-12-27-11-27-59.txt) |
 
 </div>
 
