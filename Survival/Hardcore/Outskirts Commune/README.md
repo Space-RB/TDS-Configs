@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 68 recorded strategies available for this map**
+**📦 69 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -86,6 +86,7 @@ Select a strategy below and open its config file.
 | 66 | 2026-12-24 17:13 UTC | Hardcore | — | Freezer, Ace Pilot, Military Base, Pyromancer, None | [Open](66-2026-12-24-17-13-05.txt) |
 | 67 | 2026-12-24 17:22 UTC | Hardcore | — | Freezer, Ace Pilot, Military Base, Pyromancer, None | [Open](67-2026-12-24-17-22-29.txt) |
 | 68 | 2026-12-25 15:28 UTC | Hardcore | — | Golden Pyromancer, EvolvedKingpin, EvolvedJuggernaut, Scout, None | [Open](68-2026-12-25-15-28-53.txt) |
+| 69 | 2026-12-27 16:15 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](69-2026-12-27-16-15-35.txt) |
 
 </div>
 
