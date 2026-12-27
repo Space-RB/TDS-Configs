@@ -1,0 +1,30 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, bypass_boss_for_fast_enemies = true, prioritize_bosses = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "Santa Claus", "EvolvedJuggernaut", "DJ Booth")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Santa Claus", -5.009524345397949, 0.9709048867225647, -32.758216857910156)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Santa Claus", -6.953919410705566, 0.9945067167282104, -35.09507751464844)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Santa Claus", -3.0182900428771973, 1.0077874660491943, -35.0552978515625)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
