@@ -16,14 +16,14 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 11 | [Open](Dusty%20Bridges/README.md) |
-| Simplicity | 183 | [Open](Simplicity/README.md) |
+| Simplicity | 184 | [Open](Simplicity/README.md) |
 | Lay By | 91 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 25 | [Open](Cataclysm/README.md) |
 | U-Turn | 19 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
+| Dusty Bridges | 11 | [Open](Dusty%20Bridges/README.md) |
 | Northern Lights | 11 | [Open](Northern%20Lights/README.md) |
 | Crossroads | 10 | [Open](Crossroads/README.md) |
 | Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
