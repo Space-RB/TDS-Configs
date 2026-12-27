@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 26 recorded strategies available for this map**
+**📦 27 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -44,6 +44,7 @@ Select a strategy below and open its config file.
 | 24 | 2026-12-27 13:42 UTC | Hard | — | Gatling Gun, DJ Booth, Turret, Ranger, Ace Pilot | [Open](24-2026-12-27-13-42-15.txt) |
 | 25 | 2026-12-27 13:48 UTC | Hard | — | Gatling Gun, DJ Booth, Turret, Ranger, Ace Pilot | [Open](25-2026-12-27-13-48-41.txt) |
 | 26 | 2026-12-27 14:11 UTC | Hard | — | Gatling Gun, DJ Booth, Turret, Ranger, Ace Pilot | [Open](26-2026-12-27-14-11-29.txt) |
+| 27 | 2026-12-27 14:14 UTC | Hard | — | Gatling Gun, DJ Booth, Turret, Ranger, Ace Pilot | [Open](27-2026-12-27-14-14-51.txt) |
 
 </div>
 
