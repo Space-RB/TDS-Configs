@@ -1,0 +1,156 @@
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Brawler", "Shotgunner", "EvolvedJuggernaut", "Santa Claus", "DJ Booth")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Brawler", -18.28252601623535, 1.0000004768371582, -2.3403124809265137)
+TDS:Place("Brawler", -18.264820098876953, 1.0000007152557373, -4.38023567199707)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", -18.04539680480957, 0.9999834895133972, -6.408400535583496)
+TDS:Place("Brawler", -18.163921356201172, 0.9999871253967285, -8.444953918457031)
+
+-- [ Wave 3 ] --
+TDS:Place("Brawler", -18.31437110900879, 0.9999897480010986, -10.479398727416992)
+TDS:Place("Santa Claus", -23.988372802734375, 1.0000009536743164, -5.4968414306640625)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -16.46379280090332, 0.9999901056289673, -9.67696762084961)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Santa Claus", 7.12493371963501, 0.9999831914901733, -6.419958591461182)
+TDS:Place("Brawler", 10.984071731567383, 0.9999912977218628, -9.037335395812988)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedJuggernaut", -11.879579544067383, 1.0000007152557373, -3.7537479400634766)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Shotgunner", -8.339579582214355, 1.0000007152557373, -3.7537479400634766)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 25 ] --
+TDS:Place("Shotgunner", -6.559356689453125, 0.9999873042106628, -2.8264527320861816)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(7)
+TDS:Upgrade(11)
+
+-- [ Wave 26 ] --
+TDS:Ability(2, "Reposition", {position = Vector3.new(6.496687889099121, 0.9999831914901733, -3.778165340423584)})
+TDS:Ability(3, "Reposition", {position = Vector3.new(6.1274824142456055, 0.9999831914901733, -8.920265197753906)})
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(10, 2)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 29 ] --
+TDS:Place("DJ Booth", -10.639288902282715, 0.9999992847442627, 4.997650146484375)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:SetOption(13, "Track", "Green")
+
+-- [ Wave 30 ] --
+TDS:Upgrade(12)
+TDS:Place("Shotgunner", -4.674642562866211, 0.9999898672103882, -3.6071269512176514)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(10, 2)
+TDS:VoteSkip(31)
+TDS:WaitForWave(31)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Sell(13)
+TDS:Sell(14)
+
+-- [[ END OF STRATEGY ]]
