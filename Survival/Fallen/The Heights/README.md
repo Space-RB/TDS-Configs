@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-03 18:34 UTC | Fallen | — | Commander, Engineer, DJ Booth, None | [Open](1-2026-11-03-18-34-03.txt) |
+| 2 | 2026-12-27 09:35 UTC | Fallen | — | EvolvedOperator, Hacker, DJ Booth, Commander, EvolvedJuggernaut | [Open](2-2026-12-27-09-35-12.txt) |
 
 </div>
 
