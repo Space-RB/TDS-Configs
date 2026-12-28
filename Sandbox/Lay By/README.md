@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 19 recorded strategies available for this map**
+**📦 20 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -37,6 +37,7 @@ Select a strategy below and open its config file.
 | 17 | 2026-11-07 05:55 UTC | Sandbox | — | Time Dilator, Trapper, DJ Booth, Mercenary Base, Gatling Gun | [Open](17-2026-11-07-05-55-40.txt) |
 | 18 | 2026-11-07 07:17 UTC | Sandbox | — | Time Dilator, Trapper, DJ Booth, Mercenary Base, Gatling Gun | [Open](18-2026-11-07-07-17-53.txt) |
 | 19 | 2026-11-07 07:18 UTC | Sandbox | — | Time Dilator, Trapper, DJ Booth, Mercenary Base, Gatling Gun | [Open](19-2026-11-07-07-18-13.txt) |
+| 20 | 2026-12-28 23:04 UTC | Sandbox | — | DJ Booth, EvolvedMechaBase, Trapper, Gatling Gun, None | [Open](20-2026-12-28-23-04-40.txt) |
 
 </div>
 
