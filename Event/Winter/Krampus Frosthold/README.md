@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 49 recorded strategies available for this map**
+**📦 50 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -67,6 +67,7 @@ Select a strategy below and open its config file.
 | 47 | 2026-12-28 14:20 UTC | Xmas2023 | — | Pyromancer, Minigunner, DJ Booth, Crook Boss, Commander | [Open](47-2026-12-28-14-20-03.txt) |
 | 48 | 2026-12-28 14:28 UTC | Xmas2023 | — | Pyromancer, Minigunner, DJ Booth, Crook Boss, Commander | [Open](48-2026-12-28-14-28-18.txt) |
 | 49 | 2026-12-28 14:54 UTC | Xmas2023 | — | Pyromancer, Minigunner, DJ Booth, Crook Boss, Commander | [Open](49-2026-12-28-14-54-51.txt) |
+| 50 | 2026-12-28 15:02 UTC | Xmas2023 | — | Pyromancer, Minigunner, DJ Booth, Crook Boss, Commander | [Open](50-2026-12-28-15-02-13.txt) |
 
 </div>
 
