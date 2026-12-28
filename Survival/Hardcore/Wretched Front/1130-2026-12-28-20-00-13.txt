@@ -1,0 +1,78 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Military Base", "Golden Pyromancer", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.482290267944336, 0.9547826051712036, -31.576475143432617)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Soldier", -1.2311272621154785, 0.763681948184967, -24.134136199951172)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Place("Soldier", -3.579814910888672, 0.6246657371520996, -21.760250091552734)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Soldier", 1.0929031372070312, 0.6243688464164734, -20.72265625)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Soldier", -1.5625054836273193, 0.5259867906570435, -19.24265480041504)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("Soldier", -6.584441661834717, 0.5184414386749268, -21.55866241455078)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Place("Soldier", -5.0465874671936035, 0.29951706528663635, -18.61475944519043)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Soldier", 1.3222250938415527, 0.47870808839797974, -16.629886627197266)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", -17.206348419189453, 0.8191755414009094, -23.896738052368164)
+TDS:Place("Soldier", -8.881922721862793, 0.28827738761901855, -18.940462112426758)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
