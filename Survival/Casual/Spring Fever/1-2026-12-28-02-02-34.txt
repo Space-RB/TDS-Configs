@@ -1,0 +1,147 @@
+_G.AutoMoonPuzzle = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Militant", "Shotgunner", "Military Base", "Medic")
+TDS:Mode("Casual")
+TDS:GameInfo("Spring Fever", {})
+TDS:Place("Scout", -7.561370372772217, 1.0229392051696777, -33.528995513916016)
+TDS:Upgrade(1)
+TDS:Place("Scout", -10.499544143676758, 1.0229392051696777, -28.474323272705078)
+TDS:Upgrade(2)
+TDS:Place("Scout", -10.395089149475098, 1.0229392051696777, -21.53622817993164)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", -7.4595441818237305, 1.0229392051696777, -28.474323272705078)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Medic", -2.1518917083740234, 0.9999987483024597, -24.847440719604492)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:MedicSelect(5, 4)
+TDS:MedicSelect(5, 2)
+TDS:MedicSelect(5, 1)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Place("Military Base", 6.493493556976318, 0.9999942183494568, -30.048168182373047)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:MedicSelect(5, 2)
+TDS:MedicSelect(5, 6)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", 3.0320181846618652, 0.9999861717224121, -27.139202117919922)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", -10.101369857788086, 1.0229392051696777, -33.528995513916016)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+TDS:Place("Military Base", 1.29463529586792, 0.9999968409538269, -22.94478988647461)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+TDS:MedicSelect(5, 8)
+TDS:MedicSelect(5, 6)
+TDS:MedicSelect(5, 3)
+TDS:Place("Shotgunner", -10.499544143676758, 1.0229392051696777, -25.934322357177734)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 19 ] --
+TDS:MedicSelect(5, 3)
+TDS:MedicSelect(5, 10)
+TDS:Place("Shotgunner", -9.820961952209473, 1.0229392051696777, -24.01049041748047)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:MedicSelect(5, 1)
+TDS:MedicSelect(5, 11)
+TDS:Upgrade(11)
+TDS:Place("Medic", -5.1541748046875, 1.0229392051696777, -24.739049911499023)
+TDS:Upgrade(12)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:MedicSelect(12, 5)
+TDS:Upgrade(12)
+TDS:MedicSelect(12, 1)
+TDS:MedicSelect(12, 2)
+TDS:MedicSelect(12, 3)
+TDS:MedicSelect(12, 9)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 23 ] --
+TDS:Place("Military Base", 2.2297778129577637, 1.0000005960464478, -31.607759475708008)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 24 ] --
+TDS:Place("Military Base", 3.056741237640381, 0.9999958872795105, -36.071807861328125)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Shotgunner", 8.482337951660156, 0.9999906420707703, -9.5794038772583)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Shotgunner", 8.233089447021484, 0.9999906420707703, -11.604120254516602)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(16)
+TDS:Place("Shotgunner", 8.46390438079834, 0.9999913573265076, -13.621281623840332)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Shotgunner", 13.51623249053955, 0.9999923706054688, -12.062521934509277)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [[ END OF STRATEGY ]]
