@@ -16,9 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 12 | [Open](Lay%20By/README.md) |
+| Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
+| Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
 | Gilded Path | 7 | [Open](Gilded%20Path/README.md) |
 | Simplicity | 6 | [Open](Simplicity/README.md) |
