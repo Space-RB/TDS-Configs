@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 10 recorded strategies available for this map**
+**📦 11 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -28,6 +28,7 @@ Select a strategy below and open its config file.
 | 8 | 2026-12-15 20:37 UTC | Molten | — | Farm, Military Base, None | [Open](8-2026-12-15-20-37-42.txt) |
 | 9 | 2026-12-18 19:37 UTC | Molten | — | DJ Booth, Farm, Minigunner, Brawler, Hacker | [Open](9-2026-12-18-19-37-40.txt) |
 | 10 | 2026-12-24 09:34 UTC | Molten | — | Ace Pilot, Militant, Military Base, Turret, DJ Booth | [Open](10-2026-12-24-09-34-59.txt) |
+| 11 | 2026-12-28 03:08 UTC | Molten | — | Cowboy, DJ Booth, EvolvedJuggernaut, Ranger, EvolvedKingpin | [Open](11-2026-12-28-03-08-04.txt) |
 
 </div>
 
