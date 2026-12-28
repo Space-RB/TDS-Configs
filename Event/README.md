@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter | 48 | [Open](Winter/README.md) |
+| Winter | 49 | [Open](Winter/README.md) |
 | Solar Requiem | 483 | [Open](Solar%20Requiem/README.md) |
 | The Christmas Incident | 33 | [Open](The%20Christmas%20Incident/README.md) |
 
