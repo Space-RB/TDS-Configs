@@ -1,0 +1,76 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Ace Pilot", "Militant", "Shotgunner", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Ace Pilot", -5.714529991149902, 0.9557863473892212, -31.735164642333984)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Place("Militant", -1.0383868217468262, 0.864926815032959, -25.061464309692383)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Militant", 1.0523717403411865, 0.676870584487915, -22.399045944213867)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 2.952744722366333, 0.6322876811027527, -19.869625091552734)
+TDS:Upgrade(4)
+TDS:Place("Ace Pilot", -2.593113422393799, 0.9718431234359741, -31.395061492919922)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Militant", -2.971525192260742, 0.6985152959823608, -22.74822235107422)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -8.189131736755371, 0.969441294670105, -31.162023544311523)
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("Militant", -0.947730541229248, 0.5763748288154602, -20.109682083129883)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Place("Militant", 1.0367965698242188, 0.5426994562149048, -17.472997665405273)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Place("Militant", -4.519209861755371, 0.41323262453079224, -19.492534637451172)
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
