@@ -1,0 +1,22 @@
+_G.AutoMoney = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StartHubStrategy = "58EFD62C-31F5-4AF9-8481-1F356E7977D9"
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Soldier", "None", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+
+-- [ Wave 8 ] --
+TDS:Place("Soldier", 4.5173163414001465, 0.9522264003753662, 16.41264533996582)
+
+-- [[ END OF STRATEGY ]]
