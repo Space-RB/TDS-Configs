@@ -1,0 +1,31 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rgb_speed = 0.1}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "EvolvedMechaBase", "Trapper", "Gatling Gun", "None")
+TDS:Mode("Sandbox")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 36 ] --
+TDS:Place("Gatling Gun", -2.547724723815918, 243, 155.15113830566406)
+
+-- [ Wave 37 ] --
+TDS:Place("DJ Booth", -2.547724723815918, 243, 159.69113159179688)
+TDS:Place("EvolvedMechaBase", -8.908110618591309, 243, 156.67333984375)
+TDS:Place("EvolvedMechaBase", -9.940557479858398, 243, 165.65419006347656)
+TDS:Place("EvolvedMechaBase", 5.091315269470215, 243, 154.54505920410156)
+
+-- [[ END OF STRATEGY ]]
