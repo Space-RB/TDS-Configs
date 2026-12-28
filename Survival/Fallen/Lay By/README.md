@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 91 recorded strategies available for this map**
+**📦 92 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -109,6 +109,7 @@ Select a strategy below and open its config file.
 | 89 | 2026-12-23 13:25 UTC | Fallen | — | Hacker, Gatling Gun, Trapper, DJ Booth, EvolvedJuggernaut | [Open](89-2026-12-23-13-25-17.txt) |
 | 90 | 2026-12-26 20:48 UTC | Fallen | ExplodingEnemies, HiddenEnemies | Trapper, DJ Booth, Gatling Gun, Hacker, Mercenary Base | [Open](90-2026-12-26-20-48-18.txt) |
 | 91 | 2026-12-27 14:07 UTC | Fallen | — | Trapper, DJ Booth, Gatling Gun, Hacker, Mercenary Base | [Open](91-2026-12-27-14-07-10.txt) |
+| 92 | 2026-12-28 11:54 UTC | Fallen | — | Gatling Gun, Hacker, Trapper, DJ Booth, EvolvedEnforcer | [Open](92-2026-12-28-11-54-49.txt) |
 
 </div>
 
