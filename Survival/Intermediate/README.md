@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
+| Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
@@ -29,10 +29,10 @@ Choose one of the categories below to continue.
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
 | Retro Lighthouse | 3 | [Open](Retro%20Lighthouse/README.md) |
 | Ruby Escort | 3 | [Open](Ruby%20Escort/README.md) |
 | U-Turn | 3 | [Open](U-Turn/README.md) |
-| Candy Valley | 2 | [Open](Candy%20Valley/README.md) |
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
