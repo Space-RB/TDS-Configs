@@ -1,0 +1,27 @@
+_G.AutoChain = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Freezer", "Brawler", "None", "None")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", -20.43526840209961, 1.000002145767212, -12.557418823242188)
+TDS:Place("Brawler", -20.397294998168945, 1.0000025033950806, -14.597064971923828)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Brawler", -18.421363830566406, 0.9999903440475464, -11.019569396972656)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
