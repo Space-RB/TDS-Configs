@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1118 recorded strategies available for this map**
+**📦 1119 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1136,6 +1136,7 @@ Select a strategy below and open its config file.
 | 1116 | 2026-12-27 21:22 UTC | Hardcore | — | Pyromancer, Golden Soldier, None | [Open](1116-2026-12-27-21-22-04.txt) |
 | 1117 | 2026-12-27 21:41 UTC | Hardcore | — | Pyromancer, Golden Soldier, None | [Open](1117-2026-12-27-21-41-44.txt) |
 | 1118 | 2026-12-28 03:52 UTC | Hardcore | — | Shotgunner, Farm, Pyromancer, EvolvedOperator, None | [Open](1118-2026-12-28-03-52-25.txt) |
+| 1119 | 2026-12-28 04:00 UTC | Hardcore | — | Shotgunner, Farm, Pyromancer, EvolvedOperator, None | [Open](1119-2026-12-28-04-00-11.txt) |
 
 </div>
 
