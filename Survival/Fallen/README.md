@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Simplicity | 184 | [Open](Simplicity/README.md) |
 | Lay By | 91 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -35,7 +36,6 @@ Choose one of the categories below to continue.
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
-| Coral Deep | 4 | [Open](Coral%20Deep/README.md) |
 | Pier Pressure | 4 | [Open](Pier%20Pressure/README.md) |
 | Portland | 4 | [Open](Portland/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
