@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 126 recorded strategies available for this map**
+**📦 127 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -144,6 +144,7 @@ Select a strategy below and open its config file.
 | 124 | 2026-12-27 21:22 UTC | Easy | — | Soldier, Shotgunner, None | [Open](124-2026-12-27-21-22-14.txt) |
 | 125 | 2026-12-28 07:41 UTC | Easy | — | Soldier, Shotgunner, Crook Boss, Military Base, Minigunner | [Open](125-2026-12-28-07-41-23.txt) |
 | 126 | 2026-12-28 07:55 UTC | Easy | — | Soldier, Shotgunner, Crook Boss, Military Base, Minigunner | [Open](126-2026-12-28-07-55-05.txt) |
+| 127 | 2026-12-28 09:29 UTC | Easy | — | Scout, Minigunner, Crook Boss, None | [Open](127-2026-12-28-09-29-52.txt) |
 
 </div>
 
