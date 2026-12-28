@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-20 21:52 UTC | Frost | — | Militant, Hunter, Commander, DJ Booth, Turret | [Open](6-2026-12-20-21-52-55.txt) |
 | 7 | 2026-12-20 22:15 UTC | Frost | — | Militant, Hunter, Commander, DJ Booth, Turret | [Open](7-2026-12-20-22-15-20.txt) |
 | 8 | 2026-12-24 04:57 UTC | Frost | Committed, ExplodingEnemies, Limitation | DJ Booth, EvolvedJuggernaut, Gatling Gun, Golden Soldier, Turret | [Open](8-2026-12-24-04-57-08.txt) |
+| 9 | 2026-12-28 19:20 UTC | Frost | — | Santa Claus, DJ Booth, Gatling Gun, EvolvedJuggernaut, Turret | [Open](9-2026-12-28-19-20-34.txt) |
 
 </div>
 
