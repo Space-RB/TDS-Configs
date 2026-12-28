@@ -1,0 +1,97 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Freezer", "Pyromancer", "Military Base", "Ace Pilot", "Scout")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -8.273947715759277, 501.3446044921875, 33.68241500854492)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Place("Ace Pilot", -9.331952095031738, 501.3799743652344, 38.116397857666016)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Ace Pilot", -11.649393081665039, 501.3629455566406, 32.08013916015625)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Military Base", 1.1825275421142578, 501.31536865234375, 23.350852966308594)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", -0.294586181640625, 501.2757568359375, 19.057865142822266)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 16 ] --
+TDS:Place("Military Base", 5.662017345428467, 501.3033447265625, 24.089616775512695)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", 4.242612361907959, 501.2252197265625, 19.21731948852539)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Place("Military Base", 9.274590492248535, 501.2693176269531, 21.33990478515625)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(12)
+TDS:Place("Ace Pilot", -11.833576202392578, 502.8019104003906, -14.161863327026367)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Scout", -11.852104187011719, 501.3074951171875, 27.750329971313477)
+
+-- [ Wave 20 ] --
+TDS:Place("Freezer", -8.669493675231934, 501.32183837890625, 28.532196044921875)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Freezer", 7.574226379394531, 501.3902587890625, 12.785616874694824)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Freezer", 4.565550804138184, 502.50897216796875, -1.6773624420166016)
+
+-- [ Wave 22 ] --
+TDS:Place("Freezer", -4.120153427124023, 502.4991455078125, -6.064330101013184)
+TDS:Place("Freezer", -7.398794174194336, 502.4854736328125, 2.944807529449463)
+TDS:Place("Freezer", -18.277912139892578, 502.57635498046875, -4.523225784301758)
+TDS:Place("Freezer", -10.722892761230469, 502.42742919921875, -8.819341659545898)
+
+-- [ Wave 23 ] --
+TDS:Place("Freezer", -12.807695388793945, 503.0273742675781, -18.63298225402832)
+TDS:Place("Freezer", -8.423346519470215, 503.3419494628906, -21.048450469970703)
+TDS:Place("Scout", 0.12306499481201172, 503.79083251953125, -25.912076950073242)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [[ END OF STRATEGY ]]
