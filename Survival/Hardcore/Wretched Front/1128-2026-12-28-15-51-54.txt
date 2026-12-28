@@ -1,0 +1,71 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "EvolvedEnforcer", "Boomerang", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.598503112792969, 0.9584813714027405, -31.82330322265625)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+TDS:Place("Boomerang", -3.564291000366211, 0.9739595651626587, -32.01081085205078)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Boomerang", -5.453165531158447, 0.9297550916671753, -29.007312774658203)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Place("Boomerang", -6.333771228790283, 0.9883929491043091, -35.16542053222656)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedEnforcer", 2.574550151824951, 0.6080137491226196, -17.714942932128906)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Place("Boomerang", -3.2964015007019043, 1.005626916885376, -35.03898620605469)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedEnforcer", -9.906447410583496, 0.9865913391113281, -31.118358612060547)
+TDS:Place("Boomerang", 6.643008232116699, 0.9381932616233826, 18.986820220947266)
+TDS:Upgrade(13)
+TDS:Place("Boomerang", 5.010703086853027, 1.3022652864456177, 21.841720581054688)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+
+-- [ Wave 19 ] --
+TDS:Place("Pyromancer", 10.360706329345703, 0.2761036157608032, 10.376006126403809)
+TDS:Upgrade(15)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedEnforcer", 2.206916332244873, 1.3953328132629395, 45.17839050292969)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(16)
+
+-- [[ END OF STRATEGY ]]
