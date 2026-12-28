@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1128 recorded strategies available for this map**
+**📦 1129 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1146,6 +1146,7 @@ Select a strategy below and open its config file.
 | 1126 | 2026-12-28 09:10 UTC | Hardcore | — | EvolvedKingpin, None | [Open](1126-2026-12-28-09-10-22.txt) |
 | 1127 | 2026-12-28 15:41 UTC | Hardcore | — | Golden Pyromancer, EvolvedEnforcer, Boomerang, None | [Open](1127-2026-12-28-15-41-08.txt) |
 | 1128 | 2026-12-28 15:51 UTC | Hardcore | — | Golden Pyromancer, EvolvedEnforcer, Boomerang, None | [Open](1128-2026-12-28-15-51-54.txt) |
+| 1129 | 2026-12-28 16:02 UTC | Hardcore | — | Pyromancer, Ace Pilot, Militant, Shotgunner, None | [Open](1129-2026-12-28-16-02-47.txt) |
 
 </div>
 
