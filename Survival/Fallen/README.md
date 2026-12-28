@@ -16,9 +16,8 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
+| Lay By | 92 | [Open](Lay%20By/README.md) |
 | Simplicity | 184 | [Open](Simplicity/README.md) |
-| Lay By | 91 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 26 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 25 | [Open](Cataclysm/README.md) |
@@ -32,6 +31,7 @@ Choose one of the categories below to continue.
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
+| Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
