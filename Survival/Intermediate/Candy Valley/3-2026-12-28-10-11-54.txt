@@ -1,0 +1,362 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Shotgunner", "EvolvedMechaBase", "Santa Claus", "Gatling Gun")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Candy Valley", {})
+TDS:Ready()
+TDS:Place("Scout", -10.122886657714844, 0.6263337135314941, 8.82381820678711)
+TDS:Place("Scout", 26.33915138244629, 0.6268043518066406, -18.135894775390625)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 1 ] --
+TDS:Place("Santa Claus", -7.749637603759766, 0.6270546913146973, -1.141244888305664)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Santa Claus", 26.19980239868164, 0.6269016265869141, -15.099090576171875)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Shotgunner", -5.0137619972229, 0.6268119812011719, -10.26295280456543)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Scout", -11.080928802490234, 0.6268129348754883, -10.222408294677734)
+TDS:Upgrade(6)
+TDS:Place("Scout", -20.366682052612305, 0.6265525817871094, 8.834480285644531)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", 26.81144142150879, 0.6270580291748047, -10.213523864746094)
+TDS:Upgrade(8)
+TDS:Place("Santa Claus", -34.59313201904297, 0.627065896987915, -2.171947479248047)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", 4.237884998321533, 5.83420467376709, -21.500093460083008)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Place("Santa Claus", -21.776948928833008, 0.6263320446014404, -1.0874347686767578)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Santa Claus", 9.632171630859375, 0.6268839836120605, -10.115161895751953)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+TDS:Upgrade(3)
+TDS:Upgrade(11)
+TDS:Upgrade(3)
+TDS:Upgrade(12)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(9)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 21 ] --
+TDS:Place("Scout", -13.09372615814209, 0.6263337135314941, 9.468578338623047)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Scout", -16.12257957458496, 0.6263337135314941, 9.728675842285156)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Shotgunner", -3.9886631965637207, 0.6263337135314941, 11.610771179199219)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(8)
+TDS:Upgrade(2)
+
+-- [ Wave 22 ] --
+TDS:Place("Scout", 26.833114624023438, 0.6267082691192627, -21.13347625732422)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Shotgunner", 26.85268783569336, 0.6269927024841309, -12.253107070922852)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 23 ] --
+TDS:Place("EvolvedMechaBase", 0.5565162897109985, 0.6264450550079346, -24.598344802856445)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 24 ] --
+TDS:Place("Santa Claus", -11.072273254394531, 0.627068281173706, -0.72747802734375)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Santa Claus", -14.11095905303955, 0.6270654201507568, -0.8168449401855469)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Santa Claus", -17.13735580444336, 0.6263320446014404, -1.1041145324707031)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Santa Claus", -19.464216232299805, 0.6263320446014404, -3.0604686737060547)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Place("Santa Claus", -24.839433670043945, 0.6263320446014404, -1.6630516052246094)
+TDS:Place("Santa Claus", -27.871740341186523, 0.6263320446014404, -2.1707839965820312)
+TDS:Place("Santa Claus", -30.873779296875, 0.6270678043365479, -2.1440582275390625)
+TDS:Place("Santa Claus", -37.64356231689453, 0.627056360244751, -2.4292526245117188)
+TDS:Place("Santa Claus", 24.273681640625, 0.6268789768218994, -10.32017707824707)
+TDS:Place("Santa Claus", 21.238744735717773, 0.6268746852874756, -10.495548248291016)
+TDS:Place("Santa Claus", 18.198745727539062, 0.6268746852874756, -10.495548248291016)
+TDS:Place("Santa Claus", 15.158746719360352, 0.6268746852874756, -10.49468994140625)
+TDS:Place("Santa Claus", 12.309618949890137, 0.6268491744995117, -11.554912567138672)
+TDS:Place("Santa Claus", 23.7398681640625, 0.6268064975738525, -13.312942504882812)
+TDS:Place("Santa Claus", 20.704931259155273, 0.6268022060394287, -13.488313674926758)
+TDS:Place("Santa Claus", 17.664932250976562, 0.6268022060394287, -13.488313674926758)
+TDS:Place("Santa Claus", 14.652362823486328, 0.6268022060394287, -13.492218017578125)
+TDS:Place("Santa Claus", 11.803235054016113, 0.6267764568328857, -14.552440643310547)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(35)
+TDS:Upgrade(29)
+TDS:Upgrade(34)
+TDS:Upgrade(33)
+TDS:Upgrade(28)
+TDS:Upgrade(27)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(32)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(28)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(10)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Scout", -18.51914405822754, 0.6264553070068359, 2.682697296142578)
+TDS:Place("Scout", -21.55914306640625, 0.6265003681182861, 2.682697296142578)
+TDS:Place("Scout", -24.566383361816406, 0.6265048980712891, 2.7685203552246094)
+TDS:Place("Scout", -27.60638427734375, 0.6265048980712891, 2.7685203552246094)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Place("Scout", -40.917327880859375, 0.6270267963409424, -3.2209510803222656)
+TDS:Place("Scout", -40.917327880859375, 0.6263957023620605, -0.18095016479492188)
+TDS:Place("Scout", -39.75396728515625, 0.6264889240264893, 2.627643585205078)
+TDS:Place("Scout", -37.48314666748047, 0.6264219284057617, 0.6065101623535156)
+TDS:Place("Scout", -34.454139709472656, 0.6264305114746094, 0.8648719787597656)
+TDS:Place("Scout", -31.4141902923584, 0.6264297962188721, 0.8475227355957031)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(46)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Place("Shotgunner", -41.668914794921875, 0.626776933670044, -10.53032112121582)
+TDS:Place("Shotgunner", -39.64221954345703, 0.6268010139465332, -10.49235725402832)
+TDS:Place("Shotgunner", -37.2288818359375, 0.6268014907836914, -10.710622787475586)
+TDS:Place("Shotgunner", -35.020896911621094, 0.6267993450164795, -10.782613754272461)
+TDS:Place("Shotgunner", -32.987388610839844, 0.6268043518066406, -10.619976043701172)
+TDS:Place("Shotgunner", -30.976848602294922, 0.6267988681793213, -10.794183731079102)
+TDS:Place("Shotgunner", -28.430683135986328, 0.6263320446014404, -10.78897476196289)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(53)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(52)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(51)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(50)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+TDS:Upgrade(49)
+
+-- [[ END OF STRATEGY ]]
