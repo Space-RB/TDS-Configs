@@ -1,0 +1,137 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Hacker", "Trapper", "DJ Booth", "EvolvedEnforcer")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", -2.5024871826171875, 242.99996948242188, 235.23678588867188)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", -2.5024871826171875, 242.99996948242188, 232.19679260253906)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:SetOption(2, "Trap", "Landmine")
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", -4.856500625610352, 245.83731079101562, 173.6962890625)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("DJ Booth", -10.402583122253418, 243, 172.80816650390625)
+TDS:SetOption(4, "Track", "Green")
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 29 ] --
+TDS:Place("Hacker", 6.461952209472656, 243, 175.1835174560547)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5, 2)
+
+-- [ Wave 32 ] --
+TDS:Ability(5, "Hologram Tower", {towerPosition = Vector3.new(-7.325210094451904, 244.859375, 170.42115783691406), towerToClone = 3})
+
+-- [ Wave 33 ] --
+TDS:Ability(5, "Hologram Tower", {towerPosition = Vector3.new(-6.083077430725098, 245.99295043945312, 165.95150756835938), towerToClone = 3}, true)
+
+-- [ Wave 34 ] --
+TDS:SetOption(4, "Track", "Red")
+TDS:Place("EvolvedEnforcer", -2.8539209365844727, 242.99998474121094, 286.3556823730469)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 35 ] --
+TDS:Place("EvolvedEnforcer", 2.893463134765625, 242.99998474121094, 266.28863525390625)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Bear Traps")
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Bear Traps")
+
+-- [ Wave 37 ] --
+TDS:Place("Trapper", -2.5024871826171875, 242.99998474121094, 229.15679931640625)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:SetOption(8, "Trap", "Bear Traps")
+
+-- [ Wave 38 ] --
+TDS:Place("Trapper", 2.9131927490234375, 242.99996948242188, 235.2971649169922)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:SetOption(9, "Trap", "Bear Traps")
+TDS:Place("Trapper", 3.3854408264160156, 242.99998474121094, 232.32659912109375)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:SetOption(10, "Trap", "Bear Traps")
+
+-- [[ END OF STRATEGY ]]
