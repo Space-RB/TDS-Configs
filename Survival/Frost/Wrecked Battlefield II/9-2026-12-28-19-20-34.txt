@@ -1,0 +1,260 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Santa Claus", "DJ Booth", "Gatling Gun", "EvolvedJuggernaut", "Turret")
+TDS:Mode("Frost")
+TDS:GameInfo("Wrecked Battlefield II", {})
+TDS:Place("Santa Claus", -7.745735168457031, 0.06670200824737549, 8.595548629760742)
+TDS:Place("Santa Claus", -7.32205867767334, 0.24674856662750244, 3.462587356567383)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Santa Claus", -2.0589494705200195, 0.16992837190628052, 3.7592649459838867)
+TDS:Place("Santa Claus", -2.4292078018188477, -0.018637657165527344, 8.820084571838379)
+
+-- [ Wave 3 ] --
+TDS:Place("Santa Claus", -8.05694580078125, -0.04045295715332031, 11.585652351379395)
+TDS:Place("Santa Claus", -2.9551000595092773, -0.03182578086853027, 11.832342147827148)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Place("Santa Claus", -1.7857131958007812, 0.26672184467315674, 0.7181777954101562)
+
+-- [ Wave 6 ] --
+TDS:Place("DJ Booth", 1.9810504913330078, 0.054650068283081055, 3.7592649459838867)
+TDS:Upgrade(7)
+TDS:Place("Santa Claus", -7.322057723999023, 0.5405189394950867, 0.42258739471435547)
+TDS:Upgrade(9)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:SetOption(8, "Track", "Green")
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:VoteSkip(14)
+
+-- [ Wave 15 ] --
+TDS:WaitForWave(15)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Place("Santa Claus", -7.755744934082031, 0.0679851770401001, 8.560611724853516)
+TDS:Place("Santa Claus", -7.311771392822266, 0.245225727558136, 3.5044689178466797)
+TDS:VoteSkip(1)
+TDS:Place("Santa Claus", -2.711578845977783, -0.009704232215881348, 8.779014587402344)
+TDS:Place("Santa Claus", -2.205108642578125, 0.17574524879455566, 3.7170963287353516)
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+TDS:Upgrade(10)
+TDS:Upgrade(12)
+TDS:Place("Santa Claus", -2.711578845977783, -0.027741670608520508, 11.819014549255371)
+TDS:Place("Santa Claus", -8.01568603515625, -0.04057812690734863, 11.58651351928711)
+TDS:Place("Santa Claus", -7.303243637084961, 0.5335879325866699, 0.4644813537597656)
+TDS:Place("Santa Claus", -1.9573287963867188, 0.27370789647102356, 0.7192440032958984)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+TDS:Place("DJ Booth", 1.8348913192749023, 0.06046700477600098, 3.7170963287353516)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:SetOption(18, "Track", "Green")
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(18)
+TDS:Place("Gatling Gun", 7.802395343780518, 6.178599834442139, 3.9681968688964844)
+TDS:Upgrade(19)
+TDS:Upgrade(16)
+TDS:Upgrade(11)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(14)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(18)
+
+-- [ Wave 21 ] --
+TDS:Place("Turret", -1.1687602996826172, 0.658453106880188, -2.701231002807617)
+TDS:Upgrade(20)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(18)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 25 ] --
+TDS:Place("Turret", 2.3899450302124023, 0.19149553775787354, -0.7888460159301758)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(19)
+TDS:Place("Turret", 2.2667665481567383, 0.7389861345291138, -4.826967716217041)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(22)
+TDS:Place("Santa Claus", -6.862081527709961, 0.9271146059036255, -2.543337821960449)
+
+-- [ Wave 30 ] --
+TDS:Place("Santa Claus", -8.226129531860352, 1.0694169998168945, -5.2601318359375)
+TDS:Place("Santa Claus", -5.5018157958984375, 1.3256083726882935, -6.534255027770996)
+TDS:Place("Santa Claus", -7.36305046081543, 1.3276158571243286, -9.52712345123291)
+TDS:Place("EvolvedJuggernaut", -2.6451053619384766, 1.4305332899093628, -9.390966415405273)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(27, 2)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(19)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(27, 2)
+TDS:Upgrade(20)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(21)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(25)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(27, 2)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(27, 2)
+TDS:Upgrade(22)
+TDS:SetOption(18, "Track", "Red")
+
+-- [ Wave 40 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(21)
+TDS:Upgrade(26)
+TDS:Upgrade(25)
+TDS:Upgrade(24)
+TDS:Upgrade(23)
+TDS:Upgrade(16)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(15)
+TDS:Upgrade(14)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(17)
+
+-- [[ END OF STRATEGY ]]
