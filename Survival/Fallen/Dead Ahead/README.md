@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-02 23:31 UTC | Fallen | Committed, Glass, HiddenEnemies | Paintballer, Golden Cowboy, EvolvedMechaBase, EvolvedKingpin, Executioner | [Open](1-2026-12-02-23-31-01.txt) |
 | 2 | 2026-12-03 08:54 UTC | Fallen | — | Soldier, EvolvedKingpin, Gatling Gun, Commander, Farm | [Open](2-2026-12-03-08-54-07.txt) |
+| 3 | 2026-12-28 15:51 UTC | Fallen | — | EvolvedOperator, None | [Open](3-2026-12-28-15-51-07.txt) |
 
 </div>
 
