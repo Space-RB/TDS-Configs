@@ -1,0 +1,22 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleValue = 0.5
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Minigunner", "DJ Booth", "Crook Boss", "Commander")
+TDS:Mode("Xmas2023")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -108.70571899414062, 25.200000762939453, -7.499140739440918)
+TDS:Place("Pyromancer", -94.4247055053711, 25.19999885559082, 7.270463943481445)
+
+-- [[ END OF STRATEGY ]]
