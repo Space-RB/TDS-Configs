@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 75 recorded strategies available for this map**
+**📦 76 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -93,6 +93,7 @@ Select a strategy below and open its config file.
 | 73 | 2026-12-29 17:12 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](73-2026-12-29-17-12-10.txt) |
 | 74 | 2026-12-29 21:50 UTC | Hardcore | — | Electroshocker, Sniper, Golden Soldier, Crook Boss, None | [Open](74-2026-12-29-21-50-23.txt) |
 | 75 | 2026-12-29 21:54 UTC | Hardcore | — | Electroshocker, Sniper, Golden Soldier, Crook Boss, None | [Open](75-2026-12-29-21-54-49.txt) |
+| 76 | 2026-12-29 22:00 UTC | Hardcore | — | Electroshocker, Sniper, Golden Soldier, Crook Boss, None | [Open](76-2026-12-29-22-00-53.txt) |
 
 </div>
 
