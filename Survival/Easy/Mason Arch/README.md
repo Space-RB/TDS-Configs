@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-14 08:50 UTC | Easy | Glass, Quarantine | Golden Soldier, Shotgunner, None | [Open](4-2026-12-14-08-50-13.txt) |
 | 5 | 2026-12-21 09:31 UTC | Easy | — | Scout, Sniper, Demoman, None | [Open](5-2026-12-21-09-31-25.txt) |
 | 6 | 2026-12-27 19:12 UTC | Easy | — | Brawler, None | [Open](6-2026-12-27-19-12-59.txt) |
+| 7 | 2026-12-29 09:27 UTC | Easy | — | Gatling Gun, EvolvedMechaBase, EvolvedKingpin, Assassin, Santa Claus | [Open](7-2026-12-29-09-27-12.txt) |
 
 </div>
 
