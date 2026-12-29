@@ -1,0 +1,77 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Sniper", "Golden Soldier", "Crook Boss", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", 2.318596839904785, 502.5225830078125, 0.3056652545928955)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 4 ] --
+TDS:Place("Soldier", 4.219836235046387, 501.23992919921875, 14.825725555419922)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 5 ] --
+TDS:Place("Electroshocker", -10.773679733276367, 501.2981262207031, 25.64459991455078)
+TDS:Upgrade(13)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 8 ] --
+TDS:Place("Electroshocker", 10.208608627319336, 501.2649230957031, 20.92336082458496)
+TDS:Upgrade(14)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Place("Sniper", -1.370232105255127, 504.6307067871094, 9.415899276733398)
+TDS:Upgrade(15)
+TDS:Place("Sniper", 0.9522132873535156, 504.9403991699219, 8.184917449951172)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(16)
+TDS:Place("Sniper", 2.7482645511627197, 504.7890319824219, 9.980968475341797)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+
+-- [ Wave 15 ] --
+TDS:Place("Sniper", 5.767908096313477, 505.16351318359375, 8.347535133361816)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Sniper", 3.479623794555664, 505.2299499511719, 7.264638900756836)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 16 ] --
+TDS:Place("Sniper", 1.7378325462341309, 505.1145935058594, 5.415923595428467)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 19 ] --
+TDS:Place("Sniper", 2.7301740646362305, 505.3041076660156, 2.707143783569336)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Sniper", 4.749927997589111, 505.435546875, 4.339847087860107)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [[ END OF STRATEGY ]]
