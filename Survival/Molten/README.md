@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Fungi Island | 1 | [Open](Fungi%20Island/README.md) |
-| Simplicity | 72 | [Open](Simplicity/README.md) |
+| Simplicity | 73 | [Open](Simplicity/README.md) |
 | Dead Ahead | 57 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 22 | [Open](U-Turn/README.md) |
@@ -58,6 +57,7 @@ Choose one of the categories below to continue.
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
+| Fungi Island | 1 | [Open](Fungi%20Island/README.md) |
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Nether | 1 | [Open](Nether/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
