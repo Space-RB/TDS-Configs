@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-15 13:06 UTC | Easy | — | Golden Scout, EvolvedJuggernaut, None | [Open](3-2026-11-15-13-06-04.txt) |
 | 4 | 2026-12-06 03:08 UTC | Easy | — | Scout, Sniper, Demoman, Soldier, None | [Open](4-2026-12-06-03-08-18.txt) |
 | 5 | 2026-12-14 12:09 UTC | Easy | — | Shotgunner, Freezer, None | [Open](5-2026-12-14-12-09-00.txt) |
+| 6 | 2026-12-29 09:20 UTC | Easy | — | Scout, Minigunner, Accelerator, None | [Open](6-2026-12-29-09-20-21.txt) |
 
 </div>
 
