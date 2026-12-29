@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
+| Summer Castle | 2 | [Open](Summer%20Castle/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
@@ -37,6 +37,7 @@ Choose one of the categories below to continue.
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
+| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
@@ -51,7 +52,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
-| Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
 
 </div>
