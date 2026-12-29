@@ -16,13 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 6 | [Open](Mason%20Arch/README.md) |
+| Infernal Abyss | 9 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 10 | [Open](Black%20Spot%20Exchange/README.md) |
-| Infernal Abyss | 8 | [Open](Infernal%20Abyss/README.md) |
 | Gilded Path | 7 | [Open](Gilded%20Path/README.md) |
+| Mason Arch | 6 | [Open](Mason%20Arch/README.md) |
 | Simplicity | 6 | [Open](Simplicity/README.md) |
 | Cataclysm | 4 | [Open](Cataclysm/README.md) |
 | Retro Crossroads | 4 | [Open](Retro%20Crossroads/README.md) |
