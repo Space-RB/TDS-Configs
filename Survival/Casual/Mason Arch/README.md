@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-12-23 12:11 UTC | Casual | — | DJ Booth, Engineer, EvolvedJuggernaut, EvolvedOperator, Mortar | [Open](3-2026-12-23-12-11-20.txt) |
 | 4 | 2026-12-29 07:35 UTC | Casual | — | Assassin, Golden Pyromancer, Golden Soldier, None | [Open](4-2026-12-29-07-35-46.txt) |
 | 5 | 2026-12-29 10:05 UTC | Casual | — | Gatling Gun, EvolvedMechaBase, EvolvedKingpin, Spotlight Tech, Santa Claus | [Open](5-2026-12-29-10-05-32.txt) |
+| 6 | 2026-12-29 16:33 UTC | Casual | — | Golden Pyromancer, Golden Soldier, Golden Crook Boss, None | [Open](6-2026-12-29-16-33-20.txt) |
 
 </div>
 
