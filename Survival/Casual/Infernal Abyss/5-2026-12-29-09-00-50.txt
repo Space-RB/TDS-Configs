@@ -1,0 +1,98 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "None", "None", "None")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.7476099729537964, 0.7315042018890381, -1.6112723350524902)
+
+-- [ Wave 6 ] --
+TDS:Place("Gatling Gun", 7.0781426429748535, 5.871062278747559, -40.9769287109375)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(1)
+TDS:Place("Pyromancer", -21.256940841674805, 1.42697012424469, 24.983871459960938)
+TDS:Place("Pyromancer", 21.14508056640625, -0.000023886561393737793, 26.506837844848633)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 25 ] --
+TDS:Place("Pyromancer", -2.9109675884246826, 0.7315037846565247, 1.1973214149475098)
+TDS:Place("Pyromancer", 0.7511257529258728, 0.731503963470459, 0.116455078125)
+TDS:Place("Pyromancer", -5.060572147369385, 0.731503427028656, 3.346925973892212)
+TDS:Place("Pyromancer", 3.160249710083008, 0.7315036654472351, 1.9448800086975098)
+TDS:Upgrade(8)
+TDS:Place("Pyromancer", -0.4122318625450134, 0.7315034866333008, 2.925048828125)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
