@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Wrecked Battlefield | 1 | [Open](Wrecked%20Battlefield/README.md) |
 | Lay By | 20 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
 | Wretched Front | 10 | [Open](Wretched%20Front/README.md) |
