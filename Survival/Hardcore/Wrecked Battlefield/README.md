@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 21 recorded strategies available for this map**
+**📦 22 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -39,6 +39,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-11-30 19:25 UTC | Hardcore | — | Gatling Gun, Ranger, Golden Scout, Farm, Medic | [Open](19-2026-11-30-19-25-03.txt) |
 | 20 | 2026-12-08 18:00 UTC | Hardcore | — | Electroshocker, EvolvedEnforcer, EvolvedMechaBase, Time Dilator, Hunter | [Open](20-2026-12-08-18-00-56.txt) |
 | 21 | 2026-12-13 08:04 UTC | Hardcore | — | Minigunner, Cowboy, Turret, Ranger, Commander | [Open](21-2026-12-13-08-04-11.txt) |
+| 22 | 2026-12-29 14:55 UTC | Hardcore | — | Freezer, Pyromancer, Military Base, Ace Pilot, Shotgunner | [Open](22-2026-12-29-14-55-26.txt) |
 
 </div>
 
