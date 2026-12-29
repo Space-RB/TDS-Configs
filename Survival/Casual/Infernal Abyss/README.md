@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 15 recorded strategies available for this map**
+**📦 16 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -33,6 +33,7 @@ Select a strategy below and open its config file.
 | 13 | 2026-12-29 20:49 UTC | Casual | — | DJ Booth, Santa Claus, Gatling Gun, Mercenary Base, Golden Pyromancer | [Open](13-2026-12-29-20-49-55.txt) |
 | 14 | 2026-12-29 21:35 UTC | Casual | — | Gatling Gun, Golden Pyromancer, Assassin, Cryomancer, Tesla | [Open](14-2026-12-29-21-35-59.txt) |
 | 15 | 2026-12-29 21:43 UTC | Casual | — | Gatling Gun, Golden Pyromancer, Assassin, Cryomancer, Tesla | [Open](15-2026-12-29-21-43-46.txt) |
+| 16 | 2026-12-29 22:22 UTC | Casual | — | Gatling Gun, Golden Pyromancer, Assassin, Hacker, Tesla | [Open](16-2026-12-29-22-22-36.txt) |
 
 </div>
 
