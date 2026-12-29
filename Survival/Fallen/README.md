@@ -16,11 +16,10 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
+| Retro Crossroads | 28 | [Open](Retro%20Crossroads/README.md) |
 | Simplicity | 188 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
-| Retro Crossroads | 27 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 25 | [Open](Cataclysm/README.md) |
 | U-Turn | 19 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
@@ -45,6 +44,7 @@ Choose one of the categories below to continue.
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Dead Ahead | 3 | [Open](Dead%20Ahead/README.md) |
+| Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | The Heights | 3 | [Open](The%20Heights/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Cyber City | 2 | [Open](Cyber%20City/README.md) |
