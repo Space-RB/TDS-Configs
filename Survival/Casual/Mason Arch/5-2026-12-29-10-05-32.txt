@@ -1,0 +1,147 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoMoonPuzzle = true
+_G.AutoNecro = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.MatchTrackerEnabled = false
+_G.StarCannonMin = 100
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "EvolvedKingpin", "Spotlight Tech", "Santa Claus")
+TDS:Mode("Casual")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+TDS:Place("Santa Claus", -6.781099319458008, 1.3999913930892944, 52.5)
+TDS:Place("Santa Claus", 6.558184623718262, 1.3999913930892944, 52.5)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Spotlight Tech", -12.355952262878418, 7.193044185638428, 22.40155601501465)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Place("Gatling Gun", -17.255571365356445, 7.193044185638428, 21.544403076171875)
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 22 ] --
+TDS:Place("Santa Claus", -6.781099319458008, 1.3999675512313843, 55.540000915527344)
+TDS:Place("Santa Claus", 6.946555137634277, 1.3999676704406738, 55.536109924316406)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Santa Claus", -5.918537616729736, 1.0806553363800049, 58.45506286621094)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Santa Claus", 5.074292182922363, 1.0806553363800049, 58.107879638671875)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 23 ] --
+TDS:Place("Santa Claus", 2.0968759059906006, 1.0806553363800049, 57.71364212036133)
+TDS:Place("Santa Claus", -1.5157116651535034, 1.0806553363800049, 57.72148513793945)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Santa Claus", -6.502303600311279, 1.399959921836853, 46.78375244140625)
+
+-- [ Wave 24 ] --
+TDS:Place("Santa Claus", 6.48153018951416, 1.3999594449996948, 47.215248107910156)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("EvolvedKingpin", -6.321686744689941, 1.399963140487671, 43.62413024902344)
+TDS:Place("EvolvedKingpin", 6.73101806640625, 1.3999626636505127, 44.18550491333008)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14, 2)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13, 2)
+
+-- [[ END OF STRATEGY ]]
