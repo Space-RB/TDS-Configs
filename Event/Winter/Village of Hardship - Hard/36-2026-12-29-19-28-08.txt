@@ -1,0 +1,44 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Ace Pilot", "Golden Minigunner", "Gatling Gun", "DJ Booth", "Commander")
+TDS:Mode("Night1")
+TDS:Ready()
+TDS:Place("Ace Pilot", 2.330111503601074, 1.2727174758911133, -18.31292152404785)
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", 5.337266445159912, 1.2074253559112549, -18.13233757019043)
+TDS:Place("Campfire", -0.02420783042907715, 1.5255740880966187, -26.09148597717285)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Ace Pilot", 1.1667537689208984, 1.352849006652832, -21.12151527404785)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
