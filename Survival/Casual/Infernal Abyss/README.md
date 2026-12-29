@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-29 06:54 UTC | Casual | — | EvolvedMechaBase, EvolvedKingpin, Farm, Elf Camp, Engineer | [Open](3-2026-11-29-06-54-33.txt) |
 | 4 | 2026-12-23 18:23 UTC | Casual | — | Slime Trooper, Militant, Assassin, None | [Open](4-2026-12-23-18-23-23.txt) |
 | 5 | 2026-12-29 09:00 UTC | Casual | — | Gatling Gun, Golden Pyromancer, None | [Open](5-2026-12-29-09-00-50.txt) |
+| 6 | 2026-12-29 09:36 UTC | Casual | — | Gatling Gun, Turret, Golden Crook Boss, Tesla, Golden Soldier | [Open](6-2026-12-29-09-36-33.txt) |
 
 </div>
 
