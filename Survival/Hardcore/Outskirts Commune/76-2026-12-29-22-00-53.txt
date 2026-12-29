@@ -1,0 +1,76 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Electroshocker", "Sniper", "Golden Soldier", "Crook Boss", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+TDS:Place("Electroshocker", -10.995437622070312, 501.3023681640625, 26.640892028808594)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", 11.25654411315918, 501.27398681640625, 20.83389663696289)
+TDS:Upgrade(14)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 13 ] --
+TDS:Place("Sniper", -1.0267329216003418, 504.67608642578125, 9.153059005737305)
+TDS:Upgrade(15)
+TDS:Place("Sniper", 2.3307647705078125, 504.7816162109375, 9.869348526000977)
+TDS:Upgrade(16)
+TDS:Place("Sniper", 4.653904914855957, 505.1611022949219, 8.928237915039062)
+TDS:Upgrade(17)
+TDS:Place("Sniper", 2.019608736038208, 505.10711669921875, 7.348479270935059)
+TDS:Upgrade(18)
+
+-- [ Wave 14 ] --
+TDS:Place("Sniper", 2.4726855754852295, 505.2773132324219, 4.800266742706299)
+TDS:Upgrade(19)
+TDS:Place("Sniper", 5.029303073883057, 505.3584289550781, 6.142586708068848)
+TDS:Upgrade(20)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", 4.796989440917969, 501.2772521972656, 14.375167846679688)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(15)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(19)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(20)
+
+-- [ Wave 21 ] --
+TDS:Place("Sniper", 3.8559470176696777, 505.42529296875, 2.6699604988098145)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [[ END OF STRATEGY ]]
