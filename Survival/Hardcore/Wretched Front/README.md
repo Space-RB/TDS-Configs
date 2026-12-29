@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1133 recorded strategies available for this map**
+**📦 1134 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1151,6 +1151,7 @@ Select a strategy below and open its config file.
 | 1131 | 2026-12-29 02:21 UTC | Hardcore | — | Minigunner, Golden Pyromancer, Shotgunner, None | [Open](1131-2026-12-29-02-21-08.txt) |
 | 1132 | 2026-12-29 07:27 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](1132-2026-12-29-07-27-47.txt) |
 | 1133 | 2026-12-29 07:35 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](1133-2026-12-29-07-35-37.txt) |
+| 1134 | 2026-12-29 12:18 UTC | Hardcore | — | Shotgunner, Scout, None | [Open](1134-2026-12-29-12-18-39.txt) |
 
 </div>
 
