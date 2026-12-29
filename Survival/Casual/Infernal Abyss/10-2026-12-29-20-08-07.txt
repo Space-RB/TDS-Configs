@@ -1,0 +1,91 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedEnforcer", "Tesla", "Golden Pyromancer", "Assassin", "Golden Demoman")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.7258621454238892, 0.7315042614936829, -1.6239118576049805)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", 10.064027786254883, 0.7315015196800232, 15.07641315460205)
+TDS:Place("Assassin", 9.728080749511719, 0.7315018177032471, 13.032951354980469)
+
+-- [ Wave 5 ] --
+TDS:Place("Assassin", 8.672586441040039, 0.731502115726471, 11.177129745483398)
+TDS:Place("Assassin", 7.230088710784912, 0.73150235414505, 9.734631538391113)
+TDS:Place("Assassin", 13.108477592468262, 0.7315025925636292, 8.461426734924316)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Pyromancer", -27.908615112304688, 1.42697012424469, 25.77289581298828)
+TDS:Upgrade(7)
+TDS:Place("Assassin", -30.408239364624023, 1.4269870519638062, 20.999887466430664)
+TDS:Place("Assassin", -30.419675827026367, 1.4269866943359375, 23.199756622314453)
+TDS:Place("Assassin", -28.695926666259766, 1.4269869327545166, 22.108753204345703)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
