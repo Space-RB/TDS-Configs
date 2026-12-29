@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 72 recorded strategies available for this map**
+**📦 73 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -90,6 +90,7 @@ Select a strategy below and open its config file.
 | 70 | 2026-12-28 10:45 UTC | Hardcore | — | Freezer, Pyromancer, Military Base, Ace Pilot, Scout | [Open](70-2026-12-28-10-45-24.txt) |
 | 71 | 2026-12-28 11:22 UTC | Hardcore | — | Freezer, Pyromancer, Military Base, Ace Pilot, Scout | [Open](71-2026-12-28-11-22-14.txt) |
 | 72 | 2026-12-28 15:35 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](72-2026-12-28-15-35-00.txt) |
+| 73 | 2026-12-29 17:12 UTC | Hardcore | — | Electroshocker, Sniper, None | [Open](73-2026-12-29-17-12-10.txt) |
 
 </div>
 
