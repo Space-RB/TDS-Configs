@@ -1,0 +1,219 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "EvolvedKingpin", "EvolvedJuggernaut", "Golden Cowboy")
+TDS:Mode("Badlands")
+TDS:Place("Cowboy", -4.584433078765869, 1.0000022649765015, 6.78293514251709)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Cowboy", 0.18650345504283905, 1.0000022649765015, 7.784067630767822)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", -8.308676719665527, 4.6000075340271, 4.06227445602417)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Cowboy", -0.06784731149673462, 1.0000022649765015, 12.373775482177734)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Cowboy", -4.6805291175842285, 1.0000022649765015, 12.18544864654541)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", -9.9041748046875, 0.9999865293502808, -3.2703068256378174)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+TDS:SetOption(6, "Track", "Green")
+TDS:WaitForWave(13)
+TDS:Sell(6)
+
+-- [ Wave 14 ] --
+TDS:Place("DJ Booth", -9.545373916625977, 1.0000022649765015, 6.933597564697266)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:SetOption(7, "Track", "Green")
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Place("Cowboy", 2.726503372192383, 1.0000022649765015, 7.784067630767822)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Cowboy", 2.704961061477661, 1.0000022649765015, 12.431276321411133)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Cowboy", 5.26650333404541, 1.0000022649765015, 7.784067630767822)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Cowboy", 5.230321407318115, 1.0000022649765015, 12.590080261230469)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Place("Cowboy", -7.210930824279785, 1.0000022649765015, 12.438027381896973)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Cowboy", -9.750930786132812, 1.0000022649765015, 12.438027381896973)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Cowboy", -13.313069343566895, 1.0000022649765015, 7.275862216949463)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("EvolvedKingpin", 0.4128107726573944, 1.0000022649765015, 5.003261566162109)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(15)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedJuggernaut", 4.438114643096924, 1.0000022649765015, 1.0894145965576172)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(3)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(16, 2)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(3)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedKingpin", 0.6168150901794434, 1.0000022649765015, 15.078463554382324)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17, 2)
+TDS:SetOption(17, "Unit 3", "Bouncer")
+TDS:SetOption(17, "Unit 2", "Bouncer")
+TDS:SetOption(17, "Unit 1", "Bouncer")
+TDS:Upgrade(17, 2)
+TDS:Place("EvolvedKingpin", -5.159859657287598, 1.0000022649765015, 14.933965682983398)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18, 2)
+TDS:SetOption(18, "Unit 3", "Bouncer")
+TDS:SetOption(18, "Unit 2", "Bouncer")
+TDS:SetOption(18, "Unit 1", "Bouncer")
+
+-- [ Wave 25 ] --
+TDS:Upgrade(18, 2)
+TDS:Upgrade(17, 2)
+TDS:Ability(15, "Bounty", {ReplicatorFolder = nil})
+TDS:Upgrade(18, 2)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedKingpin", 3.452810764312744, 1.0000022649765015, 5.003261566162109)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19, 2)
+TDS:SetOption(19, "Unit 3", "Bouncer")
+TDS:SetOption(19, "Unit 2", "Bouncer")
+TDS:SetOption(19, "Unit 1", "Bouncer")
+TDS:Upgrade(19, 2)
+TDS:Upgrade(19, 2)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(3)
+TDS:SetOption(7, "Track", "Red")
+TDS:Upgrade(16, 2)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(16, 2)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 30 ] --
+TDS:Place("Cowboy", -0.025884628295898438, 1.0000022649765015, 18.392051696777344)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [[ END OF STRATEGY ]]
