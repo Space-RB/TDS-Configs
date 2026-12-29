@@ -1,0 +1,56 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Crook Boss", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -6.419981002807617, 0.9586421251296997, -32.039161682128906)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Place("Crook Boss", 5.641951560974121, 1.396533489227295, 27.745595932006836)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 15 ] --
+TDS:Place("Crook Boss", 2.6800293922424316, 1.4262373447418213, 28.430221557617188)
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Place("Crook Boss", -0.32680678367614746, 1.4536924362182617, 27.98240852355957)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Crook Boss", 4.561951637268066, 1.4109134674072266, 30.81768226623535)
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Place("Crook Boss", 0.8297138214111328, 1.4487895965576172, 30.793825149536133)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", -2.5412771701812744, 1.4807608127593994, 30.904640197753906)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
