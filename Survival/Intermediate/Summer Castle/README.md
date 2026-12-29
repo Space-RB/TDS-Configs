@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1 recorded strategy available for this map**
+**📦 2 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -19,6 +19,7 @@ Select a strategy below and open its config file.
 | # | Date | Mode | Modifiers | Towers | Config |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-12-12 09:31 UTC | Intermediate | — | Scout, Shotgunner, Military Base, Militant, Electroshocker | [Open](1-2026-12-12-09-31-38.txt) |
+| 2 | 2026-12-29 16:29 UTC | Intermediate | — | Militant, Gatling Gun, None | [Open](2-2026-12-29-16-29-57.txt) |
 
 </div>
 
