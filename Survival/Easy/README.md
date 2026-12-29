@@ -16,14 +16,14 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Mason Arch | 7 | [Open](Mason%20Arch/README.md) |
-| Gilded Path | 130 | [Open](Gilded%20Path/README.md) |
+| Gilded Path | 131 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 96 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 22 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Crossroads | 7 | [Open](Crossroads/README.md) |
+| Mason Arch | 7 | [Open](Mason%20Arch/README.md) |
 | Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Infernal Abyss | 5 | [Open](Infernal%20Abyss/README.md) |
