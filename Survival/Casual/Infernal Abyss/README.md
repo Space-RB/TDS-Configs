@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-12-29 09:00 UTC | Casual | — | Gatling Gun, Golden Pyromancer, None | [Open](5-2026-12-29-09-00-50.txt) |
 | 6 | 2026-12-29 09:36 UTC | Casual | — | Gatling Gun, Turret, Golden Crook Boss, Tesla, Golden Soldier | [Open](6-2026-12-29-09-36-33.txt) |
 | 7 | 2026-12-29 11:07 UTC | Casual | — | Gatling Gun, Golden Pyromancer, Farm, None | [Open](7-2026-12-29-11-07-26.txt) |
+| 8 | 2026-12-29 12:31 UTC | Casual | — | Assassin, Demoman, Shotgunner, None | [Open](8-2026-12-29-12-31-49.txt) |
 
 </div>
 
