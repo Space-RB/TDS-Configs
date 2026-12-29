@@ -1,0 +1,96 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Engineer", "DJ Booth", "Mercenary Base", "Trapper", "Hacker")
+TDS:Mode("Molten")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 3.254746913909912, 0.9999995231628418, 2.6800732612609863)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", -2.511198043823242, 0.999999463558197, 3.0377049446105957)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", 5.536105155944824, 0.9999991655349731, 4.857828140258789)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 7.656542778015137, 0.9999988079071045, 7.0362091064453125)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Trapper", 2.600839376449585, 0.9999990463256836, 5.648911952972412)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Trapper", -3.084514617919922, 0.9999989867210388, 5.9870076179504395)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Hacker", 4.7097907066345215, 0.9999986886978149, 7.783371448516846)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("DJ Booth", 9.233589172363281, 0.9999994039535522, 3.3167295455932617)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(1)
+TDS:Place("Mercenary Base", -22.898515701293945, 0.9999991655349731, 4.970695495605469)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Place("Hacker", -5.392177581787109, 0.9999993443489075, 4.008044719696045)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(9)
+TDS:Place("Engineer", 6.8593950271606445, 0.9999983310699463, 9.932975769042969)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Place("Mercenary Base", -18.032442092895508, 0.9999991655349731, 4.86851692199707)
+TDS:Upgrade(12)
+TDS:Place("Mercenary Base", -12.968635559082031, 0.9999991655349731, 5.083717346191406)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(12)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Engineer", 10.696187973022461, 0.9999988079071045, 7.082683086395264)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
