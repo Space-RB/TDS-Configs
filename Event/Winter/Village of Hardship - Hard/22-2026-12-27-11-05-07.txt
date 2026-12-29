@@ -1,0 +1,41 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "EvolvedJuggernaut", "Minigunner", "Ace Pilot", "DJ Booth")
+TDS:Mode("Night1")
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Ace Pilot", -3.9254884719848633, 1.411443829536438, 21.050466537475586)
+TDS:Place("Ace Pilot", -3.7049059867858887, 1.5782371759414673, 24.08260154724121)
+TDS:Place("Ace Pilot", -7.903709888458252, 1.5909302234649658, 23.944774627685547)
+TDS:Place("Campfire", -0.7382602691650391, 1.5675830841064453, 29.5128173828125)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Place("Ace Pilot", -6.965726852416992, 1.4271326065063477, 21.053342819213867)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(5)
+TDS:Place("Ace Pilot", -7.738263130187988, 1.5176805257797241, 17.79384422302246)
+TDS:Upgrade(6)
+
+-- [ Wave 4 ] --
+TDS:Place("Ace Pilot", -11.531610488891602, 1.5653103590011597, 18.45480728149414)
+TDS:Upgrade(7)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
