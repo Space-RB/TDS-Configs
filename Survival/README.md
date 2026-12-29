@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Chapter1Mission1 | 3 | [Open](Chapter1Mission1/README.md) |
+| Chapter1Mission1 | 4 | [Open](Chapter1Mission1/README.md) |
 | Hardcore | 1418 | [Open](Hardcore/README.md) |
 | Fallen | 605 | [Open](Fallen/README.md) |
 | Frost | 563 | [Open](Frost/README.md) |
