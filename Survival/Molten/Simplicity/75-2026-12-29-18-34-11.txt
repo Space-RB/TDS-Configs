@@ -1,0 +1,124 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_raw_fire = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedEnforcer", "Brawler", "None", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Brawler", -18.041540145874023, 1.0000003576278687, -1.8404555320739746)
+TDS:Place("Brawler", -18.034358978271484, 1.0000007152557373, -3.8804426193237305)
+
+-- [ Wave 1 ] --
+TDS:Place("Brawler", -18.57814598083496, 0.9999834895133972, -5.846630573272705)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedEnforcer", -12.257769584655762, 1.0000005960464478, -3.3370370864868164)
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedEnforcer", -10.279556274414062, 0.9999831914901733, -3.7508158683776855)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("Gatling Gun", -9.973434448242188, 0.9999831914901733, 0.3955569267272949)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Place("EvolvedEnforcer", -8.239556312561035, 0.9999855160713196, -3.7508158683776855)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Place("EvolvedEnforcer", -6.199556350708008, 0.9999880194664001, -3.7508158683776855)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7, 2)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(8, 2)
+TDS:Upgrade(4)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
