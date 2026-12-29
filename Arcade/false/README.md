@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 78 recorded strategies available for this map**
+**📦 79 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -96,6 +96,7 @@ Select a strategy below and open its config file.
 | 76 | 2026-12-26 07:17 UTC | Badlands | — | Militant, Scout, Electroshocker, None | [Open](76-2026-12-26-07-17-42.txt) |
 | 77 | 2026-12-27 21:53 UTC | Pizza Party | — | Shotgunner, Trapper, None | [Open](77-2026-12-27-21-53-53.txt) |
 | 78 | 2026-12-29 01:11 UTC | Badlands | — | Gatling Gun, DJ Booth, EvolvedKingpin, EvolvedJuggernaut, Golden Cowboy | [Open](78-2026-12-29-01-11-26.txt) |
+| 79 | 2026-12-29 16:41 UTC | Pizza Party | — | Trapper, Scout, Shotgunner, None | [Open](79-2026-12-29-16-41-34.txt) |
 
 </div>
 
