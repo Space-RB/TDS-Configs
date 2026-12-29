@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 57 | [Open](Dead%20Ahead/README.md) |
+| Fungi Island | 1 | [Open](Fungi%20Island/README.md) |
 | Simplicity | 72 | [Open](Simplicity/README.md) |
+| Dead Ahead | 57 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 22 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
