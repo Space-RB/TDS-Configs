@@ -1,0 +1,53 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Pyromancer", "Crook Boss", "Shotgunner", "Military Base")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Scout", -4.6165289878845215, 0.9602489471435547, -31.385417938232422)
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", 7.782893657684326, 0.5257291197776794, -16.122859954833984)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", 17.300586700439453, 0.7091053128242493, -10.901795387268066)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Military Base", -7.382177352905273, -0.2701012194156647, -3.6048526763916016)
+TDS:Upgrade(4)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Place("Crook Boss", 6.386609077453613, 0.363752543926239, -5.733930587768555)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
