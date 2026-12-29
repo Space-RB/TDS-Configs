@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Simplicity | 5 | [Open](Simplicity/README.md) |
 | Gilded Path | 131 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 96 | [Open](Dead%20Ahead/README.md) |
@@ -28,7 +29,6 @@ Choose one of the categories below to continue.
 | Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Infernal Abyss | 5 | [Open](Infernal%20Abyss/README.md) |
 | Winter Stronghold | 5 | [Open](Winter%20Stronghold/README.md) |
-| Simplicity | 4 | [Open](Simplicity/README.md) |
 | Coral Deep | 3 | [Open](Coral%20Deep/README.md) |
 | Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | Night Station | 3 | [Open](Night%20Station/README.md) |
