@@ -1,0 +1,203 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMedic = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Commander", "Golden Pyromancer", "Golden Crook Boss", "EvolvedJuggernaut")
+TDS:Mode("Sandbox")
+TDS:GameInfo("Wrecked Battlefield", {})
+TDS:Ready()
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 38.611289978027344, 3.6000003814697266, -40.56446075439453)
+TDS:Place("Farm", 35.1121826171875, 3.599991798400879, -41.1009635925293)
+TDS:Place("Farm", 39.618560791015625, 3.5999858379364014, -37.055904388427734)
+TDS:Place("Farm", 35.849945068359375, 3.5999863147735596, -37.494327545166016)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", 19.387311935424805, 0.9999783039093018, -22.54865074157715)
+
+-- [ Wave 5 ] --
+TDS:SetTarget(5, "Random")
+TDS:SetTarget(5, "Farthest")
+TDS:SetTarget(5, "Closest")
+TDS:SetTarget(5, "Weakest")
+TDS:SetTarget(5, "Strongest")
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 32.51857376098633, 3.5999808311462402, -38.691646575927734)
+TDS:Upgrade(6)
+TDS:Place("Farm", 31.728849411010742, 3.599991798400879, -42.142433166503906)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Place("Farm", 28.66094398498535, 3.599991798400879, -43.908660888671875)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", 28.976518630981445, 3.5999696254730225, -39.91616439819336)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", 25.13682746887207, 3.599991798400879, -43.57368850708008)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Place("Farm", 25.48686981201172, 3.5999674797058105, -39.26914978027344)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Crook Boss", 1.1610283851623535, 3.5999999046325684, -0.09885954856872559)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Place("Commander", 8.10232925415039, 0.9999583959579468, 5.941229820251465)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Place("Pyromancer", 1.725390076637268, 0.99993896484375, 33.654335021972656)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(12)
+TDS:Upgrade(13)
+
+-- [ Wave 16 ] --
+TDS:Place("Crook Boss", -1.775749683380127, 3.5999863147735596, 0.686591386795044)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+TDS:Place("Pyromancer", 27.5345516204834, 0.9999483823776245, 20.20771026611328)
+
+-- [ Wave 18 ] --
+TDS:Place("Pyromancer", -14.822842597961426, 0.9999511241912842, 16.304231643676758)
+TDS:Place("Commander", 5.282669544219971, 3.599980354309082, 2.223686933517456)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 19 ] --
+TDS:Place("Commander", 11.142329216003418, 0.9999583959579468, 5.941229820251465)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Crook Boss", -2.586052656173706, 3.5999834537506104, 4.038294792175293)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 20 ] --
+TDS:Place("Crook Boss", 0.2527797520160675, 3.599980592727661, 2.9508063793182373)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 21 ] --
+TDS:Place("Crook Boss", 4.159250259399414, 3.5999999046325684, -0.6011190414428711)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 25 ] --
+TDS:Place("Pyromancer", -2.3263137340545654, 0.9999768733978271, -20.549694061279297)
+
+-- [ Wave 26 ] --
+TDS:Place("Pyromancer", -21.624713897705078, 0.9999657273292542, -4.610963344573975)
+
+-- [ Wave 28 ] --
+TDS:Place("EvolvedJuggernaut", 2.0875916481018066, 0.9999585151672363, 5.757157325744629)
+
+-- [ Wave 29 ] --
+TDS:WaitForWave(29)
+TDS:Sell(25)
+TDS:Place("EvolvedJuggernaut", -3.4036865234375, 0.9999575614929199, 7.093312740325928)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26, 2)
+TDS:Upgrade(26, 2)
+TDS:Upgrade(26, 2)
+TDS:Upgrade(26, 2)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(20)
+TDS:Upgrade(22)
+TDS:Upgrade(12)
+TDS:Upgrade(15)
+
+-- [ Wave 31 ] --
+TDS:Place("Pyromancer", -23.308006286621094, 3.599979877471924, 6.732086181640625)
+
+-- [ Wave 32 ] --
+TDS:Place("Pyromancer", 30.338119506835938, 3.600001573562622, -11.766788482666016)
+TDS:Place("Pyromancer", 14.075117111206055, 0.9999865889549255, -34.46567153930664)
+TDS:Place("Pyromancer", 18.996864318847656, 0.9999529123306274, 13.725103378295898)
+TDS:Place("Pyromancer", 4.169449806213379, 0.9999542236328125, 11.82735538482666)
+
+-- [[ END OF STRATEGY ]]
