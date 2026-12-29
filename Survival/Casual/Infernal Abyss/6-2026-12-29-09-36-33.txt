@@ -1,0 +1,87 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true, target_esp = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Turret", "Golden Crook Boss", "Tesla", "Golden Soldier")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+TDS:Place("Soldier", -1.6962686777114868, 0.7315042018890381, -1.6133813858032227)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", -2.859626293182373, 0.7315037846565247, 1.1952123641967773)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Soldier", 0.8052371740341187, 0.731503963470459, 0.09618377685546875)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", 4.15197229385376, 3.6973469257354736, 13.697031021118164)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(4)
+TDS:Place("Crook Boss", 2.9548416137695312, 0.7315036058425903, 2.245788335800171)
+TDS:Place("Crook Boss", -0.3581204414367676, 0.7315034866333008, 2.9047775268554688)
+TDS:Place("Crook Boss", -5.009230613708496, 0.731503427028656, 3.3448169231414795)
+TDS:Place("Crook Boss", -8.127177238464355, 0.7315033674240112, 3.8627843856811523)
+TDS:Place("Crook Boss", -2.5077250003814697, 0.7315031290054321, 5.05438232421875)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
