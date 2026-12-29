@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
+| Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
@@ -29,7 +29,6 @@ Choose one of the categories below to continue.
 | Cataclysm | 3 | [Open](Cataclysm/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
-| Mason Arch | 3 | [Open](Mason%20Arch/README.md) |
 | Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
@@ -48,6 +47,7 @@ Choose one of the categories below to continue.
 | Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Zone | 1 | [Open](Retro%20Zone/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
+| Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Summer Castle | 1 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
