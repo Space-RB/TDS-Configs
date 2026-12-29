@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Abandoned City_SM | 3 | [Open](Abandoned%20City_SM/README.md) |
+| Abandoned City_SM | 4 | [Open](Abandoned%20City_SM/README.md) |
 
 </div>
 
