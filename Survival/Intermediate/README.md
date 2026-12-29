@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
+| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | Cataclysm | 5 | [Open](Cataclysm/README.md) |
 | Chess Board | 4 | [Open](Chess%20Board/README.md) |
 | Gilded Path | 4 | [Open](Gilded%20Path/README.md) |
+| Candy Valley | 3 | [Open](Candy%20Valley/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
@@ -44,7 +45,6 @@ Choose one of the categories below to continue.
 | Coral Deep | 1 | [Open](Coral%20Deep/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Forest Camp | 1 | [Open](Forest%20Camp/README.md) |
-| Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Pier Pressure | 1 | [Open](Pier%20Pressure/README.md) |
