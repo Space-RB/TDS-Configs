@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 4 recorded strategies available for this map**
+**📦 5 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -22,6 +22,7 @@ Select a strategy below and open its config file.
 | 2 | 2026-11-21 15:09 UTC | Easy | — | Golden Scout, Hacker, Commander, Engineer, EvolvedJuggernaut | [Open](2-2026-11-21-15-09-07.txt) |
 | 3 | 2026-11-29 15:20 UTC | Easy | — | DJ Booth, Ranger, Commander, Hacker, Militant | [Open](3-2026-11-29-15-20-34.txt) |
 | 4 | 2026-12-21 11:28 UTC | Easy | — | Scout, Sniper, Demoman, Militant, Farm | [Open](4-2026-12-21-11-28-24.txt) |
+| 5 | 2026-12-29 09:22 UTC | Easy | — | EvolvedJuggernaut, DJ Booth, EvolvedOperator, Engineer, Mortar | [Open](5-2026-12-29-09-22-31.txt) |
 
 </div>
 
