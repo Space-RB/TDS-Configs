@@ -1,0 +1,62 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Soldier", "Minigunner", "Scout", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Soldier", -3.3117830753326416, 1.0113548040390015, 15.480880737304688)
+TDS:Place("Soldier", -0.31799936294555664, 0.9603835344314575, 16.00894546508789)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Scout", -2.3506641387939453, 0.9623637199401855, -1.7498302459716797)
+TDS:Place("Scout", -3.3200130462646484, 0.9565584659576416, 1.1314811706542969)
+TDS:Place("Scout", 15.406359672546387, 0.9294500350952148, 7.618339538574219)
+TDS:Place("Scout", 12.467818260192871, 0.9333271980285645, 8.39716911315918)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Minigunner", 14.686331748962402, 0.9065220355987549, -2.4935760498046875)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", 5.15845251083374, 0.946953296661377, -5.575710296630859)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
