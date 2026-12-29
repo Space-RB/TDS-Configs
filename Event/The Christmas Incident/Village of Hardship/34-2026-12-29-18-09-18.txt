@@ -1,0 +1,28 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pursuit", "Warden", "Ace Pilot", "DJ Booth", "Ranger")
+TDS:Mode("Hard")
+TDS:Ready()
+TDS:Place("Campfire", -4.840173721313477, 1.1109426021575928, 7.806938171386719)
+TDS:Place("Ace Pilot", -0.8940880298614502, 1.4163551330566406, 17.08704948425293)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 1 ] --
+TDS:SetOption(2, "Flight Path", "Figure8")
+TDS:VoteSkip(1)
+TDS:SetOption(2, "Flight Path", "Figure8")
+TDS:WaitForWave(1)
+TDS:Sell(1)
+
+-- [[ END OF STRATEGY ]]
