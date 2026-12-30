@@ -1,0 +1,58 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Soldier", "Shotgunner", "None", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Dusty Bridges", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", 20.512428283691406, 27.34762954711914, -151.13719177246094)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", -1.8566389083862305, 28.22871971130371, -154.32545471191406)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+TDS:Place("Shotgunner", -4.429816246032715, 28.231542587280273, -154.4064483642578)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -3.8035225868225098, 28.341676712036133, -148.2188262939453)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -1.8233033418655396, 28.338226318359375, -148.7090606689453)
+
+-- [ Wave 10 ] --
+TDS:Place("Trapper", 26.402881622314453, 27.385984420776367, -150.25628662109375)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+TDS:Place("Shotgunner", 0.30730724334716797, 28.340391159057617, -148.68495178222656)
+TDS:Upgrade(7)
+
+-- [[ END OF STRATEGY ]]
