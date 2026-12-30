@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1148 recorded strategies available for this map**
+**📦 1149 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1166,6 +1166,7 @@ Select a strategy below and open its config file.
 | 1146 | 2026-12-30 09:18 UTC | Hardcore | — | Ace Pilot, Farm, Minigunner, Boomerang, Turret | [Open](1146-2026-12-30-09-18-01.txt) |
 | 1147 | 2026-12-30 09:45 UTC | Hardcore | — | Ace Pilot, Farm, Boomerang, Engineer, Cryomancer | [Open](1147-2026-12-30-09-45-23.txt) |
 | 1148 | 2026-12-30 11:01 UTC | Hardcore | — | Scout, None | [Open](1148-2026-12-30-11-01-00.txt) |
+| 1149 | 2026-12-30 18:54 UTC | Hardcore | — | EvolvedMechaBase, Minigunner, Crook Boss, Cowboy, Electroshocker | [Open](1149-2026-12-30-18-54-13.txt) |
 
 </div>
 
