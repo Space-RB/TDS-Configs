@@ -1,0 +1,82 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Hacker", "Trapper", "EvolvedMechaBase", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {"Committed", "ExplodingEnemies", "Fog", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Trapper", -3.0152149200439453, 242.99996948242188, 234.84535217285156)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Trapper", -2.8680419921875, 242.99996948242188, 231.8089141845703)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Landmine")
+
+-- [ Wave 9 ] --
+TDS:Place("Trapper", 3.0383949279785156, 242.99998474121094, 229.39877319335938)
+TDS:Upgrade(3)
+
+-- [ Wave 12 ] --
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Napalm Strike", "7C3B4863-BF10-432A-90AC-87AD4842D67D")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Napalm Strike", {direction = Vector3.new(-0.21794655919075012, -0.9218268394470215, -0.32052236795425415), position = Vector3.new(0.757267951965332, 243.16543579101562, 194.21078491210938)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "7C3B4863-BF10-432A-90AC-87AD4842D67D")
+
+-- [ Wave 13 ] --
+TDS:Place("Gatling Gun", -4.773985862731934, 245.83204650878906, 215.974853515625)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Place("EvolvedMechaBase", 6.277523040771484, 243, 220.14483642578125)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Napalm Strike", "78F40B44-93C2-478C-8364-160C0BF4E7AF")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Napalm Strike", {direction = Vector3.new(-0.1935707926750183, -0.8899771571159363, -0.4128815233707428), position = Vector3.new(0.44785213470458984, 243.16543579101562, 210.10585021972656)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "78F40B44-93C2-478C-8364-160C0BF4E7AF")
+
+-- [ Wave 24 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedMechaBase", 6.038658142089844, 243, 208.0453643798828)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 28 ] --
+TDS:Place("Trapper", -2.6456642150878906, 243.11830139160156, 222.3309326171875)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
