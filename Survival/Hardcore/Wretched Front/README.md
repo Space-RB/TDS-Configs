@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1143 recorded strategies available for this map**
+**📦 1144 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1161,6 +1161,7 @@ Select a strategy below and open its config file.
 | 1141 | 2026-12-30 02:31 UTC | Hardcore | — | Farm, Minigunner, Turret, DJ Booth, Engineer | [Open](1141-2026-12-30-02-31-43.txt) |
 | 1142 | 2026-12-30 04:40 UTC | Hardcore | — | Pyromancer, EvolvedEnforcer, EvolvedOperator, None | [Open](1142-2026-12-30-04-40-54.txt) |
 | 1143 | 2026-12-30 07:02 UTC | Hardcore | — | Golden Pyromancer, Farm, Shotgunner, None | [Open](1143-2026-12-30-07-02-11.txt) |
+| 1144 | 2026-12-30 07:46 UTC | Hardcore | — | Boomerang, Farm, Golden Minigunner, Golden Crook Boss, EvolvedKingpin | [Open](1144-2026-12-30-07-46-35.txt) |
 
 </div>
 
