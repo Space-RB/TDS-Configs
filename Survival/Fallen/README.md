@@ -16,11 +16,12 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Cataclysm | 26 | [Open](Cataclysm/README.md) |
+| Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Simplicity | 188 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 28 | [Open](Retro%20Crossroads/README.md) |
+| Cataclysm | 26 | [Open](Cataclysm/README.md) |
 | U-Turn | 19 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 11 | [Open](Dusty%20Bridges/README.md) |
@@ -33,7 +34,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
 | Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
-| Grass Isle | 5 | [Open](Grass%20Isle/README.md) |
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
