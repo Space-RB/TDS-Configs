@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 16:27 UTC | Frost | — | Trapper, None | [Open](1-2026-10-15-16-27-26.txt) |
 | 2 | 2026-12-30 06:35 UTC | Frost | — | Farm, Military Base, Soldier, Electroshocker, Minigunner | [Open](2-2026-12-30-06-35-51.txt) |
+| 3 | 2026-12-30 06:41 UTC | Frost | — | Farm, Military Base, Soldier, Electroshocker, Minigunner | [Open](3-2026-12-30-06-41-16.txt) |
 
 </div>
 
