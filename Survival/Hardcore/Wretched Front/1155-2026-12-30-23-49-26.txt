@@ -1,0 +1,81 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Military Base", "Pyromancer", "Militant", "Farm", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -7.392378807067871, 0.9608442783355713, -31.176822662353516)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", 12.187555313110352, 1.2637295722961426, 23.5736083984375)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", 15.227370262145996, 1.0390287637710571, 23.53995704650879)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", 12.545100212097168, 1.2495124340057373, 26.592510223388672)
+TDS:Upgrade(4)
+TDS:Place("Militant", 15.353655815124512, 1.154633641242981, 27.755882263183594)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Place("Militant", 11.878979682922363, 1.2102234363555908, 29.55863380432129)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Militant", 15.013825416564941, 0.8377805352210999, 20.532339096069336)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Militant", 11.478860855102539, 1.0423898696899414, 20.622329711914062)
+TDS:Upgrade(8)
+TDS:Place("Militant", 15.013824462890625, 0.7045701742172241, 17.492340087890625)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Place("Militant", 11.579647064208984, 0.6132326126098633, 17.584001541137695)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", -2.04348087310791, 1.4753652811050415, 30.629358291625977)
+TDS:Upgrade(11)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
