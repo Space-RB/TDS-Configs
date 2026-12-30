@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1146 recorded strategies available for this map**
+**📦 1147 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1164,6 +1164,7 @@ Select a strategy below and open its config file.
 | 1144 | 2026-12-30 07:46 UTC | Hardcore | — | Boomerang, Farm, Golden Minigunner, Golden Crook Boss, EvolvedKingpin | [Open](1144-2026-12-30-07-46-35.txt) |
 | 1145 | 2026-12-30 08:27 UTC | Hardcore | — | Boomerang, Farm, EvolvedKingpin, Ace Pilot, Minigunner | [Open](1145-2026-12-30-08-27-58.txt) |
 | 1146 | 2026-12-30 09:18 UTC | Hardcore | — | Ace Pilot, Farm, Minigunner, Boomerang, Turret | [Open](1146-2026-12-30-09-18-01.txt) |
+| 1147 | 2026-12-30 09:45 UTC | Hardcore | — | Ace Pilot, Farm, Boomerang, Engineer, Cryomancer | [Open](1147-2026-12-30-09-45-23.txt) |
 
 </div>
 
