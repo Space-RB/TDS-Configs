@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1140 recorded strategies available for this map**
+**📦 1141 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1158,6 +1158,7 @@ Select a strategy below and open its config file.
 | 1138 | 2026-12-30 00:32 UTC | Hardcore | — | EvolvedOperator, EvolvedEnforcer, EvolvedKingpin, EvolvedJuggernaut, EvolvedMechaBase | [Open](1138-2026-12-30-00-32-15.txt) |
 | 1139 | 2026-12-30 02:02 UTC | Hardcore | — | Farm, Minigunner, Turret, DJ Booth, Engineer | [Open](1139-2026-12-30-02-02-52.txt) |
 | 1140 | 2026-12-30 02:07 UTC | Hardcore | — | Farm, Minigunner, Turret, DJ Booth, Engineer | [Open](1140-2026-12-30-02-07-32.txt) |
+| 1141 | 2026-12-30 02:31 UTC | Hardcore | — | Farm, Minigunner, Turret, DJ Booth, Engineer | [Open](1141-2026-12-30-02-31-43.txt) |
 
 </div>
 
