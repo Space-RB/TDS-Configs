@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 15 recorded strategies available for this map**
+**📦 16 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -33,6 +33,7 @@ Select a strategy below and open its config file.
 | 15 | 2026-12-06 03:47 UTC | Frost | — | EvolvedMechaBase, DJ Booth, EvolvedKingpin, Hacker, EvolvedOperator | [Open](15-2026-12-06-03-47-47.txt) |
 | 13 | 2026-11-25 16:10 UTC | Frost | — | Commander, DJ Booth, Soldier, Turret, Tesla | [Open](13-2026-11-25-16-10-12.txt) |
 | 11 | 2026-11-25 15:48 UTC | Frost | — | Commander, DJ Booth, Soldier, Turret, Tesla | [Open](11-2026-11-25-15-48-08.txt) |
+| 16 | 2026-12-30 15:11 UTC | Frost | — | Santa Claus, EvolvedOperator, None | [Open](16-2026-12-30-15-11-33.txt) |
 
 </div>
 
