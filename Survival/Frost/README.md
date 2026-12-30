@@ -16,9 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 78 | [Open](Lay%20By/README.md) |
-| Simplicity | 173 | [Open](Simplicity/README.md) |
+| Simplicity | 174 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
+| Lay By | 78 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
