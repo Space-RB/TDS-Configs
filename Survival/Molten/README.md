@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dusty Bridges | 9 | [Open](Dusty%20Bridges/README.md) |
+| Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
 | Simplicity | 74 | [Open](Simplicity/README.md) |
 | Dead Ahead | 57 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -26,6 +26,7 @@ Choose one of the categories below to continue.
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 13 | [Open](Lay%20By/README.md) |
 | Crossroads | 12 | [Open](Crossroads/README.md) |
+| Dusty Bridges | 9 | [Open](Dusty%20Bridges/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 6 | [Open](Toyboard/README.md) |
@@ -62,7 +63,6 @@ Choose one of the categories below to continue.
 | Nether | 1 | [Open](Nether/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
-| Spring Fever | 1 | [Open](Spring%20Fever/README.md) |
 | Winter Bridges | 1 | [Open](Winter%20Bridges/README.md) |
 
 </div>
