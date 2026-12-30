@@ -16,12 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Midnight Issue | 16 | [Open](Midnight%20Issue/README.md) |
+| Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
 | Simplicity | 176 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 80 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
+| Midnight Issue | 16 | [Open](Midnight%20Issue/README.md) |
 | Crossroads | 14 | [Open](Crossroads/README.md) |
 | Retro Crossroads | 13 | [Open](Retro%20Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
