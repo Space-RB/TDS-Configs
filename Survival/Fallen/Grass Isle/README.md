@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-12-17 17:19 UTC | Fallen | — | EvolvedJuggernaut, Gatling Gun, EvolvedMechaBase, EvolvedOperator, Farm | [Open](5-2026-12-17-17-19-43.txt) |
 | 6 | 2026-12-30 09:48 UTC | Fallen | — | Golden Soldier, EvolvedKingpin, Accelerator, Farm, Military Base | [Open](6-2026-12-30-09-48-55.txt) |
 | 7 | 2026-12-30 10:06 UTC | Fallen | — | Golden Soldier, EvolvedKingpin, Accelerator, Farm, Military Base | [Open](7-2026-12-30-10-06-11.txt) |
+| 8 | 2026-12-30 10:26 UTC | Fallen | — | Golden Soldier, EvolvedKingpin, Accelerator, Farm, Military Base | [Open](8-2026-12-30-10-26-02.txt) |
 
 </div>
 
