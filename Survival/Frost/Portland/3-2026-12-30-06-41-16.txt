@@ -1,0 +1,91 @@
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Military Base", "Soldier", "Electroshocker", "Minigunner")
+TDS:Mode("Frost")
+TDS:GameInfo("Portland", {})
+TDS:Ready()
+TDS:Place("Farm", -23.50536346435547, 2.9419751167297363, 17.758277893066406)
+TDS:Place("Farm", -20.104862213134766, 2.942180633544922, 16.16255760192871)
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -22.243328094482422, 2.9420151710510254, 13.341464042663574)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -25.786296844482422, 2.9415910243988037, 13.68334674835205)
+TDS:Place("Farm", -27.015106201171875, 2.9415762424468994, 17.29642677307129)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", -29.326297760009766, 2.9417192935943604, 13.68334674835205)
+TDS:Place("Electroshocker", -9.981249809265137, 4.039951801300049, -38.39860153198242)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 6 ] --
+TDS:Place("Minigunner", -9.25456714630127, 3.0257580280303955, -20.610971450805664)
+TDS:Upgrade(8)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Electroshocker", -21.330791473388672, 2.9999783039093018, 1.5220962762832642)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Place("Soldier", -18.18851089477539, 2.9999806880950928, -2.3510055541992188)
+TDS:Place("Soldier", -21.206758499145508, 2.9999806880950928, -1.9879885911941528)
+TDS:Place("Soldier", -15.198453903198242, 2.9999806880950928, -1.5338021516799927)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 16 ] --
+TDS:Place("Soldier", -4.165491104125977, 4.039951801300049, -41.394569396972656)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
