@@ -1,0 +1,115 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Engineer", "Commander", "Accelerator", "Medic")
+TDS:Mode("Fallen")
+TDS:GameInfo("Four Seasons", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Pyromancer", 38.9921989440918, 0.7499997019767761, -4.354738235473633)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 29.281299591064453, 0.7499992847442627, -1.5914340019226074)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Engineer", 29.896543502807617, 0.7499988079071045, 1.3715181350708008)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", 30.52524185180664, 0.7499983310699463, 4.3717265129089355)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", 29.82014274597168, 0.7499997615814209, -4.630820274353027)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Place("Engineer", 30.432113647460938, 0.749982476234436, -7.608586311340332)
+TDS:Place("Engineer", 31.532413482666016, 0.7500007152557373, -10.442477226257324)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 14 ] --
+TDS:Place("Commander", 34.65827560424805, 0.749999463558197, -2.6374387741088867)
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 16 ] --
+TDS:Place("Accelerator", 35.38866424560547, 0.7499984502792358, 3.6511831283569336)
+TDS:Upgrade(9)
+
+-- [ Wave 17 ] --
+TDS:Place("Medic", 42.27513122558594, 0.7499983310699463, 4.144362926483154)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Place("Accelerator", 35.711734771728516, 0.7499786019325256, 7.207150936126709)
+TDS:Upgrade(11)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(2)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 24 ] --
+TDS:Place("Accelerator", 29.7469482421875, 0.7499786019325256, 7.576186180114746)
+TDS:Upgrade(12)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 25 ] --
+TDS:Place("Accelerator", 28.099382400512695, 0.7499786019325256, 10.716486930847168)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Accelerator", 16.943458557128906, 0.7499786019325256, 6.94793701171875)
+
+-- [[ END OF STRATEGY ]]
