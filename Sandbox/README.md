@@ -16,13 +16,13 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Wrecked Battlefield | 1 | [Open](Wrecked%20Battlefield/README.md) |
-| Lay By | 20 | [Open](Lay%20By/README.md) |
+| Lay By | 21 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
 | Wretched Front | 10 | [Open](Wretched%20Front/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Polluted Wasteland II | 3 | [Open](Polluted%20Wasteland%20II/README.md) |
 | Simplicity | 1 | [Open](Simplicity/README.md) |
+| Wrecked Battlefield | 1 | [Open](Wrecked%20Battlefield/README.md) |
 
 </div>
 
