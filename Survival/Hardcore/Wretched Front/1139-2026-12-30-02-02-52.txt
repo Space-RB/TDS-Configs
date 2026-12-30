@@ -1,0 +1,86 @@
+_G.AntiLag = true
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Minigunner", "Turret", "DJ Booth", "Engineer")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", -17.40102767944336, -0.4139268696308136, 7.230139255523682)
+TDS:Place("Farm", -19.149555206298828, -0.5740445256233215, 4.152112007141113)
+TDS:Place("Farm", -21.16217613220215, -0.5924406051635742, 0.9937348365783691)
+TDS:Upgrade(3)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Place("Engineer", -5.82879638671875, -0.24970778822898865, -1.1789345741271973)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", -2.934877395629883, -0.081565722823143, -2.109973907470703)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -22.515151977539062, -0.6255063414573669, -2.265824794769287)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("Minigunner", -1.3719563484191895, 0.1303275227546692, -4.679197311401367)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", -20.7910099029541, -0.5033600330352783, 8.60594654083252)
+TDS:Upgrade(8)
+TDS:Place("Farm", -22.420089721679688, -0.48127901554107666, 5.506811141967773)
+TDS:Upgrade(9)
+TDS:Place("Farm", -24.511632919311523, -0.4948798716068268, 2.0488052368164062)
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Place("Farm", -24.301658630371094, -0.3658740222454071, 8.74754810333252)
+TDS:Upgrade(11)
+TDS:Place("Farm", -25.95629119873047, -0.44534578919410706, 5.342872142791748)
+TDS:Upgrade(12)
+TDS:Place("Farm", -26.936405181884766, -0.6527720093727112, -0.5651726722717285)
+TDS:Upgrade(13)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+TDS:Upgrade(8)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Place("Engineer", 2.2291364669799805, 1.4431368112564087, 33.673736572265625)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [[ END OF STRATEGY ]]
