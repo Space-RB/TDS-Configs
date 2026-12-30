@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Portland | 2 | [Open](Portland/README.md) |
+| Portland | 3 | [Open](Portland/README.md) |
 | Simplicity | 174 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 78 | [Open](Lay%20By/README.md) |
