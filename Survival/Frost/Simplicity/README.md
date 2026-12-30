@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 174 recorded strategies available for this map**
+**📦 175 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -192,6 +192,7 @@ Select a strategy below and open its config file.
 | 172 | 2026-12-26 19:39 UTC | Frost | — | Crook Boss, Hunter, Turret, Mercenary Base, Trapper | [Open](172-2026-12-26-19-39-37.txt) |
 | 173 | 2026-12-29 13:43 UTC | Frost | ExplodingEnemies, Glass, HiddenEnemies, Limitation | DJ Booth, EvolvedJuggernaut, Gatling Gun, Turret, Golden Scout | [Open](173-2026-12-29-13-43-25.txt) |
 | 174 | 2026-12-30 04:50 UTC | Frost | ExplodingEnemies, HiddenEnemies | Gatling Gun, Turret, Golden Pyromancer, None | [Open](174-2026-12-30-04-50-55.txt) |
+| 175 | 2026-12-30 14:39 UTC | Frost | — | Engineer, EvolvedJuggernaut, Hacker, DJ Booth, Accelerator | [Open](175-2026-12-30-14-39-22.txt) |
 
 </div>
 
