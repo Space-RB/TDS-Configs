@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Portland | 2 | [Open](Portland/README.md) |
 | Simplicity | 174 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 78 | [Open](Lay%20By/README.md) |
@@ -58,7 +59,6 @@ Choose one of the categories below to continue.
 | Necropolis | 1 | [Open](Necropolis/README.md) |
 | Night Station | 1 | [Open](Night%20Station/README.md) |
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
-| Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
