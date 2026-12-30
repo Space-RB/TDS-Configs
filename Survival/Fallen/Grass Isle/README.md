@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-11-29 19:28 UTC | Fallen | — | EvolvedMechaBase, EvolvedOperator, DJ Booth, Engineer, Electroshocker | [Open](3-2026-11-29-19-28-12.txt) |
 | 4 | 2026-12-13 02:02 UTC | Fallen | — | Cowboy, Commander, Scout, Shotgunner, Crook Boss | [Open](4-2026-12-13-02-02-09.txt) |
 | 5 | 2026-12-17 17:19 UTC | Fallen | — | EvolvedJuggernaut, Gatling Gun, EvolvedMechaBase, EvolvedOperator, Farm | [Open](5-2026-12-17-17-19-43.txt) |
+| 6 | 2026-12-30 09:48 UTC | Fallen | — | Golden Soldier, EvolvedKingpin, Accelerator, Farm, Military Base | [Open](6-2026-12-30-09-48-55.txt) |
 
 </div>
 
