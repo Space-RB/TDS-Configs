@@ -1,0 +1,57 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Farm", "Golden Soldier", "Shotgunner", "Electroshocker")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Outskirts Commune", {})
+TDS:Ready()
+TDS:Place("Electroshocker", -11.034459114074707, 501.3077087402344, 27.58196258544922)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 9.701322555541992, 501.2782287597656, 21.888944625854492)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -8.248064041137695, 502.4010314941406, -7.132600784301758)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Place("Electroshocker", 17.01608657836914, 501.2373046875, 12.52660083770752)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Shotgunner", -15.97479248046875, 503.0163269042969, -18.09449577331543)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Place("EvolvedKingpin", 2.586498260498047, 502.52508544921875, -0.1382884979248047)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
