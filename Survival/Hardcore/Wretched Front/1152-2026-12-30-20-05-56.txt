@@ -1,0 +1,71 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "Hunter", "Minigunner", "Cryomancer", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Pyromancer", -2.5663397312164307, 0.9732117652893066, -31.46515655517578)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Cryomancer", 6.335360050201416, 0.5045219659805298, -13.868168830871582)
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Hunter", 0.7368717193603516, 1.3847732543945312, 22.155271530151367)
+TDS:Place("Hunter", -2.3031253814697266, 1.409282922744751, 22.15951156616211)
+
+-- [ Wave 13 ] --
+TDS:Place("Cryomancer", 3.637343406677246, 0.49504029750823975, -15.26899242401123)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Place("Pyromancer", 3.776871681213379, 1.3519248962402344, 22.155271530151367)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Place("Pyromancer", -9.05577564239502, 0.3608250617980957, -19.834487915039062)
+TDS:Upgrade(7)
+TDS:Place("Hunter", -5.343125343322754, 1.4503967761993408, 22.15951156616211)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(8)
+TDS:Place("Cryomancer", -0.22733783721923828, 1.4589247703552246, 30.870805740356445)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
