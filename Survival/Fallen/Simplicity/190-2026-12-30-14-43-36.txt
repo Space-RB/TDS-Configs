@@ -1,0 +1,177 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Scout", "Shotgunner", "EvolvedKingpin", "EvolvedJuggernaut", "DJ Booth")
+TDS:Mode("Fallen")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -15.056846618652344, 0.9999894499778748, -8.906098365783691)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Scout", -12.012155532836914, 0.9999834895133972, -9.035355567932129)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Scout", -13.589648246765137, 0.9999906420707703, -11.67317008972168)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Shotgunner", -12.209562301635742, 1.0000005960464478, -3.188992500305176)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -10.157307624816895, 0.9999831914901733, -3.1050186157226562)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", -8.080155372619629, 1.0000005960464478, -3.1490836143493652)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", -12.340991973876953, 1.000000238418579, -1.127894401550293)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -10.30923080444336, 0.9999831914901733, -0.9472126960754395)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -8.232588768005371, 1.000000238418579, -0.948570728302002)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", -12.442242622375488, 0.9999999403953552, 0.9696974754333496)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", -10.380619049072266, 0.9999998807907104, 1.0612869262695312)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -8.280113220214844, 0.9999998807907104, 1.136523723602295)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("DJ Booth", -4.49457311630249, 0.9999899864196777, -3.3919200897216797)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(10)
+TDS:Place("EvolvedKingpin", -0.42443037033081055, 0.9999831914901733, -3.2342000007629395)
+TDS:Upgrade(14)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedKingpin", 2.6088650226593018, 0.9999831914901733, -3.2052197456359863)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 25 ] --
+TDS:Place("EvolvedKingpin", -2.474720001220703, 0.9999831914901733, 2.3768386840820312)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(13)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(13)
+TDS:Place("EvolvedKingpin", 0.5793383121490479, 0.9999831914901733, 2.410867691040039)
+TDS:Upgrade(17)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(12)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(11)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+TDS:Upgrade(14, 2)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(15, 2)
+TDS:Upgrade(16, 2)
+TDS:Upgrade(17, 2)
+TDS:Place("EvolvedJuggernaut", -9.065292358398438, 0.9999992847442627, 4.623205661773682)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(14, 2)
+TDS:Upgrade(15, 2)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(16, 2)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(17, 2)
+
+-- [[ END OF STRATEGY ]]
