@@ -1,0 +1,28 @@
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Boomerang", "Farm", "Golden Minigunner", "Golden Crook Boss", "EvolvedKingpin")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 26.285011291503906, 0.8557850122451782, 25.725419998168945)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Farm", 29.150794982910156, 0.8511763215065002, 27.78315544128418)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", 23.769256591796875, 0.8836050629615784, 30.050846099853516)
+
+-- [[ END OF STRATEGY ]]
