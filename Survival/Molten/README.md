@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Sugar Rush | 5 | [Open](Sugar%20Rush/README.md) |
+| Abyssal Trench | 4 | [Open](Abyssal%20Trench/README.md) |
 | Simplicity | 74 | [Open](Simplicity/README.md) |
 | Dead Ahead | 57 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
@@ -32,11 +32,11 @@ Choose one of the categories below to continue.
 | Toyboard | 6 | [Open](Toyboard/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
+| Sugar Rush | 5 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Grass Isle | 4 | [Open](Grass%20Isle/README.md) |
 | Retro Lighthouse | 4 | [Open](Retro%20Lighthouse/README.md) |
-| Abyssal Trench | 3 | [Open](Abyssal%20Trench/README.md) |
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
