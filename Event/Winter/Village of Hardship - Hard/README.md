@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 39 recorded strategies available for this map**
+**📦 40 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -57,6 +57,7 @@ Select a strategy below and open its config file.
 | 38 | 2026-12-29 19:37 UTC | Hard | — | Golden Minigunner, Gatling Gun, DJ Booth, Commander, Golden Soldier | [Open](38-2026-12-29-19-37-26.txt) |
 | 39 | 2026-12-29 23:11 UTC | Hard | — | Gatling Gun, DJ Booth, Ranger, Ace Pilot, Turret | [Open](39-2026-12-29-23-11-45.txt) |
 | 40 | 2026-12-29 23:34 UTC | Hard | — | Gatling Gun, DJ Booth, Ranger, Ace Pilot, Turret | [Open](40-2026-12-29-23-34-39.txt) |
+| 41 | 2026-12-30 13:57 UTC | Hard | — | Gatling Gun, Turret, Ace Pilot, Crook Boss, DJ Booth | [Open](41-2026-12-30-13-57-48.txt) |
 
 </div>
 
