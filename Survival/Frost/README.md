@@ -16,14 +16,14 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 13 | [Open](Retro%20Crossroads/README.md) |
+| Lay By | 80 | [Open](Lay%20By/README.md) |
 | Simplicity | 174 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
-| Lay By | 79 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
 | Crossroads | 14 | [Open](Crossroads/README.md) |
+| Retro Crossroads | 13 | [Open](Retro%20Crossroads/README.md) |
 | Black Spot Exchange | 9 | [Open](Black%20Spot%20Exchange/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield II | 9 | [Open](Wrecked%20Battlefield%20II/README.md) |
