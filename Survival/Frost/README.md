@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Portland | 3 | [Open](Portland/README.md) |
+| Lay By | 79 | [Open](Lay%20By/README.md) |
 | Simplicity | 174 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
-| Lay By | 78 | [Open](Lay%20By/README.md) |
 | U-Turn | 26 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 15 | [Open](Midnight%20Issue/README.md) |
@@ -38,6 +37,7 @@ Choose one of the categories below to continue.
 | Spring Fever | 5 | [Open](Spring%20Fever/README.md) |
 | Mason Arch | 4 | [Open](Mason%20Arch/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Portland | 3 | [Open](Portland/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
