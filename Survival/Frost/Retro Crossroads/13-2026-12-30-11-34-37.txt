@@ -1,0 +1,79 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Engineer", "EvolvedJuggernaut", "Commander", "Hacker", "Santa Claus")
+TDS:Mode("Frost")
+TDS:GameInfo("Retro Crossroads", {})
+TDS:Ready()
+TDS:Place("Engineer", -126.22700500488281, -44.53631591796875, 29.085599899291992)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", -123.18700408935547, -44.53631591796875, 29.085599899291992)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", -126.22700500488281, -44.486289978027344, 32.1255989074707)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Engineer", -123.18700408935547, -44.53631591796875, 32.1255989074707)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Santa Claus", -131.24562072753906, -44.53631591796875, 29.032670974731445)
+TDS:Place("Santa Claus", -126.20452117919922, -44.53631591796875, 23.803762435913086)
+TDS:Place("Santa Claus", -131.5447998046875, -44.53631591796875, 23.548873901367188)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Place("Engineer", -120.14700317382812, -44.53631591796875, 29.085599899291992)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Place("Engineer", -120.14700317382812, -44.53631591796875, 32.1255989074707)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Place("Hacker", -124.3503646850586, -44.486289978027344, 34.9341926574707)
+TDS:Upgrade(10)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
