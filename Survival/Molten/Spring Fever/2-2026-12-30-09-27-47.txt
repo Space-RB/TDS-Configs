@@ -1,0 +1,105 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.SellFarms = true
+_G.SellFarmsWave = 45
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "Shotgunner", "Electroshocker", "None", "None")
+TDS:Mode("Molten")
+TDS:GameInfo("Spring Fever", {})
+TDS:Ready()
+TDS:Place("Trapper", -8.092575073242188, 1.0229392051696777, -33.883689880371094)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Trapper", -1.9978418350219727, 1.000000238418579, -33.76289367675781)
+
+-- [ Wave 4 ] --
+TDS:Place("Trapper", -7.758157253265381, 1.0000017881393433, -36.867855072021484)
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Trapper", -11.132575035095215, 1.0229392051696777, -33.883689880371094)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Trapper", -1.7604670524597168, 0.9999985098838806, -30.732175827026367)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Trapper", -2.241159439086914, 0.9999961853027344, -27.73042106628418)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Electroshocker", -5.1793060302734375, 1.0229392051696777, -28.448163986206055)
+TDS:Upgrade(7)
+TDS:Place("Electroshocker", -8.219305992126465, 1.0229392051696777, -28.448163986206055)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+TDS:Place("Electroshocker", -10.368910789489746, 1.0229392051696777, -26.298559188842773)
+TDS:Upgrade(9)
+TDS:Place("Electroshocker", -7.432496547698975, 1.0229392051696777, -25.511749267578125)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 13 ] --
+TDS:Place("Electroshocker", -4.344002723693848, 1.0229392051696777, -25.525175094604492)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("Trapper", -1.5572175979614258, 1.0000007152557373, -36.770790100097656)
+TDS:Upgrade(12)
+TDS:Place("Shotgunner", -7.523048400878906, 1.000004768371582, -44.280643463134766)
+TDS:Upgrade(13)
+TDS:Place("Shotgunner", -1.792745590209961, 0.9999971389770508, -44.341983795166016)
+TDS:Upgrade(14)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", -7.808513641357422, 0.9999982714653015, -42.26071548461914)
+TDS:Upgrade(15)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", -1.7240867614746094, 0.9999971389770508, -42.303138732910156)
+
+-- [ Wave 17 ] --
+TDS:Place("Shotgunner", -1.5154914855957031, 0.9999971389770508, -39.93503952026367)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Shotgunner", -7.6479597091674805, 0.9999914169311523, -40.127384185791016)
+TDS:Upgrade(18)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(18)
+TDS:Upgrade(15)
+TDS:Upgrade(13)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+
+-- [[ END OF STRATEGY ]]
