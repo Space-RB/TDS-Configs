@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-10-22 20:43 UTC | Molten | — | Accelerator, Scout, Shotgunner, Golden Demoman, Soldier | [Open](6-2026-10-22-20-43-10.txt) |
 | 7 | 2026-10-22 20:50 UTC | Molten | — | Accelerator, Scout, Shotgunner, Golden Demoman, Soldier | [Open](7-2026-10-22-20-50-02.txt) |
 | 8 | 2026-12-09 15:58 UTC | Molten | — | Military Base, EvolvedMechaBase, DJ Booth, Turret, Militant | [Open](8-2026-12-09-15-58-51.txt) |
+| 9 | 2026-12-30 09:11 UTC | Molten | — | Trapper, Soldier, Shotgunner, None | [Open](9-2026-12-30-09-11-50.txt) |
 
 </div>
 
