@@ -1,0 +1,67 @@
+_G.AutoMercenary = true
+_G.AutoMilitary = true
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Military Base", "Soldier", "Electroshocker", "Minigunner")
+TDS:Mode("Frost")
+TDS:GameInfo("Portland", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Electroshocker", -11.929169654846191, 4.039937973022461, 38.705997467041016)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Soldier", -5.004729270935059, 2.9999115467071533, 27.119667053222656)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -20.481216430664062, 2.9421138763427734, 13.651179313659668)
+TDS:Place("Farm", -20.406291961669922, 2.9421584606170654, 17.190385818481445)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", -23.92835807800293, 2.941704750061035, 17.5462703704834)
+TDS:Upgrade(5)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Electroshocker", -24.40864372253418, 2.9999923706054688, 4.195074081420898)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", -24.02066993713379, 2.9419589042663574, 13.589037895202637)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Farm", -27.44085693359375, 2.941671133041382, 17.986663818359375)
+TDS:Upgrade(8)
+TDS:Place("Soldier", -4.382163047790527, 4.039951801300049, -39.359779357910156)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [[ END OF STRATEGY ]]
