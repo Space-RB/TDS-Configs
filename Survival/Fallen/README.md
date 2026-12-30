@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Grass Isle | 8 | [Open](Grass%20Isle/README.md) |
+| Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
 | Simplicity | 188 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -28,6 +28,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 11 | [Open](Northern%20Lights/README.md) |
 | Crossroads | 10 | [Open](Crossroads/README.md) |
 | Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
+| Grass Isle | 8 | [Open](Grass%20Isle/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
@@ -44,7 +45,6 @@ Choose one of the categories below to continue.
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Dead Ahead | 3 | [Open](Dead%20Ahead/README.md) |
-| Four Seasons | 3 | [Open](Four%20Seasons/README.md) |
 | The Heights | 3 | [Open](The%20Heights/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Cyber City | 2 | [Open](Cyber%20City/README.md) |
