@@ -1,0 +1,157 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Farm", "Shotgunner", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -4.078549861907959, 0.9840410947799683, -33.4139404296875)
+TDS:Place("Farm", -19.16170883178711, 0.7623956799507141, -25.007261276245117)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Place("Farm", -18.071731567382812, 0.9161829352378845, -28.50827407836914)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -17.35799789428711, 0.9644151926040649, -31.975576400756836)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Place("Farm", -17.35797119140625, 1.0160057544708252, -35.858577728271484)
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", -22.69271469116211, 0.6788109540939331, -30.859848022460938)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Pyromancer", 5.182692527770996, 0.44085511565208435, -12.938028335571289)
+TDS:WaitForWave(7)
+TDS:Sell(7)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 4.830112457275391, 0.43700355291366577, -13.355537414550781)
+TDS:Upgrade(8)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", -21.043106079101562, 0.8621716499328613, -33.99202346801758)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", -20.833637237548828, 0.8871201276779175, -37.525821685791016)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Farm", -25.641700744628906, 0.12398761510848999, -28.901514053344727)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 11 ] --
+TDS:Place("Farm", -27.806154251098633, -0.34235239028930664, -25.40459632873535)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Farm", 2.193011522293091, 0.6190756559371948, -18.758739471435547)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", 6.5801239013671875, 0.5563881397247314, -14.403898239135742)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+TDS:Place("Shotgunner", 5.152261734008789, 0.6085067391395569, -15.860884666442871)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(15)
+TDS:Place("Shotgunner", 7.625171661376953, 0.5302925109863281, -16.190671920776367)
+TDS:Upgrade(16)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(16)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(16)
+TDS:Place("Shotgunner", 9.820128440856934, 0.5553557276725769, -16.743228912353516)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Shotgunner", 11.248637199401855, 0.5307086110115051, -14.59838581085205)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Shotgunner", 9.204545021057129, 0.45920249819755554, -13.805694580078125)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(19)
+TDS:Place("Shotgunner", 7.783928871154785, 0.45254838466644287, -11.780938148498535)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Shotgunner", 2.977606773376465, 0.41571858525276184, -14.209834098815918)
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(20)
+TDS:Upgrade(8)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(18)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(1)
+
+-- [[ END OF STRATEGY ]]
