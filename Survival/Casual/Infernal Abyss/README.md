@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 21 recorded strategies available for this map**
+**📦 22 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -39,6 +39,7 @@ Select a strategy below and open its config file.
 | 19 | 2026-12-30 01:39 UTC | Casual | — | Demoman, Assassin, Shotgunner, Gatling Gun, None | [Open](19-2026-12-30-01-39-26.txt) |
 | 20 | 2026-12-30 01:58 UTC | Casual | — | Shotgunner, Gatling Gun, Golden Pyromancer, Demoman, Assassin | [Open](20-2026-12-30-01-58-27.txt) |
 | 21 | 2026-12-30 02:16 UTC | Casual | — | Shotgunner, Gatling Gun, Golden Pyromancer, Demoman, Assassin | [Open](21-2026-12-30-02-16-08.txt) |
+| 22 | 2026-12-30 06:16 UTC | Casual | — | Paintballer, Pyromancer, Assassin, Shotgunner, Golden Minigunner | [Open](22-2026-12-30-06-16-40.txt) |
 
 </div>
 
