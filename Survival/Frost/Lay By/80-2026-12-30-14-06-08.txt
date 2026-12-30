@@ -1,0 +1,31 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMedic = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "Star Cannon", "DJ Booth", "EvolvedMechaBase", "Gatling Gun")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {"ExplodingEnemies", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -3.518798828125, 242.99998474121094, 216.16854858398438)
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -3.9148592948913574, 243.05706787109375, 219.3343505859375)
+
+-- [[ END OF STRATEGY ]]
