@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 62 recorded strategies available for this map**
+**📦 63 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -80,6 +80,7 @@ Select a strategy below and open its config file.
 | 60 | 2026-12-30 13:14 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies | EvolvedOperator, Shotgunner, Star Cannon, Commander, DJ Booth | [Open](60-2026-12-30-13-14-50.txt) |
 | 61 | 2026-12-30 13:37 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies | EvolvedOperator, Shotgunner, Star Cannon, Commander, DJ Booth | [Open](61-2026-12-30-13-37-52.txt) |
 | 62 | 2026-12-30 14:18 UTC | Molten | — | EvolvedOperator, Shotgunner, Star Cannon, Commander, DJ Booth | [Open](62-2026-12-30-14-18-46.txt) |
+| 63 | 2026-12-30 16:45 UTC | Molten | Committed, ExplodingEnemies, FlyingEnemies, Glass, HiddenEnemies | EvolvedOperator, Shotgunner, Star Cannon, Commander, DJ Booth | [Open](63-2026-12-30-16-45-04.txt) |
 
 </div>
 
