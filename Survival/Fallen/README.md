@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
-| Simplicity | 188 | [Open](Simplicity/README.md) |
+| Simplicity | 189 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 28 | [Open](Retro%20Crossroads/README.md) |
@@ -38,6 +37,7 @@ Choose one of the categories below to continue.
 | Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
+| Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
 | Pier Pressure | 4 | [Open](Pier%20Pressure/README.md) |
 | Portland | 4 | [Open](Portland/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
