@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1150 recorded strategies available for this map**
+**📦 1151 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1168,6 +1168,7 @@ Select a strategy below and open its config file.
 | 1148 | 2026-12-30 11:01 UTC | Hardcore | — | Scout, None | [Open](1148-2026-12-30-11-01-00.txt) |
 | 1149 | 2026-12-30 18:54 UTC | Hardcore | — | EvolvedMechaBase, Minigunner, Crook Boss, Cowboy, Electroshocker | [Open](1149-2026-12-30-18-54-13.txt) |
 | 1150 | 2026-12-30 19:25 UTC | Hardcore | — | EvolvedMechaBase, Minigunner, Crook Boss, Cowboy, Electroshocker | [Open](1150-2026-12-30-19-25-53.txt) |
+| 1151 | 2026-12-30 19:34 UTC | Hardcore | — | Golden Crook Boss, Farm, Boomerang, None | [Open](1151-2026-12-30-19-34-24.txt) |
 
 </div>
 
