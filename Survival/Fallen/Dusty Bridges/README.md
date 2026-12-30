@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -29,6 +29,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-12-14 12:48 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine, SpeedyEnemies | Gatling Gun, EvolvedMechaBase, Star Cannon, Mercenary Base, Trapper | [Open](9-2026-12-14-12-48-25.txt) |
 | 10 | 2026-12-14 13:01 UTC | Fallen | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine, SpeedyEnemies | Gatling Gun, EvolvedMechaBase, Star Cannon, Mercenary Base, Trapper | [Open](10-2026-12-14-13-01-38.txt) |
 | 11 | 2026-12-27 16:17 UTC | Fallen | — | Military Base, DJ Booth, Golden Minigunner, EvolvedKingpin, Cowboy | [Open](11-2026-12-27-16-17-28.txt) |
+| 12 | 2026-12-30 18:10 UTC | Fallen | — | Engineer, Farm, EvolvedKingpin, EvolvedMechaBase, Harvester | [Open](12-2026-12-30-18-10-46.txt) |
 
 </div>
 
