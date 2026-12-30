@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-11-07 06:59 UTC | Frost | — | Brawler, None | [Open](10-2026-11-07-06-59-25.txt) |
 | 11 | 2026-11-24 19:56 UTC | Frost | — | Brawler, Scout, Shotgunner, Minigunner, None | [Open](11-2026-11-24-19-56-51.txt) |
 | 12 | 2026-11-24 20:02 UTC | Frost | — | Brawler, Scout, Shotgunner, Minigunner, None | [Open](12-2026-11-24-20-02-49.txt) |
+| 13 | 2026-12-30 11:34 UTC | Frost | — | Engineer, EvolvedJuggernaut, Commander, Hacker, Santa Claus | [Open](13-2026-12-30-11-34-37.txt) |
 
 </div>
 
