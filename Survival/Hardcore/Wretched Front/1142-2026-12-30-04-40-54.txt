@@ -1,0 +1,89 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoMercenary = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.AutoSkipCutscenes = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Pyromancer", "EvolvedEnforcer", "EvolvedOperator", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -7.684057235717773, 0.9742255806922913, -32.21367263793945)
+TDS:Place("EvolvedOperator", 2.6675806045532227, 0.518399178981781, -16.142807006835938)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", 0.20867228507995605, 0.4247606694698334, -16.77949333190918)
+TDS:Place("EvolvedOperator", -2.2409887313842773, 0.3637368977069855, -17.45088005065918)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("EvolvedOperator", -0.4347202777862549, 0.5623528957366943, -19.236656188964844)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedEnforcer", -5.175957679748535, 0.9683008193969727, -32.61496353149414)
+TDS:Upgrade(6)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedEnforcer", -14.325102806091309, 0.7701312899589539, -22.637632369995117)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedOperator", 2.0149407386779785, 0.61679607629776, -18.565269470214844)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedOperator", 1.3715482950210571, 0.6344184875488281, -21.022432327270508)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(6)
+TDS:Place("EvolvedOperator", -4.33267879486084, 1.491502046585083, 28.09479331970215)
+TDS:Place("EvolvedOperator", -1.7926788330078125, 1.4676828384399414, 28.09479331970215)
+TDS:Place("EvolvedOperator", -2.148045301437378, 1.47629714012146, 30.609811782836914)
+TDS:Place("EvolvedOperator", 0.4555623531341553, 1.4488041400909424, 29.276742935180664)
+TDS:Place("EvolvedOperator", 2.9943065643310547, 1.4247820377349854, 29.196918487548828)
+TDS:Place("EvolvedOperator", 2.2481589317321777, 1.437622308731079, 31.624853134155273)
+TDS:Place("EvolvedOperator", -0.20700907707214355, 1.462392807006836, 32.275814056396484)
+TDS:Place("EvolvedOperator", -2.514810800552368, 1.48637056350708, 33.3367805480957)
+TDS:Place("EvolvedOperator", -5.0099077224731445, 1.506667971611023, 32.6843376159668)
+TDS:Place("EvolvedOperator", -10.432975769042969, 1.482974886894226, 31.406734466552734)
+
+-- [[ END OF STRATEGY ]]
