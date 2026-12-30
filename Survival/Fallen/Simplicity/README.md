@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 188 recorded strategies available for this map**
+**📦 189 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -206,6 +206,7 @@ Select a strategy below and open its config file.
 | 186 | 2026-12-28 16:05 UTC | Fallen | — | Shotgunner, Freezer, Brawler, None | [Open](186-2026-12-28-16-05-05.txt) |
 | 187 | 2026-12-28 16:16 UTC | Fallen | — | Shotgunner, Freezer, Brawler, None | [Open](187-2026-12-28-16-16-30.txt) |
 | 188 | 2026-12-29 17:50 UTC | Fallen | — | Shotgunner, Assassin, Crook Boss, Scout, Military Base | [Open](188-2026-12-29-17-50-54.txt) |
+| 189 | 2026-12-30 11:04 UTC | Fallen | — | EvolvedJuggernaut, DJ Booth, Shotgunner, Ace Pilot, EvolvedKingpin | [Open](189-2026-12-30-11-04-46.txt) |
 
 </div>
 
