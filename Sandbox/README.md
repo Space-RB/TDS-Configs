@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 25 | [Open](Lay%20By/README.md) |
+| Lay By | 26 | [Open](Lay%20By/README.md) |
 | Dev | 15 | [Open](Dev/README.md) |
 | Wretched Front | 10 | [Open](Wretched%20Front/README.md) |
 | Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
