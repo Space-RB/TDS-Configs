@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Meltdown | 1 | [Open](Meltdown/README.md) |
+| Grass Isle | 7 | [Open](Grass%20Isle/README.md) |
 | Simplicity | 188 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -31,7 +31,6 @@ Choose one of the categories below to continue.
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
-| Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
 | Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
@@ -62,6 +61,7 @@ Choose one of the categories below to continue.
 | Harbor | 1 | [Open](Harbor/README.md) |
 | Honey Valley | 1 | [Open](Honey%20Valley/README.md) |
 | Infernal Abyss | 1 | [Open](Infernal%20Abyss/README.md) |
+| Meltdown | 1 | [Open](Meltdown/README.md) |
 | Retro Lighthouse | 1 | [Open](Retro%20Lighthouse/README.md) |
 | Rocket Arena | 1 | [Open](Rocket%20Arena/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
