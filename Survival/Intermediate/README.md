@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 2 | [Open](Summer%20Castle/README.md) |
+| Infernal Abyss | 3 | [Open](Infernal%20Abyss/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
@@ -37,9 +37,9 @@ Choose one of the categories below to continue.
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Grass Isle | 2 | [Open](Grass%20Isle/README.md) |
 | Harbor | 2 | [Open](Harbor/README.md) |
-| Infernal Abyss | 2 | [Open](Infernal%20Abyss/README.md) |
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Sugar Rush | 2 | [Open](Sugar%20Rush/README.md) |
+| Summer Castle | 2 | [Open](Summer%20Castle/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Toyboard | 2 | [Open](Toyboard/README.md) |
 | Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
