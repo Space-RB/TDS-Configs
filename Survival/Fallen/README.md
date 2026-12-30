@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Crossroads | 28 | [Open](Retro%20Crossroads/README.md) |
+| Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Simplicity | 188 | [Open](Simplicity/README.md) |
 | Lay By | 93 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
+| Retro Crossroads | 28 | [Open](Retro%20Crossroads/README.md) |
 | Cataclysm | 25 | [Open](Cataclysm/README.md) |
 | U-Turn | 19 | [Open](U-Turn/README.md) |
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
@@ -39,7 +40,6 @@ Choose one of the categories below to continue.
 | Pier Pressure | 4 | [Open](Pier%20Pressure/README.md) |
 | Portland | 4 | [Open](Portland/README.md) |
 | Sky Islands | 4 | [Open](Sky%20Islands/README.md) |
-| Summer Castle | 4 | [Open](Summer%20Castle/README.md) |
 | Toyboard | 4 | [Open](Toyboard/README.md) |
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
