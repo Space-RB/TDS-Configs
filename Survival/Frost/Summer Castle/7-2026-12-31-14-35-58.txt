@@ -1,0 +1,154 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "Hacker", "Time Dilator", "Golden Pyromancer")
+TDS:Mode("Frost")
+TDS:GameInfo("Summer Castle", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", 6.932300567626953, 0.9677131175994873, 26.282915115356445)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Pyromancer", 9.970647811889648, 0.9717798233032227, 26.182693481445312)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", -32.499237060546875, 3.0089337825775146, 0.24888122081756592)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Place("Pyromancer", 13.0069580078125, 0.976041316986084, 26.332443237304688)
+
+-- [ Wave 12 ] --
+TDS:Place("Pyromancer", 16.044551849365234, 0.9802818298339844, 26.4533748626709)
+TDS:Place("Pyromancer", 19.077960968017578, 0.9845790863037109, 26.653444290161133)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(5)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 18 ] --
+TDS:Place("EvolvedMechaBase", -35.50172424316406, 0.9830896854400635, -13.048751831054688)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 28 ] --
+TDS:Place("EvolvedMechaBase", -28.774456024169922, 0.9855020046234131, -19.069379806518555)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("EvolvedMechaBase", -20.641477584838867, 0.9870853424072266, -23.01624870300293)
+TDS:Upgrade(9)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(9)
+TDS:Place("Time Dilator", -21.106901168823242, 0.9803087711334229, -6.113496780395508)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(9, 2)
+TDS:Upgrade(7)
+TDS:Upgrade(8)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(9, 2)
+TDS:Upgrade(7)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(9, 2)
+
+-- [ Wave 38 ] --
+TDS:Place("Hacker", 16.108684539794922, 0.9744610786437988, 18.974882125854492)
+TDS:Place("Hacker", 21.60909652709961, 0.981978178024292, 18.989551544189453)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(11, 2)
+TDS:Upgrade(12)
+
+-- [ Wave 40 ] --
+TDS:Place("Time Dilator", 22.861167907714844, 0.987917423248291, 26.426637649536133)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
