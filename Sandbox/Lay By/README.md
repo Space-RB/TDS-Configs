@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 32 recorded strategies available for this map**
+**📦 33 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -50,6 +50,7 @@ Select a strategy below and open its config file.
 | 30 | 2026-12-30 20:57 UTC | Sandbox | — | Trapper, DJ Booth, Gatling Gun, EvolvedMechaBase, None | [Open](30-2026-12-30-20-57-17.txt) |
 | 31 | 2026-12-30 21:02 UTC | Sandbox | — | Trapper, DJ Booth, Gatling Gun, EvolvedMechaBase, None | [Open](31-2026-12-30-21-02-11.txt) |
 | 32 | 2026-12-30 21:03 UTC | Sandbox | — | Trapper, DJ Booth, Gatling Gun, EvolvedMechaBase, None | [Open](32-2026-12-30-21-03-01.txt) |
+| 33 | 2026-12-31 18:43 UTC | Sandbox | — | Trapper, EvolvedMechaBase, DJ Booth, Gatling Gun, None | [Open](33-2026-12-31-18-43-03.txt) |
 
 </div>
 
