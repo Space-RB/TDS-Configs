@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 3 | [Open](U-Turn/README.md) |
-| Infernal Abyss | 26 | [Open](Infernal%20Abyss/README.md) |
+| Infernal Abyss | 27 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
@@ -31,6 +30,7 @@ Choose one of the categories below to continue.
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crossroads | 3 | [Open](Crossroads/README.md) |
 | Midnight Issue | 3 | [Open](Midnight%20Issue/README.md) |
+| U-Turn | 3 | [Open](U-Turn/README.md) |
 | Abyssal Trench | 2 | [Open](Abyssal%20Trench/README.md) |
 | Autumn Falling | 2 | [Open](Autumn%20Falling/README.md) |
 | Farm Lands | 2 | [Open](Farm%20Lands/README.md) |
