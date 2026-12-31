@@ -1,0 +1,270 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Golden Pyromancer", "Gatling Gun", "EvolvedMechaBase", "Assassin")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.7389317750930786, 0.7315042614936829, -1.6827807426452637)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -22.434675216674805, 1.4269800186157227, 15.921867370605469)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -21.07984161376953, 1.4269788265228271, 12.651333808898926)
+TDS:Upgrade(3)
+TDS:Place("Farm", -19.55059814453125, 1.426970362663269, 8.620030403137207)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Assassin", -2.7109477519989014, 0.7315038442611694, 0.6638731956481934)
+TDS:Upgrade(5)
+TDS:Place("Assassin", -0.4332737922668457, 0.7315049767494202, -6.298849105834961)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Assassin", 0.37911105155944824, 0.731503963470459, -0.1671905517578125)
+TDS:Upgrade(7)
+TDS:Place("Assassin", 1.2968131303787231, 0.7315047979354858, -5.192802429199219)
+TDS:Upgrade(8)
+TDS:Place("Assassin", -5.3746209144592285, 0.7315047979354858, -4.928775787353516)
+TDS:Upgrade(9)
+TDS:Upgrade(4)
+TDS:Place("Farm", -17.601943969726562, 0.7314847111701965, 4.902924537658691)
+TDS:Upgrade(10)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(10)
+TDS:Place("Farm", -26.544994354248047, 1.42697012424469, 15.536876678466797)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Farm", -24.422626495361328, 1.4269859790802002, 9.436454772949219)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:Place("Assassin", -5.219326496124268, 0.7315050959587097, -6.951199531555176)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+
+-- [ Wave 10 ] --
+TDS:Place("Assassin", -0.4332737922668457, 0.7315053343772888, -8.338849067687988)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Assassin", -7.104040622711182, 0.7315052151679993, -7.731873512268066)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Farm", -29.13242530822754, 1.4269839525222778, 9.367242813110352)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Farm", -33.744384765625, 1.4269726276397705, 10.345519065856934)
+TDS:Upgrade(17)
+TDS:Place("Farm", -38.101619720458984, 1.4269704818725586, 11.465250015258789)
+
+-- [ Wave 11 ] --
+TDS:Place("Assassin", -6.283539772033691, 0.7315044403076172, -2.929004669189453)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Farm", -36.244327545166016, 1.426987886428833, 15.861515045166016)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(18)
+TDS:Place("Gatling Gun", 10.606640815734863, 3.8589112758636475, -0.09221124649047852)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(17)
+TDS:Upgrade(20)
+TDS:Upgrade(16)
+TDS:Upgrade(11)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(10)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(12)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(20)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(21)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Pyromancer", 15.260284423828125, 0.7314891219139099, 14.386220932006836)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(21)
+TDS:Place("Pyromancer", -30.3783016204834, 1.4269870519638062, 21.033470153808594)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 24 ] --
+TDS:Place("EvolvedMechaBase", 24.64548683166504, 2.277426242828369, -69.97932434082031)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+
+-- [ Wave 25 ] --
+TDS:Place("EvolvedMechaBase", -5.467935562133789, 2.2774016857147217, -38.12348937988281)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25, 2)
+TDS:Upgrade(25, 2)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(25, 2)
+TDS:Place("EvolvedMechaBase", -2.6853771209716797, 2.277440071105957, -46.72801208496094)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(26)
+TDS:Upgrade(26, 2)
+TDS:Upgrade(26, 2)
+TDS:Upgrade(26, 2)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(14)
+TDS:Upgrade(8)
+TDS:Upgrade(13)
+TDS:Upgrade(9)
+TDS:Upgrade(19)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
+TDS:Upgrade(19)
+TDS:Place("Assassin", 3.4130401611328125, 0.7315046191215515, -3.9287261962890625)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Assassin", 2.2779383659362793, 0.7315037846565247, 1.059645652770996)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Assassin", -3.491621971130371, 0.7315035462379456, 2.5485873222351074)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("Assassin", -7.744297981262207, 0.7315041422843933, -1.119821548461914)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Assassin", -8.527069091796875, 0.7315045595169067, -3.7014617919921875)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Assassin", -5.687239170074463, 0.731503427028656, 3.4098775386810303)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Assassin", -10.348908424377441, 0.7315040826797485, -0.6221585273742676)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("Assassin", -7.7665300369262695, 0.7315033674240112, 3.7859559059143066)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Assassin", -12.74267578125, 0.7314858436584473, -0.13811779022216797)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Assassin", 3.49967622756958, 0.731503427028656, 3.169265031814575)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Place("Assassin", 5.502865314483643, 0.7315043807029724, -2.6692066192626953)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Place("Assassin", 7.437231063842773, 0.7315042018890381, -1.3883795738220215)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+
+-- [[ END OF STRATEGY ]]
