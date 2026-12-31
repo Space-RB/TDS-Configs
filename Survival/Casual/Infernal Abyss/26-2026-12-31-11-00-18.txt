@@ -1,0 +1,95 @@
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Pyromancer", "Gatling Gun", "Commander", "Medic", "Firework Technician")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.5975148677825928, 0.731503427028656, 3.3526058197021484)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", -0.3667505979537964, 3.3233251571655273, 11.084739685058594)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Commander", 2.20819354057312, 0.7315024733543396, 8.975517272949219)
+TDS:Place("Medic", -0.7758972644805908, 0.7315025925636292, 8.395172119140625)
+TDS:Place("Firework Technician", -3.3914239406585693, 0.73150235414505, 9.914541244506836)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(2)
+TDS:Place("Pyromancer", -18.094615936279297, 1.4269849061965942, 34.483421325683594)
+TDS:Place("Pyromancer", -23.382783889770508, 1.4269849061965942, 34.065731048583984)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
