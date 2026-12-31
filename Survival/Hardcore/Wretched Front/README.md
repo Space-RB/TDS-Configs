@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1155 recorded strategies available for this map**
+**📦 1156 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1173,6 +1173,7 @@ Select a strategy below and open its config file.
 | 1153 | 2026-12-30 23:20 UTC | Hardcore | — | Military Base, Pyromancer, Militant, Farm, None | [Open](1153-2026-12-30-23-20-41.txt) |
 | 1154 | 2026-12-30 23:44 UTC | Hardcore | — | Military Base, Pyromancer, Militant, Farm, None | [Open](1154-2026-12-30-23-44-04.txt) |
 | 1155 | 2026-12-30 23:49 UTC | Hardcore | — | Military Base, Pyromancer, Militant, Farm, None | [Open](1155-2026-12-30-23-49-26.txt) |
+| 1156 | 2026-12-31 02:47 UTC | Hardcore | — | Electroshocker, EvolvedJuggernaut, None | [Open](1156-2026-12-31-02-47-17.txt) |
 
 </div>
 
