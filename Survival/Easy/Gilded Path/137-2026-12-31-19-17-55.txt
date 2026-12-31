@@ -1,0 +1,81 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.TimeScaleEnabled = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Shotgunner", "EvolvedJuggernaut", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Gilded Path", {})
+TDS:Ready()
+TDS:Place("Soldier", -1.0839943885803223, 0.9615433216094971, 16.099349975585938)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Soldier", 1.9546294212341309, 0.9560185670852661, 16.007923126220703)
+
+-- [ Wave 3 ] --
+TDS:Place("Soldier", -4.123442649841309, 1.0124623775482178, 16.157262802124023)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Shotgunner", -27.74336051940918, 1.7655463218688965, 4.9438934326171875)
+TDS:Place("Shotgunner", 7.475204944610596, 0.9597493410110474, 28.021379470825195)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -12.81005859375, 1.0163869857788086, 25.903772354125977)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", 6.817494869232178, 0.9610835313796997, 26.07341766357422)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 10 ] --
+TDS:Place("Shotgunner", -9.760762214660645, 0.992910623550415, 26.467567443847656)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", 6.181983470916748, 0.9615951776504517, 23.609943389892578)
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", -11.532449722290039, 0.9977439045906067, 23.432092666625977)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(6)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(8)
+TDS:Upgrade(9)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("Shotgunner", 6.016983509063721, 0.9741394519805908, -35.036895751953125)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", 3.6988587379455566, 0.9569350481033325, -33.7248649597168)
+TDS:Upgrade(12)
+
+-- [[ END OF STRATEGY ]]
