@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 82 recorded strategies available for this map**
+**📦 83 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -100,6 +100,7 @@ Select a strategy below and open its config file.
 | 80 | 2026-12-30 14:06 UTC | Frost | ExplodingEnemies, Glass, HiddenEnemies, Limitation | EvolvedOperator, Star Cannon, DJ Booth, EvolvedMechaBase, Gatling Gun | [Open](80-2026-12-30-14-06-08.txt) |
 | 81 | 2026-12-30 23:01 UTC | Frost | Committed, ExplodingEnemies, Fog, Glass, HiddenEnemies, Limitation, Quarantine | Trapper, DJ Booth, Gatling Gun, EvolvedMechaBase, None | [Open](81-2026-12-30-23-01-12.txt) |
 | 82 | 2026-12-31 16:14 UTC | Frost | Committed, Fog, HiddenEnemies, Limitation, Quarantine | Gatling Gun, EvolvedMechaBase, DJ Booth, Trapper, Star Cannon | [Open](82-2026-12-31-16-14-05.txt) |
+| 83 | 2026-12-31 16:41 UTC | Frost | Committed, Fog, HiddenEnemies, Limitation, Quarantine | Gatling Gun, EvolvedMechaBase, DJ Booth, Trapper, Star Cannon | [Open](83-2026-12-31-16-41-12.txt) |
 
 </div>
 
