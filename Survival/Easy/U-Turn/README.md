@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-24 00:24 UTC | Easy | — | Scout, Sniper, Demoman, None | [Open](1-2026-10-24-00-24-04.txt) |
 | 2 | 2026-12-16 03:39 UTC | Easy | — | Soldier, Demoman, Slime Trooper, Boomerang, None | [Open](2-2026-12-16-03-39-21.txt) |
+| 3 | 2026-12-31 19:17 UTC | Easy | — | EvolvedJuggernaut, DJ Booth, Santa Claus, EvolvedKingpin, EvolvedMechaBase | [Open](3-2026-12-31-19-17-00.txt) |
 
 </div>
 
