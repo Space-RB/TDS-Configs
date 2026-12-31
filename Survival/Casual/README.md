@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| U-Turn | 3 | [Open](U-Turn/README.md) |
 | Infernal Abyss | 26 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
@@ -36,7 +37,6 @@ Choose one of the categories below to continue.
 | Four Seasons | 2 | [Open](Four%20Seasons/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
-| U-Turn | 2 | [Open](U-Turn/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
