@@ -1,0 +1,49 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {auto_fire = false, beta_dps = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Trapper", "EvolvedMechaBase", "DJ Booth", "Gatling Gun", "None")
+TDS:Mode("Sandbox")
+TDS:GameInfo("Lay By", {})
+TDS:Ready()
+TDS:Place("Trapper", 2.502610921859741, 243, 175.72659301757812)
+TDS:Place("Trapper", 2.5578126907348633, 243, 171.17929077148438)
+TDS:Place("Trapper", 2.511133909225464, 243, 167.05931091308594)
+TDS:Place("Trapper", 2.5127556324005127, 243, 162.6915740966797)
+TDS:Place("Trapper", 2.510821580886841, 243, 158.70864868164062)
+TDS:Place("Trapper", -2.5351109504699707, 243, 175.9912567138672)
+TDS:Place("Trapper", -2.5203092098236084, 243, 167.2639617919922)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("DJ Booth", 2.5044212341308594, 243, 209.5523681640625)
+TDS:Place("Gatling Gun", 10.972822189331055, 243, 160.68145751953125)
+TDS:Place("DJ Booth", 15.512237548828125, 243, 160.75430297851562)
+TDS:Place("EvolvedMechaBase", 12.596882820129395, 243, 154.3463134765625)
+TDS:Place("EvolvedMechaBase", 21.308900833129883, 243, 156.75926208496094)
+TDS:Place("EvolvedMechaBase", 12.39277458190918, 243, 167.06544494628906)
+
+-- [[ END OF STRATEGY ]]
