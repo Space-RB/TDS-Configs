@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 7 | [Open](Summer%20Castle/README.md) |
+| Lay By | 82 | [Open](Lay%20By/README.md) |
 | Simplicity | 177 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
-| Lay By | 81 | [Open](Lay%20By/README.md) |
 | U-Turn | 27 | [Open](U-Turn/README.md) |
 | Cataclysm | 20 | [Open](Cataclysm/README.md) |
 | Midnight Issue | 16 | [Open](Midnight%20Issue/README.md) |
@@ -29,6 +28,7 @@ Choose one of the categories below to continue.
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Wrecked Battlefield II | 9 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Wrecked Battlefield | 9 | [Open](Wrecked%20Battlefield/README.md) |
+| Summer Castle | 7 | [Open](Summer%20Castle/README.md) |
 | Enchanted Forest | 6 | [Open](Enchanted%20Forest/README.md) |
 | Grass Isle | 6 | [Open](Grass%20Isle/README.md) |
 | Abyssal Trench | 5 | [Open](Abyssal%20Trench/README.md) |
