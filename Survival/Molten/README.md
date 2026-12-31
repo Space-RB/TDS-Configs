@@ -16,8 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
+| Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
 | Simplicity | 74 | [Open](Simplicity/README.md) |
+| Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 23 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
@@ -48,7 +49,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
-| Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Spring Fever | 2 | [Open](Spring%20Fever/README.md) |
