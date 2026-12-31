@@ -1,0 +1,107 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Engineer", "Golden Demoman", "Electroshocker", "Golden Crook Boss")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Demoman", -1.7935645580291748, 0.7315042018890381, -1.5760588645935059)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Demoman", -2.9569220542907715, 0.7315037846565247, 1.2325348854064941)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Demoman", 0.6810535788536072, 0.731503963470459, 0.14133977890014648)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Demoman", -0.23890399932861328, 0.731503427028656, 3.203390598297119)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Place("Demoman", -4.235989570617676, 0.7315033078193665, 4.052090167999268)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Place("Demoman", -1.4682061672210693, 0.7315029501914978, 6.379179954528809)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Demoman", 3.402493953704834, 0.731503427028656, 3.409964084625244)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Demoman", 17.251632690429688, 0.7314843535423279, 16.051101684570312)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(1)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 15 ] --
+TDS:Place("Demoman", 7.3959503173828125, 2.277423858642578, -35.42207717895508)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(1)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Place("Demoman", -24.079866409301758, 1.4269860982894897, 26.948591232299805)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Place("Electroshocker", 4.468562126159668, 0.7315027713775635, 7.244080543518066)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 22 ] --
+TDS:Place("Crook Boss", 0.8447699546813965, 0.7315050959587097, -6.8883256912231445)
+TDS:Upgrade(12)
+TDS:Place("Crook Boss", 3.7567105293273926, 0.7315046787261963, -4.4237871170043945)
+TDS:Upgrade(13)
+TDS:Place("Crook Boss", -6.17364501953125, 0.7315049767494202, -6.30322265625)
+
+-- [[ END OF STRATEGY ]]
