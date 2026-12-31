@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| U-Turn | 3 | [Open](U-Turn/README.md) |
 | Gilded Path | 136 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 96 | [Open](Dead%20Ahead/README.md) |
@@ -40,7 +41,6 @@ Choose one of the categories below to continue.
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Necropolis | 2 | [Open](Necropolis/README.md) |
 | Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
-| U-Turn | 2 | [Open](U-Turn/README.md) |
 | Winter Bridges | 2 | [Open](Winter%20Bridges/README.md) |
 | Wrecked Battlefield | 2 | [Open](Wrecked%20Battlefield/README.md) |
 | Abyssal Trench | 1 | [Open](Abyssal%20Trench/README.md) |
