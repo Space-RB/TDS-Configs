@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 13:33 UTC | Molten | — | Accelerator, Engineer, Farm, Electroshocker, Minigunner | [Open](1-2026-10-15-13-33-26.txt) |
 | 2 | 2026-10-15 13:33 UTC | Molten | — | Accelerator, Engineer, Farm, Electroshocker, Minigunner | [Open](2-2026-10-15-13-33-57.txt) |
+| 3 | 2026-12-31 03:34 UTC | Molten | — | EvolvedKingpin, Engineer, Mercenary Base, DJ Booth, Brawler | [Open](3-2026-12-31-03-34-18.txt) |
 
 </div>
 
