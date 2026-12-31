@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 25 | [Open](U-Turn/README.md) |
+| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Simplicity | 74 | [Open](Simplicity/README.md) |
 | Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
+| U-Turn | 25 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
@@ -46,7 +47,6 @@ Choose one of the categories below to continue.
 | Mason Arch | 2 | [Open](Mason%20Arch/README.md) |
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Midnight Issue | 2 | [Open](Midnight%20Issue/README.md) |
-| Retro Stained Temple | 2 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 2 | [Open](Retro%20The%20Heights/README.md) |
 | Retro Zone | 2 | [Open](Retro%20Zone/README.md) |
 | Ruby Escort | 2 | [Open](Ruby%20Escort/README.md) |
