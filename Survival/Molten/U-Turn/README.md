@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 25 recorded strategies available for this map**
+**📦 26 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -43,6 +43,7 @@ Select a strategy below and open its config file.
 | 23 | 2026-12-30 06:46 UTC | Molten | — | Cowboy, Accelerator, Golden Crook Boss, DJ Booth, Farm | [Open](23-2026-12-30-06-46-28.txt) |
 | 24 | 2026-12-31 11:53 UTC | Molten | — | Golden Minigunner, Crook Boss, Golden Cowboy, None | [Open](24-2026-12-31-11-53-56.txt) |
 | 25 | 2026-12-31 13:16 UTC | Molten | — | Golden Minigunner, Crook Boss, Golden Cowboy, Commander, None | [Open](25-2026-12-31-13-16-05.txt) |
+| 26 | 2026-12-31 19:53 UTC | Molten | — | EvolvedJuggernaut, DJ Booth, Santa Claus, EvolvedKingpin, EvolvedMechaBase | [Open](26-2026-12-31-19-53-30.txt) |
 
 </div>
 
