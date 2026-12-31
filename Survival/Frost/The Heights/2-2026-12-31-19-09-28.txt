@@ -1,0 +1,98 @@
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "Hacker", "DJ Booth", "Firework Technician")
+TDS:Mode("Frost")
+TDS:GameInfo("The Heights", {"ExplodingEnemies", "Glass", "Limitation"})
+TDS:Place("EvolvedOperator", -0.9189386367797852, 1.500001072883606, -6.749706268310547)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("EvolvedOperator", -3.491039276123047, 1.373718500137329, -6.749783515930176)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", -6.031039237976074, 1.4874985218048096, -6.748898506164551)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "78492DE6-7361-476E-94BD-F5ACF6A04B6A")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.6247434616088867, -0.6788458228111267, 0.3858287036418915), pathName = 1, pathToEnd = 0, position = Vector3.new(-22.518938064575195, 0.994986891746521, -24.249996185302734)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "78492DE6-7361-476E-94BD-F5ACF6A04B6A")
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("EvolvedOperator", -8.571039199829102, 1.500001072883606, -6.7488250732421875)
+TDS:Upgrade(4)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(1)
+TDS:Place("EvolvedOperator", -10.960874557495117, 1.0000005960464478, -5.888424873352051)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("EvolvedOperator", -1.6833579540252686, 4.200001239776611, -6.520503997802734)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedOperator", -4.099419116973877, 4.200001239776611, -5.858760833740234)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedOperator", -6.71046257019043, 4.200001239776611, -6.549074649810791)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("EvolvedOperator", -9.024961471557617, 4.200001239776611, -5.506446838378906)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 11 ] --
+TDS:Place("EvolvedOperator", -7.196780204772949, 4.039263725280762, -3.7431106567382812)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Place("Hacker", -6.463735103607178, 1.3999993801116943, 0.7467691898345947)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("DJ Booth", -4.955827713012695, 1.5999835729599, -12.011314392089844)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 15 ] --
+TDS:SetOption(12, "Track", "Red")
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Place("EvolvedOperator", -2.4195077419281006, 2.9484965801239014, -3.7476372718811035)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("EvolvedOperator", -5.164949417114258, 2.9113430976867676, -2.689558267593384)
+TDS:Upgrade(14)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "11372461-74DD-4FE1-A093-D08FBF98DF69")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(0.2947723865509033, -0.8875281810760498, -0.35412266850471497), pathName = 1, pathToEnd = 12.746500968933105, position = Vector3.new(-12.171257019042969, 0.994986891746521, -24.249998092651367)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "11372461-74DD-4FE1-A093-D08FBF98DF69")
+
+-- [[ END OF STRATEGY ]]
