@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
-| Simplicity | 74 | [Open](Simplicity/README.md) |
+| Simplicity | 75 | [Open](Simplicity/README.md) |
 | Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 25 | [Open](U-Turn/README.md) |
@@ -41,6 +40,7 @@ Choose one of the categories below to continue.
 | Forest Camp | 3 | [Open](Forest%20Camp/README.md) |
 | Gilded Path | 3 | [Open](Gilded%20Path/README.md) |
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
+| Retro Stained Temple | 3 | [Open](Retro%20Stained%20Temple/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
