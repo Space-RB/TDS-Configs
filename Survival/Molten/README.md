@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 26 | [Open](U-Turn/README.md) |
+| U-Turn | 27 | [Open](U-Turn/README.md) |
 | Simplicity | 75 | [Open](Simplicity/README.md) |
 | Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
