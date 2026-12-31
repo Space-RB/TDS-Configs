@@ -1,0 +1,84 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_wave_reload = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "Engineer", "Time Dilator", "Hacker")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", 4.820485591888428, 0.9999831914901733, -3.789357900619507)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 1.7804856300354004, 0.9999831914901733, -3.789357900619507)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", 6.446590423583984, 10.026424407958984, 16.998525619506836)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Engineer", -1.259514331817627, 0.9999831914901733, -3.789357900619507)
+TDS:Place("Engineer", -4.299514293670654, 0.9999903440475464, -3.789357900619507)
+TDS:Place("Engineer", -7.339514255523682, 0.9999866485595703, -3.789357900619507)
+
+-- [ Wave 15 ] --
+TDS:Place("Engineer", 5.332722187042236, 0.9999831914901733, -6.813817024230957)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Place("Time Dilator", 27.945877075195312, 0.9999772310256958, 25.075639724731445)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Engineer", 3.551586151123047, 0.9999831914901733, -3.765965223312378)
+TDS:Upgrade(9)
+TDS:Place("Engineer", 6.557455062866211, 0.9999831914901733, -3.269468069076538)
+TDS:Upgrade(10)
+TDS:Place("Engineer", 0.698449969291687, 0.9999831914901733, -2.817880153656006)
+TDS:Place("Engineer", -2.341549873352051, 0.9999924302101135, -2.817880153656006)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
