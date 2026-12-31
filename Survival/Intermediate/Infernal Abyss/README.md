@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 6 recorded strategies available for this map**
+**📦 7 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -24,6 +24,7 @@ Select a strategy below and open its config file.
 | 4 | 2026-12-30 21:24 UTC | Intermediate | — | Gladiator, Star Cannon, Hacker, Gatling Gun, Medic | [Open](4-2026-12-30-21-24-03.txt) |
 | 5 | 2026-12-30 21:32 UTC | Intermediate | — | Star Cannon, Hacker, Gatling Gun, Medic, Golden Pyromancer | [Open](5-2026-12-30-21-32-04.txt) |
 | 6 | 2026-12-31 13:25 UTC | Intermediate | Committed, Quarantine | Farm, Gatling Gun, Golden Pyromancer, None | [Open](6-2026-12-31-13-25-42.txt) |
+| 7 | 2026-12-31 14:39 UTC | Intermediate | — | Farm, Golden Pyromancer, Gatling Gun, EvolvedMechaBase, Assassin | [Open](7-2026-12-31-14-39-02.txt) |
 
 </div>
 
