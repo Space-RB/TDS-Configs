@@ -1,0 +1,63 @@
+_G.AutoChain = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.MatchTrackerEnabled = false
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {beta_dps = true, beta_raw_fire = true, beta_wave_reload = true, gui_hidden = true, rainbow_bullet_lines = true, rainbow_esp = true, show_bullet_lines = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Demoman", "Military Base", "Golden Crook Boss", "Gatling Gun")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Demoman", -1.6387348175048828, 0.7315042614936829, -1.6263651847839355)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Place("Demoman", 2.97101092338562, 0.7315046787261963, -4.203113555908203)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Demoman", -2.8020925521850586, 0.7315037846565247, 1.1822285652160645)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -10.655348777770996, 0.7315032482147217, 4.365754127502441)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", 1.3594205379486084, 0.7315036654472351, 1.7271552085876465)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
