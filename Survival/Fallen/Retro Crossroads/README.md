@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 28 recorded strategies available for this map**
+**📦 29 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -46,6 +46,7 @@ Select a strategy below and open its config file.
 | 26 | 2026-12-23 17:48 UTC | Fallen | — | Farm, EvolvedMechaBase, Brawler, EvolvedKingpin, Golden Crook Boss | [Open](26-2026-12-23-17-48-37.txt) |
 | 27 | 2026-12-29 10:58 UTC | Fallen | — | Pyromancer, Minigunner, Engineer, Commander, Farm | [Open](27-2026-12-29-10-58-32.txt) |
 | 28 | 2026-12-29 22:54 UTC | Fallen | — | Pyromancer, Minigunner, Engineer, Commander, Farm | [Open](28-2026-12-29-22-54-35.txt) |
+| 29 | 2026-12-31 11:39 UTC | Fallen | — | Golden Pyromancer, Minigunner, Engineer, Commander, Farm | [Open](29-2026-12-31-11-39-41.txt) |
 
 </div>
 
