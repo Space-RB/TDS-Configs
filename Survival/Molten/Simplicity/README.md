@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 74 recorded strategies available for this map**
+**📦 75 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -92,6 +92,7 @@ Select a strategy below and open its config file.
 | 73 | 2026-12-27 19:37 UTC | Molten | — | Brawler, Shotgunner, None | [Open](73-2026-12-27-19-37-33.txt) |
 | 74 | 2026-12-29 18:21 UTC | Molten | — | Gatling Gun, EvolvedEnforcer, Brawler, None | [Open](74-2026-12-29-18-21-43.txt) |
 | 75 | 2026-12-29 18:34 UTC | Molten | — | Gatling Gun, EvolvedEnforcer, Brawler, None | [Open](75-2026-12-29-18-34-11.txt) |
+| 76 | 2026-12-31 18:40 UTC | Molten | ExplodingEnemies, Glass, HiddenEnemies, Limitation | Gatling Gun, EvolvedMechaBase, Farm, Militant, DJ Booth | [Open](76-2026-12-31-18-40-26.txt) |
 
 </div>
 
