@@ -1,0 +1,149 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoStarCannon = true
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StarCannonMin = 100
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "EvolvedMechaBase", "DJ Booth", "Trapper", "Star Cannon")
+TDS:Mode("Frost")
+TDS:GameInfo("Lay By", {"Committed", "Fog", "HiddenEnemies", "Limitation", "Quarantine"})
+TDS:Ready()
+TDS:Place("Trapper", -2.927186965942383, 242.99998474121094, 225.93032836914062)
+
+-- [ Wave 1 ] --
+TDS:Place("Trapper", -3.1196346282958984, 242.99998474121094, 212.8804931640625)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Landmine")
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Landmine")
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:Place("Gatling Gun", -4.963382720947266, 245.839599609375, 173.59205627441406)
+
+-- [ Wave 10 ] --
+TDS:Place("DJ Booth", -8.590327262878418, 243, 174.57424926757812)
+TDS:SetOption(4, "Track", "Green")
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Place("EvolvedMechaBase", -24.414775848388672, 243, 168.24169921875)
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:VoteSkip(20)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Ability(5, "Shock Barrier", {pathDistance = 10.248351915116334, pathName = "1"})
+
+-- [ Wave 24 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedMechaBase", -43.43968963623047, 243, 167.4660186767578)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 27 ] --
+TDS:Place("EvolvedMechaBase", -61.47459030151367, 243, 173.5347442626953)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(3)
+TDS:Ability(5, "Shock Barrier", {pathDistance = 74.45280455043957, pathName = "1"})
+TDS:Ability(6, "Shock Barrier", {pathDistance = 85.73579408031782, pathName = "1"})
+TDS:Ability(7, "Shock Barrier", {pathDistance = 93.80744934385199, pathName = "1"})
+TDS:Upgrade(5)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(6, 2)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(6, 2)
+TDS:Upgrade(6, 2)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(7, 2)
+TDS:Upgrade(7, 2)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(7, 2)
+TDS:SetOption(4, "Track", "Red")
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 38 ] --
+TDS:Place("Star Cannon", 13.46929931640625, 245.85174560546875, 230.2805938720703)
+TDS:SetTarget(8, "Last")
+TDS:SetTarget(8, "Strongest")
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 39 ] --
+TDS:Upgrade(8)
+TDS:Ability(6, "Emergency Order", {pathDistance = 132.09187297070233, pathName = "1"})
+
+-- [ Wave 40 ] --
+TDS:Ability(5, "Bliss of Finality")
+TDS:Ability(7, "Emergency Order", {pathDistance = 26.65655523046104, pathName = "1"})
+TDS:Upgrade(8)
+TDS:Ability(5, "Shock Barrier", {pathDistance = 45.20863335739316, pathName = "1"}, true)
+TDS:Ability(6, "Shock Barrier", {pathDistance = 50.192520122097356, pathName = "1"}, true)
+TDS:Ability(7, "Shock Barrier", {pathDistance = 56.32986448658484, pathName = "1"}, true)
+TDS:Ability(6, "Emergency Order", {pathDistance = 70.13412476349312, pathName = "1"}, true)
+
+-- [[ END OF STRATEGY ]]
