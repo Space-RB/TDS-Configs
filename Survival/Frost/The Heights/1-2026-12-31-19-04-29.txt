@@ -1,0 +1,114 @@
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedOperator", "EvolvedEnforcer", "Hacker", "DJ Booth", "Firework Technician")
+TDS:Mode("Frost")
+TDS:GameInfo("The Heights", {"ExplodingEnemies", "Glass", "Limitation"})
+TDS:Place("EvolvedOperator", -4.277863502502441, 1.4999983310699463, -6.7488250732421875)
+TDS:Upgrade(1)
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("EvolvedOperator", -1.7378637790679932, 1.3771274089813232, -6.7497735023498535)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("EvolvedOperator", -6.875877380371094, 1.4933435916900635, -6.74886417388916)
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Equip", "Barricade", "D4832312-0943-48BB-88D5-BED791E6A268")
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Consume", "Barricade", {direction = Vector3.new(-0.6108130216598511, -0.7002300024032593, 0.36957457661628723), pathName = 1, pathToEnd = 0, position = Vector3.new(-21.496061325073242, 0.994986891746521, -24.249996185302734)})
+game:GetService("ReplicatedStorage").RemoteEvent:FireServer("Consumables", "Unequip", "D4832312-0943-48BB-88D5-BED791E6A268")
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("EvolvedOperator", -9.288471221923828, 1.0000008344650269, -5.9545159339904785)
+TDS:Upgrade(4)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Place("EvolvedOperator", -3.32470440864563, 4.200001239776611, -6.4788103103637695)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 8 ] --
+TDS:Place("EvolvedOperator", -5.978696823120117, 4.200001239776611, -6.64890193939209)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Place("EvolvedOperator", -8.559022903442383, 4.200001239776611, -6.202136039733887)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("EvolvedOperator", -1.2997286319732666, 4.200001239776611, -4.945489406585693)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Place("EvolvedOperator", -4.711531639099121, 4.200000762939453, -4.350827693939209)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("EvolvedOperator", -7.267683029174805, 4.074509620666504, -4.014890670776367)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 12 ] --
+TDS:Place("Hacker", -6.452301979064941, 1.3999990224838257, 0.7597799301147461)
+TDS:Upgrade(11)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("DJ Booth", -5.373110771179199, 1.5999829769134521, -12.022045135498047)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(12)
+TDS:WaitForWave(16)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Place("EvolvedOperator", -4.277863502502441, 1.4999983310699463, -6.7488250732421875)
+TDS:Place("EvolvedOperator", -1.7378637790679932, 1.3771274089813232, -6.7497735023498535)
+TDS:Place("EvolvedOperator", -6.875877380371094, 1.4933435916900635, -6.74886417388916)
+TDS:Place("EvolvedOperator", -9.288471221923828, 1.0000008344650269, -5.9545159339904785)
+TDS:Place("EvolvedOperator", -3.32470440864563, 4.200001239776611, -6.4788103103637695)
+TDS:Place("EvolvedOperator", -5.978696823120117, 4.200001239776611, -6.64890193939209)
+TDS:Place("EvolvedOperator", -8.559022903442383, 4.200001239776611, -6.202136039733887)
+TDS:Place("EvolvedOperator", -1.2997286319732666, 4.200001239776611, -4.945489406585693)
+TDS:Place("EvolvedOperator", -4.711531639099121, 4.200000762939453, -4.350827693939209)
+TDS:Place("EvolvedOperator", -7.267683029174805, 4.074509620666504, -4.014890670776367)
+TDS:Place("Hacker", -6.452301979064941, 1.3999990224838257, 0.7597799301147461)
+TDS:Place("DJ Booth", -5.373110771179199, 1.5999829769134521, -12.022045135498047)
+
+-- [[ END OF STRATEGY ]]
