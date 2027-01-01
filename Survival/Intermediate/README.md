@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Infernal Abyss | 10 | [Open](Infernal%20Abyss/README.md) |
+| Infernal Abyss | 11 | [Open](Infernal%20Abyss/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
 | Dead Ahead | 7 | [Open](Dead%20Ahead/README.md) |
