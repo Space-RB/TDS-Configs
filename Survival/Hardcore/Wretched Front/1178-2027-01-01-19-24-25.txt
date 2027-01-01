@@ -1,0 +1,88 @@
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedJuggernaut", "Freezer", "Boomerang", "Farm", "EvolvedMechaBase")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -21.554508209228516, 0.7281355261802673, -29.74871253967285)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -21.049354553222656, 0.8543988466262817, -33.52691650390625)
+TDS:Upgrade(2)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -20.79122543334961, 0.8895882368087769, -37.55605697631836)
+TDS:Upgrade(3)
+TDS:Place("Farm", -21.409582138061523, 0.5904130339622498, -25.159168243408203)
+TDS:Upgrade(4)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Place("Boomerang", 10.331582069396973, 1.1464462280273438, 21.454721450805664)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Boomerang", 7.065652847290039, 1.2235338687896729, 21.45746612548828)
+TDS:Upgrade(6)
+TDS:Place("Farm", 23.257564544677734, 0.9547795057296753, 31.0046329498291)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 22.780315399169922, 0.8364347219467163, 26.577489852905273)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", 22.97475814819336, 0.7470631003379822, 23.04283332824707)
+TDS:Upgrade(9)
+TDS:Place("Farm", 24.083040237426758, 0.6161854863166809, 19.37827491760254)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+TDS:Upgrade(9)
+TDS:Place("Farm", 22.832870483398438, 1.0330792665481567, 35.120216369628906)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Farm", 22.507308959960938, 0.9314934015274048, 39.66650390625)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Place("Freezer", 9.746166229248047, 0.5699396729469299, 17.48223304748535)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Freezer", 6.636048793792725, 0.5994470715522766, 16.798019409179688)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("EvolvedJuggernaut", 2.828383445739746, 1.3708746433258057, 22.355478286743164)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(15)
+
+-- [[ END OF STRATEGY ]]
