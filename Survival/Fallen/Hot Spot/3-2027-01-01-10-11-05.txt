@@ -1,0 +1,28 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, bypass_boss_for_fast_enemies = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "Engineer", "Gladiator", "Hacker")
+TDS:Mode("Fallen")
+TDS:GameInfo("Hot Spot", {})
+TDS:Ready()
+
+-- [ Wave 2 ] --
+TDS:Place("Engineer", 13.954242706298828, -2.2745718955993652, -28.606630325317383)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", -8.360515594482422, -1.93211030960083, -31.751537322998047)
+TDS:Upgrade(3)
+
+-- [[ END OF STRATEGY ]]
