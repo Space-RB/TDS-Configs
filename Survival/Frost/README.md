@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| The Heights | 3 | [Open](The%20Heights/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Simplicity | 180 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
@@ -40,6 +40,7 @@ Choose one of the categories below to continue.
 | Medieval Times | 3 | [Open](Medieval%20Times/README.md) |
 | Portland | 3 | [Open](Portland/README.md) |
 | Rocket Arena | 3 | [Open](Rocket%20Arena/README.md) |
+| The Heights | 3 | [Open](The%20Heights/README.md) |
 | Winter Stronghold | 3 | [Open](Winter%20Stronghold/README.md) |
 | Abandoned City | 2 | [Open](Abandoned%20City/README.md) |
 | Atlas Colosseum | 2 | [Open](Atlas%20Colosseum/README.md) |
