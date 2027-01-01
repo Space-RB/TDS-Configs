@@ -1,0 +1,39 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Farm", "Golden Pyromancer", "Hacker", "DJ Booth")
+TDS:Mode("Intermediate")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -1.696185827255249, 0.7315042018890381, -1.6161179542541504)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -7.021744251251221, 0.7315042018890381, -1.3442106246948242)
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+TDS:Place("Farm", -10.471356391906738, 0.7315040826797485, -0.6351828575134277)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -13.986320495605469, 0.7314907312393188, 0.09499025344848633)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:Place("Gatling Gun", 9.29068660736084, 0.731486976146698, -2.880856513977051)
+
+-- [[ END OF STRATEGY ]]
