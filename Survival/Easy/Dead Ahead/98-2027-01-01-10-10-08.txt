@@ -1,0 +1,118 @@
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedKingpin", "Militant", "None", "None", "None")
+TDS:Mode("Easy")
+TDS:GameInfo("Dead Ahead", {"Fog", "Glass", "Limitation"})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Militant", 2.322089195251465, 1.000004529953003, -27.796371459960938)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Militant", 2.125739097595215, 1.0000050067901611, -31.10299301147461)
+TDS:Upgrade(2)
+TDS:Place("Militant", 1.8248701095581055, 0.9999992847442627, -34.217315673828125)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+TDS:Place("Militant", 1.7395381927490234, 1.0000057220458984, -37.24739456176758)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Place("Militant", -5.0876641273498535, 0.9999971389770508, -36.33598327636719)
+TDS:Upgrade(5)
+TDS:Place("Militant", -5.398612022399902, 0.999997615814209, -33.212867736816406)
+TDS:Upgrade(6)
+
+-- [ Wave 7 ] --
+TDS:Place("Militant", -5.462314605712891, 1.0000048875808716, -30.173534393310547)
+TDS:Upgrade(7)
+TDS:Place("Militant", -5.360781192779541, 1.0000044107437134, -27.135231018066406)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Place("Militant", -7.921028137207031, 0.9499648213386536, -34.90963363647461)
+TDS:Upgrade(9)
+TDS:Place("Militant", 4.63996696472168, 0.9999963641166687, -36.33683776855469)
+TDS:Upgrade(10)
+TDS:Place("Militant", 4.7225213050842285, 1.0000053644180298, -33.29795837402344)
+TDS:Upgrade(11)
+
+-- [ Wave 9 ] --
+TDS:Place("Militant", -8.175893783569336, 1.0000004768371582, -31.803874969482422)
+TDS:Upgrade(12)
+TDS:Place("Militant", 5.051022529602051, 1.0000048875808716, -30.275758743286133)
+TDS:Upgrade(13)
+TDS:Place("Militant", -8.478140830993652, 0.9999955296516418, -28.77893829345703)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(12)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(14)
+TDS:Upgrade(8)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+TDS:Upgrade(8)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(4)
+TDS:Place("EvolvedKingpin", -5.645390033721924, 1.0000025033950806, -15.616329193115234)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15, 2)
+
+-- [[ END OF STRATEGY ]]
