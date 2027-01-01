@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-31 13:25 UTC | Intermediate | Committed, Quarantine | Farm, Gatling Gun, Golden Pyromancer, None | [Open](6-2026-12-31-13-25-42.txt) |
 | 7 | 2026-12-31 14:39 UTC | Intermediate | — | Farm, Golden Pyromancer, Gatling Gun, EvolvedMechaBase, Assassin | [Open](7-2026-12-31-14-39-02.txt) |
 | 8 | 2026-12-31 14:55 UTC | Intermediate | — | Farm, Golden Pyromancer, Gatling Gun, EvolvedMechaBase, Assassin | [Open](8-2026-12-31-14-55-45.txt) |
+| 9 | 2027-01-01 04:24 UTC | Intermediate | Committed, Quarantine | Gatling Gun, Farm, Golden Pyromancer, None | [Open](9-2027-01-01-04-24-04.txt) |
 
 </div>
 
