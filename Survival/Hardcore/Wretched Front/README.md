@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1173 recorded strategies available for this map**
+**📦 1174 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1191,6 +1191,7 @@ Select a strategy below and open its config file.
 | 1171 | 2027-01-01 13:32 UTC | Hardcore | — | Santa Claus, Farm, Engineer, EvolvedMechaBase, Crook Boss | [Open](1171-2027-01-01-13-32-46.txt) |
 | 1172 | 2027-01-01 13:36 UTC | Hardcore | — | Santa Claus, Farm, Engineer, EvolvedMechaBase, Crook Boss | [Open](1172-2027-01-01-13-36-16.txt) |
 | 1173 | 2027-01-01 14:32 UTC | Hardcore | — | EvolvedJuggernaut, EvolvedKingpin, Farm, Electroshocker, Shotgunner | [Open](1173-2027-01-01-14-32-02.txt) |
+| 1174 | 2027-01-01 16:09 UTC | Hardcore | — | Farm, Crook Boss, Freezer, Boomerang, EvolvedMechaBase | [Open](1174-2027-01-01-16-09-01.txt) |
 
 </div>
 
