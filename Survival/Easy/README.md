@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Dead Ahead | 97 | [Open](Dead%20Ahead/README.md) |
+| Dead Ahead | 98 | [Open](Dead%20Ahead/README.md) |
 | Gilded Path | 141 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Lay By | 22 | [Open](Lay%20By/README.md) |
