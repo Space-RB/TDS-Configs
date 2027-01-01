@@ -1,0 +1,136 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Hacker", "DJ Booth", "Trapper", "Gatling Gun", "EvolvedMechaBase")
+TDS:Mode("Fallen")
+TDS:GameInfo("Lay By", {"Broke", "Committed", "ExplodingEnemies", "Fog", "Glass", "HiddenEnemies", "Limitation"})
+TDS:Ready()
+TDS:Place("Trapper", -2.5480690002441406, 242.99996948242188, 235.93788146972656)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Trapper", -2.5480690002441406, 242.99996948242188, 232.89788818359375)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:Place("Gatling Gun", -5.288535118103027, 245.83380126953125, 216.02670288085938)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:Place("DJ Booth", -2.8177852630615234, 242.99998474121094, 224.00149536132812)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:SetOption(4, "Track", "Green")
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:SetOption(2, "Trap", "Bear Traps")
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(1)
+TDS:SetOption(1, "Trap", "Bear Traps")
+
+-- [ Wave 29 ] --
+TDS:Place("EvolvedMechaBase", 2.508769989013672, 242.99998474121094, 219.1719207763672)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Ability(5, "Shock Barrier", {pathDistance = 64.57162475282779, pathName = "1"})
+
+-- [ Wave 34 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 35 ] --
+TDS:Place("Hacker", 2.508769989013672, 242.99998474121094, 225.2119140625)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(6, 2)
+TDS:Ability(5, "Shock Barrier", {pathDistance = 24.999999983163114, pathName = "1"})
+
+-- [ Wave 37 ] --
+TDS:VoteSkip(37)
+
+-- [ Wave 38 ] --
+TDS:Ability(6, "Hologram Tower", {towerPosition = Vector3.new(-9.659700393676758, 245.9929656982422, 215.87416076660156), towerToClone = 3}, true)
+TDS:SetOption(4, "Track", "Red")
+TDS:Ability(5, "Shock Barrier", {pathDistance = 41.07904049060922, pathName = "1"})
+
+-- [ Wave 39 ] --
+TDS:Upgrade(5)
+TDS:Place("EvolvedMechaBase", 8.505095481872559, 243, 225.93695068359375)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("EvolvedMechaBase", 3.467273712158203, 242.99998474121094, 233.44308471679688)
+
+-- [ Wave 40 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Ability(6, "Hologram Tower")
+TDS:Ability(6, "Hologram Tower")
+TDS:Ability(5, "Shock Barrier", {pathDistance = 17.25607300379082, pathName = "1"}, true)
+TDS:Ability(7, "Shock Barrier", {pathDistance = 8.684326288595715, pathName = "1"})
+TDS:Upgrade(8)
+TDS:Upgrade(8, 2)
+TDS:Upgrade(8, 2)
+TDS:Upgrade(8, 2)
+TDS:Ability(5, "Bliss of Finality")
+
+-- [[ END OF STRATEGY ]]
