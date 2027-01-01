@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 180 recorded strategies available for this map**
+**📦 181 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -198,6 +198,7 @@ Select a strategy below and open its config file.
 | 178 | 2027-01-01 02:55 UTC | Frost | — | Gatling Gun, Farm, EvolvedKingpin, Hacker, Assassin | [Open](178-2027-01-01-02-55-58.txt) |
 | 179 | 2027-01-01 03:01 UTC | Frost | — | Gatling Gun, Farm, EvolvedKingpin, Assassin, Engineer | [Open](179-2027-01-01-03-01-49.txt) |
 | 180 | 2027-01-01 03:13 UTC | Frost | — | Gatling Gun, Farm, EvolvedKingpin, Assassin, Engineer | [Open](180-2027-01-01-03-13-31.txt) |
+| 181 | 2027-01-01 12:10 UTC | Frost | — | Farm, Gatling Gun, Engineer, Gladiator, Military Base | [Open](181-2027-01-01-12-10-42.txt) |
 
 </div>
 
