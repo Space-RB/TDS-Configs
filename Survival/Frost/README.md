@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
+| Pier Pressure | 3 | [Open](Pier%20Pressure/README.md) |
 | Simplicity | 180 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
@@ -48,12 +48,12 @@ Choose one of the categories below to continue.
 | Gilded Path | 2 | [Open](Gilded%20Path/README.md) |
 | Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Iceville | 2 | [Open](Iceville/README.md) |
-| Pier Pressure | 2 | [Open](Pier%20Pressure/README.md) |
 | Retro Lighthouse | 2 | [Open](Retro%20Lighthouse/README.md) |
 | Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
+| Autumn Falling | 1 | [Open](Autumn%20Falling/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
