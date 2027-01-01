@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1167 recorded strategies available for this map**
+**📦 1168 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1185,6 +1185,7 @@ Select a strategy below and open its config file.
 | 1165 | 2027-01-01 04:20 UTC | Hardcore | — | Farm, Shotgunner, Electroshocker, None | [Open](1165-2027-01-01-04-20-47.txt) |
 | 1166 | 2027-01-01 05:11 UTC | Hardcore | — | EvolvedMechaBase, Farm, Boomerang, Crook Boss, None | [Open](1166-2027-01-01-05-11-19.txt) |
 | 1167 | 2027-01-01 08:29 UTC | Hardcore | — | DJ Booth, Commander, Shotgunner, Pyromancer, Military Base | [Open](1167-2027-01-01-08-29-27.txt) |
+| 1168 | 2027-01-01 10:55 UTC | Hardcore | — | Elf Camp, Pyromancer, Cryomancer, Hunter, None | [Open](1168-2027-01-01-10-55-19.txt) |
 
 </div>
 
