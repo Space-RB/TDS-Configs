@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
+| Crossroads | 11 | [Open](Crossroads/README.md) |
 | Simplicity | 190 | [Open](Simplicity/README.md) |
 | Lay By | 96 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -26,13 +26,13 @@ Choose one of the categories below to continue.
 | Mason Arch | 13 | [Open](Mason%20Arch/README.md) |
 | Dusty Bridges | 12 | [Open](Dusty%20Bridges/README.md) |
 | Northern Lights | 11 | [Open](Northern%20Lights/README.md) |
-| Crossroads | 10 | [Open](Crossroads/README.md) |
 | Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
 | Grass Isle | 8 | [Open](Grass%20Isle/README.md) |
 | Space City | 8 | [Open](Space%20City/README.md) |
 | Abyssal Trench | 7 | [Open](Abyssal%20Trench/README.md) |
 | Winter Stronghold | 7 | [Open](Winter%20Stronghold/README.md) |
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
+| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
