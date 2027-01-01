@@ -1,0 +1,80 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Elf Camp", "Pyromancer", "Cryomancer", "Hunter", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Elf Camp", -27.344085693359375, -0.28938376903533936, -25.258525848388672)
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -3.222574234008789, 0.9768390655517578, -32.053749084472656)
+
+-- [ Wave 3 ] --
+TDS:Place("Cryomancer", -6.262198448181152, 0.9565846920013428, -32.00594711303711)
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Cryomancer", -4.607440948486328, 0.9614338874816895, -29.369497299194336)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Elf Camp", -25.491291046142578, 0.08129507303237915, -27.774709701538086)
+TDS:Place("Elf Camp", -24.481033325195312, 0.4036952555179596, -30.641935348510742)
+TDS:Place("Elf Camp", -22.396350860595703, 0.7806375622749329, -32.85456085205078)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 16 ] --
+TDS:Place("Hunter", 5.615408897399902, 1.3509855270385742, 22.604534149169922)
+TDS:Upgrade(8)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 21 ] --
+TDS:Place("Cryomancer", 10.328479766845703, 0.9827320575714111, 20.077165603637695)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Pyromancer", 2.575408935546875, 1.3804092407226562, 22.604534149169922)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 23 ] --
+TDS:Place("Pyromancer", 0.134368896484375, 1.4596374034881592, 32.4498405456543)
+TDS:Place("Cryomancer", 2.336580276489258, 1.4323155879974365, 37.41426467895508)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
