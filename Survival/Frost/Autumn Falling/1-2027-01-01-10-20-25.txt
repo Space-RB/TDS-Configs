@@ -1,0 +1,87 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, bypass_boss_for_fast_enemies = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "Engineer", "Gladiator", "Hacker")
+TDS:Mode("Frost")
+TDS:GameInfo("Autumn Falling", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", -8.948150634765625, 0.9999834299087524, -13.719261169433594)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Place("Engineer", -11.923614501953125, 0.9999966025352478, -13.096193313598633)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Place("Engineer", -14.901222229003906, 0.9999837875366211, -13.708944320678711)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Farm", -16.551002502441406, 1.0000041723251343, -25.95989418029785)
+TDS:Place("Farm", -20.21809959411621, 1.0000038146972656, -23.569730758666992)
+TDS:Place("Farm", -23.850461959838867, 1.000003457069397, -21.628738403320312)
+TDS:Place("Farm", -28.02184295654297, 1.0000030994415283, -19.4845027923584)
+TDS:Place("Farm", -30.469507217407227, 1.0000027418136597, -16.656200408935547)
+TDS:Place("Farm", -32.7453727722168, 1.000002145767212, -13.288337707519531)
+TDS:Place("Farm", -28.807254791259766, 1.000002145767212, -13.530738830566406)
+
+-- [ Wave 9 ] --
+TDS:Place("Engineer", -13.735816955566406, 0.9999891519546509, -10.655387878417969)
+TDS:Upgrade(11)
+
+-- [ Wave 11 ] --
+TDS:WaitForWave(11)
+TDS:Sell(11)
+TDS:Sell(1)
+TDS:Sell(3)
+TDS:Sell(2)
+TDS:Place("Engineer", -9.05874252319336, 0.9999939799308777, 36.755645751953125)
+TDS:Place("Gatling Gun", -20.25463104248047, 5.099982738494873, 7.879822254180908)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(13)
+TDS:WaitForWave(12)
+TDS:Sell(12)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(13)
+
+-- [ Wave 22 ] --
+TDS:WaitForWave(22)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(13)
+
+-- [[ END OF STRATEGY ]]
