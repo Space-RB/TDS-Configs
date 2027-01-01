@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 5 recorded strategies available for this map**
+**📦 6 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -23,6 +23,7 @@ Select a strategy below and open its config file.
 | 3 | 2026-12-24 08:52 UTC | Molten | — | Golden Minigunner, Golden Crook Boss, Farm, Elf Camp, EvolvedJuggernaut | [Open](3-2026-12-24-08-52-43.txt) |
 | 4 | 2026-12-27 11:27 UTC | Molten | — | Elf Camp, EvolvedKingpin, EvolvedJuggernaut, Minigunner, Farm | [Open](4-2026-12-27-11-27-59.txt) |
 | 5 | 2026-12-28 17:28 UTC | Molten | — | Elf Camp, EvolvedJuggernaut, EvolvedKingpin, Farm, Minigunner | [Open](5-2026-12-28-17-28-12.txt) |
+| 6 | 2027-01-01 13:00 UTC | Molten | ExplodingEnemies, Glass | EvolvedJuggernaut, Farm, Golden Crook Boss, EvolvedKingpin, Golden Scout | [Open](6-2027-01-01-13-00-40.txt) |
 
 </div>
 
