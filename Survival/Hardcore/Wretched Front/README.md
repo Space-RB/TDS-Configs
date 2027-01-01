@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1179 recorded strategies available for this map**
+**📦 1180 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1197,6 +1197,7 @@ Select a strategy below and open its config file.
 | 1177 | 2027-01-01 17:28 UTC | Hardcore | — | Farm, Boomerang, Freezer, Crook Boss, EvolvedJuggernaut | [Open](1177-2027-01-01-17-28-22.txt) |
 | 1178 | 2027-01-01 19:24 UTC | Hardcore | — | EvolvedJuggernaut, Freezer, Boomerang, Farm, EvolvedMechaBase | [Open](1178-2027-01-01-19-24-25.txt) |
 | 1179 | 2027-01-01 23:07 UTC | Hardcore | — | Militant, Military Base, None | [Open](1179-2027-01-01-23-07-58.txt) |
+| 1180 | 2027-01-01 23:12 UTC | Hardcore | — | Militant, Military Base, None | [Open](1180-2027-01-01-23-12-55.txt) |
 
 </div>
 
