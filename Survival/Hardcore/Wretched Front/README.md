@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1181 recorded strategies available for this map**
+**📦 1182 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1199,6 +1199,7 @@ Select a strategy below and open its config file.
 | 1179 | 2027-01-01 23:07 UTC | Hardcore | — | Militant, Military Base, None | [Open](1179-2027-01-01-23-07-58.txt) |
 | 1180 | 2027-01-01 23:12 UTC | Hardcore | — | Militant, Military Base, None | [Open](1180-2027-01-01-23-12-55.txt) |
 | 1181 | 2027-01-01 23:18 UTC | Hardcore | — | Militant, Military Base, None | [Open](1181-2027-01-01-23-18-56.txt) |
+| 1182 | 2027-01-01 23:24 UTC | Hardcore | — | Militant, Military Base, None | [Open](1182-2027-01-01-23-24-12.txt) |
 
 </div>
 
