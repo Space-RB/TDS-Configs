@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Frost | 592 | [Open](Frost/README.md) |
+| Frost | 593 | [Open](Frost/README.md) |
 | Hardcore | 1464 | [Open](Hardcore/README.md) |
 | Fallen | 628 | [Open](Fallen/README.md) |
 | Easy | 469 | [Open](Easy/README.md) |
