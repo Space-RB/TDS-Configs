@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
+| Summer Castle | 6 | [Open](Summer%20Castle/README.md) |
 | Simplicity | 190 | [Open](Simplicity/README.md) |
 | Lay By | 96 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
@@ -35,7 +35,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 6 | [Open](Retro%20Stained%20Temple/README.md) |
 | Coral Deep | 5 | [Open](Coral%20Deep/README.md) |
 | Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
-| Summer Castle | 5 | [Open](Summer%20Castle/README.md) |
 | Wrecked Battlefield | 5 | [Open](Wrecked%20Battlefield/README.md) |
 | Candy Valley | 4 | [Open](Candy%20Valley/README.md) |
 | Four Seasons | 4 | [Open](Four%20Seasons/README.md) |
@@ -46,6 +45,7 @@ Choose one of the categories below to continue.
 | Chess Board | 3 | [Open](Chess%20Board/README.md) |
 | Crystal Cave | 3 | [Open](Crystal%20Cave/README.md) |
 | Dead Ahead | 3 | [Open](Dead%20Ahead/README.md) |
+| Hot Spot | 3 | [Open](Hot%20Spot/README.md) |
 | The Heights | 3 | [Open](The%20Heights/README.md) |
 | Wrecked Battlefield II | 3 | [Open](Wrecked%20Battlefield%20II/README.md) |
 | Cyber City | 2 | [Open](Cyber%20City/README.md) |
