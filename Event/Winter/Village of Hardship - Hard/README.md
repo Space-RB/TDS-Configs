@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 47 recorded strategies available for this map**
+**📦 48 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -65,6 +65,7 @@ Select a strategy below and open its config file.
 | 46 | 2027-01-01 15:04 UTC | Hard | — | Ace Pilot, Minigunner, Ranger, DJ Booth, Commander | [Open](46-2027-01-01-15-04-47.txt) |
 | 47 | 2027-01-01 15:34 UTC | Hard | — | Ace Pilot, Commander, Turret, DJ Booth, Ranger | [Open](47-2027-01-01-15-34-35.txt) |
 | 48 | 2027-01-01 15:51 UTC | Hard | — | Ace Pilot, Commander, Turret, DJ Booth, Ranger | [Open](48-2027-01-01-15-51-08.txt) |
+| 49 | 2027-01-01 16:15 UTC | Hard | — | Ace Pilot, Commander, Turret, DJ Booth, Ranger | [Open](49-2027-01-01-16-15-34.txt) |
 
 </div>
 
