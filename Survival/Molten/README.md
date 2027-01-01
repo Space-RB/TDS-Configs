@@ -16,10 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| U-Turn | 27 | [Open](U-Turn/README.md) |
+| Farm Lands | 6 | [Open](Farm%20Lands/README.md) |
 | Simplicity | 75 | [Open](Simplicity/README.md) |
 | Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
+| U-Turn | 27 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
 | Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
@@ -29,7 +30,6 @@ Choose one of the categories below to continue.
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
 | Toyboard | 6 | [Open](Toyboard/README.md) |
-| Farm Lands | 5 | [Open](Farm%20Lands/README.md) |
 | Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
 | Sugar Rush | 5 | [Open](Sugar%20Rush/README.md) |
 | Wrecked Battlefield II | 5 | [Open](Wrecked%20Battlefield%20II/README.md) |
