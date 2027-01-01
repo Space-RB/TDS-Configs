@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Hot Spot | 1 | [Open](Hot%20Spot/README.md) |
+| Hot Spot | 2 | [Open](Hot%20Spot/README.md) |
 | Simplicity | 190 | [Open](Simplicity/README.md) |
 | Lay By | 96 | [Open](Lay%20By/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
