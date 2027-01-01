@@ -1,0 +1,94 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoMercenary = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Assassin", "Golden Pyromancer", "Shotgunner", "Gatling Gun", "None")
+TDS:Mode("Casual")
+TDS:GameInfo("Infernal Abyss", {})
+TDS:Ready()
+TDS:Place("Assassin", -1.7449426651000977, 0.7315042018890381, -1.6026349067687988)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Place("Assassin", -17.486482620239258, 1.4269840717315674, 39.30679702758789)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 4 ] --
+TDS:Place("Assassin", 31.89686393737793, 2.3017449378967285, 28.750934600830078)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Assassin", 11.025793075561523, -0.000009037554264068604, 36.99820327758789)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Assassin", -0.03366231918334961, 0.7315040230751038, -0.4921755790710449)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Place("Assassin", -2.1549174785614014, 0.7315039038658142, 0.39574432373046875)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Assassin", 15.018359184265137, 0.7314887046813965, 14.504660606384277)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 8 ] --
+TDS:Place("Assassin", -27.492746353149414, 1.42697012424469, 23.221538543701172)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Pyromancer", 18.383337020874023, -0.000015445053577423096, 19.338783264160156)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Pyromancer", -18.61058235168457, 1.4269850254058838, 33.75538635253906)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", 1.5658493041992188, 0.7315037846565247, 1.1175155639648438)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -0.4383513331413269, 0.7315037250518799, 1.4980149269104004)
+TDS:Place("Shotgunner", -2.7931203842163086, 0.7315036058425903, 2.3333451747894287)
+TDS:Place("Shotgunner", -5.32557487487793, 0.7315047979354858, -5.078549385070801)
+TDS:Place("Shotgunner", 0.1162535548210144, 0.7315049171447754, -5.97730827331543)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -25.455747604370117, 1.42697012424469, 23.110912322998047)
+TDS:Place("Shotgunner", -25.531774520874023, 1.42697012424469, 25.149494171142578)
+TDS:Place("Shotgunner", -25.62081527709961, 1.4269860982894897, 27.187549591064453)
+TDS:Place("Shotgunner", 1.8827786445617676, 0.7315047383308411, -4.831707000732422)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
