@@ -1,0 +1,20 @@
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.MatchTrackerEnabled = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Commander", "Mortar", "Ranger", "Minigunner", "Cowboy")
+TDS:Mode("Fallen")
+TDS:GameInfo("Summer Castle", {})
+TDS:Ready()
+TDS:Place("Cowboy", 12.293384552001953, 0.9734137058258057, 24.23905372619629)
+
+-- [[ END OF STRATEGY ]]
