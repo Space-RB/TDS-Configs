@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 11 recorded strategies available for this map**
+**📦 12 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -29,6 +29,7 @@ Select a strategy below and open its config file.
 | 9 | 2026-12-15 18:46 UTC | Fallen | — | Farm, Gatling Gun, EvolvedMechaBase, Minigunner, Saboteur | [Open](9-2026-12-15-18-46-14.txt) |
 | 10 | 2026-12-26 16:06 UTC | Fallen | — | Trapper, Pyromancer, Crook Boss, None | [Open](10-2026-12-26-16-06-30.txt) |
 | 11 | 2027-01-01 22:04 UTC | Fallen | Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedMechaBase, DJ Booth, Golden Scout | [Open](11-2027-01-01-22-04-22.txt) |
+| 12 | 2027-01-01 22:21 UTC | Fallen | Glass, Limitation | Engineer, EvolvedJuggernaut, EvolvedMechaBase, DJ Booth, Mortar | [Open](12-2027-01-01-22-21-00.txt) |
 
 </div>
 
