@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-10-15 15:36 UTC | Frost | — | Trapper, None | [Open](1-2026-10-15-15-36-55.txt) |
 | 2 | 2026-10-15 15:37 UTC | Frost | — | Trapper, None | [Open](2-2026-10-15-15-37-22.txt) |
+| 3 | 2027-01-01 10:55 UTC | Frost | — | Farm, Gatling Gun, Engineer, Gladiator, Military Base | [Open](3-2027-01-01-10-55-57.txt) |
 
 </div>
 
