@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Infernal Abyss | 31 | [Open](Infernal%20Abyss/README.md) |
+| Infernal Abyss | 32 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
