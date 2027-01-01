@@ -1,0 +1,99 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Santa Claus", "Crook Boss", "Electroshocker", "Accelerator")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -10.451536178588867, 1.3423913717269897, 37.46334457397461)
+TDS:Place("Farm", -10.451534271240234, 1.4305906295776367, 33.923343658447266)
+TDS:Place("Farm", -10.570387840270996, 1.5008904933929443, 30.139644622802734)
+TDS:Upgrade(3)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -10.489473342895508, 1.5465195178985596, 26.600568771362305)
+TDS:Upgrade(4)
+TDS:VoteSkip(2)
+TDS:Place("Farm", -14.006513595581055, 1.5921233892440796, 26.19803810119629)
+
+-- [ Wave 3 ] --
+TDS:Place("Santa Claus", 8.812932968139648, 1.1554080247879028, 20.950836181640625)
+TDS:Upgrade(6)
+TDS:VoteSkip(3)
+TDS:Place("Farm", -14.131346702575684, 1.5598288774490356, 29.735836029052734)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", -14.053354263305664, 1.484017252922058, 33.32052230834961)
+TDS:Place("Farm", -13.916495323181152, 1.299034595489502, 36.85787582397461)
+TDS:VoteSkip(4)
+TDS:Place("Farm", -14.420147895812988, 1.1891404390335083, 40.36183166503906)
+TDS:Place("Farm", -10.560791015625, 1.2397429943084717, 41.00162887573242)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:VoteSkip(5)
+TDS:Upgrade(7)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+TDS:VoteSkip(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(7)
+TDS:VoteSkip(7)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(9)
+TDS:VoteSkip(8)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(6)
+TDS:Place("Electroshocker", 5.903070449829102, 0.1879681497812271, 5.551492214202881)
+TDS:Upgrade(12)
+TDS:VoteSkip(9)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:VoteSkip(10)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(3)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(9)
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(6)
+
+-- [[ END OF STRATEGY ]]
