@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1162 recorded strategies available for this map**
+**📦 1163 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1180,6 +1180,7 @@ Select a strategy below and open its config file.
 | 1160 | 2026-12-31 16:54 UTC | Hardcore | — | Boomerang, Crook Boss, Farm, Military Base, None | [Open](1160-2026-12-31-16-54-50.txt) |
 | 1161 | 2026-12-31 18:46 UTC | Hardcore | — | EvolvedEnforcer, Scout, Pyromancer, Boomerang, Farm | [Open](1161-2026-12-31-18-46-22.txt) |
 | 1162 | 2026-12-31 18:51 UTC | Hardcore | — | Farm, Golden Crook Boss, Boomerang, None | [Open](1162-2026-12-31-18-51-29.txt) |
+| 1163 | 2027-01-01 01:13 UTC | Hardcore | — | Farm, Golden Crook Boss, Boomerang, None | [Open](1163-2027-01-01-01-13-52.txt) |
 
 </div>
 
