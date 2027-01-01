@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| The Heights | 2 | [Open](The%20Heights/README.md) |
+| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
 | Simplicity | 177 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
@@ -52,6 +52,7 @@ Choose one of the categories below to continue.
 | Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
+| The Heights | 2 | [Open](The%20Heights/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
@@ -64,7 +65,6 @@ Choose one of the categories below to continue.
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
 | Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Space City | 1 | [Open](Space%20City/README.md) |
-| Stained Temple | 1 | [Open](Stained%20Temple/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | Toyboard | 1 | [Open](Toyboard/README.md) |
 | Tropical Isles | 1 | [Open](Tropical%20Isles/README.md) |
