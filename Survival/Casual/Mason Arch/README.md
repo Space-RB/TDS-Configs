@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 8 recorded strategies available for this map**
+**📦 9 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -26,6 +26,7 @@ Select a strategy below and open its config file.
 | 6 | 2026-12-29 16:33 UTC | Casual | — | Golden Pyromancer, Golden Soldier, Golden Crook Boss, None | [Open](6-2026-12-29-16-33-20.txt) |
 | 7 | 2026-12-30 05:18 UTC | Casual | — | Gatling Gun, Assassin, EvolvedMechaBase, DJ Booth, Mercenary Base | [Open](7-2026-12-30-05-18-38.txt) |
 | 8 | 2027-01-01 15:45 UTC | Casual | — | Gatling Gun, Golden Pyromancer, None | [Open](8-2027-01-01-15-45-09.txt) |
+| 9 | 2027-01-01 16:21 UTC | Casual | — | Gatling Gun, Golden Pyromancer, DJ Booth, Commander, Hacker | [Open](9-2027-01-01-16-21-28.txt) |
 
 </div>
 
