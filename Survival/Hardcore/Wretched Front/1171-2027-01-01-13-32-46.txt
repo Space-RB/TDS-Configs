@@ -1,0 +1,125 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Santa Claus", "Farm", "Engineer", "EvolvedMechaBase", "Crook Boss")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+TDS:Place("Farm", -10.464244842529297, 1.3482306003570557, 37.23075485229492)
+TDS:Place("Farm", -10.42896842956543, 1.4367462396621704, 33.6909294128418)
+TDS:Place("Farm", -10.42896842956543, 1.5023810863494873, 30.150928497314453)
+TDS:Upgrade(3)
+
+-- [ Wave 1 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(1)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Place("Farm", -10.42896842956543, 1.5459704399108887, 26.61092758178711)
+TDS:Upgrade(4)
+TDS:VoteSkip(2)
+TDS:Place("Farm", -10.42896842956543, 1.5391895771026611, 23.070926666259766)
+
+-- [ Wave 3 ] --
+TDS:Place("Santa Claus", 4.810678482055664, 1.0218461751937866, 18.954971313476562)
+TDS:Upgrade(6)
+TDS:VoteSkip(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(6)
+TDS:Place("Farm", -13.494698524475098, 1.576130986213684, 24.840927124023438)
+TDS:VoteSkip(4)
+TDS:Place("Farm", -13.928287506103516, 1.5595293045043945, 29.578725814819336)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(8)
+TDS:Place("Farm", -13.922415733337402, 1.4867210388183594, 33.11872100830078)
+TDS:Place("Farm", -13.922415733337402, 1.30867338180542, 36.658721923828125)
+TDS:Upgrade(10)
+TDS:VoteSkip(5)
+TDS:Upgrade(9)
+TDS:Place("Farm", -11.982782363891602, 1.2273553609848022, 40.42847442626953)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(7)
+TDS:VoteSkip(6)
+TDS:Upgrade(5)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(7)
+TDS:VoteSkip(7)
+TDS:Upgrade(4)
+TDS:Upgrade(8)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:VoteSkip(8)
+TDS:Upgrade(2)
+TDS:Upgrade(10)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+TDS:VoteSkip(9)
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(4)
+
+-- [ Wave 11 ] --
+TDS:Place("Engineer", -1.7378900051116943, 0.8899145126342773, 15.049909591674805)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:VoteSkip(11)
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:VoteSkip(12)
+TDS:Upgrade(9)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(1)
+TDS:Upgrade(11)
+TDS:VoteSkip(13)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(10)
+TDS:VoteSkip(14)
+
+-- [ Wave 15 ] --
+TDS:Upgrade(12)
+TDS:VoteSkip(15)
+TDS:WaitForWave(15)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+
+-- [[ END OF STRATEGY ]]
