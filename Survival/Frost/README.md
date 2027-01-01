@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| The Heights | 3 | [Open](The%20Heights/README.md) |
 | Simplicity | 180 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
@@ -52,7 +53,6 @@ Choose one of the categories below to continue.
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
 | Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
-| The Heights | 2 | [Open](The%20Heights/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
 | Dusty Bridges | 1 | [Open](Dusty%20Bridges/README.md) |
