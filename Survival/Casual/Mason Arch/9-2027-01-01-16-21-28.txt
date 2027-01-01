@@ -1,0 +1,96 @@
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "Golden Pyromancer", "DJ Booth", "Commander", "Hacker")
+TDS:Mode("Casual")
+TDS:GameInfo("Mason Arch", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+TDS:Place("Pyromancer", 0.04347801208496094, 1.0500080585479736, -7.815332412719727)
+
+-- [ Wave 2 ] --
+TDS:SetTarget(1, "Random")
+TDS:SetTarget(1, "Farthest")
+TDS:VoteSkip(2)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Gatling Gun", 0.2412552833557129, 1.0500080585479736, -2.9717845916748047)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(2)
+TDS:Place("DJ Booth", 0.3953380584716797, 1.0500080585479736, 7.412834167480469)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:SetOption(3, "Track", "Green")
+
+-- [ Wave 12 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", -3.158799648284912, 1.0500080585479736, 2.7465991973876953)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Commander", 1.5764638185501099, 1.0500080585479736, 2.1138916015625)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 14 ] --
+TDS:Place("Commander", -4.413334846496582, 1.0500080585479736, 6.409299850463867)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Place("Hacker", 0.1945638656616211, 1.0806553363800049, 58.028839111328125)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(4)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7, 2)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
