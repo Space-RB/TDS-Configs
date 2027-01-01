@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1165 recorded strategies available for this map**
+**📦 1166 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1183,6 +1183,7 @@ Select a strategy below and open its config file.
 | 1163 | 2027-01-01 01:13 UTC | Hardcore | — | Farm, Golden Crook Boss, Boomerang, None | [Open](1163-2027-01-01-01-13-52.txt) |
 | 1164 | 2027-01-01 04:11 UTC | Hardcore | — | EvolvedJuggernaut, Golden Pyromancer, Shotgunner, None | [Open](1164-2027-01-01-04-11-23.txt) |
 | 1165 | 2027-01-01 04:20 UTC | Hardcore | — | Farm, Shotgunner, Electroshocker, None | [Open](1165-2027-01-01-04-20-47.txt) |
+| 1166 | 2027-01-01 05:11 UTC | Hardcore | — | EvolvedMechaBase, Farm, Boomerang, Crook Boss, None | [Open](1166-2027-01-01-05-11-19.txt) |
 
 </div>
 
