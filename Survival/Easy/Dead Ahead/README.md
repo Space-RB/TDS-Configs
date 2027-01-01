@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 96 recorded strategies available for this map**
+**📦 97 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -114,6 +114,7 @@ Select a strategy below and open its config file.
 | 94 | 2026-12-28 04:04 UTC | Easy | — | Commander, DJ Booth, Brawler, Shotgunner, Militant | [Open](94-2026-12-28-04-04-20.txt) |
 | 95 | 2026-12-28 11:55 UTC | Easy | — | EvolvedMechaBase, Golden Soldier, None | [Open](95-2026-12-28-11-55-10.txt) |
 | 96 | 2026-12-29 08:56 UTC | Easy | — | Militant, EvolvedOperator, None | [Open](96-2026-12-29-08-56-37.txt) |
+| 97 | 2027-01-01 06:50 UTC | Easy | — | EvolvedKingpin, Militant, None | [Open](97-2027-01-01-06-50-56.txt) |
 
 </div>
 
