@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Gilded Path | 143 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
 | Dead Ahead | 98 | [Open](Dead%20Ahead/README.md) |
