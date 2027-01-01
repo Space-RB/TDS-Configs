@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
-| Infernal Abyss | 41 | [Open](Infernal%20Abyss/README.md) |
+| Infernal Abyss | 42 | [Open](Infernal%20Abyss/README.md) |
 | Dead Ahead | 22 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 16 | [Open](Unknown/README.md) |
 | Lay By | 12 | [Open](Lay%20By/README.md) |
@@ -39,6 +38,7 @@ Choose one of the categories below to continue.
 | Meltdown | 2 | [Open](Meltdown/README.md) |
 | Rocket Arena | 2 | [Open](Rocket%20Arena/README.md) |
 | Abandoned City | 1 | [Open](Abandoned%20City/README.md) |
+| Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Deserted Village | 1 | [Open](Deserted%20Village/README.md) |
 | Grass Isle | 1 | [Open](Grass%20Isle/README.md) |
 | Moon Base | 1 | [Open](Moon%20Base/README.md) |
