@@ -1,0 +1,63 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, bypass_boss_for_fast_enemies = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "Engineer", "Gladiator", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Gladiator", 5.5347137451171875, 2.0007877349853516, -2.246544361114502)
+
+-- [ Wave 2 ] --
+TDS:Place("Gladiator", -6.331984043121338, 2.001807689666748, -2.9957685470581055)
+TDS:Place("Gladiator", -12.061559677124023, 1.9991201162338257, 5.482496738433838)
+
+-- [ Wave 3 ] --
+TDS:Place("Gladiator", 11.78509521484375, 1.9991164207458496, 6.399011135101318)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", -0.45043420791625977, 1.9991350173950195, 3.9886631965637207)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 6 ] --
+TDS:Place("Gladiator", -21.94490623474121, 1.9999988079071045, 6.053075790405273)
+TDS:Place("Gladiator", 22.258882522583008, 1.9999988079071045, 6.198246955871582)
+
+-- [ Wave 7 ] --
+TDS:Place("Gladiator", 18.82878303527832, 2.0044031143188477, 11.561233520507812)
+TDS:Place("Gladiator", -25.686731338500977, 1.999997854232788, 11.312753677368164)
+TDS:Place("Gladiator", -0.49787473678588867, 2.0003421306610107, -1.919258713722229)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+TDS:WaitForWave(9)
+TDS:Sell(1)
+TDS:Sell(2)
+TDS:Sell(3)
+TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(7)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Place("Gladiator", 5.324573993682861, 2.001288890838623, -2.6281232833862305)
+
+-- [[ END OF STRATEGY ]]
