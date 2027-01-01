@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1182 recorded strategies available for this map**
+**📦 1183 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1200,6 +1200,7 @@ Select a strategy below and open its config file.
 | 1180 | 2027-01-01 23:12 UTC | Hardcore | — | Militant, Military Base, None | [Open](1180-2027-01-01-23-12-55.txt) |
 | 1181 | 2027-01-01 23:18 UTC | Hardcore | — | Militant, Military Base, None | [Open](1181-2027-01-01-23-18-56.txt) |
 | 1182 | 2027-01-01 23:24 UTC | Hardcore | — | Militant, Military Base, None | [Open](1182-2027-01-01-23-24-12.txt) |
+| 1183 | 2027-01-01 23:26 UTC | Hardcore | — | Electroshocker, Golden Crook Boss, Ace Pilot, None | [Open](1183-2027-01-01-23-26-25.txt) |
 
 </div>
 
