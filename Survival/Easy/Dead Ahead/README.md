@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 97 recorded strategies available for this map**
+**📦 98 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -115,6 +115,7 @@ Select a strategy below and open its config file.
 | 95 | 2026-12-28 11:55 UTC | Easy | — | EvolvedMechaBase, Golden Soldier, None | [Open](95-2026-12-28-11-55-10.txt) |
 | 96 | 2026-12-29 08:56 UTC | Easy | — | Militant, EvolvedOperator, None | [Open](96-2026-12-29-08-56-37.txt) |
 | 97 | 2027-01-01 06:50 UTC | Easy | — | EvolvedKingpin, Militant, None | [Open](97-2027-01-01-06-50-56.txt) |
+| 98 | 2027-01-01 10:10 UTC | Easy | Fog, Glass, Limitation | EvolvedKingpin, Militant, None | [Open](98-2027-01-01-10-10-08.txt) |
 
 </div>
 
