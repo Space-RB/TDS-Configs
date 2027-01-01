@@ -1,0 +1,79 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("DJ Booth", "Commander", "Shotgunner", "Pyromancer", "Military Base")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Pyromancer", -7.913555145263672, 0.9787520170211792, -32.4182014465332)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -8.895015716552734, 0.9654076099395752, -30.075481414794922)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -6.777588844299316, 0.9429988265037537, -30.04638671875)
+TDS:Upgrade(3)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Place("Military Base", 17.981882095336914, 0.7140339016914368, -5.921037673950195)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", 17.184646606445312, 0.7026435732841492, -10.390490531921387)
+TDS:Upgrade(5)
+TDS:Place("Pyromancer", 2.7092556953430176, 0.5736073851585388, -16.67917251586914)
+
+-- [ Wave 18 ] --
+TDS:Place("Shotgunner", 8.02258014678955, 1.3191139698028564, 22.49663734436035)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 20 ] --
+TDS:Place("Shotgunner", -3.9849274158477783, -0.14226822555065155, -1.0178608894348145)
+TDS:Upgrade(8)
+
+-- [ Wave 21 ] --
+TDS:Place("Shotgunner", 7.773039817810059, 1.1438517570495605, 20.473730087280273)
+TDS:Upgrade(9)
+
+-- [ Wave 22 ] --
+TDS:Place("Shotgunner", 12.004975318908691, 1.2684698104858398, 25.870527267456055)
+TDS:Place("Shotgunner", -3.9799716472625732, 1.3591015338897705, 41.597373962402344)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
