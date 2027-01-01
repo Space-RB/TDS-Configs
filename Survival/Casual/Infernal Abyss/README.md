@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 29 recorded strategies available for this map**
+**📦 30 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -47,6 +47,7 @@ Select a strategy below and open its config file.
 | 27 | 2026-12-31 16:15 UTC | Casual | — | EvolvedKingpin, Engineer, Golden Demoman, Electroshocker, Golden Crook Boss | [Open](27-2026-12-31-16-15-20.txt) |
 | 28 | 2026-12-31 20:02 UTC | Casual | — | Shotgunner, Demoman, Military Base, Golden Crook Boss, Gatling Gun | [Open](28-2026-12-31-20-02-11.txt) |
 | 29 | 2027-01-01 00:18 UTC | Casual | — | Pyromancer, Golden Crook Boss, Golden Minigunner, Assassin, DJ Booth | [Open](29-2027-01-01-00-18-20.txt) |
+| 30 | 2027-01-01 05:32 UTC | Casual | — | Assassin, Golden Pyromancer, Shotgunner, Gatling Gun, None | [Open](30-2027-01-01-05-32-21.txt) |
 
 </div>
 
