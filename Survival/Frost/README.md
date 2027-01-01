@@ -16,8 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
-| Simplicity | 177 | [Open](Simplicity/README.md) |
+| Simplicity | 178 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
 | U-Turn | 27 | [Open](U-Turn/README.md) |
@@ -52,6 +51,7 @@ Choose one of the categories below to continue.
 | Retro Rocket Arena | 2 | [Open](Retro%20Rocket%20Arena/README.md) |
 | Sacred Mountains | 2 | [Open](Sacred%20Mountains/README.md) |
 | Sky Islands | 2 | [Open](Sky%20Islands/README.md) |
+| Stained Temple | 2 | [Open](Stained%20Temple/README.md) |
 | The Heights | 2 | [Open](The%20Heights/README.md) |
 | Candy Valley | 1 | [Open](Candy%20Valley/README.md) |
 | Construction Crazy | 1 | [Open](Construction%20Crazy/README.md) |
