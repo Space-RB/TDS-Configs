@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 14 recorded strategies available for this map**
+**📦 15 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -32,6 +32,7 @@ Select a strategy below and open its config file.
 | 12 | 2027-01-01 09:56 UTC | Intermediate | — | Gatling Gun, Golden Pyromancer, Farm, Firework Technician, None | [Open](12-2027-01-01-09-56-32.txt) |
 | 13 | 2027-01-01 10:13 UTC | Intermediate | — | Gatling Gun, Golden Pyromancer, Firework Technician, Ranger, None | [Open](13-2027-01-01-10-13-03.txt) |
 | 14 | 2027-01-01 11:19 UTC | Intermediate | — | Gatling Gun, Golden Pyromancer, Firework Technician, Tesla, Golden Crook Boss | [Open](14-2027-01-01-11-19-36.txt) |
+| 15 | 2027-01-01 13:34 UTC | Intermediate | — | Gatling Gun, Golden Pyromancer, Firework Technician, Electroshocker, Tesla | [Open](15-2027-01-01-13-34-34.txt) |
 
 </div>
 
