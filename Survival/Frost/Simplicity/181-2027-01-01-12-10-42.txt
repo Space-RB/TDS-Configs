@@ -1,0 +1,210 @@
+_G.AutoDJ = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.AutoGatlingSettings = {beta_dps = true, bypass_boss_for_fast_enemies = true, gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Farm", "Gatling Gun", "Engineer", "Gladiator", "Military Base")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Engineer", 6.572210311889648, 0.9999831914901733, -4.6131744384765625)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Engineer", 2.9555602073669434, 0.9999831914901733, -3.3883981704711914)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 9 ] --
+TDS:Place("Gatling Gun", 3.7841153144836426, 10.0264253616333, 9.995473861694336)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 17 ] --
+TDS:Place("Military Base", -22.009620666503906, 0.9999995231628418, 3.5360069274902344)
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+TDS:Place("Military Base", -17.469619750976562, 0.9999995231628418, 3.5360069274902344)
+TDS:Place("Military Base", -12.962996482849121, 0.9999995231628418, 3.3050830364227295)
+TDS:Place("Military Base", -12.198444366455078, 1.000000238418579, -1.1700773239135742)
+
+-- [ Wave 19 ] --
+TDS:Place("Military Base", -8.512697219848633, 1.0000007152557373, -3.767144203186035)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
+TDS:Upgrade(4)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 26 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(7)
+
+-- [ Wave 33 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 34 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+
+-- [ Wave 36 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Place("Engineer", 6.398672580718994, 0.9999831914901733, -8.070779800415039)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 37 ] --
+TDS:Upgrade(9)
+TDS:Place("Engineer", 6.082703113555908, 0.999989926815033, -11.09633731842041)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 38 ] --
+TDS:Place("Engineer", -0.07945942878723145, 0.9999831914901733, -3.2144625186920166)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 40 ] --
+TDS:Place("Engineer", -2.683405876159668, 0.9999831914901733, 2.440159320831299)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Gladiator", -18.163122177124023, 1.0000003576278687, -1.8381900787353516)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Gladiator", -18.571208953857422, 1.0000007152557373, -3.9017562866210938)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Place("Gladiator", -17.79053497314453, 0.9999834895133972, -5.786470413208008)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Gladiator", -18.571208953857422, 0.9999834895133972, -7.671184539794922)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Gladiator", 0.1399911791086197, 0.9999831914901733, -8.860960006713867)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Gladiator", -1.9000087976455688, 0.9999949336051941, -8.860960006713867)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Gladiator", -3.9400086402893066, 1.0000014305114746, -8.860960006713867)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Gladiator", -5.980008602142334, 0.9999952912330627, -8.860960006713867)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Ability(16, "War Cry")
+TDS:Ability(15, "War Cry")
+TDS:Ability(14, "War Cry")
+TDS:Ability(13, "War Cry")
+TDS:Ability(20, "War Cry")
+TDS:Ability(19, "War Cry")
+TDS:Ability(18, "War Cry")
+TDS:Ability(17, "War Cry")
+
+-- [[ END OF STRATEGY ]]
