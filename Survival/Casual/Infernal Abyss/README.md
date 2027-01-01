@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 31 recorded strategies available for this map**
+**📦 32 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -49,6 +49,7 @@ Select a strategy below and open its config file.
 | 29 | 2027-01-01 00:18 UTC | Casual | — | Pyromancer, Golden Crook Boss, Golden Minigunner, Assassin, DJ Booth | [Open](29-2027-01-01-00-18-20.txt) |
 | 30 | 2027-01-01 05:32 UTC | Casual | — | Assassin, Golden Pyromancer, Shotgunner, Gatling Gun, None | [Open](30-2027-01-01-05-32-21.txt) |
 | 31 | 2027-01-01 05:39 UTC | Casual | — | Assassin, Golden Pyromancer, Shotgunner, Gatling Gun, None | [Open](31-2027-01-01-05-39-33.txt) |
+| 32 | 2027-01-01 05:43 UTC | Casual | — | Ace Pilot, Shotgunner, None | [Open](32-2027-01-01-05-43-05.txt) |
 
 </div>
 
