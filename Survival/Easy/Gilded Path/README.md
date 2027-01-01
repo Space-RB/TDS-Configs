@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 140 recorded strategies available for this map**
+**📦 141 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -158,6 +158,7 @@ Select a strategy below and open its config file.
 | 138 | 2026-12-31 19:21 UTC | Easy | — | Golden Soldier, Shotgunner, EvolvedJuggernaut, None | [Open](138-2026-12-31-19-21-11.txt) |
 | 139 | 2026-12-31 19:28 UTC | Easy | — | Golden Soldier, Shotgunner, EvolvedJuggernaut, Golden Pyromancer, Engineer | [Open](139-2026-12-31-19-28-39.txt) |
 | 140 | 2026-12-31 20:13 UTC | Easy | — | Soldier, Shotgunner, None | [Open](140-2026-12-31-20-13-07.txt) |
+| 141 | 2027-01-01 06:35 UTC | Easy | — | Shotgunner, Soldier, None | [Open](141-2027-01-01-06-35-36.txt) |
 
 </div>
 
