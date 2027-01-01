@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 39 recorded strategies available for this map**
+**📦 40 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -57,6 +57,7 @@ Select a strategy below and open its config file.
 | 37 | 2027-01-01 13:26 UTC | Casual | — | Golden Demoman, Assassin, Shotgunner, None | [Open](37-2027-01-01-13-26-35.txt) |
 | 38 | 2027-01-01 14:12 UTC | Casual | — | Ace Pilot, Shotgunner, None | [Open](38-2027-01-01-14-12-08.txt) |
 | 39 | 2027-01-01 15:36 UTC | Casual | Glass, Limitation | Golden Demoman, Assassin, Shotgunner, Turret, Toxic Gunner | [Open](39-2027-01-01-15-36-33.txt) |
+| 40 | 2027-01-01 16:02 UTC | Casual | Limitation | Assassin, Pyromancer, Shotgunner, Turret, None | [Open](40-2027-01-01-16-02-22.txt) |
 
 </div>
 
