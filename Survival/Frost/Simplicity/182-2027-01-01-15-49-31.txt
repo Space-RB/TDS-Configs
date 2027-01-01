@@ -1,0 +1,104 @@
+_G.AutoChain = true
+_G.AutoGatling = true
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+_G.TimeScaleEnabled = true
+_G.AutoGatlingSettings = {gui_hidden = true}
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Gatling Gun", "DJ Booth", "EvolvedMechaBase", "Commander", "Electroshocker")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Electroshocker", -12.101096153259277, 1.0000005960464478, -3.558732032775879)
+
+-- [ Wave 2 ] --
+TDS:Place("Electroshocker", -9.06109619140625, 1.0000005960464478, -3.558732032775879)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 6 ] --
+TDS:Place("Electroshocker", -6.021096229553223, 0.9999881982803345, -3.558732032775879)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 8 ] --
+TDS:Place("Electroshocker", -2.9810962677001953, 0.9999918937683105, -3.558732032775879)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 11 ] --
+TDS:Place("Gatling Gun", -19.74053192138672, 9.951150894165039, 4.230794906616211)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(4)
+
+-- [ Wave 13 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 14 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(1)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+
+-- [ Wave 21 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 22 ] --
+TDS:Place("DJ Booth", -7.703319549560547, 1, 0.2057507038116455)
+
+-- [ Wave 23 ] --
+TDS:Place("Commander", -11.679555892944336, 1.0000001192092896, -0.5091943740844727)
+TDS:Place("Commander", -12.442852973937988, 0.9999996423721313, 2.433419704437256)
+TDS:Place("Commander", -9.69013786315918, 0.999999463558197, 3.723442554473877)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(6)
+
+-- [ Wave 26 ] --
+TDS:Place("EvolvedMechaBase", -19.565889358520508, 0.9999993443489075, 4.649038314819336)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(10)
+
+-- [[ END OF STRATEGY ]]
