@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 12 recorded strategies available for this map**
+**📦 13 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -30,6 +30,7 @@ Select a strategy below and open its config file.
 | 10 | 2026-12-10 06:44 UTC | Hardcore | — | Pyromancer, Crook Boss, None | [Open](10-2026-12-10-06-44-53.txt) |
 | 11 | 2026-12-13 05:30 UTC | Hardcore | — | Militant, Farm, Pyromancer, Hunter, Minigunner | [Open](11-2026-12-13-05-30-14.txt) |
 | 12 | 2026-12-13 11:18 UTC | Hardcore | — | Crook Boss, Pyromancer, Hunter, Military Base, None | [Open](12-2026-12-13-11-18-09.txt) |
+| 13 | 2027-01-02 21:13 UTC | Hardcore | — | Pyromancer, Hunter, None | [Open](13-2027-01-02-21-13-15.txt) |
 
 </div>
 
