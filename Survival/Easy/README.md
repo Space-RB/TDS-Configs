@@ -16,10 +16,9 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
+| Dead Ahead | 99 | [Open](Dead%20Ahead/README.md) |
 | Gilded Path | 143 | [Open](Gilded%20Path/README.md) |
 | Unknown | 103 | [Open](Unknown/README.md) |
-| Dead Ahead | 98 | [Open](Dead%20Ahead/README.md) |
 | Lay By | 22 | [Open](Lay%20By/README.md) |
 | Retro Crossroads | 8 | [Open](Retro%20Crossroads/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
@@ -56,6 +55,7 @@ Choose one of the categories below to continue.
 | Northern Lights | 1 | [Open](Northern%20Lights/README.md) |
 | Portland | 1 | [Open](Portland/README.md) |
 | Retro Stained Temple | 1 | [Open](Retro%20Stained%20Temple/README.md) |
+| Retro The Heights | 1 | [Open](Retro%20The%20Heights/README.md) |
 | Ruby Escort | 1 | [Open](Ruby%20Escort/README.md) |
 | Sugar Rush | 1 | [Open](Sugar%20Rush/README.md) |
 | The Heights | 1 | [Open](The%20Heights/README.md) |
