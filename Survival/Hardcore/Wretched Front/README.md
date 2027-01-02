@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 1186 recorded strategies available for this map**
+**📦 1187 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -1204,6 +1204,7 @@ Select a strategy below and open its config file.
 | 1184 | 2027-01-02 09:28 UTC | Hardcore | — | DJ Booth, Pyromancer, Shotgunner, Commander, EvolvedJuggernaut | [Open](1184-2027-01-02-09-28-13.txt) |
 | 1185 | 2027-01-02 09:56 UTC | Hardcore | — | DJ Booth, Pyromancer, Shotgunner, Commander, EvolvedJuggernaut | [Open](1185-2027-01-02-09-56-05.txt) |
 | 1186 | 2027-01-02 11:09 UTC | Hardcore | — | DJ Booth, Pyromancer, Shotgunner, Commander, EvolvedJuggernaut | [Open](1186-2027-01-02-11-09-24.txt) |
+| 1187 | 2027-01-02 11:57 UTC | Hardcore | — | Crook Boss, Military Base, Pyromancer, Shotgunner, None | [Open](1187-2027-01-02-11-57-19.txt) |
 
 </div>
 
