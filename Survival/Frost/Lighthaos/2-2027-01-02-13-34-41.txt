@@ -1,0 +1,52 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Shotgunner", "Golden Scout", "Crook Boss", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Lighthaos", {})
+TDS:Ready()
+TDS:Place("Scout", -8.030852317810059, 0.9783269166946411, 8.652965545654297)
+TDS:Place("Scout", -7.823467254638672, 0.9753589034080505, 5.520380020141602)
+
+-- [ Wave 1 ] --
+TDS:Place("Scout", -4.969653129577637, 0.9779461622238159, 8.471976280212402)
+
+-- [ Wave 2 ] --
+TDS:Place("Scout", -14.082340240478516, 0.967969536781311, 12.101728439331055)
+TDS:Upgrade(4)
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Crook Boss", 2.2672691345214844, 0.9159818291664124, 25.036399841308594)
+
+-- [ Wave 7 ] --
+TDS:Place("Shotgunner", -10.445945739746094, 0.9514835476875305, 15.723487854003906)
+TDS:Upgrade(6)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(4)
+
+-- [[ END OF STRATEGY ]]
