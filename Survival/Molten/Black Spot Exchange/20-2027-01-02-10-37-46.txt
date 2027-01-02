@@ -1,0 +1,318 @@
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.ClaimRewards = true
+_G.HideUsername = true
+_G.StreamerMode = true
+_G.SupportCaravan = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Freezer", "Shotgunner", "DJ Booth", "Turret", "Rocketeer")
+TDS:Mode("Molten")
+TDS:GameInfo("Black Spot Exchange", {})
+TDS:Ready()
+TDS:Place("Freezer", -12.267192840576172, 1.9991244077682495, 3.8964948654174805)
+
+-- [ Wave 1 ] --
+TDS:Place("Freezer", 12.442668914794922, 1.9991164207458496, 4.162029266357422)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 3 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 5 ] --
+TDS:Place("Freezer", -12.664133071899414, 1.999120831489563, 0.8825211524963379)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 6 ] --
+TDS:Place("Freezer", 12.442668914794922, 1.9991164207458496, 1.1220293045043945)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Shotgunner", -18.28000259399414, 1.9999988079071045, 5.758918285369873)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Shotgunner", 17.3790283203125, 1.9999988079071045, 5.410075664520264)
+TDS:Upgrade(6)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(6)
+
+-- [ Wave 11 ] --
+TDS:Place("Shotgunner", 17.3790283203125, 1.9999991655349731, 3.3700757026672363)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 12 ] --
+TDS:Place("Shotgunner", -17.361007690429688, 1.9999991655349731, 3.812870979309082)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Shotgunner", -17.361007690429688, 1.9999994039535522, 1.7728710174560547)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+
+-- [ Wave 14 ] --
+TDS:Place("Shotgunner", 17.3790283203125, 1.9999995231628418, 1.330075740814209)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Place("Shotgunner", 17.09771728515625, 2.066023588180542, -0.65045166015625)
+TDS:Place("Shotgunner", -17.453332901000977, 1.999999761581421, -0.4053339958190918)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", -0.08445636928081512, 2.003537893295288, -8.055901527404785)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("DJ Booth", 0.43624937534332275, 1.9991352558135986, 2.692840099334717)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(14)
+
+-- [ Wave 21 ] --
+TDS:Place("Rocketeer", -6.219860076904297, 1.9991346597671509, 6.483586311340332)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Place("Rocketeer", -5.335107326507568, 2.1437973976135254, 9.476703643798828)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
+TDS:Place("Rocketeer", -3.222947835922241, 1.9991347789764404, 5.973570823669434)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
+TDS:Place("Rocketeer", -2.322157382965088, 2.087939977645874, 9.279260635375977)
+TDS:Upgrade(18)
+TDS:Upgrade(18)
+TDS:Place("Rocketeer", -0.27459192276000977, 1.9991345405578613, 7.030859470367432)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
+TDS:Place("Rocketeer", 1.5804648399353027, 2.040968418121338, 9.795164108276367)
+TDS:Upgrade(20)
+TDS:Upgrade(20)
+TDS:Place("Rocketeer", 2.7654080390930176, 2.007148027420044, 7.030859470367432)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(21)
+TDS:Upgrade(21)
+TDS:Place("Rocketeer", 5.5994110107421875, 1.9991366863250732, 8.13087272644043)
+TDS:Upgrade(22)
+TDS:Upgrade(22)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [ Wave 23 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(7)
+
+-- [ Wave 24 ] --
+TDS:Upgrade(6)
+TDS:Place("Turret", -5.228806972503662, 2.001152992248535, -2.5148043632507324)
+TDS:Upgrade(23)
+TDS:Upgrade(23)
+
+-- [ Wave 25 ] --
+TDS:Upgrade(13)
+TDS:Upgrade(23)
+
+-- [ Wave 26 ] --
+TDS:Place("Turret", -0.32536980509757996, 2.0017786026000977, -2.974426507949829)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Upgrade(24)
+TDS:Place("Turret", 5.1952996253967285, 2.0008814334869385, -2.3154473304748535)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+TDS:Upgrade(25)
+
+-- [ Wave 27 ] --
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+TDS:Upgrade(9)
+
+-- [ Wave 28 ] --
+TDS:Upgrade(12)
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Upgrade(10)
+
+-- [ Wave 29 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(13)
+TDS:Upgrade(21)
+TDS:Upgrade(22)
+TDS:Upgrade(20)
+TDS:Upgrade(19)
+TDS:Upgrade(18)
+TDS:Upgrade(17)
+TDS:Upgrade(16)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 30 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(17)
+TDS:Upgrade(18)
+TDS:Upgrade(19)
+TDS:Upgrade(21)
+TDS:Upgrade(20)
+TDS:Upgrade(22)
+
+-- [ Wave 31 ] --
+TDS:Upgrade(23)
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+TDS:Upgrade(23)
+
+-- [ Wave 32 ] --
+TDS:Upgrade(24)
+TDS:Upgrade(25)
+
+-- [ Wave 34 ] --
+TDS:Place("Freezer", -11.667171478271484, 2.0018563270568848, -1.9749795198440552)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Upgrade(26)
+TDS:Place("Freezer", 11.651388168334961, 1.9991216659545898, -1.813183307647705)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Upgrade(27)
+TDS:Place("Freezer", 6.43708610534668, 1.9991353750228882, 2.1271679401397705)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Upgrade(28)
+TDS:Place("Freezer", 6.15873908996582, 1.99913489818573, 5.142770767211914)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Upgrade(29)
+TDS:Place("Freezer", -6.4840922355651855, 1.9991354942321777, 1.178750991821289)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Upgrade(30)
+TDS:Place("Freezer", -4.0978193283081055, 1.9991352558135986, 3.0621790885925293)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Upgrade(31)
+TDS:Place("Freezer", -2.993217945098877, 1.9991357326507568, 0.22996175289154053)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Upgrade(32)
+TDS:Place("Freezer", 4.491828441619873, 2.013094186782837, 10.936067581176758)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Upgrade(33)
+TDS:Place("Freezer", 11.153919219970703, 1.9991008043289185, -8.193558692932129)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Upgrade(34)
+TDS:Place("Freezer", -9.277223587036133, 2.007474422454834, -8.00361156463623)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Upgrade(35)
+TDS:Place("Freezer", -6.2372236251831055, 2.006197452545166, -8.00361156463623)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Upgrade(36)
+TDS:Place("Freezer", 6.611840724945068, 2.000749111175537, -8.039531707763672)
+
+-- [ Wave 35 ] --
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Upgrade(37)
+TDS:Place("Freezer", 19.838470458984375, 1.9999988079071045, 6.190587043762207)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Upgrade(38)
+TDS:Place("Freezer", 21.09114646911621, 1.9999992847442627, 2.9299182891845703)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Upgrade(39)
+TDS:Place("Freezer", 21.590463638305664, 1.999999761581421, -0.06879520416259766)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Upgrade(40)
+TDS:Place("Shotgunner", 27.50811195373535, 1.9999995231628418, 1.3174805641174316)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Upgrade(41)
+TDS:Place("Shotgunner", 28.054302215576172, 1.9999991655349731, 3.745701313018799)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Upgrade(42)
+TDS:Place("Shotgunner", 27.951927185058594, 2, -1.6212987899780273)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Upgrade(43)
+TDS:Place("Shotgunner", 29.709035873413086, 1.9999992847442627, 2.5134363174438477)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Upgrade(44)
+TDS:Place("Shotgunner", 29.78744888305664, 1.9999998807907104, -0.40846729278564453)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+TDS:Upgrade(45)
+
+-- [[ END OF STRATEGY ]]
