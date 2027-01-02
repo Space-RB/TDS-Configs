@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 185 recorded strategies available for this map**
+**📦 186 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -203,6 +203,7 @@ Select a strategy below and open its config file.
 | 183 | 2027-01-02 10:16 UTC | Frost | — | DJ Booth, Golden Soldier, Commander, None | [Open](183-2027-01-02-10-16-19.txt) |
 | 184 | 2027-01-02 10:23 UTC | Frost | — | DJ Booth, Golden Soldier, Commander, None | [Open](184-2027-01-02-10-23-37.txt) |
 | 185 | 2027-01-02 11:21 UTC | Frost | — | Shotgunner, Brawler, Freezer, None | [Open](185-2027-01-02-11-21-25.txt) |
+| 186 | 2027-01-02 18:13 UTC | Frost | — | Assassin, Shotgunner, Freezer, None | [Open](186-2027-01-02-18-13-24.txt) |
 
 </div>
 
