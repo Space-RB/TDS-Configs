@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 10 recorded strategies available for this map**
+**📦 11 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -28,6 +28,7 @@ Select a strategy below and open its config file.
 | 8 | 2026-11-27 13:27 UTC | Frost | HiddenEnemies | Gatling Gun, Mercenary Base, DJ Booth, Trapper, Military Base | [Open](8-2026-11-27-13-27-07.txt) |
 | 9 | 2026-11-27 13:35 UTC | Frost | HiddenEnemies | Gatling Gun, Mercenary Base, DJ Booth, Trapper, Military Base | [Open](9-2026-11-27-13-35-26.txt) |
 | 10 | 2027-01-02 19:47 UTC | Frost | — | Santa Claus, DJ Booth, Cryomancer, Turret, Farm | [Open](10-2027-01-02-19-47-55.txt) |
+| 11 | 2027-01-02 19:53 UTC | Frost | — | Santa Claus, DJ Booth, Cryomancer, Turret, Farm | [Open](11-2027-01-02-19-53-38.txt) |
 
 </div>
 
