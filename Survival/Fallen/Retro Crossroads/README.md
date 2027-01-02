@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 30 recorded strategies available for this map**
+**📦 31 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -48,6 +48,7 @@ Select a strategy below and open its config file.
 | 28 | 2026-12-29 22:54 UTC | Fallen | — | Pyromancer, Minigunner, Engineer, Commander, Farm | [Open](28-2026-12-29-22-54-35.txt) |
 | 29 | 2026-12-31 11:39 UTC | Fallen | — | Golden Pyromancer, Minigunner, Engineer, Commander, Farm | [Open](29-2026-12-31-11-39-41.txt) |
 | 30 | 2027-01-01 04:55 UTC | Fallen | — | Farm, Gatling Gun, Engineer, Gladiator, Hacker | [Open](30-2027-01-01-04-55-45.txt) |
+| 31 | 2027-01-02 12:29 UTC | Fallen | — | Golden Pyromancer, Golden Minigunner, Engineer, Commander, Farm | [Open](31-2027-01-02-12-29-31.txt) |
 
 </div>
 
