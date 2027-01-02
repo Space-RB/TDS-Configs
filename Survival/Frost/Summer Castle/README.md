@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 7 recorded strategies available for this map**
+**📦 8 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -25,6 +25,7 @@ Select a strategy below and open its config file.
 | 5 | 2026-11-02 19:04 UTC | Frost | — | Turret, Ranger, Minigunner, DJ Booth, Military Base | [Open](5-2026-11-02-19-04-34.txt) |
 | 6 | 2026-12-22 08:27 UTC | Frost | — | Soldier, Shotgunner, None | [Open](6-2026-12-22-08-27-29.txt) |
 | 7 | 2026-12-31 14:35 UTC | Frost | — | Gatling Gun, EvolvedMechaBase, Hacker, Time Dilator, Golden Pyromancer | [Open](7-2026-12-31-14-35-58.txt) |
+| 8 | 2027-01-02 07:43 UTC | Frost | — | DJ Booth, EvolvedJuggernaut, Gatling Gun, Golden Demoman, EvolvedKingpin | [Open](8-2027-01-02-07-43-37.txt) |
 
 </div>
 
