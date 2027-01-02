@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 187 recorded strategies available for this map**
+**📦 188 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -205,6 +205,7 @@ Select a strategy below and open its config file.
 | 185 | 2027-01-02 11:21 UTC | Frost | — | Shotgunner, Brawler, Freezer, None | [Open](185-2027-01-02-11-21-25.txt) |
 | 186 | 2027-01-02 18:13 UTC | Frost | — | Assassin, Shotgunner, Freezer, None | [Open](186-2027-01-02-18-13-24.txt) |
 | 187 | 2027-01-02 18:19 UTC | Frost | — | Assassin, Shotgunner, Freezer, None | [Open](187-2027-01-02-18-19-48.txt) |
+| 188 | 2027-01-02 20:54 UTC | Frost | — | Golden Soldier, Commander, DJ Booth, Tesla, Accelerator | [Open](188-2027-01-02-20-54-27.txt) |
 
 </div>
 
