@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 2 recorded strategies available for this map**
+**📦 3 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -20,6 +20,7 @@ Select a strategy below and open its config file.
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 2026-11-22 18:10 UTC | Frost | — | Crook Boss, Scout, Shotgunner, None | [Open](1-2026-11-22-18-10-18.txt) |
 | 2 | 2027-01-02 13:34 UTC | Frost | — | Shotgunner, Golden Scout, Crook Boss, None | [Open](2-2027-01-02-13-34-41.txt) |
+| 3 | 2027-01-02 13:40 UTC | Frost | — | Shotgunner, Golden Scout, Crook Boss, None | [Open](3-2027-01-02-13-40-53.txt) |
 
 </div>
 
