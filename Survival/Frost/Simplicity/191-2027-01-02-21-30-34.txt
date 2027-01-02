@@ -1,0 +1,85 @@
+_G.AntiLag = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Golden Soldier", "Commander", "DJ Booth", "Tesla", "Accelerator")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+TDS:Ready()
+TDS:Place("Soldier", -12.259714126586914, 0.9999834895133972, -9.206009864807129)
+TDS:Upgrade(1)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(1)
+
+-- [ Wave 4 ] --
+TDS:Place("Soldier", -9.229829788208008, 0.9999860525131226, -8.958212852478027)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 6 ] --
+TDS:Place("Soldier", -6.1898298263549805, 0.9999921917915344, -8.958212852478027)
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Soldier", -3.149841547012329, 1.0000014305114746, -8.949721336364746)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Place("Soldier", -0.10984158515930176, 0.9999831914901733, -8.949721336364746)
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Place("Soldier", -3.995004892349243, 1.0000019073486328, -11.869874954223633)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Soldier", -0.5780454277992249, 1.0000019073486328, -11.953449249267578)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(7)
+TDS:Place("DJ Booth", -2.5316550731658936, 0.9999831914901733, 2.2038817405700684)
+TDS:Upgrade(8)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(8)
+
+-- [ Wave 13 ] --
+TDS:Place("Commander", -7.704154014587402, 0.9999852776527405, -1.0381979942321777)
+TDS:Upgrade(9)
+TDS:Place("Soldier", -12.415563583374023, 1.0000004768371582, -2.5818634033203125)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Soldier", -9.511963844299316, 1.0000005960464478, -3.4822568893432617)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+
+-- [ Wave 14 ] --
+TDS:Place("Soldier", -10.60775375366211, 1.0000001192092896, -0.13780450820922852)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Place("Soldier", -12.640165328979492, 0.9999997615814209, 2.090550661087036)
+TDS:Upgrade(13)
+TDS:Place("Soldier", -9.1658935546875, 0.9999831914901733, 2.538506507873535)
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+
+-- [ Wave 16 ] --
+TDS:Place("Tesla", -5.200995922088623, 0.9999891519546509, -3.541356086730957)
+
+-- [[ END OF STRATEGY ]]
