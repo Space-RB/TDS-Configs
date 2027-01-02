@@ -1,0 +1,118 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("EvolvedMechaBase", "Farm", "Engineer", "Freezer", "Boomerang")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Wretched Front", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Farm", 21.210237503051758, 0.4509657621383667, 8.45744800567627)
+TDS:Upgrade(1)
+TDS:Place("Farm", 23.324478149414062, 0.4216490387916565, 12.557271957397461)
+TDS:Upgrade(2)
+TDS:Place("Farm", 26.706039428710938, 0.5116578936576843, 16.405670166015625)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(3)
+TDS:Place("Farm", 18.070463180541992, 0.47121018171310425, 4.942511558532715)
+TDS:Upgrade(4)
+
+-- [ Wave 3 ] --
+TDS:Place("Farm", 21.4985408782959, 0.5353432297706604, 1.7023591995239258)
+TDS:Upgrade(5)
+
+-- [ Wave 4 ] --
+TDS:Place("Engineer", 9.489202499389648, 1.1601052284240723, 21.259998321533203)
+TDS:Upgrade(6)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(4)
+TDS:Place("Engineer", 5.1007232666015625, 1.4031033515930176, 28.408296585083008)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(7)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", 23.989334106445312, 0.44882088899612427, 6.310603141784668)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Farm", 23.27483367919922, 0.657443106174469, 20.069299697875977)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(9)
+TDS:Place("Engineer", 5.929100036621094, 1.2141659259796143, 20.74068832397461)
+TDS:Upgrade(10)
+TDS:Place("Farm", 22.576711654663086, 0.8177023530006409, 24.819290161132812)
+TDS:Upgrade(11)
+TDS:Upgrade(9)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(11)
+TDS:Place("Farm", 22.501991271972656, 0.903365433216095, 29.03913116455078)
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(7)
+
+-- [ Wave 10 ] --
+TDS:Place("Engineer", 1.6113862991333008, 1.437525987625122, 29.062335968017578)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Place("Engineer", 1.2490041255950928, 0.27374860644340515, -3.5414984226226807)
+TDS:Upgrade(14)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(14)
+TDS:Place("Engineer", -1.9030323028564453, 0.10204310715198517, -4.7724199295043945)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(10)
+
+-- [ Wave 15 ] --
+TDS:Place("EvolvedMechaBase", 6.516761779785156, 1.3690969944000244, 34.35780334472656)
+
+-- [ Wave 16 ] --
+TDS:Upgrade(16)
+TDS:Upgrade(12)
+
+-- [ Wave 17 ] --
+TDS:Upgrade(11)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
+
+-- [ Wave 18 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(1)
+
+-- [ Wave 19 ] --
+TDS:Upgrade(14)
+TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(8)
+
+-- [ Wave 20 ] --
+TDS:Upgrade(10)
+TDS:Upgrade(6)
+
+-- [ Wave 22 ] --
+TDS:Place("EvolvedMechaBase", 15.545100212097168, 1.201901912689209, 34.81652069091797)
+TDS:Upgrade(17)
+TDS:Upgrade(13)
+
+-- [[ END OF STRATEGY ]]
