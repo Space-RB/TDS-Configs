@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 19 recorded strategies available for this map**
+**📦 20 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -37,6 +37,7 @@ Select a strategy below and open its config file.
 | 17 | 2027-01-02 06:49 UTC | Intermediate | — | Electroshocker, Golden Pyromancer, Gatling Gun, Firework Technician, Golden Minigunner | [Open](17-2027-01-02-06-49-26.txt) |
 | 18 | 2027-01-02 08:20 UTC | Intermediate | — | Gatling Gun, Commander, Golden Minigunner, Golden Pyromancer, Farm | [Open](18-2027-01-02-08-20-34.txt) |
 | 19 | 2027-01-02 08:35 UTC | Intermediate | — | Gatling Gun, Commander, Golden Minigunner, Golden Pyromancer, EvolvedMechaBase | [Open](19-2027-01-02-08-35-50.txt) |
+| 20 | 2027-01-02 11:50 UTC | Intermediate | — | Gatling Gun, Golden Pyromancer, EvolvedMechaBase, Military Base, Golden Crook Boss | [Open](20-2027-01-02-11-50-39.txt) |
 
 </div>
 
