@@ -16,6 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Atlas Colosseum | 1 | [Open](Atlas%20Colosseum/README.md) |
 | Infernal Abyss | 20 | [Open](Infernal%20Abyss/README.md) |
 | Lay By | 10 | [Open](Lay%20By/README.md) |
 | Black Spot Exchange | 7 | [Open](Black%20Spot%20Exchange/README.md) |
