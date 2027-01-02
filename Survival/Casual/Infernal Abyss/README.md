@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 43 recorded strategies available for this map**
+**📦 44 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -61,6 +61,7 @@ Select a strategy below and open its config file.
 | 41 | 2027-01-01 21:04 UTC | Casual | — | Ace Pilot, Shotgunner, Minigunner, Golden Crook Boss, Military Base | [Open](41-2027-01-01-21-04-48.txt) |
 | 42 | 2027-01-01 21:11 UTC | Casual | — | Ace Pilot, Shotgunner, Minigunner, Golden Crook Boss, Military Base | [Open](42-2027-01-01-21-11-51.txt) |
 | 43 | 2027-01-02 07:58 UTC | Casual | — | Gatling Gun, Commander, Turret, Golden Minigunner, Trapper | [Open](43-2027-01-02-07-58-29.txt) |
+| 44 | 2027-01-02 18:13 UTC | Casual | — | Gatling Gun, Shotgunner, Pyromancer, Assassin, None | [Open](44-2027-01-02-18-13-46.txt) |
 
 </div>
 
