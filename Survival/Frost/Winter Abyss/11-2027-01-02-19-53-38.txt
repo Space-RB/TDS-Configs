@@ -1,0 +1,48 @@
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Santa Claus", "DJ Booth", "Cryomancer", "Turret", "Farm")
+TDS:Mode("Frost")
+TDS:GameInfo("Winter Abyss", {})
+TDS:Ready()
+
+-- [ Wave 1 ] --
+TDS:Place("Cryomancer", -3.7812771797180176, 0.9718822240829468, 54.17365646362305)
+TDS:Place("Santa Claus", -6.529604434967041, 0.9797466397285461, 43.116065979003906)
+
+-- [ Wave 2 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 3 ] --
+TDS:Place("Santa Claus", -9.342968940734863, 0.9969982504844666, 44.26783752441406)
+TDS:Upgrade(3)
+
+-- [ Wave 4 ] --
+TDS:Upgrade(3)
+
+-- [ Wave 5 ] --
+TDS:Place("Cryomancer", -10.90451717376709, 0.9950153827667236, 49.1541748046875)
+TDS:Upgrade(4)
+
+-- [ Wave 6 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+
+-- [ Wave 7 ] --
+TDS:Upgrade(2)
+
+-- [ Wave 8 ] --
+TDS:Place("Cryomancer", -11.101663589477539, 0.9975751042366028, 39.51335144042969)
+TDS:Upgrade(5)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
