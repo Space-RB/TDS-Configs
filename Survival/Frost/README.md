@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Winter Abyss | 10 | [Open](Winter%20Abyss/README.md) |
+| Winter Abyss | 11 | [Open](Winter%20Abyss/README.md) |
 | Simplicity | 187 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
