@@ -16,11 +16,11 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
+| Unknown Garden | 13 | [Open](Unknown%20Garden/README.md) |
 | Wretched Front | 1203 | [Open](Wretched%20Front/README.md) |
 | Unknown | 182 | [Open](Unknown/README.md) |
 | Outskirts Commune | 80 | [Open](Outskirts%20Commune/README.md) |
 | Wrecked Battlefield | 22 | [Open](Wrecked%20Battlefield/README.md) |
-| Unknown Garden | 12 | [Open](Unknown%20Garden/README.md) |
 
 </div>
 
