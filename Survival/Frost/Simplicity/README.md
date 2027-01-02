@@ -4,7 +4,7 @@
 
 [← Back to the previous catalog](../README.md)
 
-**📦 190 recorded strategies available for this map**
+**📦 191 recorded strategies available for this map**
 
 Select a strategy below and open its config file.
 
@@ -208,6 +208,7 @@ Select a strategy below and open its config file.
 | 188 | 2027-01-02 20:54 UTC | Frost | — | Golden Soldier, Commander, DJ Booth, Tesla, Accelerator | [Open](188-2027-01-02-20-54-27.txt) |
 | 189 | 2027-01-02 21:02 UTC | Frost | — | Golden Soldier, Commander, DJ Booth, Tesla, Accelerator | [Open](189-2027-01-02-21-02-04.txt) |
 | 190 | 2027-01-02 21:22 UTC | Frost | — | Golden Soldier, Commander, DJ Booth, Tesla, Accelerator | [Open](190-2027-01-02-21-22-09.txt) |
+| 191 | 2027-01-02 21:30 UTC | Frost | — | Golden Soldier, Commander, DJ Booth, Tesla, Accelerator | [Open](191-2027-01-02-21-30-34.txt) |
 
 </div>
 
