@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lighthaos | 2 | [Open](Lighthaos/README.md) |
+| Lighthaos | 3 | [Open](Lighthaos/README.md) |
 | Simplicity | 185 | [Open](Simplicity/README.md) |
 | Unknown | 102 | [Open](Unknown/README.md) |
 | Lay By | 84 | [Open](Lay%20By/README.md) |
