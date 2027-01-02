@@ -16,19 +16,19 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Farm Lands | 6 | [Open](Farm%20Lands/README.md) |
+| Black Spot Exchange | 19 | [Open](Black%20Spot%20Exchange/README.md) |
 | Simplicity | 75 | [Open](Simplicity/README.md) |
 | Dead Ahead | 67 | [Open](Dead%20Ahead/README.md) |
 | Unknown | 35 | [Open](Unknown/README.md) |
 | U-Turn | 27 | [Open](U-Turn/README.md) |
 | Cataclysm | 19 | [Open](Cataclysm/README.md) |
-| Black Spot Exchange | 18 | [Open](Black%20Spot%20Exchange/README.md) |
 | Retro Crossroads | 15 | [Open](Retro%20Crossroads/README.md) |
 | Lay By | 13 | [Open](Lay%20By/README.md) |
 | Crossroads | 12 | [Open](Crossroads/README.md) |
 | Dusty Bridges | 9 | [Open](Dusty%20Bridges/README.md) |
 | Winter Abyss | 9 | [Open](Winter%20Abyss/README.md) |
 | Chess Board | 6 | [Open](Chess%20Board/README.md) |
+| Farm Lands | 6 | [Open](Farm%20Lands/README.md) |
 | Toyboard | 6 | [Open](Toyboard/README.md) |
 | Four Seasons | 5 | [Open](Four%20Seasons/README.md) |
 | Sugar Rush | 5 | [Open](Sugar%20Rush/README.md) |
