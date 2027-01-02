@@ -16,7 +16,7 @@ Choose one of the categories below to continue.
 
 | Category | Strategies | Open |
 |:---:|---:|:---:|
-| Lay By | 97 | [Open](Lay%20By/README.md) |
+| Lay By | 98 | [Open](Lay%20By/README.md) |
 | Simplicity | 190 | [Open](Simplicity/README.md) |
 | Unknown | 87 | [Open](Unknown/README.md) |
 | Retro Crossroads | 30 | [Open](Retro%20Crossroads/README.md) |
