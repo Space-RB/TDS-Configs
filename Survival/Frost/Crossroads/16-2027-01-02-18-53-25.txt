@@ -1,0 +1,76 @@
+_G.AntiLag = true
+_G.AutoChain = true
+_G.AutoDJ = true
+_G.AutoPickups = false
+_G.AutoReady = false
+_G.AutoRejoin = true
+_G.AutoRestart = true
+_G.AutoSkip = false
+_G.HideUsername = true
+_G.StreamerMode = true
+
+shared.SpaceHubDirectMacroStarting = true
+local TDS = shared.TDSTable
+if not TDS or not TDS.LibraryReady then
+    TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/TDS/Loader.lua"))()
+end
+
+TDS:Loadout("Accelerator", "Engineer", "Hacker", "Farm", "Warden")
+TDS:Mode("Frost")
+TDS:GameInfo("Crossroads", {})
+TDS:Ready()
+TDS:Place("Engineer", 9.908088684082031, 0.9999980330467224, 12.02055549621582)
+
+-- [ Wave 3 ] --
+TDS:Place("Engineer", 6.878939628601074, 0.9999979734420776, 12.277185440063477)
+TDS:Place("Engineer", 8.840023040771484, 0.9999975562095642, 14.866752624511719)
+
+-- [ Wave 4 ] --
+TDS:Place("Farm", 2.330000400543213, 0.999995768070221, 25.794076919555664)
+TDS:Upgrade(5)
+
+-- [ Wave 5 ] --
+TDS:Upgrade(5)
+TDS:Place("Farm", 5.9929914474487305, 0.999995768070221, 25.978191375732422)
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+
+-- [ Wave 6 ] --
+TDS:Place("Farm", 10.144190788269043, 0.9999958276748657, 25.542938232421875)
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+
+-- [ Wave 7 ] --
+TDS:Place("Farm", 2.9076881408691406, 0.9999951124191284, 29.7386417388916)
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+
+-- [ Wave 8 ] --
+TDS:Upgrade(4)
+TDS:Upgrade(3)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+
+-- [ Wave 10 ] --
+TDS:Place("Farm", 10.007989883422852, 0.999995231628418, 29.21028709411621)
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Farm", 5.905401229858398, 0.9999946355819702, 32.987117767333984)
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Upgrade(5)
+
+-- [ Wave 11 ] --
+TDS:Upgrade(6)
+TDS:Upgrade(7)
+TDS:Place("Warden", 2.66330623626709, 0.9999995231628418, 2.885396957397461)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(11)
+
+-- [[ END OF STRATEGY ]]
